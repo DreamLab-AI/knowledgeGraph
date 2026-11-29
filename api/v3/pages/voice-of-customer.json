@@ -295,16 +295,16 @@
         "label": "Customer Experience"
       },
       {
-        "id": "urn:ngm:class:usability",
-        "label": "Usability"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [

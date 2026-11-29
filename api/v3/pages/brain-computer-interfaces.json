@@ -756,8 +756,8 @@
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
       }
     ],
     "bridgesTo": [

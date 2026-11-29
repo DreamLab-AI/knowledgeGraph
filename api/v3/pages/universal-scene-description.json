@@ -486,11 +486,6 @@
       "slug": "content-pipeline"
     },
     {
-      "id": "urn:ngm:class:cryptocurrency",
-      "label": "Cryptocurrency",
-      "slug": "cryptocurrency"
-    },
-    {
       "id": "urn:ngm:class:data-format-standard",
       "label": "Data Format Standard",
       "slug": "data-format-standard"
@@ -516,11 +511,6 @@
       "slug": "technical-standard"
     },
     {
-      "id": "urn:ngm:class:bearer-instrument",
-      "label": "Bearer Instrument",
-      "slug": "bearer-instrument"
-    },
-    {
       "id": "urn:ngm:class:blockchain",
       "label": "Blockchain",
       "slug": "blockchain"
@@ -529,21 +519,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:cryptoasset",
-      "label": "Cryptoasset",
-      "slug": "cryptoasset"
-    },
-    {
-      "id": "urn:ngm:class:digital-asset",
-      "label": "Digital Asset",
-      "slug": "digital-asset"
-    },
-    {
-      "id": "urn:ngm:class:distributed-ledger-native-token",
-      "label": "Distributed Ledger Native Token",
-      "slug": "distributed-ledger-native-token"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -559,16 +534,6 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:network-component",
-      "label": "Network Component",
-      "slug": "network-component"
-    },
-    {
-      "id": "urn:ngm:class:permissionless-asset",
-      "label": "Permissionless Asset",
-      "slug": "permissionless-asset"
     },
     {
       "id": "urn:ngm:class:production-pipeline",
@@ -591,44 +556,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:bc-network-component",
-      "label": "Network Component (Blockchain)",
-      "slug": "bc-network-component"
-    },
-    {
-      "id": "urn:ngm:class:dc-protocol-and-infra",
-      "label": "Protocol and Infrastructure",
-      "slug": "dc-protocol-and-infra"
-    },
-    {
-      "id": "urn:ngm:class:network-architecture",
-      "label": "Network Architecture",
-      "slug": "network-architecture"
-    },
-    {
       "id": "urn:ngm:class:technical-documentation",
       "label": "Technical Documentation",
       "slug": "technical-documentation"
-    },
-    {
-      "id": "urn:ngm:class:token",
-      "label": "Token",
-      "slug": "token"
-    },
-    {
-      "id": "urn:ngm:class:ai-model-architecture",
-      "label": "AI Model Architecture",
-      "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:blockchain-entity",
-      "label": "Blockchain Entity",
-      "slug": "blockchain-entity"
-    },
-    {
-      "id": "urn:ngm:class:distributed-collaboration",
-      "label": "Distributed Collaboration",
-      "slug": "distributed-collaboration"
     },
     {
       "id": "urn:ngm:class:documentation",
@@ -636,24 +566,9 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:transferable-right",
-      "label": "Transferable Right",
-      "slug": "transferable-right"
-    },
-    {
       "id": "urn:ngm:class:data",
       "label": "Data",
       "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:distributed-ledger",
-      "label": "Distributed Ledger",
-      "slug": "distributed-ledger"
-    },
-    {
-      "id": "urn:ngm:class:append-only-log",
-      "label": "Append-Only Log",
-      "slug": "append-only-log"
     },
     {
       "id": "urn:ngm:class:data-management",
@@ -661,84 +576,9 @@
       "slug": "data-management"
     },
     {
-      "id": "urn:ngm:class:data-structure",
-      "label": "Data Structure",
-      "slug": "data-structure"
-    },
-    {
-      "id": "urn:ngm:class:distributed-system",
-      "label": "Distributed System",
-      "slug": "distributed-system"
-    },
-    {
-      "id": "urn:ngm:class:multi-party-database",
-      "label": "Multi-Party Database",
-      "slug": "multi-party-database"
-    },
-    {
-      "id": "urn:ngm:class:state-machine-replication",
-      "label": "State Machine Replication",
-      "slug": "state-machine-replication"
-    },
-    {
-      "id": "urn:ngm:class:database",
-      "label": "Database",
-      "slug": "database"
-    },
-    {
-      "id": "urn:ngm:class:distributed-computing",
-      "label": "Distributed Computing",
-      "slug": "distributed-computing"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:concurrent-computing",
-      "label": "Concurrent Computing",
-      "slug": "concurrent-computing"
-    },
-    {
-      "id": "urn:ngm:class:coordination-systems",
-      "label": "Coordination Systems",
-      "slug": "coordination-systems"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:networked-systems",
-      "label": "Networked Systems",
-      "slug": "networked-systems"
-    },
-    {
-      "id": "urn:ngm:class:networking",
-      "label": "Networking",
-      "slug": "networking"
-    },
-    {
-      "id": "urn:ngm:class:systems-engineering",
-      "label": "Systems Engineering",
-      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -904,12 +744,12 @@
         "label": "Common Data Formats"
       },
       {
-        "id": "urn:ngm:class:cryptographic-ownership",
-        "label": "Cryptographic Ownership"
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
       },
       {
-        "id": "urn:ngm:class:double-spend-prevention",
-        "label": "Double-Spending Prevention"
+        "id": "urn:ngm:class:specification",
+        "label": "Specification"
       }
     ],
     "contrastsWith": [

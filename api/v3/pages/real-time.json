@@ -640,10 +640,6 @@
         "label": "Bare Metal"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -666,6 +662,10 @@
       {
         "id": "urn:ngm:class:virtual-agent",
         "label": "Virtual Agent"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
       }
     ],
     "bridgesTo": [
@@ -832,16 +832,16 @@
         "label": "Middleware"
       },
       {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
-      },
-      {
-        "id": "urn:ngm:class:command-and-data-handling",
-        "label": "Command and Data Handling"
       }
     ]
   },

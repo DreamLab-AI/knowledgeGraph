@@ -53,7 +53,6 @@ implements:
   - urn:ngm:class:data-ethics
   - urn:ngm:class:datasheets-for-datasets
 contrastsWith:
-  - urn:ngm:class:benchmark-dataset
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:data-lake
   - urn:ngm:class:data-management-system
@@ -88,6 +87,7 @@ relatedTo:
   - urn:ngm:class:data-ethics
   - urn:ngm:class:validation-dataset
   - urn:ngm:class:data-labelling
+  - urn:ngm:class:benchmark-dataset
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 

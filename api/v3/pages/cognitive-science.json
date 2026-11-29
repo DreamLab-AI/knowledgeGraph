@@ -156,10 +156,6 @@
       {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
-      },
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
       }
     ],
     "bridgesTo": [
@@ -290,6 +286,10 @@
       {
         "id": "urn:ngm:class:cognitive-bias",
         "label": "Cognitive Bias"
+      },
+      {
+        "id": "urn:ngm:class:connectionism",
+        "label": "Connectionism"
       }
     ]
   },

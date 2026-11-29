@@ -741,10 +741,6 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
         "id": "urn:ngm:class:individual-choice-framing",
         "label": "Individual Choice Framing"
       },
@@ -763,6 +759,10 @@
       {
         "id": "urn:ngm:class:techno-utopianism",
         "label": "Techno-Utopianism"
+      },
+      {
+        "id": "urn:ngm:class:centralised-governance",
+        "label": "Centralised Governance"
       }
     ],
     "bridgesTo": [

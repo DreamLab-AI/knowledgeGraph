@@ -8,7 +8,7 @@ description: A proprietary specification is a technical specification controlled
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:technical-standard
+  - urn:ngm:class:specification
 requires:
   - urn:ngm:class:licensing
   - urn:ngm:class:intellectual-property-rights
@@ -24,6 +24,7 @@ relatedTo:
   - urn:ngm:class:vendor-lock-in
   - urn:ngm:class:protocol-specification
   - urn:ngm:class:reference-implementation
+  - urn:ngm:class:technical-standard
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

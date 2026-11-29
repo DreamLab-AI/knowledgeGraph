@@ -20,52 +20,52 @@
   "uncategorised": 4,
   "domainless": 0,
   "bridging": {
-    "multiParent": 2148,
-    "crossCategory": 1246,
-    "crossDomain": 717
+    "multiParent": 2143,
+    "crossCategory": 1243,
+    "crossDomain": 716
   },
   "edges": {
-    "declared": 147067,
-    "declaredBackbone": 13742,
-    "declaredRelations": 133325,
-    "resolvable": 115254,
-    "backbone": 13678,
-    "relations": 101576
+    "declared": 147074,
+    "declaredBackbone": 13730,
+    "declaredRelations": 133344,
+    "resolvable": 115252,
+    "backbone": 13666,
+    "relations": 101586
   },
   "scopes": {
     "full": {
       "nodes": 9804,
-      "backbone": 13678,
-      "relations": 101576,
-      "shipped": 115254,
+      "backbone": 13666,
+      "relations": 101586,
+      "shipped": 115252,
       "relationsCapped": 0,
-      "bytes": 1635111
+      "bytes": 1635099
     },
     "domain-artificial-intelligence": {
       "nodes": 1500,
-      "backbone": 2333,
-      "relations": 10378,
-      "shipped": 12711,
-      "relationsCapped": 12169,
-      "bytes": 225167,
+      "backbone": 2327,
+      "relations": 10379,
+      "shipped": 12706,
+      "relationsCapped": 12171,
+      "bytes": 225143,
       "nodesTruncated": 769
     },
     "domain-blockchain": {
       "nodes": 1500,
-      "backbone": 1706,
-      "relations": 7729,
-      "shipped": 9435,
+      "backbone": 1704,
+      "relations": 7730,
+      "shipped": 9434,
       "relationsCapped": 5771,
-      "bytes": 205749,
+      "bytes": 205745,
       "nodesTruncated": 45
     },
     "domain-spatial-computing": {
       "nodes": 1201,
-      "backbone": 1370,
-      "relations": 4494,
-      "shipped": 5864,
-      "relationsCapped": 1718,
-      "bytes": 159941,
+      "backbone": 1368,
+      "relations": 4495,
+      "shipped": 5863,
+      "relationsCapped": 1719,
+      "bytes": 159937,
       "nodesTruncated": 0
     },
     "domain-robotics": {
@@ -88,11 +88,11 @@
     },
     "domain-infrastructure": {
       "nodes": 1500,
-      "backbone": 1426,
-      "relations": 10071,
-      "shipped": 11497,
-      "relationsCapped": 5732,
-      "bytes": 215575,
+      "backbone": 1424,
+      "relations": 10069,
+      "shipped": 11493,
+      "relationsCapped": 5733,
+      "bytes": 215531,
       "nodesTruncated": 1220
     },
     "domain-space-science-and-systems": {

@@ -274,16 +274,12 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",

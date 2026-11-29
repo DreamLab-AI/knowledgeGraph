@@ -31,7 +31,6 @@ implements:
   - urn:ngm:class:bayes-filter
 contrastsWith:
   - urn:ngm:class:monte-carlo-localization
-  - urn:ngm:class:extended-kalman-filter
   - urn:ngm:class:unscented-kalman-filter
   - urn:ngm:class:monte-carlo-localization
 bridgesTo:
@@ -54,6 +53,7 @@ relatedTo:
   - urn:ngm:class:hidden-markov-model
   - urn:ngm:class:linear-quadratic-regulator
   - urn:ngm:class:inertial-measurement-unit
+  - urn:ngm:class:extended-kalman-filter
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 

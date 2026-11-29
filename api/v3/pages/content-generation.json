@@ -607,10 +607,6 @@
       {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
-      },
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
       }
     ],
     "bridgesTo": [

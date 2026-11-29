@@ -458,10 +458,6 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
       },
@@ -472,6 +468,10 @@
       {
         "id": "urn:ngm:class:corporate-governance",
         "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:benevolent-dictatorship",
+        "label": "Benevolent Dictatorship"
       }
     ],
     "bridgesTo": [

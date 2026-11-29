@@ -669,10 +669,6 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
       }
     ],
     "bridgesTo": [

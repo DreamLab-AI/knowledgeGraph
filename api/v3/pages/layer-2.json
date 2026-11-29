@@ -158,10 +158,6 @@
         "label": "Sharding"
       },
       {
-        "id": "urn:ngm:class:plasma",
-        "label": "Plasma"
-      },
-      {
         "id": "urn:ngm:class:layer-1",
         "label": "Layer-1 Blockchain"
       },
@@ -290,6 +286,10 @@
       {
         "id": "urn:ngm:class:optimism",
         "label": "Optimism"
+      },
+      {
+        "id": "urn:ngm:class:plasma",
+        "label": "Plasma"
       }
     ]
   },

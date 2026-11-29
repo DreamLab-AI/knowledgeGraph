@@ -26,10 +26,6 @@
       "label": "AI Risk"
     },
     {
-      "id": "urn:ngm:class:biosecurity",
-      "label": "Biosecurity"
-    },
-    {
       "id": "urn:ngm:class:dual-use-research",
       "label": "Dual-Use Research"
     },
@@ -423,6 +419,10 @@
       {
         "id": "urn:ngm:class:crispr-gene-editing",
         "label": "CRISPR Gene Editing"
+      },
+      {
+        "id": "urn:ngm:class:biosecurity",
+        "label": "Biosecurity"
       }
     ]
   },
@@ -436,11 +436,6 @@
       "id": "urn:ngm:class:existential-risk",
       "label": "Existential Risk",
       "slug": "existential-risk"
-    },
-    {
-      "id": "urn:ngm:class:governance",
-      "label": "Governance",
-      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -516,6 +511,11 @@
       "id": "urn:ngm:class:compliance-framework",
       "label": "Compliance Framework",
       "slug": "compliance-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:safety-engineering",
@@ -771,16 +771,16 @@
         "label": "Beneficial AI"
       },
       {
-        "id": "urn:ngm:class:anarchy",
-        "label": "Anarchy"
-      },
-      {
-        "id": "urn:ngm:class:self-organisation",
-        "label": "Self-Organisation"
-      },
-      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:social-contract",
+        "label": "Social Contract"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
       }
     ],
     "bridgesTo": [
@@ -791,14 +791,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:ai-alignment",
@@ -813,8 +805,16 @@
         "label": "Future of Humanity Institute"
       },
       {
-        "id": "urn:ngm:class:ai-governance-and-ethics",
-        "label": "AI Governance and Ethics"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:economic-governance",
+        "label": "Economic Governance"
+      },
+      {
+        "id": "urn:ngm:class:national-competitiveness",
+        "label": "National Competitiveness"
       }
     ],
     "uses": [

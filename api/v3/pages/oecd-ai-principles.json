@@ -270,10 +270,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
-      },
-      {
         "id": "urn:ngm:class:superintelligence",
         "label": "Superintelligence"
       },

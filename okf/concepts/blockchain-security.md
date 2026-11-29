@@ -25,7 +25,6 @@ contrastsWith:
   - urn:ngm:class:51-attack
   - urn:ngm:class:sybil-attack
   - urn:ngm:class:double-spending
-  - urn:ngm:class:reentrancy-attack
 bridgesTo:
   - urn:ngm:class:ai-security
   - urn:ngm:class:post-quantum-cryptography
@@ -43,6 +42,7 @@ relatedTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptographic-security
   - urn:ngm:class:mev
+  - urn:ngm:class:reentrancy-attack
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 

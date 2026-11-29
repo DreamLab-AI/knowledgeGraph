@@ -623,16 +623,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:centralised-identity",
-        "label": "Centralised Identity"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
       },
       {
         "id": "urn:ngm:class:perimeter-security",
@@ -653,6 +645,14 @@
       {
         "id": "urn:ngm:class:web-of-trust",
         "label": "Web of Trust"
+      },
+      {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
+      },
+      {
+        "id": "urn:ngm:class:oauth",
+        "label": "OAuth"
       }
     ],
     "bridgesTo": [
@@ -815,6 +815,10 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:centralised-identity",
+        "label": "Centralised Identity"
+      },
+      {
         "id": "urn:ngm:class:digital-currency",
         "label": "Digital Currency"
       },
@@ -823,20 +827,16 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
+      },
+      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
       },
       {
         "id": "urn:ngm:class:graph-database",
         "label": "Graph Database"
-      },
-      {
-        "id": "urn:ngm:class:hyperledger-indy",
-        "label": "Hyperledger Indy"
-      },
-      {
-        "id": "urn:ngm:class:security-architecture",
-        "label": "Security Architecture"
       }
     ]
   },

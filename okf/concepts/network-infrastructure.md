@@ -34,7 +34,6 @@ dependsOn:
   - urn:ngm:class:power-infrastructure
   - urn:ngm:class:optical-fibre
 contrastsWith:
-  - urn:ngm:class:overlay-network
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:storage-infrastructure
 bridgesTo:
@@ -62,6 +61,7 @@ relatedTo:
   - urn:ngm:class:latency
   - urn:ngm:class:network-protocol
   - urn:ngm:class:network-security
+  - urn:ngm:class:overlay-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 

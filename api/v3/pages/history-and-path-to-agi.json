@@ -604,10 +604,6 @@
         "label": "Behaviourism"
       },
       {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      },
-      {
         "id": "urn:ngm:class:edge-ai",
         "label": "Edge AI"
       },
@@ -622,6 +618,10 @@
       {
         "id": "urn:ngm:class:task-specific-model",
         "label": "Task-Specific Model"
+      },
+      {
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
       }
     ],
     "bridgesTo": [

@@ -373,10 +373,6 @@
         "label": "Autonomous Mobile Robot"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:fixed-automation",
         "label": "Fixed Automation"
       },
@@ -399,6 +395,10 @@
       {
         "id": "urn:ngm:class:operational-technology",
         "label": "Operational Technology"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "bridgesTo": [
@@ -585,16 +585,16 @@
         "label": "Teleoperation"
       },
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
         "id": "urn:ngm:class:computer-numerical-control",
         "label": "Computer Numerical Control"
       },
       {
         "id": "urn:ngm:class:ground-robot",
         "label": "Ground Robot"
-      },
-      {
-        "id": "urn:ngm:class:hydraulic-actuator",
-        "label": "Hydraulic Actuator"
       }
     ]
   },

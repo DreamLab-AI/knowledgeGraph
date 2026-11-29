@@ -27,7 +27,6 @@ dependsOn:
   - urn:ngm:class:affordance
   - urn:ngm:class:feedback-loop
 contrastsWith:
-  - urn:ngm:class:usability
   - urn:ngm:class:customer-experience
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
@@ -49,6 +48,7 @@ relatedTo:
   - urn:ngm:class:design-thinking
   - urn:ngm:class:human-factors
   - urn:ngm:class:prototyping
+  - urn:ngm:class:usability
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -202,20 +202,12 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:origin-server",
-        "label": "Origin Server"
-      },
-      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
       },
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
       },
       {
         "id": "urn:ngm:class:storage-infrastructure",
@@ -390,12 +382,12 @@
         "label": "Network Latency"
       },
       {
-        "id": "urn:ngm:class:reverse-proxy",
-        "label": "Reverse Proxy"
+        "id": "urn:ngm:class:origin-server",
+        "label": "Origin Server"
       },
       {
-        "id": "urn:ngm:class:web-performance",
-        "label": "Web Performance"
+        "id": "urn:ngm:class:reverse-proxy",
+        "label": "Reverse Proxy"
       }
     ]
   },

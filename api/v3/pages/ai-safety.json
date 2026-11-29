@@ -132,10 +132,6 @@
       {
         "id": "urn:ngm:class:mesa-optimisation",
         "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
       }
     ],
     "bridgesTo": [
@@ -264,6 +260,10 @@
       {
         "id": "urn:ngm:class:ai-security-institute",
         "label": "AI Security Institute"
+      },
+      {
+        "id": "urn:ngm:class:reward-hacking",
+        "label": "Reward Hacking"
       }
     ]
   },

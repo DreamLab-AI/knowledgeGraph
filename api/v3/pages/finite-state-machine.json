@@ -429,16 +429,16 @@
         "label": "Reactive Programming"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
+      },
+      {
+        "id": "urn:ngm:class:embarrassingly-parallel-batch",
+        "label": "Embarrassingly Parallel Batch"
       }
     ],
     "bridgesTo": [

@@ -618,10 +618,6 @@
         "label": "Maximum Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
-      },
-      {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
       },
@@ -632,6 +628,10 @@
       {
         "id": "urn:ngm:class:probabilistic-reasoning",
         "label": "Probabilistic Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:fine-tuning",
+        "label": "Fine-Tuning"
       }
     ],
     "bridgesTo": [

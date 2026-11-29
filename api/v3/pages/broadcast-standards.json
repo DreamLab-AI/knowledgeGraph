@@ -253,10 +253,6 @@
         "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-In"
       },
@@ -275,6 +271,10 @@
       {
         "id": "urn:ngm:class:tribal-knowledge",
         "label": "Tribal Knowledge"
+      },
+      {
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
@@ -445,12 +445,12 @@
         "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:protocol",
-        "label": "Protocol"
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       },
       {
-        "id": "urn:ngm:class:sc-standards-and-interop",
-        "label": "Standards and Interoperability"
+        "id": "urn:ngm:class:protocol",
+        "label": "Protocol"
       }
     ]
   },

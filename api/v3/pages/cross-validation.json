@@ -521,16 +521,16 @@
         "label": "Overfitting"
       },
       {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
-      },
-      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [

@@ -112,10 +112,6 @@
       {
         "id": "urn:ngm:class:harmful-bias",
         "label": "Harmful Bias"
-      },
-      {
-        "id": "urn:ngm:class:disparate-impact",
-        "label": "Disparate Impact"
       }
     ],
     "bridgesTo": [
@@ -170,6 +166,10 @@
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:disparate-impact",
+        "label": "Disparate Impact"
       }
     ]
   },

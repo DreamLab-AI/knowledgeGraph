@@ -166,10 +166,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
-      },
-      {
         "id": "urn:ngm:class:superintelligence",
         "label": "Superintelligence"
       },
@@ -256,6 +252,10 @@
         "label": "AI Risk"
       },
       {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
+      },
+      {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
       },
@@ -278,10 +278,6 @@
       {
         "id": "urn:ngm:class:privacy-preserving-machine-learning",
         "label": "Privacy-Preserving Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
       }
     ]
   },

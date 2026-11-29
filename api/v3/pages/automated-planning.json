@@ -86,10 +86,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:reactive-planning",
-        "label": "Reactive Planning"
-      },
-      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       }
@@ -151,6 +147,10 @@
       {
         "id": "urn:ngm:class:markov-decision-process",
         "label": "Markov Decision Process"
+      },
+      {
+        "id": "urn:ngm:class:reactive-planning",
+        "label": "Reactive Planning"
       }
     ]
   },

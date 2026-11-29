@@ -424,10 +424,6 @@
         "label": "Layer 1"
       },
       {
-        "id": "urn:ngm:class:plasma",
-        "label": "Plasma"
-      },
-      {
         "id": "urn:ngm:class:sharding",
         "label": "Sharding"
       },
@@ -438,6 +434,10 @@
       {
         "id": "urn:ngm:class:traditional-contract",
         "label": "Traditional Contract"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       }
     ],
     "bridgesTo": [

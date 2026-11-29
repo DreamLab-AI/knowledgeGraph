@@ -583,16 +583,16 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
-      },
-      {
         "id": "urn:ngm:class:superintelligence",
         "label": "Superintelligence"
       },
       {
         "id": "urn:ngm:class:surveillance-capitalism",
         "label": "Surveillance Capitalism"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       },
       {
         "id": "urn:ngm:class:black-box-model",
@@ -795,6 +795,10 @@
         "label": "AI Risk"
       },
       {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
+      },
+      {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
       },
@@ -805,10 +809,6 @@
       {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
-      },
-      {
-        "id": "urn:ngm:class:existential-risk",
-        "label": "Existential Risk"
       }
     ]
   },

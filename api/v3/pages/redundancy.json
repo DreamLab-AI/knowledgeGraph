@@ -248,10 +248,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
       },
@@ -412,16 +408,16 @@
         "label": "Model Architecture"
       },
       {
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
+      },
+      {
         "id": "urn:ngm:class:security-architecture",
         "label": "Security Architecture"
       },
       {
         "id": "urn:ngm:class:service-mesh",
         "label": "Service Mesh"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
       }
     ]
   },

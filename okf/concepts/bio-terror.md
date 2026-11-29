@@ -10,7 +10,6 @@ quality: 0.52
 is-a:
   - urn:ngm:class:infra-legal-and-regulatory
   - urn:ngm:class:ai-risk
-  - urn:ngm:class:biosecurity
   - urn:ngm:class:dual-use-research
   - urn:ngm:class:weapons-of-mass-destruction
   - urn:ngm:class:global-catastrophic-risk
@@ -114,6 +113,7 @@ relatedTo:
   - urn:ngm:class:pandemic-preparedness
   - urn:ngm:class:synthetic-biology
   - urn:ngm:class:crispr-gene-editing
+  - urn:ngm:class:biosecurity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 

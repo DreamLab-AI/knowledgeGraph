@@ -250,10 +250,6 @@
         "label": "51 Percent Attack"
       },
       {
-        "id": "urn:ngm:class:reentrancy-attack",
-        "label": "Reentrancy Attack"
-      },
-      {
         "id": "urn:ngm:class:sybil-attack",
         "label": "Sybil Attack"
       },
@@ -406,6 +402,10 @@
         "label": "MEV"
       },
       {
+        "id": "urn:ngm:class:reentrancy-attack",
+        "label": "Reentrancy Attack"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
       },
@@ -420,10 +420,6 @@
       {
         "id": "urn:ngm:class:privacy",
         "label": "Privacy"
-      },
-      {
-        "id": "urn:ngm:class:vulnerability",
-        "label": "Vulnerability"
       }
     ]
   },

@@ -407,10 +407,6 @@
         "label": "Bare Metal"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
-      },
-      {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
       }

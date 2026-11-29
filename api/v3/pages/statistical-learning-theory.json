@@ -95,10 +95,6 @@
       {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
-      },
-      {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
       }
     ],
     "bridgesTo": [
@@ -156,6 +152,10 @@
       {
         "id": "urn:ngm:class:benign-overfitting",
         "label": "Benign Overfitting"
+      },
+      {
+        "id": "urn:ngm:class:bias-variance-tradeoff",
+        "label": "Bias-Variance Tradeoff"
       }
     ]
   },

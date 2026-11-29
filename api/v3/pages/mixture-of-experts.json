@@ -352,10 +352,6 @@
         "label": "Rule-Based System"
       },
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
       },

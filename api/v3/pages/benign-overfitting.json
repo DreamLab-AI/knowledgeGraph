@@ -518,10 +518,6 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
-      },
-      {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
       }
     ],
     "bridgesTo": [
@@ -672,12 +668,12 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:generalisation",
-        "label": "Generalisation"
+        "id": "urn:ngm:class:bias-variance-tradeoff",
+        "label": "Bias-Variance Tradeoff"
       },
       {
-        "id": "urn:ngm:class:inductive-bias",
-        "label": "Inductive Bias"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       }
     ]
   },

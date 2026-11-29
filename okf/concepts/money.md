@@ -9,7 +9,6 @@ maturity: established
 quality: 0.5
 is-a:
   - urn:ngm:class:bc-token-and-asset
-  - urn:ngm:class:cryptocurrency
 hasPart:
   - urn:ngm:class:fiat-currency
   - urn:ngm:class:central-bank-digital-currency
@@ -29,6 +28,8 @@ enables:
   - urn:ngm:class:price-discovery
 partOf:
   - urn:ngm:class:value-transfer
+relatedTo:
+  - urn:ngm:class:cryptocurrency
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 

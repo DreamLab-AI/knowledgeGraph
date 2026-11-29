@@ -378,12 +378,12 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
         "id": "urn:ngm:class:hazard-analysis",
         "label": "Hazard Analysis"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-bias-and-variance",
+        "label": "Algorithmic Bias and Variance"
       }
     ],
     "bridgesTo": [

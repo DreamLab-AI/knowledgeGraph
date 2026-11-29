@@ -332,10 +332,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -362,6 +358,10 @@
       {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "bridgesTo": [
@@ -532,6 +532,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
         "id": "urn:ngm:class:bias",
         "label": "Bias"
       },
@@ -558,10 +562,6 @@
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
-      },
-      {
-        "id": "urn:ngm:class:imbalanced-data",
-        "label": "Imbalanced Data"
       }
     ]
   },

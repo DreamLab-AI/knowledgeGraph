@@ -117,10 +117,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:de-facto-standard",
         "label": "De Facto Standard"
       },
@@ -233,6 +229,10 @@
       {
         "id": "urn:ngm:class:metaverse-standards-forum",
         "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
       }
     ]
   },

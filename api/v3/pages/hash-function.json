@@ -652,12 +652,12 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:post-quantum-cryptography",
+        "label": "Post-Quantum Cryptography"
       }
     ],
     "bridgesTo": [

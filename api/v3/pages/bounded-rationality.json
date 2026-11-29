@@ -18,10 +18,6 @@
   "definition": "Bounded rationality is the principle that real decision-makers, whether people, organisations or machines, choose under limits on information, computation and time, and so cannot optimise over every alternative. Introduced by Herbert Simon in the 1950s as an alternative to the omniscient agent of classical economics, it holds that choices are made with simplified procedures that aim at satisfactory outcomes. It underpins behavioural economics, heuristics research and resource-limited models of artificial agents.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:decision-making",
-      "label": "Decision Making"
-    },
-    {
       "id": "urn:ngm:class:behavioural-economics",
       "label": "Behavioural Economics"
     },
@@ -316,6 +312,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
       }
     ]
   },
@@ -341,11 +341,6 @@
       "slug": "interdisciplinary-science"
     },
     {
-      "id": "urn:ngm:class:operations-research",
-      "label": "Operations Research",
-      "slug": "operations-research"
-    },
-    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -356,11 +351,6 @@
       "slug": "information-theory"
     },
     {
-      "id": "urn:ngm:class:optimisation",
-      "label": "Optimisation",
-      "slug": "optimisation"
-    },
-    {
       "id": "urn:ngm:class:social-science",
       "label": "Social Science",
       "slug": "social-science"
@@ -369,11 +359,6 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-foundations",
-      "label": "Mathematical Foundations",
-      "slug": "mathematical-foundations"
     },
     {
       "id": "urn:ngm:class:scientific-research",
@@ -409,47 +394,39 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:markov-decision-process",
-        "label": "Markov Decision Process"
-      },
-      {
-        "id": "urn:ngm:class:multi-criteria-decision-analysis",
-        "label": "Multi-Criteria Decision Analysis"
-      },
-      {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
-      },
-      {
-        "id": "urn:ngm:class:utility-theory",
-        "label": "Utility Theory"
-      },
-      {
-        "id": "urn:ngm:class:value-function",
-        "label": "Value Function"
-      },
-      {
         "id": "urn:ngm:class:loss-aversion",
         "label": "Loss Aversion"
       },
       {
         "id": "urn:ngm:class:nudge-theory",
         "label": "Nudge Theory"
+      },
+      {
+        "id": "urn:ngm:class:present-bias",
+        "label": "Present Bias"
+      },
+      {
+        "id": "urn:ngm:class:prospect-theory",
+        "label": "Prospect Theory"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-architecture",
+        "label": "Cognitive Architecture"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-neuroscience",
+        "label": "Cognitive Neuroscience"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-psychology",
+        "label": "Cognitive Psychology"
+      },
+      {
+        "id": "urn:ngm:class:computational-linguistics",
+        "label": "Computational Linguistics"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
       {
         "id": "urn:ngm:class:cognitive-psychology",
         "label": "Cognitive Psychology"
@@ -473,21 +450,17 @@
       {
         "id": "urn:ngm:class:psychology",
         "label": "Psychology"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:policy-optimisation",
-        "label": "Policy Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Risk Assessment"
-      },
       {
         "id": "urn:ngm:class:choice-architecture",
         "label": "Choice Architecture"
@@ -507,21 +480,21 @@
       {
         "id": "urn:ngm:class:cognitive-ai",
         "label": "Cognitive AI"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:intelligent-tutoring-system",
+        "label": "Intelligent Tutoring System"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:decision-theory",
-        "label": "Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
-      },
-      {
-        "id": "urn:ngm:class:optimisation",
-        "label": "Optimisation"
-      },
       {
         "id": "urn:ngm:class:linguistics",
         "label": "Linguistics"
@@ -541,21 +514,21 @@
       {
         "id": "urn:ngm:class:behavioural-science",
         "label": "Behavioural Science"
+      },
+      {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
       }
     ],
     "implements": [
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:decision-theory",
-        "label": "Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:utility-theory",
-        "label": "Utility Theory"
-      },
       {
         "id": "urn:ngm:class:attention-mechanism",
         "label": "Attention Mechanism"
@@ -575,20 +548,24 @@
       {
         "id": "urn:ngm:class:contract-theory",
         "label": "Contract Theory"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:matching-theory",
+        "label": "Matching Theory"
+      },
+      {
+        "id": "urn:ngm:class:mechanism-design",
+        "label": "Mechanism Design"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:behavioural-economics",
-        "label": "Behavioural Economics"
-      },
-      {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
-      },
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
       },
       {
         "id": "urn:ngm:class:legal-reasoning",
@@ -607,19 +584,19 @@
         "label": "Technical Standard"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Methods"
+        "id": "urn:ngm:class:mathematical-hard-problems",
+        "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
       {
         "id": "urn:ngm:class:algorithmic-recommendation",
         "label": "Algorithmic Recommendation"
@@ -643,29 +620,17 @@
       {
         "id": "urn:ngm:class:cognitive-load",
         "label": "Cognitive Load"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:information-processing",
+        "label": "Information Processing"
       }
     ],
     "uses": [
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:heuristics",
-        "label": "Heuristics"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
-      },
       {
         "id": "urn:ngm:class:behavioral-modeling",
         "label": "Behavioral Modeling"
@@ -677,25 +642,29 @@
       {
         "id": "urn:ngm:class:randomised-controlled-trial",
         "label": "Randomised Controlled Trial"
+      },
+      {
+        "id": "urn:ngm:class:brain-computer-interfaces",
+        "label": "Brain Computer Interfaces"
+      },
+      {
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
+      },
+      {
+        "id": "urn:ngm:class:experimental-methods",
+        "label": "Experimental Methods"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:neuroimaging",
+        "label": "Neuroimaging"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:ai-safety-research",
-        "label": "AI Safety Research"
-      },
-      {
-        "id": "urn:ngm:class:risk-assessment",
-        "label": "Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
@@ -711,17 +680,25 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:representation-learning",
+        "label": "Representation Learning"
+      },
+      {
+        "id": "urn:ngm:class:user-experience-design",
+        "label": "User Experience Design"
+      },
+      {
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
+      },
+      {
+        "id": "urn:ngm:class:ai-adoption",
+        "label": "AI Adoption"
       }
     ],
     "standardizedBy": [
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
       {
         "id": "urn:ngm:class:bank-for-international-settlements",
         "label": "Bank for International Settlements"
@@ -745,6 +722,14 @@
       {
         "id": "urn:ngm:class:oecd",
         "label": "OECD"
+      },
+      {
+        "id": "urn:ngm:class:uk-competition-and-markets-authority",
+        "label": "UK Competition and Markets Authority"
+      },
+      {
+        "id": "urn:ngm:class:world-bank",
+        "label": "World Bank"
       }
     ],
     "partOf": [
@@ -753,35 +738,11 @@
         "label": "Decision Science"
       },
       {
-        "id": "urn:ngm:class:mathematical-foundations",
-        "label": "Mathematical Foundations"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
-        "id": "urn:ngm:class:decision-theory",
-        "label": "Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:transformer-architecture",
-        "label": "Transformer Architecture"
-      },
       {
         "id": "urn:ngm:class:behavioural-analytics",
         "label": "Behavioral Analytics"
@@ -793,6 +754,26 @@
       {
         "id": "urn:ngm:class:development-economics",
         "label": "Development Economics"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:incentive-compatibility",
+        "label": "Incentive Compatibility"
+      },
+      {
+        "id": "urn:ngm:class:behavioural-economics",
+        "label": "Behavioural Economics"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-bias",
+        "label": "Cognitive Bias"
+      },
+      {
+        "id": "urn:ngm:class:connectionism",
+        "label": "Connectionism"
       }
     ]
   },

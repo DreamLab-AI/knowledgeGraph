@@ -411,10 +411,6 @@
         "label": "Autonomous Mobile Robot"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:fixed-automation",
         "label": "Fixed Automation"
       },
@@ -437,6 +433,10 @@
       {
         "id": "urn:ngm:class:mobile-robot",
         "label": "Mobile Robot"
+      },
+      {
+        "id": "urn:ngm:class:automated-machine",
+        "label": "Automated Machine"
       }
     ],
     "bridgesTo": [
@@ -631,8 +631,8 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:computer-numerical-control",
-        "label": "Computer Numerical Control"
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       }
     ]
   },

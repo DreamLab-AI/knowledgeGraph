@@ -516,16 +516,16 @@
         "label": "De Facto Standard"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:data-anarchy",
         "label": "Data Anarchy"
       },
       {
         "id": "urn:ngm:class:data-hoarding",
         "label": "Data Hoarding"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [

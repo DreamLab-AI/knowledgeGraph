@@ -609,10 +609,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -639,6 +635,10 @@
       {
         "id": "urn:ngm:class:runtime-monitoring",
         "label": "Runtime Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ],
     "bridgesTo": [
@@ -813,6 +813,10 @@
         "label": "AI Research Area"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -823,10 +827,6 @@
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },

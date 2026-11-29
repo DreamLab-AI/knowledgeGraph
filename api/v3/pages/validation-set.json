@@ -378,16 +378,16 @@
         "label": "Overfitting"
       },
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
       {
         "id": "urn:ngm:class:data-management-system",
         "label": "Data Management System"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       }
     ],
     "bridgesTo": [

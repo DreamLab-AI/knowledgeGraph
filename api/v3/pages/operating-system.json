@@ -105,10 +105,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
-      },
-      {
         "id": "urn:ngm:class:bare-metal",
         "label": "Bare Metal"
       }
@@ -161,6 +157,10 @@
       {
         "id": "urn:ngm:class:middleware",
         "label": "Middleware"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ]
   },

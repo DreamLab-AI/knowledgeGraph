@@ -593,10 +593,6 @@
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
-      },
-      {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
       },
@@ -611,6 +607,10 @@
       {
         "id": "urn:ngm:class:discriminative-model",
         "label": "Discriminative Model"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "bridgesTo": [
@@ -773,12 +773,12 @@
         "label": "Benign Overfitting"
       },
       {
-        "id": "urn:ngm:class:generalisation",
-        "label": "Generalisation"
+        "id": "urn:ngm:class:bias-variance-tradeoff",
+        "label": "Bias-Variance Tradeoff"
       },
       {
-        "id": "urn:ngm:class:inductive-bias",
-        "label": "Inductive Bias"
+        "id": "urn:ngm:class:generalisation",
+        "label": "Generalisation"
       }
     ]
   },

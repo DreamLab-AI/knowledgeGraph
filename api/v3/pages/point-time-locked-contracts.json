@@ -18,8 +18,8 @@
   "definition": "Point Time-Locked Contracts (PTLCs) are a Bitcoin Lightning Network payment primitive that use elliptic-curve adaptor signatures and a single secret point, rather than a hash preimage, to enforce conditional, time-bound payment across a route. They replace Hash Time-Locked Contracts with a scheme that reveals no shared hash across hops, improving privacy and eliminating hash-linkage attacks between channels. PTLCs are enabled by Taproot's Schnorr signatures and are proposed as a routing primitive for higher Bitcoin layers such as BTC Layer 3.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:hash-time-locked-contract",
-      "label": "Hash Time-Locked Contract"
+      "id": "urn:ngm:class:conditional-payment",
+      "label": "Conditional Payment"
     }
   ],
   "entityType": "Class",
@@ -42,7 +42,12 @@
     "supports": [],
     "standardizedBy": [],
     "partOf": [],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -248,12 +253,28 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:timelock",
+        "label": "Timelock"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash",
-        "label": "Cryptographic Hash"
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
+        "id": "urn:ngm:class:compiler",
+        "label": "Compiler"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
@@ -262,44 +283,12 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:preimage",
-        "label": "Preimage"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:timelock",
-        "label": "Timelock"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:atomic-swap",
         "label": "Atomic Swap"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:cross-chain-asset-transfer",
-        "label": "Cross-Chain Transfer"
-      },
-      {
-        "id": "urn:ngm:class:cross-chain-bridge",
-        "label": "Cross-Chain Bridge"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
       },
       {
         "id": "urn:ngm:class:micropayment",
@@ -310,31 +299,27 @@
         "label": "Payment Channel"
       },
       {
-        "id": "urn:ngm:class:payment-routing",
-        "label": "Payment Routing"
+        "id": "urn:ngm:class:account-abstraction",
+        "label": "Account Abstraction"
+      },
+      {
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:carbon-credit-tracking",
+        "label": "Carbon Credit Tracking"
+      },
+      {
+        "id": "urn:ngm:class:dao-governance",
+        "label": "DAO Governance"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-transaction",
-        "label": "Blockchain Transaction"
-      },
-      {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:utxo-model",
-        "label": "UTXO Model"
-      },
       {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
@@ -346,24 +331,36 @@
       {
         "id": "urn:ngm:class:ecdsa",
         "label": "ECDSA Signature"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:merkle-tree",
+        "label": "Merkle Tree"
+      },
+      {
+        "id": "urn:ngm:class:security-audit",
+        "label": "Security Audit"
       }
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:atomic-swap",
-        "label": "Atomic Swap"
+        "id": "urn:ngm:class:hash-time-locked-contract",
+        "label": "Hash Time-Locked Contract"
       },
       {
-        "id": "urn:ngm:class:conditional-payment",
-        "label": "Conditional Payment"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:trustless-escrow",
-        "label": "Trustless Escrow"
+        "id": "urn:ngm:class:trustless-execution",
+        "label": "Trustless Execution"
       },
       {
         "id": "urn:ngm:class:eip-2535-diamond",
@@ -380,28 +377,20 @@
       {
         "id": "urn:ngm:class:erc-4337",
         "label": "ERC-4337"
+      },
+      {
+        "id": "urn:ngm:class:erc-4337-account-abstraction",
+        "label": "ERC-4337 Account Abstraction"
+      },
+      {
+        "id": "urn:ngm:class:erc-721",
+        "label": "ERC-721"
       }
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:bitcoin",
-        "label": "Bitcoin"
-      },
-      {
-        "id": "urn:ngm:class:custodial-exchange",
-        "label": "Custodial Exchange"
-      },
-      {
-        "id": "urn:ngm:class:escrow-system",
-        "label": "Trusted Escrow"
-      },
-      {
-        "id": "urn:ngm:class:multisignature",
-        "label": "Multisignature"
-      },
-      {
-        "id": "urn:ngm:class:trusted-third-party",
-        "label": "Trusted Third Party"
+        "id": "urn:ngm:class:micropayment",
+        "label": "Micropayment"
       },
       {
         "id": "urn:ngm:class:centralised-database",
@@ -414,66 +403,66 @@
       {
         "id": "urn:ngm:class:legal-framework",
         "label": "Legal Framework"
+      },
+      {
+        "id": "urn:ngm:class:traditional-contract",
+        "label": "Traditional Contract"
+      },
+      {
+        "id": "urn:ngm:class:trusted-third-party",
+        "label": "Trusted Third Party"
+      },
+      {
+        "id": "urn:ngm:class:traditional-financial-system",
+        "label": "Traditional Financial System"
+      },
+      {
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:bitcoin-script",
-        "label": "Bitcoin Script"
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:cryptographic-commitment",
-        "label": "Cryptographic Commitment"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:ai-energy-optimisation",
+        "label": "AI Energy Optimisation"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       },
       {
-        "id": "urn:ngm:class:security",
-        "label": "Security"
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
       }
     ],
     "uses": [
       {
-        "id": "urn:ngm:class:bitcoin-script",
-        "label": "Bitcoin Script"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree"
-      },
-      {
-        "id": "urn:ngm:class:public-key-cryptography",
-        "label": "Public-Key Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:script",
-        "label": "Script"
-      },
-      {
-        "id": "urn:ngm:class:sha-256",
-        "label": "SHA-256"
+        "id": "urn:ngm:class:state-channel",
+        "label": "State Channel"
       },
       {
         "id": "urn:ngm:class:cairo-language",
@@ -482,32 +471,28 @@
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:formal-verification",
+        "label": "Formal Verification"
+      },
+      {
+        "id": "urn:ngm:class:ink",
+        "label": "Ink!"
+      },
+      {
+        "id": "urn:ngm:class:move-language",
+        "label": "Move Language"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:core-lightning",
-        "label": "Core Lightning"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
-      {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:lightning-network",
         "label": "Lightning Network"
-      },
-      {
-        "id": "urn:ngm:class:onion-routing",
-        "label": "Onion Routing"
-      },
-      {
-        "id": "urn:ngm:class:payment-routing",
-        "label": "Payment Routing"
       },
       {
         "id": "urn:ngm:class:blockchain-interoperability",
@@ -516,6 +501,26 @@
       {
         "id": "urn:ngm:class:carbon-credit-tracking",
         "label": "Carbon Credit Tracking"
+      },
+      {
+        "id": "urn:ngm:class:cold-chain-monitoring",
+        "label": "Cold Chain Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "DeFi"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:insurance-automation",
+        "label": "Insurance Automation"
+      },
+      {
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ],
     "standardizedBy": [
@@ -554,18 +559,6 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:layer2",
-        "label": "Layer 2"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
-      },
-      {
-        "id": "urn:ngm:class:payment-channel-network",
-        "label": "Payment Channel Network"
-      },
-      {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
       },
@@ -584,40 +577,52 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
-      {
-        "id": "urn:ngm:class:adaptor-signature",
-        "label": "Adaptor Signature"
-      },
-      {
-        "id": "urn:ngm:class:atomic-swap",
-        "label": "Atomic Swap"
-      },
       {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
       },
       {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
+        "id": "urn:ngm:class:trustless-execution",
+        "label": "Trustless Execution"
       },
       {
-        "id": "urn:ngm:class:cross-chain-bridge",
-        "label": "Cross-Chain Bridge"
+        "id": "urn:ngm:class:account-abstraction",
+        "label": "Account Abstraction"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "DeFi"
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       },
       {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:payment-channel",
-        "label": "Payment Channel"
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-application",
+        "label": "Decentralised Application"
       }
     ]
   },

@@ -41,7 +41,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:instrumental-convergence
   - urn:ngm:class:reward-hacking
-  - urn:ngm:class:mesa-optimisation
   - urn:ngm:class:alignment-faking
   - urn:ngm:class:sycophancy
 bridgesTo:

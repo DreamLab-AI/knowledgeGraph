@@ -380,16 +380,12 @@
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       },
       {
         "id": "urn:ngm:class:monolithic-architecture",
         "label": "Monolithic Architecture"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       },
       {
         "id": "urn:ngm:class:general-purpose-computing",

@@ -62,12 +62,7 @@
     ],
     "dependsOn": [],
     "implements": [],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:enhanced-due-diligence",
-        "label": "Enhanced Due Diligence"
-      }
-    ],
+    "contrastsWith": [],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:digital-identity",
@@ -106,6 +101,10 @@
       {
         "id": "urn:ngm:class:anti-money-laundering",
         "label": "Anti-Money Laundering"
+      },
+      {
+        "id": "urn:ngm:class:enhanced-due-diligence",
+        "label": "Enhanced Due Diligence"
       }
     ]
   },

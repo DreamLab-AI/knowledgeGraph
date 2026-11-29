@@ -34,7 +34,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:bias
   - urn:ngm:class:harmful-bias
-  - urn:ngm:class:disparate-impact
 bridgesTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:ai-regulation
@@ -50,6 +49,7 @@ relatedTo:
   - urn:ngm:class:equalized-odds
   - urn:ngm:class:counterfactual-fairness
   - urn:ngm:class:ai-ethics
+  - urn:ngm:class:disparate-impact
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

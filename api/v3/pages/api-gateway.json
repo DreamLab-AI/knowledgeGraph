@@ -593,10 +593,6 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -611,6 +607,10 @@
       {
         "id": "urn:ngm:class:open-access",
         "label": "Open Access"
+      },
+      {
+        "id": "urn:ngm:class:passwordless-authentication",
+        "label": "Passwordless Authentication"
       }
     ],
     "bridgesTo": [

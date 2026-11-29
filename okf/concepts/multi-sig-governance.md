@@ -13,7 +13,6 @@ is-a:
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:access-control
   - urn:ngm:class:digital-signature
-  - urn:ngm:class:threshold-cryptography
   - urn:ngm:class:committee-governance
   - urn:ngm:class:hash-function
 hasPart:
@@ -122,6 +121,7 @@ relatedTo:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:taproot-assets
   - urn:ngm:class:treasury-management
+  - urn:ngm:class:threshold-cryptography
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 

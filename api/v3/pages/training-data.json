@@ -625,10 +625,6 @@
         "label": "Data Anarchy"
       },
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -647,6 +643,10 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [

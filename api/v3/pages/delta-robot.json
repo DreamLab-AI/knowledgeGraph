@@ -430,10 +430,6 @@
         "label": "Autonomous Mobile Robot"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:fixed-automation",
         "label": "Fixed Automation"
       },
@@ -452,6 +448,10 @@
       {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "bridgesTo": [

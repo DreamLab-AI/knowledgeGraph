@@ -204,10 +204,6 @@
         "label": "Formal Verification"
       },
       {
-        "id": "urn:ngm:class:static-analysis",
-        "label": "Static Analysis"
-      },
-      {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
       },
@@ -372,6 +368,10 @@
         "label": "Reliability"
       },
       {
+        "id": "urn:ngm:class:static-analysis",
+        "label": "Static Analysis"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -382,10 +382,6 @@
       {
         "id": "urn:ngm:class:domain-driven-design",
         "label": "Domain-Driven Design"
-      },
-      {
-        "id": "urn:ngm:class:infra-legal-and-regulatory",
-        "label": "Legal and Regulatory"
       }
     ]
   },

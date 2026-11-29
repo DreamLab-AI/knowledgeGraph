@@ -323,10 +323,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:perimeter-security",
-        "label": "Perimeter Security"
-      },
-      {
         "id": "urn:ngm:class:adversarial-machine-learning",
         "label": "Adversarial Machine Learning"
       },
@@ -463,6 +459,10 @@
         "label": "Information Security"
       },
       {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
+      },
+      {
         "id": "urn:ngm:class:threat-intelligence",
         "label": "Threat Intelligence"
       },
@@ -477,10 +477,6 @@
       {
         "id": "urn:ngm:class:ground-station",
         "label": "Ground Station"
-      },
-      {
-        "id": "urn:ngm:class:privacy",
-        "label": "Privacy"
       }
     ]
   },

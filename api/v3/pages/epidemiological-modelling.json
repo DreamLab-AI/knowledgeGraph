@@ -567,10 +567,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -597,6 +593,10 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [

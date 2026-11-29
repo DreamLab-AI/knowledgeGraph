@@ -675,6 +675,10 @@
         "label": "AI Risk"
       },
       {
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
+      },
+      {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
       },
@@ -685,10 +689,6 @@
       {
         "id": "urn:ngm:class:existential-risk",
         "label": "Existential Risk"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
       }
     ]
   },

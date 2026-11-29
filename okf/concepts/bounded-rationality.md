@@ -8,7 +8,6 @@ description: Bounded rationality is the principle that real decision-makers, whe
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:decision-making
   - urn:ngm:class:behavioural-economics
   - urn:ngm:class:cognitive-science
 hasPart:
@@ -88,6 +87,7 @@ relatedTo:
   - urn:ngm:class:operations-research
   - urn:ngm:class:neuroscience
   - urn:ngm:class:large-language-model
+  - urn:ngm:class:decision-making
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

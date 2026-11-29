@@ -407,6 +407,10 @@
         "label": "Markov Decision Process"
       },
       {
+        "id": "urn:ngm:class:reactive-planning",
+        "label": "Reactive Planning"
+      },
+      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -429,10 +433,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

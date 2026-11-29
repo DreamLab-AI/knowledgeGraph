@@ -226,10 +226,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       }
@@ -380,6 +376,10 @@
       {
         "id": "urn:ngm:class:perception-system",
         "label": "Perception System"
+      },
+      {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
       }
     ]
   },

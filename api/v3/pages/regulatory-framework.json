@@ -144,10 +144,6 @@
       {
         "id": "urn:ngm:class:self-regulation",
         "label": "Self-Regulation"
-      },
-      {
-        "id": "urn:ngm:class:co-regulation",
-        "label": "Co-Regulation"
       }
     ],
     "bridgesTo": [
@@ -243,6 +239,10 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co Regulation"
       }
     ]
   },

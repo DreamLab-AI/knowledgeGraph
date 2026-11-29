@@ -45,7 +45,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:layer-1
   - urn:ngm:class:sharding
-  - urn:ngm:class:plasma
   - urn:ngm:class:layer-1
   - urn:ngm:class:sidechain
 bridgesTo:
@@ -80,6 +79,7 @@ relatedTo:
   - urn:ngm:class:proto-danksharding
   - urn:ngm:class:arbitrum
   - urn:ngm:class:optimism
+  - urn:ngm:class:plasma
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 

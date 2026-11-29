@@ -238,10 +238,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
-      },
-      {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
       },
@@ -386,6 +382,10 @@
         "label": "Benign Overfitting"
       },
       {
+        "id": "urn:ngm:class:bias-variance-tradeoff",
+        "label": "Bias-Variance Tradeoff"
+      },
+      {
         "id": "urn:ngm:class:generalisation",
         "label": "Generalisation"
       },
@@ -408,10 +408,6 @@
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       }
     ]
   },

@@ -59,10 +59,6 @@
       {
         "id": "urn:ngm:class:propositional-logic",
         "label": "Propositional Logic"
-      },
-      {
-        "id": "urn:ngm:class:description-logic",
-        "label": "Description Logic"
       }
     ],
     "bridgesTo": [
@@ -106,6 +102,10 @@
       {
         "id": "urn:ngm:class:reasoning",
         "label": "Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:description-logic",
+        "label": "Description Logic"
       }
     ]
   },

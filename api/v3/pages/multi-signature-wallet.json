@@ -614,6 +614,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:custodial-wallet",
+        "label": "Custodial Wallet"
+      },
+      {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
       },
@@ -640,10 +644,6 @@
       {
         "id": "urn:ngm:class:network-latency",
         "label": "Network Latency"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ]
   },

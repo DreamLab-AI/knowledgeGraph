@@ -453,10 +453,6 @@
         "label": "De Facto Standard"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       },
@@ -603,6 +599,10 @@
         "label": "Open Standard"
       },
       {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
+      },
+      {
         "id": "urn:ngm:class:protocol",
         "label": "Protocol"
       },
@@ -617,10 +617,6 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ]
   },

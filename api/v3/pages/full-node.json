@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:simplified-payment-verification",
         "label": "Simplified Payment Verification"
-      },
-      {
-        "id": "urn:ngm:class:mining-node",
-        "label": "Mining Node"
       }
     ],
     "bridgesTo": [
@@ -150,6 +146,10 @@
       {
         "id": "urn:ngm:class:network-synchronization",
         "label": "Network Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:mining-node",
+        "label": "Mining Node"
       }
     ]
   },

@@ -89,10 +89,6 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:static-analysis",
-        "label": "Static Analysis"
-      },
-      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       }
@@ -175,6 +171,10 @@
       {
         "id": "urn:ngm:class:reliability",
         "label": "Reliability"
+      },
+      {
+        "id": "urn:ngm:class:static-analysis",
+        "label": "Static Analysis"
       }
     ]
   },

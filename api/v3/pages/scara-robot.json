@@ -390,10 +390,6 @@
         "label": "Autonomous Mobile Robot"
       },
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:fixed-automation",
         "label": "Fixed Automation"
       },
@@ -416,6 +412,10 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:general-purpose-computing",
+        "label": "General-Purpose Computing"
       }
     ],
     "bridgesTo": [

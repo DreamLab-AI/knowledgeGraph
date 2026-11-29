@@ -547,10 +547,6 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -561,6 +557,10 @@
       {
         "id": "urn:ngm:class:bias-in-large-language-models",
         "label": "Bias in Large Language Models"
+      },
+      {
+        "id": "urn:ngm:class:data-poisoning",
+        "label": "Data Poisoning"
       }
     ],
     "bridgesTo": [

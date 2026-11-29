@@ -304,10 +304,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -324,16 +320,20 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
       {
         "id": "urn:ngm:class:information-architecture",
         "label": "Information Architecture"
+      },
+      {
+        "id": "urn:ngm:class:solution-architecture",
+        "label": "Solution Architecture"
+      },
+      {
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -504,6 +504,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
         "id": "urn:ngm:class:bias",
         "label": "Bias"
       },
@@ -530,10 +534,6 @@
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
-      },
-      {
-        "id": "urn:ngm:class:imbalanced-data",
-        "label": "Imbalanced Data"
       }
     ]
   },

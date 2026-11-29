@@ -51,11 +51,6 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems",
-      "label": "Dynamical Systems",
-      "slug": "dynamical-systems"
-    },
-    {
       "id": "urn:ngm:class:mathematical-statistics",
       "label": "Mathematical Statistics",
       "slug": "mathematical-statistics"
@@ -91,19 +86,9 @@
       "slug": "data-analysis"
     },
     {
-      "id": "urn:ngm:class:mathematical-model",
-      "label": "Mathematical Model",
-      "slug": "mathematical-model"
-    },
-    {
       "id": "urn:ngm:class:statistics",
       "label": "Statistics",
       "slug": "statistics"
-    },
-    {
-      "id": "urn:ngm:class:model",
-      "label": "Model",
-      "slug": "model"
     },
     {
       "id": "urn:ngm:class:process",
@@ -206,8 +191,8 @@
         "label": "Stochastic Integration"
       },
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
+        "id": "urn:ngm:class:real-analysis",
+        "label": "Real Analysis"
       }
     ],
     "enables": [
@@ -308,8 +293,8 @@
         "label": "Score Matching"
       },
       {
-        "id": "urn:ngm:class:bifurcation-analysis",
-        "label": "Bifurcation Analysis"
+        "id": "urn:ngm:class:frequentist-inference",
+        "label": "Frequentist Inference"
       }
     ],
     "contrastsWith": [
@@ -334,16 +319,16 @@
         "label": "Ordinary Differential Equation"
       },
       {
-        "id": "urn:ngm:class:algebraic-topology",
-        "label": "Algebraic Topology"
+        "id": "urn:ngm:class:deterministic-computation",
+        "label": "Deterministic Computation"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:fuzzy-logic",
+        "label": "Fuzzy Logic"
       },
       {
-        "id": "urn:ngm:class:equilibrium-analysis",
-        "label": "Equilibrium Analysis"
+        "id": "urn:ngm:class:property",
+        "label": "Property"
       }
     ],
     "bridgesTo": [
@@ -372,12 +357,12 @@
         "label": "Time Series Analysis"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
+        "id": "urn:ngm:class:functional-analysis",
+        "label": "Functional Analysis"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:quantitative-finance",
+        "label": "Quantitative Finance"
       }
     ],
     "uses": [
@@ -440,12 +425,12 @@
         "label": "Robotics State Estimation"
       },
       {
-        "id": "urn:ngm:class:aerospace-engineering",
-        "label": "Aerospace Engineering"
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       },
       {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       }
     ],
     "standardizedBy": [
@@ -466,20 +451,12 @@
         "label": "Stochastic Processes and their Applications"
       },
       {
-        "id": "urn:ngm:class:aleksandr-lyapunov",
-        "label": "Aleksandr Lyapunov"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:george-birkhoff",
-        "label": "George Birkhoff"
-      },
-      {
-        "id": "urn:ngm:class:henri-poincare",
-        "label": "Henri Poincare"
-      },
-      {
-        "id": "urn:ngm:class:ieee-control-systems-society",
-        "label": "IEEE Control Systems Society"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -510,6 +487,10 @@
         "label": "Diffusion Model"
       },
       {
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
+      },
+      {
         "id": "urn:ngm:class:ergodic-theory",
         "label": "Ergodic Theory"
       },
@@ -524,10 +505,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:statistical-physics",
-        "label": "Statistical Physics"
       }
     ]
   },

@@ -49,7 +49,6 @@ implements:
   - urn:ngm:class:inverse-kinematics
   - urn:ngm:class:trajectory-planning
 contrastsWith:
-  - urn:ngm:class:collaborative-systems-modality-robot
   - urn:ngm:class:autonomous-mobile-robots
   - urn:ngm:class:fixed-automation
   - urn:ngm:class:manual-assembly
@@ -79,6 +78,7 @@ relatedTo:
   - urn:ngm:class:hydraulic-actuator
   - urn:ngm:class:teleoperation
   - urn:ngm:class:computer-numerical-control
+  - urn:ngm:class:collaborative-systems-modality-robot
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 

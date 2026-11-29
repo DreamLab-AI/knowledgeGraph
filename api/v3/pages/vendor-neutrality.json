@@ -347,16 +347,16 @@
         "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [

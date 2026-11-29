@@ -880,12 +880,12 @@
         "label": "Web 2.0"
       },
       {
-        "id": "urn:ngm:class:centralised-identity",
-        "label": "Centralised Identity"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
       }
     ],
     "bridgesTo": [

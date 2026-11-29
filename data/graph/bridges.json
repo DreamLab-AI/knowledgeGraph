@@ -1,7 +1,7 @@
 {
   "pipelineVersion": "ng-1.0.0",
   "note": "Classes bridging more than one taxonomy category or domain. Overlap is a design property of this corpus. The NGG1 node record carries a single u16 category (FORMAT-NGG1 3), so tiers keep the nearest one; the full membership is here. Indices match overview.json.",
-  "count": 1379,
+  "count": 1375,
   "bridges": [
     {
       "iri": "https://narrativegoldmine.com/class/2-d-li-dar",
@@ -1994,21 +1994,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/algorithmic-bias",
-      "label": "Algorithmic Bias",
-      "categories": [
-        3
-      ],
-      "domains": [
-        0,
-        5
-      ],
-      "parents": [
-        "AI Governance and Ethics",
-        "AI Ethics"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/algorithmic-framework",
       "label": "Algorithmic Framework",
       "categories": [
@@ -3710,23 +3695,6 @@
       ]
     },
     {
-      "iri": "https://narrativegoldmine.com/class/bias-variance-tradeoff",
-      "label": "Bias-Variance Tradeoff",
-      "categories": [
-        5,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Statistical Learning Theory",
-        "Hyperparameter Tuning",
-        "Machine Learning",
-        "Model Evaluation"
-      ]
-    },
-    {
       "iri": "https://narrativegoldmine.com/class/bidirectional-reflectance-distribution-function",
       "label": "Bidirectional Reflectance Distribution Function",
       "categories": [
@@ -3788,7 +3756,6 @@
       "parents": [
         "Legal and Regulatory",
         "AI Risk",
-        "Biosecurity",
         "Dual-Use Research",
         "Weapons of Mass Destruction",
         "Global Catastrophic Risk"
@@ -4468,11 +4435,10 @@
         5
       ],
       "domains": [
-        0,
-        1
+        1,
+        0
       ],
       "parents": [
-        "Decision Making",
         "Behavioural Economics",
         "Cognitive Science"
       ]
@@ -6524,21 +6490,6 @@
         "Uncertainty Quantification",
         "Machine Learning",
         "Statistical Learning"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/connectionism",
-      "label": "Connectionism",
-      "categories": [
-        5,
-        0
-      ],
-      "domains": [
-        0
-      ],
-      "parents": [
-        "Cognitive Science",
-        "AI Technique"
       ]
     },
     {
@@ -10614,16 +10565,14 @@
       "label": "Emergent Capabilities",
       "categories": [
         1,
-        2,
-        5
+        2
       ],
       "domains": [
         0
       ],
       "parents": [
         "Large Language Model",
-        "Emergent Behavior",
-        "Scaling Laws"
+        "Emergent Behavior"
       ]
     },
     {
@@ -15311,7 +15260,6 @@
         "Platform and Environment",
         "Immersive Computing",
         "Extended Reality",
-        "Augmented Reality",
         "Human Computer Interaction",
         "Perceptual Computing"
       ]
@@ -15796,7 +15744,6 @@
         "Cryptographic Protocol",
         "Access Control",
         "Digital Signature",
-        "Threshold Cryptography",
         "Committee Governance",
         "Hash Function"
       ]
@@ -20629,7 +20576,6 @@
       ],
       "parents": [
         "AI Technique",
-        "Dynamical Systems",
         "Probability Theory",
         "Mathematical Statistics",
         "Time Series Analysis",
@@ -22783,21 +22729,6 @@
       "parents": [
         "Standards and Interoperability",
         "Knowledge Management"
-      ]
-    },
-    {
-      "iri": "https://narrativegoldmine.com/class/voxel-grid",
-      "label": "Voxel Grid",
-      "categories": [
-        5,
-        14
-      ],
-      "domains": [
-        2
-      ],
-      "parents": [
-        "Spatial Computing",
-        "Point Cloud"
       ]
     },
     {

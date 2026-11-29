@@ -371,10 +371,6 @@
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -389,6 +385,10 @@
       {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "bridgesTo": [
@@ -567,6 +567,10 @@
         "label": "Knowledge Representation"
       },
       {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
+      },
+      {
         "id": "urn:ngm:class:bias",
         "label": "Bias"
       },
@@ -581,10 +585,6 @@
       {
         "id": "urn:ngm:class:data-labelling",
         "label": "Data Labelling"
-      },
-      {
-        "id": "urn:ngm:class:data-quality",
-        "label": "Data Quality"
       }
     ]
   },

@@ -174,10 +174,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:autonomous-mobile-robots",
         "label": "Autonomous Mobile Robot"
       },
@@ -283,6 +279,10 @@
       {
         "id": "urn:ngm:class:computer-numerical-control",
         "label": "Computer Numerical Control"
+      },
+      {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
       }
     ]
   },

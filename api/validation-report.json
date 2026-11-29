@@ -9,13 +9,13 @@
   ],
   "pages_with_ontology": 9818,
   "public_pages": 9804,
-  "total_issues": 27822,
+  "total_issues": 27817,
   "errors": 0,
   "warnings": 25673,
-  "info": 2149,
+  "info": 2144,
   "by_code": {
     "DANGLING_LINK": 17806,
-    "MULTI_PARENT": 2149,
+    "MULTI_PARENT": 2144,
     "UNVERIFIED_STABLE": 7867
   },
   "issues": []

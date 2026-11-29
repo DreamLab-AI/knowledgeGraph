@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:emergent-behavior
-  - urn:ngm:class:scaling-laws
 hasPart:
   - urn:ngm:class:chain-of-thought
   - urn:ngm:class:in-context-learning
@@ -77,6 +76,7 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:instruction-tuning
   - urn:ngm:class:mechanistic-interpretability
+  - urn:ngm:class:scaling-laws
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

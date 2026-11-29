@@ -38,10 +38,6 @@
       "label": "Digital Signature"
     },
     {
-      "id": "urn:ngm:class:threshold-cryptography",
-      "label": "Threshold Cryptography"
-    },
-    {
       "id": "urn:ngm:class:committee-governance",
       "label": "Committee Governance"
     },
@@ -458,6 +454,10 @@
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
+      },
+      {
+        "id": "urn:ngm:class:threshold-cryptography",
+        "label": "Threshold Cryptography"
       }
     ]
   },

@@ -338,8 +338,8 @@
         "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
       }
     ],
     "bridgesTo": [

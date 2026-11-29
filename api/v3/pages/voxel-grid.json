@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing"
-    },
-    {
-      "id": "urn:ngm:class:point-cloud",
-      "label": "Point Cloud"
     }
   ],
   "entityType": "Class",
@@ -102,6 +98,10 @@
       {
         "id": "urn:ngm:class:sensor",
         "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       }
     ]
   },
@@ -110,11 +110,6 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
-    },
-    {
-      "id": "urn:ngm:class:sc-content-and-assets",
-      "label": "Content and Assets",
-      "slug": "sc-content-and-assets"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -150,16 +145,16 @@
         "label": "Virtual Reality"
       },
       {
-        "id": "urn:ngm:class:surface-normal",
-        "label": "Surface Normal"
-      },
-      {
-        "id": "urn:ngm:class:voxel",
-        "label": "Voxel"
-      },
-      {
         "id": "urn:ngm:class:cognitive-ergonomics",
         "label": "Cognitive Ergonomics"
+      },
+      {
+        "id": "urn:ngm:class:interaction-design",
+        "label": "Interaction Design"
+      },
+      {
+        "id": "urn:ngm:class:usability-engineering",
+        "label": "Usability Engineering"
       }
     ],
     "requires": [
@@ -180,20 +175,20 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:coordinate-system",
-        "label": "Coordinate System"
-      },
-      {
-        "id": "urn:ngm:class:lidar",
-        "label": "Lidar"
-      },
-      {
         "id": "urn:ngm:class:cognitive-science",
         "label": "Cognitive Science"
       },
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -214,40 +209,26 @@
         "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Navigation"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       },
       {
-        "id": "urn:ngm:class:object-detection",
-        "label": "Object Detection"
+        "id": "urn:ngm:class:human-ai-collaboration",
+        "label": "Human-AI Collaboration"
       },
       {
-        "id": "urn:ngm:class:spatial-mapping",
-        "label": "Spatial Mapping"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:spatial-registration",
-        "label": "Spatial Registration"
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:polygon-mesh",
-        "label": "Polygon Mesh"
       },
       {
         "id": "urn:ngm:class:autonomous-agent",
@@ -284,8 +265,8 @@
         "label": "Location Based Service"
       },
       {
-        "id": "urn:ngm:class:3d-object-segmentation",
-        "label": "3D Object Segmentation"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "uses": [
@@ -318,19 +299,11 @@
         "label": "Head-Mounted Display"
       },
       {
-        "id": "urn:ngm:class:photogrammetry",
-        "label": "Photogrammetry"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
-      },
-      {
-        "id": "urn:ngm:class:robotics-perception",
-        "label": "Robotics Perception"
-      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -348,38 +321,12 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:e57-format",
-        "label": "E57 Format"
-      },
-      {
-        "id": "urn:ngm:class:las-format",
-        "label": "LAS Format"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:scene-representation",
-        "label": "Scene Representation"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
-      },
-      {
-        "id": "urn:ngm:class:occupancy-mapping",
-        "label": "Occupancy Mapping"
-      },
-      {
-        "id": "urn:ngm:class:structure-from-motion",
-        "label": "Structure-from-Motion"
       },
       {
         "id": "urn:ngm:class:affective-computing",
@@ -394,8 +341,16 @@
         "label": "User Experience Design"
       },
       {
-        "id": "urn:ngm:class:avatar-system",
-        "label": "Avatar System"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },

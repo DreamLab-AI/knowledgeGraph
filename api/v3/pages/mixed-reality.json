@@ -30,10 +30,6 @@
       "label": "Extended Reality"
     },
     {
-      "id": "urn:ngm:class:augmented-reality",
-      "label": "Augmented Reality"
-    },
-    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction"
     },
@@ -414,6 +410,10 @@
       {
         "id": "urn:ngm:class:passthrough-ar",
         "label": "Passthrough AR"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ]
   },
@@ -516,16 +516,16 @@
         "label": "XR Hardware"
       },
       {
-        "id": "urn:ngm:class:camera",
-        "label": "Device Camera"
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
       },
       {
-        "id": "urn:ngm:class:inertial-measurement-unit",
-        "label": "Inertial Measurement Unit"
+        "id": "urn:ngm:class:input-device",
+        "label": "Input Device"
       }
     ],
     "enables": [
@@ -554,39 +554,15 @@
         "label": "Remote Collaboration"
       },
       {
-        "id": "urn:ngm:class:contextual-information-display",
-        "label": "Contextual Information Display"
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       },
       {
-        "id": "urn:ngm:class:contextual-information-overlay",
-        "label": "Contextual Information Overlay"
+        "id": "urn:ngm:class:adaptive-interfaces",
+        "label": "Adaptive Interfaces"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:6-do-f-tracking",
-        "label": "6DOF Tracking"
-      },
-      {
-        "id": "urn:ngm:class:depth-sensing",
-        "label": "Depth Sensing"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:environmental-understanding",
-        "label": "Environmental Understanding"
-      },
-      {
-        "id": "urn:ngm:class:gpu",
-        "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
       {
         "id": "urn:ngm:class:graphics-processing",
         "label": "Graphics Processing"
@@ -594,6 +570,22 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human-Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
+        "id": "urn:ngm:class:spatial-audio",
+        "label": "Spatial Audio"
       }
     ],
     "contrastsWith": [
@@ -644,12 +636,12 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:sensor-input",
-        "label": "Sensor Input"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -678,23 +670,15 @@
         "label": "Haptics"
       },
       {
-        "id": "urn:ngm:class:depth-sensor",
-        "label": "Depth Sensor"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "supports": [
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:remote-collaboration",
-        "label": "Remote Collaboration"
-      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -706,6 +690,10 @@
       {
         "id": "urn:ngm:class:enterprise-training",
         "label": "Enterprise Training"
+      },
+      {
+        "id": "urn:ngm:class:remote-collaboration",
+        "label": "Remote Collaboration"
       }
     ],
     "partOf": [
@@ -716,14 +704,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
       },
       {
         "id": "urn:ngm:class:immersive-technology",

@@ -263,10 +263,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:bio-terror",
-        "label": "Bio Terror"
-      },
-      {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
       },
@@ -353,6 +349,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:bio-terror",
+        "label": "Bio Terror"
+      },
+      {
         "id": "urn:ngm:class:bioethics",
         "label": "Bioethics"
       },
@@ -379,10 +379,6 @@
       {
         "id": "urn:ngm:class:institutional-trust",
         "label": "Institutional Trust"
-      },
-      {
-        "id": "urn:ngm:class:multi-stakeholder-governance",
-        "label": "Multi-Stakeholder Governance"
       }
     ]
   },

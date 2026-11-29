@@ -336,10 +336,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:fraud-proof",
-        "label": "Fraud Proof"
-      },
-      {
         "id": "urn:ngm:class:interactive-proof",
         "label": "Interactive Proof"
       },
@@ -366,6 +362,10 @@
       {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       }
     ],
     "bridgesTo": [
@@ -540,12 +540,12 @@
         "label": "Erasure Coding"
       },
       {
-        "id": "urn:ngm:class:homomorphic-encryption",
-        "label": "Homomorphic Encryption"
+        "id": "urn:ngm:class:fraud-proof",
+        "label": "Fraud Proof"
       },
       {
-        "id": "urn:ngm:class:merkle-tree",
-        "label": "Merkle Tree"
+        "id": "urn:ngm:class:homomorphic-encryption",
+        "label": "Homomorphic Encryption"
       }
     ]
   },

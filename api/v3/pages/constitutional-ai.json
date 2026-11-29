@@ -315,10 +315,6 @@
         "label": "Instrumental Convergence"
       },
       {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
         "id": "urn:ngm:class:reward-hacking",
         "label": "Reward Hacking"
       },
@@ -329,6 +325,10 @@
       {
         "id": "urn:ngm:class:ai-capabilities-research",
         "label": "AI Capabilities Research"
+      },
+      {
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
       }
     ],
     "bridgesTo": [

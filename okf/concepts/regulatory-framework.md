@@ -42,7 +42,6 @@ implements:
 contrastsWith:
   - urn:ngm:class:regulatory-arbitrage
   - urn:ngm:class:self-regulation
-  - urn:ngm:class:co-regulation
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:central-bank-digital-currency
@@ -69,6 +68,7 @@ relatedTo:
   - urn:ngm:class:audit
   - urn:ngm:class:transparency
   - urn:ngm:class:risk-management
+  - urn:ngm:class:co-regulation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 

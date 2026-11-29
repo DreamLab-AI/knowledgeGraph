@@ -639,16 +639,16 @@
         "label": "X.509 Certificate"
       },
       {
-        "id": "urn:ngm:class:fraud-proof",
-        "label": "Fraud Proof"
-      },
-      {
         "id": "urn:ngm:class:interactive-proof",
         "label": "Interactive Proof"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
+      },
+      {
+        "id": "urn:ngm:class:trusted-execution-environment",
+        "label": "Trusted Execution Environment"
       }
     ],
     "bridgesTo": [

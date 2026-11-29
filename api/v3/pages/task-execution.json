@@ -360,10 +360,6 @@
         "label": "Model-Free Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:reactive-planning",
-        "label": "Reactive Planning"
-      },
-      {
         "id": "urn:ngm:class:connectionism",
         "label": "Connectionism"
       },
@@ -374,6 +370,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "bridgesTo": [

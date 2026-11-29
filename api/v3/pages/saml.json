@@ -413,10 +413,6 @@
         "label": "Decentralised Identity"
       },
       {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
-      },
-      {
         "id": "urn:ngm:class:perimeter-security",
         "label": "Perimeter Security"
       },
@@ -597,12 +593,12 @@
         "label": "Blockchain Network"
       },
       {
-        "id": "urn:ngm:class:digital-currency",
-        "label": "Digital Currency"
+        "id": "urn:ngm:class:centralised-identity",
+        "label": "Centralised Identity"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
+        "id": "urn:ngm:class:digital-currency",
+        "label": "Digital Currency"
       }
     ]
   },

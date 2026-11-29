@@ -577,10 +577,6 @@
         "label": "Minimal Risk AI"
       },
       {
-        "id": "urn:ngm:class:perimeter-security",
-        "label": "Perimeter Security"
-      },
-      {
         "id": "urn:ngm:class:adversarial-machine-learning",
         "label": "Adversarial Machine Learning"
       },

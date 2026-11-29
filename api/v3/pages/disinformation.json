@@ -529,10 +529,6 @@
         "label": "Jailbreaking"
       },
       {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
-      },
-      {
         "id": "urn:ngm:class:superintelligence",
         "label": "Superintelligence"
       },
@@ -543,6 +539,10 @@
       {
         "id": "urn:ngm:class:ai-capabilities-research",
         "label": "AI Capabilities Research"
+      },
+      {
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
       }
     ],
     "bridgesTo": [

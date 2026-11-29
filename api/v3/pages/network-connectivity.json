@@ -306,10 +306,6 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -434,12 +430,12 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
+        "id": "urn:ngm:class:overlay-network",
+        "label": "Overlay Network"
       },
       {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       }
     ]
   },

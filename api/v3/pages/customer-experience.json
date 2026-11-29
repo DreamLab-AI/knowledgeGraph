@@ -479,10 +479,6 @@
         "label": "Personalisation"
       },
       {
-        "id": "urn:ngm:class:usability",
-        "label": "Usability"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },

@@ -117,10 +117,6 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
-      },
-      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -218,6 +214,10 @@
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:overlay-network",
+        "label": "Overlay Network"
       }
     ]
   },

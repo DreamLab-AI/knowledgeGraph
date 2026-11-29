@@ -464,10 +464,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -628,6 +624,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -646,10 +646,6 @@
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:molecular-dynamics",
-        "label": "Molecular Dynamics"
       }
     ]
   },

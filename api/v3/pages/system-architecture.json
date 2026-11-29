@@ -88,16 +88,7 @@
         "label": "Multi-Tenancy"
       }
     ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:model-architecture",
-        "label": "Model Architecture"
-      },
-      {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
-      }
-    ],
+    "contrastsWith": [],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:data-governance",
@@ -149,6 +140,10 @@
       {
         "id": "urn:ngm:class:service-mesh",
         "label": "Service Mesh"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
       }
     ]
   },
@@ -325,6 +320,10 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
+      },
       {
         "id": "urn:ngm:class:general-purpose-computing",
         "label": "General-Purpose Computing"

@@ -287,16 +287,8 @@
         "label": "Behavioural Economics"
       },
       {
-        "id": "urn:ngm:class:bounded-rationality",
-        "label": "Bounded Rationality"
-      },
-      {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
-      },
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
       },
       {
         "id": "urn:ngm:class:heuristic-methods",
@@ -313,6 +305,14 @@
       {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -451,6 +451,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:bounded-rationality",
+        "label": "Bounded Rationality"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -477,10 +481,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

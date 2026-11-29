@@ -155,10 +155,6 @@
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:origin-server",
-        "label": "Origin Server"
       }
     ],
     "bridgesTo": [
@@ -282,6 +278,10 @@
       {
         "id": "urn:ngm:class:infra-network-and-comms",
         "label": "Network and Communication"
+      },
+      {
+        "id": "urn:ngm:class:origin-server",
+        "label": "Origin Server"
       }
     ]
   },
@@ -435,10 +435,6 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:overlay-network",
-        "label": "Overlay Network"
-      },
-      {
         "id": "urn:ngm:class:storage-infrastructure",
         "label": "Storage Infrastructure"
       },
@@ -575,8 +571,8 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
+        "id": "urn:ngm:class:overlay-network",
+        "label": "Overlay Network"
       }
     ]
   },

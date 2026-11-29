@@ -303,10 +303,6 @@
       {
         "id": "urn:ngm:class:mesa-optimisation",
         "label": "Mesa-Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
       }
     ],
     "bridgesTo": [

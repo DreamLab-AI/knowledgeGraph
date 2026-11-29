@@ -581,10 +581,6 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:bias-variance-tradeoff",
-        "label": "Bias-Variance Tradeoff"
-      },
-      {
         "id": "urn:ngm:class:overfitting",
         "label": "Overfitting"
       },

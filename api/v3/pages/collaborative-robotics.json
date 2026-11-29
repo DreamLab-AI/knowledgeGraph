@@ -463,10 +463,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:collaborative-systems-modality-robot",
-        "label": "Collaborative Robot"
-      },
-      {
         "id": "urn:ngm:class:fixed-automation",
         "label": "Fixed Automation"
       },
@@ -493,6 +489,10 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:general-purpose-computing",
+        "label": "General-Purpose Computing"
       }
     ],
     "bridgesTo": [
@@ -675,6 +675,10 @@
         "label": "Teleoperation"
       },
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
         "id": "urn:ngm:class:computer-numerical-control",
         "label": "Computer Numerical Control"
       },
@@ -685,10 +689,6 @@
       {
         "id": "urn:ngm:class:hydraulic-actuator",
         "label": "Hydraulic Actuator"
-      },
-      {
-        "id": "urn:ngm:class:machine-vision",
-        "label": "Machine Vision"
       }
     ]
   },

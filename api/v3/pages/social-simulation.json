@@ -281,10 +281,6 @@
         "label": "Physical Prototype"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -303,6 +299,10 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -473,6 +473,10 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -483,10 +487,6 @@
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },

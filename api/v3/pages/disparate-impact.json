@@ -20,10 +20,6 @@
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics"
-    },
-    {
-      "id": "urn:ngm:class:fairness",
-      "label": "Fairness"
     }
   ],
   "entityType": "Class",
@@ -92,6 +88,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:fairness",
+        "label": "Fairness"
       }
     ]
   },
@@ -144,14 +144,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:bias-mitigation-techniques",
-        "label": "Bias Mitigation"
-      },
-      {
-        "id": "urn:ngm:class:protected-attributes",
-        "label": "Protected Attribute"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -165,22 +157,6 @@
       }
     ],
     "enables": [
-      {
-        "id": "urn:ngm:class:equal-treatment",
-        "label": "Equal Treatment"
-      },
-      {
-        "id": "urn:ngm:class:equitable-ai-systems",
-        "label": "Equitable AI Systems"
-      },
-      {
-        "id": "urn:ngm:class:non-discrimination",
-        "label": "Non-discrimination"
-      },
-      {
-        "id": "urn:ngm:class:trustworthy-ai",
-        "label": "Trustworthy AI"
-      },
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
@@ -196,51 +172,13 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:explainability",
-        "label": "Explainability"
       },
       {
-        "id": "urn:ngm:class:representative-training-data",
-        "label": "Representative Training Data"
-      }
-    ],
-    "implements": [
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "EU AI Act"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      }
-    ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:bias",
-        "label": "Bias"
-      },
-      {
-        "id": "urn:ngm:class:harmful-bias",
-        "label": "Harmful Bias"
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:ai-regulation",
-        "label": "AI Regulation"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -258,26 +196,6 @@
         "label": "Telecollaboration"
       }
     ],
-    "supports": [
-      {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
-      },
-      {
-        "id": "urn:ngm:class:human-rights",
-        "label": "Human Rights"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
-      }
-    ],
-    "partOf": [
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
-      }
-    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:accountability",
@@ -292,24 +210,16 @@
         "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:counterfactual-fairness",
-        "label": "Counterfactual Fairness"
-      },
-      {
-        "id": "urn:ngm:class:demographic-parity",
-        "label": "Demographic Parity"
-      },
-      {
-        "id": "urn:ngm:class:equalized-odds",
-        "label": "Equalized Odds"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-technique",
+        "label": "AI Technique"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ]
   },

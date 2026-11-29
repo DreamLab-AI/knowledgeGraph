@@ -214,10 +214,6 @@
         "label": "Customer Experience"
       },
       {
-        "id": "urn:ngm:class:usability",
-        "label": "Usability"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       }
@@ -334,16 +330,16 @@
         "label": "Service Design"
       },
       {
+        "id": "urn:ngm:class:usability",
+        "label": "Usability"
+      },
+      {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
       },
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
       }
     ]
   },

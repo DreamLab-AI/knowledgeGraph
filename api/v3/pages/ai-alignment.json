@@ -142,10 +142,6 @@
         "label": "Reward Hacking"
       },
       {
-        "id": "urn:ngm:class:mesa-optimisation",
-        "label": "Mesa-Optimisation"
-      },
-      {
         "id": "urn:ngm:class:alignment-faking",
         "label": "Alignment Faking"
       },
@@ -428,6 +424,10 @@
       {
         "id": "urn:ngm:class:ai-capabilities-research",
         "label": "AI Capabilities Research"
+      },
+      {
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
       }
     ],
     "bridgesTo": [
@@ -530,16 +530,16 @@
         "label": "Distributional Shift"
       },
       {
+        "id": "urn:ngm:class:reward-hacking",
+        "label": "Reward Hacking"
+      },
+      {
         "id": "urn:ngm:class:scalable-oversight",
         "label": "Scalable Oversight"
       },
       {
         "id": "urn:ngm:class:security",
         "label": "Cyber Security"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ]
   },

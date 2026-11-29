@@ -382,11 +382,6 @@
       "slug": "traditional-finance"
     },
     {
-      "id": "urn:ngm:class:cryptocurrency",
-      "label": "Cryptocurrency",
-      "slug": "cryptocurrency"
-    },
-    {
       "id": "urn:ngm:class:distributed-ledger",
       "label": "Distributed Ledger",
       "slug": "distributed-ledger"
@@ -402,24 +397,9 @@
       "slug": "append-only-log"
     },
     {
-      "id": "urn:ngm:class:bearer-instrument",
-      "label": "Bearer Instrument",
-      "slug": "bearer-instrument"
-    },
-    {
-      "id": "urn:ngm:class:cryptoasset",
-      "label": "Cryptoasset",
-      "slug": "cryptoasset"
-    },
-    {
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
-    },
-    {
-      "id": "urn:ngm:class:distributed-ledger-native-token",
-      "label": "Distributed Ledger Native Token",
-      "slug": "distributed-ledger-native-token"
     },
     {
       "id": "urn:ngm:class:distributed-system",
@@ -440,11 +420,6 @@
       "id": "urn:ngm:class:network-component",
       "label": "Network Component",
       "slug": "network-component"
-    },
-    {
-      "id": "urn:ngm:class:permissionless-asset",
-      "label": "Permissionless Asset",
-      "slug": "permissionless-asset"
     },
     {
       "id": "urn:ngm:class:state-machine-replication",
@@ -485,11 +460,6 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:token",
-      "label": "Token",
-      "slug": "token"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -545,11 +515,6 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
-    },
-    {
-      "id": "urn:ngm:class:transferable-right",
-      "label": "Transferable Right",
-      "slug": "transferable-right"
     },
     {
       "id": "urn:ngm:class:ai-research-area",

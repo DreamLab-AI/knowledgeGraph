@@ -22,10 +22,6 @@
       "label": "AI Technique"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems",
-      "label": "Dynamical Systems"
-    },
-    {
       "id": "urn:ngm:class:probability-theory",
       "label": "Probability Theory"
     },
@@ -399,6 +395,10 @@
       {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Processes"
+      },
+      {
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       }
     ]
   },
@@ -419,19 +419,9 @@
       "slug": "data-analysis"
     },
     {
-      "id": "urn:ngm:class:mathematical-model",
-      "label": "Mathematical Model",
-      "slug": "mathematical-model"
-    },
-    {
       "id": "urn:ngm:class:statistics",
       "label": "Statistics",
       "slug": "statistics"
-    },
-    {
-      "id": "urn:ngm:class:model",
-      "label": "Model",
-      "slug": "model"
     },
     {
       "id": "urn:ngm:class:process",
@@ -506,26 +496,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
-      },
-      {
-        "id": "urn:ngm:class:topology",
-        "label": "Topology"
-      },
-      {
         "id": "urn:ngm:class:real-analysis",
         "label": "Real Analysis"
       },
@@ -534,57 +504,65 @@
         "label": "Set Theory"
       },
       {
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:chaos-theory",
-        "label": "Chaos Theory"
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:complex-systems",
-        "label": "Complex Systems"
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       },
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
+        "id": "urn:ngm:class:statistical-inference",
+        "label": "Statistical Inference"
       },
       {
-        "id": "urn:ngm:class:dynamic-programming",
-        "label": "Dynamic Programming"
+        "id": "urn:ngm:class:stochastic-differential-equation",
+        "label": "Stochastic Differential Equation"
+      },
+      {
+        "id": "urn:ngm:class:anomaly-detection",
+        "label": "Anomaly Detection"
+      },
+      {
+        "id": "urn:ngm:class:time-series-forecasting",
+        "label": "Time Series Forecasting"
       },
       {
         "id": "urn:ngm:class:ergodic-theory",
         "label": "Ergodic Theory"
       },
       {
-        "id": "urn:ngm:class:koopman-operator",
-        "label": "Koopman Operator"
-      },
-      {
-        "id": "urn:ngm:class:neural-ordinary-differential-equation",
-        "label": "Neural Ordinary Differential Equation"
-      },
-      {
-        "id": "urn:ngm:class:optimal-control",
-        "label": "Optimal Control"
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
-        "id": "urn:ngm:class:numerical-integration",
-        "label": "Numerical Integration"
-      },
-      {
-        "id": "urn:ngm:class:topology",
-        "label": "Topology"
-      },
       {
         "id": "urn:ngm:class:lebesgue-integration",
         "label": "Lebesgue Integration"
@@ -608,63 +586,23 @@
     ],
     "implements": [
       {
-        "id": "urn:ngm:class:bifurcation-analysis",
-        "label": "Bifurcation Analysis"
+        "id": "urn:ngm:class:frequentist-inference",
+        "label": "Frequentist Inference"
       },
       {
-        "id": "urn:ngm:class:bifurcation-theory",
-        "label": "Bifurcation Theory"
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:ergodic-theory",
-        "label": "Ergodic Theory"
+        "id": "urn:ngm:class:closed-world-assumption",
+        "label": "Closed World Assumption"
       },
       {
-        "id": "urn:ngm:class:floquet-theory",
-        "label": "Floquet Theory"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-stability-theory",
-        "label": "Lyapunov Stability Theory"
-      },
-      {
-        "id": "urn:ngm:class:phase-portrait-analysis",
-        "label": "Phase Portrait Analysis"
-      },
-      {
-        "id": "urn:ngm:class:poincar-map",
-        "label": "Poincar\u00e9 Map"
-      },
-      {
-        "id": "urn:ngm:class:poincare-analysis",
-        "label": "Poincare Analysis"
+        "id": "urn:ngm:class:open-world-assumption",
+        "label": "Open World Assumption"
       }
     ],
     "contrastsWith": [
-      {
-        "id": "urn:ngm:class:algebraic-topology",
-        "label": "Algebraic Topology"
-      },
-      {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
-      },
-      {
-        "id": "urn:ngm:class:equilibrium-analysis",
-        "label": "Equilibrium Analysis"
-      },
-      {
-        "id": "urn:ngm:class:static-optimisation",
-        "label": "Static Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:statistical-learning-theory",
-        "label": "Statistical Learning"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
-      },
       {
         "id": "urn:ngm:class:deterministic-computation",
         "label": "Deterministic Computation"
@@ -672,21 +610,29 @@
       {
         "id": "urn:ngm:class:fuzzy-logic",
         "label": "Fuzzy Logic"
+      },
+      {
+        "id": "urn:ngm:class:property",
+        "label": "Property"
+      },
+      {
+        "id": "urn:ngm:class:relation",
+        "label": "Relation"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:sub-symbolic-ai",
+        "label": "Sub-Symbolic AI"
       }
     ],
     "bridgesTo": [
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
       {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
@@ -706,108 +652,96 @@
       {
         "id": "urn:ngm:class:quantitative-finance",
         "label": "Quantitative Finance"
-      }
-    ],
-    "uses": [
-      {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loop"
       },
       {
-        "id": "urn:ngm:class:jacobian-matrix",
-        "label": "Jacobian Matrix"
+        "id": "urn:ngm:class:quantum-mechanics",
+        "label": "Quantum Mechanics"
       },
       {
-        "id": "urn:ngm:class:koopman-operator",
-        "label": "Koopman Operator"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-exponent",
-        "label": "Lyapunov Exponent"
-      },
-      {
-        "id": "urn:ngm:class:lyapunov-function",
-        "label": "Lyapunov Function"
-      },
-      {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
-      },
-      {
-        "id": "urn:ngm:class:poincar-map",
-        "label": "Poincar\u00e9 Map"
-      },
-      {
-        "id": "urn:ngm:class:state-space-model",
-        "label": "State-Space Model"
-      }
-    ],
-    "supports": [
-      {
-        "id": "urn:ngm:class:aerospace-engineering",
-        "label": "Aerospace Engineering"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
-      },
-      {
-        "id": "urn:ngm:class:computational-neuroscience",
-        "label": "Computational Neuroscience"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       },
       {
-        "id": "urn:ngm:class:epidemiological-modelling",
-        "label": "Epidemiological Modelling"
+        "id": "urn:ngm:class:probabilistic-model",
+        "label": "Probabilistic Model"
       },
       {
-        "id": "urn:ngm:class:fluid-dynamics",
-        "label": "Fluid Dynamics"
+        "id": "urn:ngm:class:convergence",
+        "label": "Convergence Theorems"
       },
       {
-        "id": "urn:ngm:class:neuroscience",
-        "label": "Neuroscience"
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
       },
       {
-        "id": "urn:ngm:class:physics-simulation-engine",
-        "label": "Physics Simulation Engine"
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
+      },
+      {
+        "id": "urn:ngm:class:statistical-model",
+        "label": "Statistical Model"
+      },
+      {
+        "id": "urn:ngm:class:embodied-ai",
+        "label": "Embodied AI"
+      },
+      {
+        "id": "urn:ngm:class:lifecycle-management",
+        "label": "Lifecycle Management"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
+      },
+      {
+        "id": "urn:ngm:class:graphical-model",
+        "label": "Probabilistic Graphical Models"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
+      },
+      {
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:statistical-process-control",
+        "label": "Statistical Process Control"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       }
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:aleksandr-lyapunov",
-        "label": "Aleksandr Lyapunov"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       },
       {
-        "id": "urn:ngm:class:george-birkhoff",
-        "label": "George Birkhoff"
-      },
-      {
-        "id": "urn:ngm:class:henri-poincare",
-        "label": "Henri Poincare"
-      },
-      {
-        "id": "urn:ngm:class:ieee-control-systems-society",
-        "label": "IEEE Control Systems Society"
-      },
-      {
-        "id": "urn:ngm:class:ifac",
-        "label": "IFAC"
-      },
-      {
-        "id": "urn:ngm:class:siam",
-        "label": "Society for Industrial and Applied Mathematics"
-      },
-      {
-        "id": "urn:ngm:class:stephen-smale",
-        "label": "Stephen Smale"
-      },
-      {
-        "id": "urn:ngm:class:vladimir-arnold",
-        "label": "Vladimir Arnold"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -834,28 +768,28 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:applied-mathematics",
-        "label": "Applied Mathematics"
+        "id": "urn:ngm:class:bayesian-decision-theory",
+        "label": "Bayesian Decision Theory"
       },
       {
-        "id": "urn:ngm:class:attractor",
-        "label": "Attractor"
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
       },
       {
-        "id": "urn:ngm:class:bifurcation",
-        "label": "Bifurcation"
+        "id": "urn:ngm:class:information-geometry",
+        "label": "Information Geometry"
       },
       {
-        "id": "urn:ngm:class:chaos-theory",
-        "label": "Chaos Theory"
+        "id": "urn:ngm:class:optimal-transport",
+        "label": "Optimal Transport"
       },
       {
-        "id": "urn:ngm:class:complex-systems",
-        "label": "Complex Systems"
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
       },
       {
-        "id": "urn:ngm:class:computational-biology",
-        "label": "Computational Biology"
+        "id": "urn:ngm:class:markov-chain-monte-carlo",
+        "label": "Markov Chain Monte Carlo"
       }
     ]
   },

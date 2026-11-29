@@ -29,7 +29,6 @@ dependsOn:
   - urn:ngm:class:hypothesis-class
 contrastsWith:
   - urn:ngm:class:overfitting
-  - urn:ngm:class:bias-variance-tradeoff
 bridgesTo:
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:algorithmic-complexity
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:scaling-laws
   - urn:ngm:class:stochastic-gradient-descent
   - urn:ngm:class:benign-overfitting
+  - urn:ngm:class:bias-variance-tradeoff
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 

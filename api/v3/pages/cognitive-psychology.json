@@ -484,6 +484,10 @@
         "label": "Cognitive Bias"
       },
       {
+        "id": "urn:ngm:class:connectionism",
+        "label": "Connectionism"
+      },
+      {
         "id": "urn:ngm:class:consciousness",
         "label": "Consciousness"
       },

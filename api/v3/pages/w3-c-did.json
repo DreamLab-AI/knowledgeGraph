@@ -525,10 +525,6 @@
         "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-In"
       },
@@ -543,6 +539,10 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:tribal-knowledge",
+        "label": "Tribal Knowledge"
       }
     ],
     "bridgesTo": [
@@ -709,6 +709,10 @@
         "label": "Open Standard"
       },
       {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
+      },
+      {
         "id": "urn:ngm:class:protocol",
         "label": "Protocol"
       },
@@ -719,10 +723,6 @@
       {
         "id": "urn:ngm:class:standards",
         "label": "Standards"
-      },
-      {
-        "id": "urn:ngm:class:universal-scene-description",
-        "label": "Universal Scene Description"
       }
     ]
   },

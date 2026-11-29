@@ -349,20 +349,20 @@
         "label": "Behavioural Economics"
       },
       {
-        "id": "urn:ngm:class:bounded-rationality",
-        "label": "Bounded Rationality"
-      },
-      {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
       },
       {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      },
-      {
         "id": "urn:ngm:class:heuristic-methods",
         "label": "Heuristic Methods"
+      },
+      {
+        "id": "urn:ngm:class:satisfiability",
+        "label": "Satisfiability"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
       }
     ],
     "bridgesTo": [
@@ -513,6 +513,10 @@
         "label": "Knowledge Representation"
       },
       {
+        "id": "urn:ngm:class:bounded-rationality",
+        "label": "Bounded Rationality"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -527,10 +531,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },

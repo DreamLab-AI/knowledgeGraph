@@ -542,8 +542,8 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:robustness",
-        "label": "Robustness"
+        "id": "urn:ngm:class:reward-hacking",
+        "label": "Reward Hacking"
       }
     ]
   },

@@ -654,10 +654,6 @@
         "label": "Customer Experience"
       },
       {
-        "id": "urn:ngm:class:usability",
-        "label": "Usability"
-      },
-      {
         "id": "urn:ngm:class:content-curation",
         "label": "Content Curation"
       },

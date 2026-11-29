@@ -303,8 +303,8 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [

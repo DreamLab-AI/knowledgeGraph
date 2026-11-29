@@ -253,10 +253,6 @@
       {
         "id": "urn:ngm:class:bare-metal",
         "label": "Bare Metal"
-      },
-      {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
       }
     ],
     "bridgesTo": [

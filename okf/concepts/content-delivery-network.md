@@ -44,7 +44,6 @@ dependsOn:
   - urn:ngm:class:network-protocol
 contrastsWith:
   - urn:ngm:class:peer-to-peer-network
-  - urn:ngm:class:origin-server
 bridgesTo:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:spatial-computing
@@ -78,6 +77,7 @@ relatedTo:
   - urn:ngm:class:internet-infrastructure
   - urn:ngm:class:http-caching
   - urn:ngm:class:infra-network-and-comms
+  - urn:ngm:class:origin-server
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

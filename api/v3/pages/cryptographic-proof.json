@@ -130,10 +130,6 @@
       {
         "id": "urn:ngm:class:interactive-proof",
         "label": "Interactive Proof"
-      },
-      {
-        "id": "urn:ngm:class:fraud-proof",
-        "label": "Fraud Proof"
       }
     ],
     "bridgesTo": [
@@ -256,6 +252,10 @@
       {
         "id": "urn:ngm:class:cryptographic-accumulator",
         "label": "Accumulator"
+      },
+      {
+        "id": "urn:ngm:class:fraud-proof",
+        "label": "Fraud Proof"
       }
     ]
   },

@@ -308,10 +308,6 @@
         "label": "AI Talent War"
       },
       {
-        "id": "urn:ngm:class:talent-concentration",
-        "label": "Talent Concentration"
-      },
-      {
         "id": "urn:ngm:class:legal-reasoning",
         "label": "Legal Reasoning"
       },
@@ -334,6 +330,10 @@
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
       }
     ],
     "bridgesTo": [

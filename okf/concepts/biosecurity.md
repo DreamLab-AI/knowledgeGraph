@@ -17,8 +17,6 @@ enables:
   - urn:ngm:class:pandemic-preparedness
 dependsOn:
   - urn:ngm:class:regulatory-compliance
-contrastsWith:
-  - urn:ngm:class:bio-terror
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:ai-safety
@@ -28,6 +26,7 @@ relatedTo:
   - urn:ngm:class:gain-of-function-research
   - urn:ngm:class:synthetic-biology
   - urn:ngm:class:bioethics
+  - urn:ngm:class:bio-terror
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

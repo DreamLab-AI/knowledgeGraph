@@ -45,7 +45,6 @@ implements:
   - urn:ngm:class:immigration-policy
 contrastsWith:
   - urn:ngm:class:ai-talent-war
-  - urn:ngm:class:talent-concentration
 uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning

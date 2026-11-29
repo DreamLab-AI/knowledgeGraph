@@ -548,14 +548,6 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-bias",
-        "label": "Algorithmic Bias"
-      },
-      {
         "id": "urn:ngm:class:superintelligence",
         "label": "Superintelligence"
       },
@@ -574,6 +566,14 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:ai-benefits",
+        "label": "AI Benefits"
       }
     ],
     "bridgesTo": [

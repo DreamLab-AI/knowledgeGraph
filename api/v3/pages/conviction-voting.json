@@ -820,16 +820,16 @@
         "label": "Behavioural Economics"
       },
       {
-        "id": "urn:ngm:class:bounded-rationality",
-        "label": "Bounded Rationality"
-      },
-      {
         "id": "urn:ngm:class:anarchy",
         "label": "Anarchy"
       },
       {
         "id": "urn:ngm:class:self-organisation",
         "label": "Self-Organisation"
+      },
+      {
+        "id": "urn:ngm:class:behaviourism",
+        "label": "Behaviourism"
       }
     ],
     "bridgesTo": [

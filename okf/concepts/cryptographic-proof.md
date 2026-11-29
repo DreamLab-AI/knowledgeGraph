@@ -37,7 +37,6 @@ contrastsWith:
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:multi-party-computation
   - urn:ngm:class:interactive-proof
-  - urn:ngm:class:fraud-proof
 bridgesTo:
   - urn:ngm:class:verifiable-credentials
   - urn:ngm:class:decentralised-identity
@@ -70,6 +69,7 @@ relatedTo:
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:erasure-coding
   - urn:ngm:class:cryptographic-accumulator
+  - urn:ngm:class:fraud-proof
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 

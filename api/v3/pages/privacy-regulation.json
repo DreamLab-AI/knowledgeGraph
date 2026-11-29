@@ -310,10 +310,6 @@
         "label": "Surveillance Capitalism"
       },
       {
-        "id": "urn:ngm:class:co-regulation",
-        "label": "Co-Regulation"
-      },
-      {
         "id": "urn:ngm:class:regulatory-arbitrage",
         "label": "Regulatory Arbitrage"
       },
@@ -474,8 +470,8 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:cryptoasset",
-        "label": "Cryptoasset"
+        "id": "urn:ngm:class:co-regulation",
+        "label": "Co Regulation"
       }
     ]
   },

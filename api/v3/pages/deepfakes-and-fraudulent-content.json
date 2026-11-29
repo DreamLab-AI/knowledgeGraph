@@ -623,10 +623,6 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
         "id": "urn:ngm:class:deepfake-detection",
         "label": "Deepfake Detection"
       },
@@ -645,6 +641,10 @@
       {
         "id": "urn:ngm:class:ai-for-good",
         "label": "AI for Good"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       }
     ],
     "bridgesTo": [

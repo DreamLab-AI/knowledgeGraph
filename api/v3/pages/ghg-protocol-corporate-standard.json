@@ -253,10 +253,6 @@
         "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
-      },
-      {
         "id": "urn:ngm:class:vendor-lock-in",
         "label": "Vendor Lock-In"
       },
@@ -413,6 +409,10 @@
         "label": "Open Standard"
       },
       {
+        "id": "urn:ngm:class:proprietary-specification",
+        "label": "Proprietary Specification"
+      },
+      {
         "id": "urn:ngm:class:protocol",
         "label": "Protocol"
       },
@@ -427,10 +427,6 @@
       {
         "id": "urn:ngm:class:universal-scene-description",
         "label": "Universal Scene Description"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ]
   },

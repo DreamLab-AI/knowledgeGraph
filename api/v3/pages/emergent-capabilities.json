@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:emergent-behavior",
       "label": "Emergent Behavior"
-    },
-    {
-      "id": "urn:ngm:class:scaling-laws",
-      "label": "Scaling Laws"
     }
   ],
   "entityType": "Class",
@@ -275,6 +271,10 @@
       {
         "id": "urn:ngm:class:mechanistic-interpretability",
         "label": "Mechanistic Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:scaling-laws",
+        "label": "Scaling Laws"
       }
     ]
   },
@@ -288,11 +288,6 @@
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:complex-adaptive-systems",
@@ -333,6 +328,11 @@
       "id": "urn:ngm:class:ai-application",
       "label": "AI Application",
       "slug": "ai-application"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -574,12 +574,12 @@
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:compute-budget",
-        "label": "Compute Budget"
+        "id": "urn:ngm:class:agent-frameworks",
+        "label": "Agent Frameworks"
       },
       {
-        "id": "urn:ngm:class:cross-entropy-loss",
-        "label": "Cross-Entropy Loss"
+        "id": "urn:ngm:class:api",
+        "label": "API Interface"
       }
     ],
     "implements": [
@@ -634,10 +634,6 @@
         "label": "Top-Down Design"
       },
       {
-        "id": "urn:ngm:class:diminishing-returns",
-        "label": "Diminishing Returns"
-      },
-      {
         "id": "urn:ngm:class:chatbot",
         "label": "Chatbot"
       },
@@ -648,6 +644,10 @@
       {
         "id": "urn:ngm:class:robotic-process-automation",
         "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:rule-based-systems",
+        "label": "Rule-Based System"
       }
     ],
     "bridgesTo": [
@@ -680,8 +680,8 @@
         "label": "Smart Contract"
       },
       {
-        "id": "urn:ngm:class:ai-hardware",
-        "label": "AI Hardware"
+        "id": "urn:ngm:class:agentic-internet",
+        "label": "Agentic Internet"
       }
     ],
     "uses": [
@@ -736,20 +736,20 @@
         "label": "Social Simulation"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure-planning",
-        "label": "AI Infrastructure Planning"
-      },
-      {
-        "id": "urn:ngm:class:foundation-model",
-        "label": "Foundation Models"
-      },
-      {
-        "id": "urn:ngm:class:neural-architecture-search",
-        "label": "Neural Architecture Search"
-      },
-      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human-in-the-Loop"
+      },
+      {
+        "id": "urn:ngm:class:epidemiology",
+        "label": "Epidemiology"
       }
     ],
     "standardizedBy": [

@@ -499,10 +499,6 @@
         "label": "Behaviourism"
       },
       {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      },
-      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       }

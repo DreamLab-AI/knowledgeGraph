@@ -589,6 +589,10 @@
         "label": "Safety and Standards"
       },
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-robot",
+        "label": "Collaborative Robot"
+      },
+      {
         "id": "urn:ngm:class:computer-numerical-control",
         "label": "Computer Numerical Control"
       },
@@ -599,10 +603,6 @@
       {
         "id": "urn:ngm:class:hydraulic-actuator",
         "label": "Hydraulic Actuator"
-      },
-      {
-        "id": "urn:ngm:class:machine-vision",
-        "label": "Machine Vision"
       }
     ]
   },

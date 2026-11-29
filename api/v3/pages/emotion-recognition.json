@@ -322,10 +322,6 @@
         "label": "Behaviourism"
       },
       {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      },
-      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       }

@@ -460,11 +460,6 @@
       "slug": "ai-technique"
     },
     {
-      "id": "urn:ngm:class:dynamical-systems",
-      "label": "Dynamical Systems",
-      "slug": "dynamical-systems"
-    },
-    {
       "id": "urn:ngm:class:mathematical-statistics",
       "label": "Mathematical Statistics",
       "slug": "mathematical-statistics"
@@ -500,11 +495,6 @@
       "slug": "data-analysis"
     },
     {
-      "id": "urn:ngm:class:mathematical-model",
-      "label": "Mathematical Model",
-      "slug": "mathematical-model"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -518,11 +508,6 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
-    },
-    {
-      "id": "urn:ngm:class:model",
-      "label": "Model",
-      "slug": "model"
     },
     {
       "id": "urn:ngm:class:process",
@@ -626,12 +611,12 @@
         "label": "Set Theory"
       },
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
+        "id": "urn:ngm:class:topology",
+        "label": "Topology"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -724,16 +709,16 @@
         "label": "Score Matching"
       },
       {
-        "id": "urn:ngm:class:bifurcation-analysis",
-        "label": "Bifurcation Analysis"
+        "id": "urn:ngm:class:frequentist-inference",
+        "label": "Frequentist Inference"
       },
       {
-        "id": "urn:ngm:class:bifurcation-theory",
-        "label": "Bifurcation Theory"
+        "id": "urn:ngm:class:maximum-likelihood-estimation",
+        "label": "Maximum Likelihood Estimation"
       },
       {
-        "id": "urn:ngm:class:ergodic-theory",
-        "label": "Ergodic Theory"
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "contrastsWith": [
@@ -766,8 +751,8 @@
         "label": "Fuzzy Logic"
       },
       {
-        "id": "urn:ngm:class:algebraic-topology",
-        "label": "Algebraic Topology"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -860,16 +845,16 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:aerospace-engineering",
-        "label": "Aerospace Engineering"
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       },
       {
-        "id": "urn:ngm:class:autonomous-vehicle",
-        "label": "Autonomous Vehicles"
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
       },
       {
-        "id": "urn:ngm:class:computational-neuroscience",
-        "label": "Computational Neuroscience"
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       }
     ],
     "standardizedBy": [
@@ -890,20 +875,20 @@
         "label": "Stochastic Processes and their Applications"
       },
       {
-        "id": "urn:ngm:class:aleksandr-lyapunov",
-        "label": "Aleksandr Lyapunov"
+        "id": "urn:ngm:class:iso-iec-23053",
+        "label": "ISO-IEC 23053"
       },
       {
-        "id": "urn:ngm:class:george-birkhoff",
-        "label": "George Birkhoff"
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:henri-poincare",
-        "label": "Henri Poincare"
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       },
       {
-        "id": "urn:ngm:class:ieee-control-systems-society",
-        "label": "IEEE Control Systems Society"
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
       }
     ],
     "partOf": [
@@ -934,6 +919,10 @@
         "label": "Deep Learning"
       },
       {
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
+      },
+      {
         "id": "urn:ngm:class:ergodic-theory",
         "label": "Ergodic Theory"
       },
@@ -952,10 +941,6 @@
       {
         "id": "urn:ngm:class:bayesian-decision-theory",
         "label": "Bayesian Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
       }
     ]
   },

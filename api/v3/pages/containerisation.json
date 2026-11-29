@@ -321,10 +321,6 @@
         "label": "Bare Metal"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
-      },
-      {
         "id": "urn:ngm:class:mainframe-computing",
         "label": "Mainframe Computing"
       },
@@ -339,6 +335,10 @@
       {
         "id": "urn:ngm:class:centralised-system",
         "label": "Centralised System"
+      },
+      {
+        "id": "urn:ngm:class:monolithic-architecture",
+        "label": "Monolithic Architecture"
       }
     ],
     "bridgesTo": [

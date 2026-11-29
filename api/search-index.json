@@ -13144,8 +13144,7 @@
       "Algorithmic Bias"
     ],
     "is_subclass_of": [
-      "AI Governance and Ethics",
-      "AI Ethics"
+      "AI Governance and Ethics"
     ],
     "wikilinks": [
       "IEEE P7003-2021",
@@ -24917,7 +24916,6 @@
       "Bias Variance Tradeoff"
     ],
     "is_subclass_of": [
-      "Statistical Learning Theory",
       "Hyperparameter Tuning",
       "Machine Learning",
       "Model Evaluation"
@@ -25367,7 +25365,6 @@
     "is_subclass_of": [
       "Legal and Regulatory",
       "AI Risk",
-      "Biosecurity",
       "Dual-Use Research",
       "Weapons of Mass Destruction",
       "Global Catastrophic Risk"
@@ -28754,7 +28751,6 @@
       "Bounded Rationality"
     ],
     "is_subclass_of": [
-      "Decision Making",
       "Behavioural Economics",
       "Cognitive Science"
     ],
@@ -42785,7 +42781,6 @@
       "Connectionism"
     ],
     "is_subclass_of": [
-      "Cognitive Science",
       "AI Technique"
     ],
     "wikilinks": []
@@ -65862,8 +65857,7 @@
       "Disparate Impact"
     ],
     "is_subclass_of": [
-      "AI Governance and Ethics",
-      "Fairness"
+      "AI Governance and Ethics"
     ],
     "wikilinks": [
       "EU Anti-Discrimination Directives",
@@ -74731,8 +74725,7 @@
     ],
     "is_subclass_of": [
       "Large Language Model",
-      "Emergent Behavior",
-      "Scaling Laws"
+      "Emergent Behavior"
     ],
     "wikilinks": []
   },
@@ -126293,7 +126286,7 @@
       "Mesa-Optimisation"
     ],
     "is_subclass_of": [
-      "AI Alignment"
+      "AI Risk"
     ],
     "wikilinks": [
       "AI Alignment",
@@ -129206,7 +129199,6 @@
       "Platform and Environment",
       "Immersive Computing",
       "Extended Reality",
-      "Augmented Reality",
       "Human Computer Interaction",
       "Perceptual Computing"
     ],
@@ -131439,8 +131431,7 @@
       "Money"
     ],
     "is_subclass_of": [
-      "Token and Asset",
-      "Cryptocurrency"
+      "Token and Asset"
     ],
     "wikilinks": [
       "Acceptance Network",
@@ -132376,7 +132367,6 @@
       "Cryptographic Protocol",
       "Access Control",
       "Digital Signature",
-      "Threshold Cryptography",
       "Committee Governance",
       "Hash Function"
     ],
@@ -144818,7 +144808,7 @@
       "Origin Server"
     ],
     "is_subclass_of": [
-      "Content Delivery Network"
+      "Server"
     ],
     "wikilinks": []
   },
@@ -151455,7 +151445,7 @@
       "Point Time-Locked Contract"
     ],
     "is_subclass_of": [
-      "Hash Time-Locked Contract"
+      "Conditional Payment"
     ],
     "wikilinks": []
   },
@@ -158719,7 +158709,7 @@
       "Proprietary Specification"
     ],
     "is_subclass_of": [
-      "Technical Standard"
+      "Specification"
     ],
     "wikilinks": []
   },
@@ -166087,7 +166077,7 @@
       "Reentrancy Attack"
     ],
     "is_subclass_of": [
-      "Blockchain Security"
+      "Attack Vector"
     ],
     "wikilinks": []
   },
@@ -170206,7 +170196,7 @@
       "Reward Hacking"
     ],
     "is_subclass_of": [
-      "AI Safety"
+      "AI Risk"
     ],
     "wikilinks": []
   },
@@ -183280,7 +183270,7 @@
       "Small Language Models"
     ],
     "is_subclass_of": [
-      "Large Language Model"
+      "Language Model"
     ],
     "wikilinks": []
   },
@@ -191830,7 +191820,7 @@
       "Steganography"
     ],
     "is_subclass_of": [
-      "Cryptography"
+      "Information Hiding"
     ],
     "wikilinks": []
   },
@@ -192286,7 +192276,6 @@
     ],
     "is_subclass_of": [
       "AI Technique",
-      "Dynamical Systems",
       "Probability Theory",
       "Mathematical Statistics",
       "Time Series Analysis",
@@ -197771,7 +197760,7 @@
       "Talent Concentration"
     ],
     "is_subclass_of": [
-      "AI Talent"
+      "Labour Economics"
     ],
     "wikilinks": [
       "AI Talent",
@@ -207314,7 +207303,7 @@
       "Trusted Platform Module"
     ],
     "is_subclass_of": [
-      "Hardware Security Module"
+      "Hardware Security"
     ],
     "wikilinks": []
   },
@@ -216338,8 +216327,7 @@
       "Voxel Grid"
     ],
     "is_subclass_of": [
-      "Spatial Computing",
-      "Point Cloud"
+      "Spatial Computing"
     ],
     "wikilinks": []
   },

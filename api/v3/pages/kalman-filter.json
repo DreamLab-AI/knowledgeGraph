@@ -102,10 +102,6 @@
         "label": "Particle Filter"
       },
       {
-        "id": "urn:ngm:class:extended-kalman-filter",
-        "label": "Extended Kalman Filter"
-      },
-      {
         "id": "urn:ngm:class:unscented-kalman-filter",
         "label": "Unscented Kalman Filter"
       },
@@ -189,6 +185,10 @@
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:extended-kalman-filter",
+        "label": "Extended Kalman Filter"
       }
     ]
   },

@@ -190,10 +190,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:benchmark-dataset",
-        "label": "Benchmark Dataset"
-      },
-      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -322,6 +318,10 @@
       {
         "id": "urn:ngm:class:data-labelling",
         "label": "Data Labelling"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
       }
     ]
   },
@@ -578,10 +578,6 @@
         "label": "Information Architecture"
       },
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -600,6 +596,10 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:application-layer",
+        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -786,6 +786,10 @@
         "label": "Data Lake"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -796,10 +800,6 @@
       {
         "id": "urn:ngm:class:computational-biology",
         "label": "Computational Biology"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },

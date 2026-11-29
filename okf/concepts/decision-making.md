@@ -41,7 +41,6 @@ implements:
   - urn:ngm:class:bayesian-inference
 contrastsWith:
   - urn:ngm:class:behavioural-economics
-  - urn:ngm:class:bounded-rationality
 bridgesTo:
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:risk-management
@@ -68,6 +67,7 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:decision-theory
+  - urn:ngm:class:bounded-rationality
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 

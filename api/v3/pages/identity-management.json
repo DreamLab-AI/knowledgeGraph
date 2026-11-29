@@ -218,14 +218,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:centralised-identity",
-        "label": "Centralised Identity"
-      },
-      {
-        "id": "urn:ngm:class:federated-identity",
-        "label": "Federated Identity"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -391,6 +383,14 @@
       {
         "id": "urn:ngm:class:graph-database",
         "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:centralised-identity",
+        "label": "Centralised Identity"
+      },
+      {
+        "id": "urn:ngm:class:federated-identity",
+        "label": "Federated Identity"
       }
     ]
   },

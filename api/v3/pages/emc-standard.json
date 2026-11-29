@@ -460,8 +460,8 @@
         "label": "Proprietary Protocol"
       },
       {
-        "id": "urn:ngm:class:proprietary-specification",
-        "label": "Proprietary Specification"
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
       }
     ],
     "bridgesTo": [

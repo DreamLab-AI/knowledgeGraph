@@ -276,12 +276,6 @@
         "label": "STRIPS"
       }
     ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:reactive-planning",
-        "label": "Reactive Planning"
-      }
-    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:autonomous-robot",
@@ -356,6 +350,10 @@
         "label": "Markov Decision Process"
       },
       {
+        "id": "urn:ngm:class:reactive-planning",
+        "label": "Reactive Planning"
+      },
+      {
         "id": "urn:ngm:class:heuristic-search",
         "label": "Heuristic Search"
       },
@@ -378,10 +376,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

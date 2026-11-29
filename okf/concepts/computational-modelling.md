@@ -62,7 +62,6 @@ implements:
   - urn:ngm:class:surrogate-model
   - urn:ngm:class:algorithm
 contrastsWith:
-  - urn:ngm:class:agent-based-modelling
   - urn:ngm:class:simulation
 bridgesTo:
   - urn:ngm:class:machine-learning
@@ -104,6 +103,7 @@ relatedTo:
   - urn:ngm:class:simulation
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:perception-system
+  - urn:ngm:class:agent-based-modelling
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 

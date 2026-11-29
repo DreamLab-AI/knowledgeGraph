@@ -676,10 +676,6 @@
         "label": "Behaviourism"
       },
       {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      },
-      {
         "id": "urn:ngm:class:chatbot",
         "label": "Chatbot"
       },
@@ -694,6 +690,10 @@
       {
         "id": "urn:ngm:class:static-inference-pipeline",
         "label": "Static Inference Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:workflow-automation",
+        "label": "Workflow Automation"
       }
     ],
     "bridgesTo": [

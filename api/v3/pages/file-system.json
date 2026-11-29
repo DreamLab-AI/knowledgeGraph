@@ -266,10 +266,6 @@
         "label": "Bare Metal"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
-      },
-      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
       }
@@ -368,6 +364,10 @@
         "label": "Middleware"
       },
       {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
+      },
+      {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
       },
@@ -386,10 +386,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

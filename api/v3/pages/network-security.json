@@ -87,12 +87,7 @@
       }
     ],
     "implements": [],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:perimeter-security",
-        "label": "Perimeter Security"
-      }
-    ],
+    "contrastsWith": [],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:machine-learning",
@@ -161,6 +156,10 @@
       {
         "id": "urn:ngm:class:authentication-mechanism",
         "label": "Authentication Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:perimeter-security",
+        "label": "Perimeter Security"
       }
     ]
   },

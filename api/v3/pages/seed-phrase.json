@@ -304,10 +304,6 @@
         "label": "Centralised Exchange"
       },
       {
-        "id": "urn:ngm:class:custodial-wallet",
-        "label": "Custodial Wallet"
-      },
-      {
         "id": "urn:ngm:class:centralised-database",
         "label": "Centralised Database"
       },
@@ -452,6 +448,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:custodial-wallet",
+        "label": "Custodial Wallet"
+      },
+      {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
       },
@@ -478,10 +478,6 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:gossip-protocol",
-        "label": "Gossip Protocol"
       }
     ]
   },

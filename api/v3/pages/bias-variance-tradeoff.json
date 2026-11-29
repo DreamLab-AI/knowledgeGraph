@@ -18,10 +18,6 @@
   "definition": "The bias-variance tradeoff is a result in statistical learning theory that splits a predictor's expected squared error on unseen data into squared bias, variance and irreducible noise. Bias is the systematic gap between the average learned function and the truth, and variance is the sensitivity of the learned function to the particular training sample. Within a fixed model class, reducing one component often raises the other, which motivates choosing model complexity and regularisation strength deliberately.",
   "subClassOf": [
     {
-      "id": "urn:ngm:class:statistical-learning-theory",
-      "label": "Statistical Learning Theory"
-    },
-    {
       "id": "urn:ngm:class:hyperparameter-tuning",
       "label": "Hyperparameter Tuning"
     },
@@ -254,6 +250,10 @@
       {
         "id": "urn:ngm:class:kernel-methods",
         "label": "Kernel Methods"
+      },
+      {
+        "id": "urn:ngm:class:statistical-learning-theory",
+        "label": "Statistical Learning Theory"
       }
     ]
   },
@@ -282,18 +282,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:empirical-risk-minimisation",
-        "label": "Empirical Risk Minimisation"
-      },
-      {
-        "id": "urn:ngm:class:pac-learning",
-        "label": "PAC Learning"
-      },
-      {
-        "id": "urn:ngm:class:vc-dimension",
-        "label": "VC Dimension"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -312,25 +300,21 @@
       {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:unsupervised-learning",
+        "label": "Unsupervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:alignment-evaluation",
+        "label": "Alignment Evaluation"
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:concentration-inequalities",
-        "label": "Concentration Inequalities"
-      },
-      {
-        "id": "urn:ngm:class:measure-theory",
-        "label": "Measure Theory"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
-      },
       {
         "id": "urn:ngm:class:model-evaluation",
         "label": "Model Evaluation"
@@ -346,16 +330,28 @@
       {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:calibration",
+        "label": "Calibration"
+      },
+      {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth"
+      },
+      {
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       },
       {
         "id": "urn:ngm:class:generalisation",
@@ -380,13 +376,13 @@
       {
         "id": "urn:ngm:class:content-generation",
         "label": "Content Generation"
+      },
+      {
+        "id": "urn:ngm:class:generative-ai",
+        "label": "Generative AI"
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:hypothesis-class",
-        "label": "Hypothesis Class"
-      },
       {
         "id": "urn:ngm:class:early-stopping",
         "label": "Early Stopping"
@@ -414,6 +410,10 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "implements": [
@@ -486,18 +486,6 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:algorithmic-complexity",
-        "label": "Algorithmic Complexity"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -516,6 +504,18 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-feature-extraction",
+        "label": "Geospatial Feature Extraction"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
+      {
+        "id": "urn:ngm:class:smart-grid",
+        "label": "Smart Grid"
       }
     ],
     "uses": [
@@ -554,14 +554,6 @@
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:cross-validation",
-        "label": "Cross-Validation"
-      },
-      {
-        "id": "urn:ngm:class:support-vector-machine",
-        "label": "Support Vector Machine"
-      },
-      {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
       },
@@ -584,6 +576,14 @@
       {
         "id": "urn:ngm:class:distribution-shift",
         "label": "Distribution Shift"
+      },
+      {
+        "id": "urn:ngm:class:mlops",
+        "label": "MLOps"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
       }
     ],
     "standardizedBy": [
@@ -616,36 +616,36 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:benign-overfitting",
-        "label": "Benign Overfitting"
-      },
-      {
-        "id": "urn:ngm:class:generalisation",
-        "label": "Generalisation"
-      },
-      {
-        "id": "urn:ngm:class:inductive-bias",
-        "label": "Inductive Bias"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-gradient-descent",
-        "label": "Stochastic Gradient Descent"
-      },
-      {
         "id": "urn:ngm:class:distributed-training",
         "label": "Distributed Training"
       },
       {
         "id": "urn:ngm:class:empirical-experimental-design-tracking",
         "label": "Experiment Tracking"
+      },
+      {
+        "id": "urn:ngm:class:meta-learning",
+        "label": "Meta-Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-representation",
+        "label": "Knowledge Representation"
+      },
+      {
+        "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
+        "label": "AI Benchmark Epistemological Critique"
       }
     ]
   },

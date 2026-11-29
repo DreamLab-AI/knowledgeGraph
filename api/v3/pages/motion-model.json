@@ -346,10 +346,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:agent-based-modelling",
-        "label": "Agent-Based Modelling"
-      },
-      {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
       },
@@ -502,6 +498,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
         "id": "urn:ngm:class:cellular-automata",
         "label": "Cellular Automata"
       },
@@ -528,10 +528,6 @@
       {
         "id": "urn:ngm:class:perception-system",
         "label": "Perception System"
-      },
-      {
-        "id": "urn:ngm:class:probabilistic-modelling",
-        "label": "Probabilistic Modelling"
       }
     ]
   },

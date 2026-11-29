@@ -577,10 +577,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:reactive-planning",
-        "label": "Reactive Planning"
-      },
-      {
         "id": "urn:ngm:class:connectionism",
         "label": "Connectionism"
       },
@@ -605,8 +601,12 @@
         "label": "Behavioural Economics"
       },
       {
-        "id": "urn:ngm:class:bounded-rationality",
-        "label": "Bounded Rationality"
+        "id": "urn:ngm:class:behaviourism",
+        "label": "Behaviourism"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Methods"
       }
     ],
     "bridgesTo": [
@@ -773,6 +773,10 @@
         "label": "Markov Decision Process"
       },
       {
+        "id": "urn:ngm:class:reactive-planning",
+        "label": "Reactive Planning"
+      },
+      {
         "id": "urn:ngm:class:temporal-reasoning",
         "label": "Temporal Reasoning"
       },
@@ -787,10 +791,6 @@
       {
         "id": "urn:ngm:class:cognitive-architecture",
         "label": "Cognitive Architecture"
-      },
-      {
-        "id": "urn:ngm:class:commonsense-reasoning",
-        "label": "Commonsense Reasoning"
       }
     ]
   },

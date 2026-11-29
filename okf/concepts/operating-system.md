@@ -31,7 +31,6 @@ implements:
   - urn:ngm:class:posix
   - urn:ngm:class:open-xr
 contrastsWith:
-  - urn:ngm:class:real-time-operating-system
   - urn:ngm:class:bare-metal
 bridgesTo:
   - urn:ngm:class:robot-operating-system
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:resource-management
   - urn:ngm:class:firmware
   - urn:ngm:class:middleware
+  - urn:ngm:class:real-time-operating-system
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 

@@ -242,10 +242,6 @@
       {
         "id": "urn:ngm:class:behaviourism",
         "label": "Behaviourism"
-      },
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
       }
     ],
     "bridgesTo": [
@@ -344,6 +340,10 @@
         "label": "Cognitive Bias"
       },
       {
+        "id": "urn:ngm:class:connectionism",
+        "label": "Connectionism"
+      },
+      {
         "id": "urn:ngm:class:consciousness",
         "label": "Consciousness"
       },
@@ -362,10 +362,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

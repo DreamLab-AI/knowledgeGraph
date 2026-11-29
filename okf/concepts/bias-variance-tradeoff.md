@@ -8,7 +8,6 @@ description: The bias-variance tradeoff is a result in statistical learning theo
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:statistical-learning-theory
   - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:machine-learning
   - urn:ngm:class:model-evaluation
@@ -71,6 +70,7 @@ relatedTo:
   - urn:ngm:class:boosting
   - urn:ngm:class:decision-tree
   - urn:ngm:class:kernel-methods
+  - urn:ngm:class:statistical-learning-theory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 

@@ -288,12 +288,6 @@
         "label": "Transformer Architecture"
       }
     ],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:connectionism",
-        "label": "Connectionism"
-      }
-    ],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:augmented-reality",
@@ -388,6 +382,10 @@
       {
         "id": "urn:ngm:class:cognitive-bias",
         "label": "Cognitive Bias"
+      },
+      {
+        "id": "urn:ngm:class:connectionism",
+        "label": "Connectionism"
       },
       {
         "id": "urn:ngm:class:consciousness",

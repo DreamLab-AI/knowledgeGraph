@@ -849,10 +849,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:centralised-identity",
-        "label": "Centralised Identity"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -879,6 +875,10 @@
       {
         "id": "urn:ngm:class:password-management",
         "label": "Password Management"
+      },
+      {
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [

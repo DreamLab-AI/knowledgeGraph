@@ -502,10 +502,6 @@
         "label": "Layer 1"
       },
       {
-        "id": "urn:ngm:class:plasma",
-        "label": "Plasma"
-      },
-      {
         "id": "urn:ngm:class:sharding",
         "label": "Sharding"
       },
@@ -520,6 +516,10 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:custodial-service",
+        "label": "Custodial Service"
       }
     ],
     "bridgesTo": [

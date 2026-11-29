@@ -45,7 +45,6 @@ implements:
   - urn:ngm:class:transfer-learning
 contrastsWith:
   - urn:ngm:class:behaviourism
-  - urn:ngm:class:connectionism
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:augmented-reality
@@ -80,6 +79,7 @@ relatedTo:
   - urn:ngm:class:consciousness
   - urn:ngm:class:behavioural-economics
   - urn:ngm:class:cognitive-bias
+  - urn:ngm:class:connectionism
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

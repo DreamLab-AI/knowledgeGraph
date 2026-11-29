@@ -34,7 +34,6 @@ implements:
   - urn:ngm:class:best-practice
   - urn:ngm:class:technical-requirements
 contrastsWith:
-  - urn:ngm:class:proprietary-specification
   - urn:ngm:class:de-facto-standard
   - urn:ngm:class:proprietary-protocol
   - urn:ngm:class:vendor-lock-in
@@ -65,6 +64,7 @@ relatedTo:
   - urn:ngm:class:universal-scene-description
   - urn:ngm:class:3-d-file-format
   - urn:ngm:class:metaverse-standards-forum
+  - urn:ngm:class:proprietary-specification
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

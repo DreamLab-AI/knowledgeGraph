@@ -54,12 +54,7 @@
       }
     ],
     "implements": [],
-    "contrastsWith": [
-      {
-        "id": "urn:ngm:class:bio-terror",
-        "label": "Bio Terror"
-      }
-    ],
+    "contrastsWith": [],
     "bridgesTo": [
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -94,6 +89,10 @@
       {
         "id": "urn:ngm:class:bioethics",
         "label": "Bioethics"
+      },
+      {
+        "id": "urn:ngm:class:bio-terror",
+        "label": "Bio Terror"
       }
     ]
   },

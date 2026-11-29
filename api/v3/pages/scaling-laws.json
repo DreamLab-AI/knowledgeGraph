@@ -80,10 +80,6 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:emergent-capabilities",
-        "label": "Emergent Abilities"
-      },
-      {
         "id": "urn:ngm:class:diminishing-returns",
         "label": "Diminishing Returns"
       }
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:data-efficiency",
         "label": "Data Efficiency"
+      },
+      {
+        "id": "urn:ngm:class:emergent-capabilities",
+        "label": "Emergent Capabilities"
       }
     ]
   },

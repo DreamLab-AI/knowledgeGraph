@@ -89,10 +89,6 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:custodial-wallet",
-        "label": "Custodial Wallet"
-      },
-      {
         "id": "urn:ngm:class:centralised-exchange",
         "label": "Centralised Exchange"
       }
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proof"
+      },
+      {
+        "id": "urn:ngm:class:custodial-wallet",
+        "label": "Custodial Wallet"
       }
     ]
   },

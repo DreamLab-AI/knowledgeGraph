@@ -666,10 +666,6 @@
         "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:reward-hacking",
-        "label": "Reward Hacking"
-      },
-      {
         "id": "urn:ngm:class:algorithmic-bias",
         "label": "Algorithmic Bias"
       },
@@ -688,6 +684,10 @@
       {
         "id": "urn:ngm:class:delegated-proof-of-stake",
         "label": "Delegated Proof of Stake"
+      },
+      {
+        "id": "urn:ngm:class:hierarchical-organisation",
+        "label": "Hierarchical Organisation"
       }
     ],
     "bridgesTo": [
