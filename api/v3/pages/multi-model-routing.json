@@ -144,16 +144,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
-      },
-      {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:networking",
@@ -162,6 +154,14 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
       }
     ],
     "enables": [
@@ -214,10 +214,6 @@
       {
         "id": "urn:ngm:class:infrastructure-as-code",
         "label": "Infrastructure as Code"
-      },
-      {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
       },
       {
         "id": "urn:ngm:class:containerisation",
@@ -440,6 +436,14 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:container-orchestration",
+        "label": "Container Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
       },
@@ -450,14 +454,6 @@
       {
         "id": "urn:ngm:class:model-architecture",
         "label": "Model Architecture"
-      },
-      {
-        "id": "urn:ngm:class:security-architecture",
-        "label": "Security Architecture"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain-Driven Design"
       }
     ]
   },

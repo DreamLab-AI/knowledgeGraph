@@ -281,10 +281,6 @@
         "label": "Digital Certificates"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -303,6 +299,10 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -341,10 +341,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -359,10 +355,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -597,6 +589,10 @@
         "label": "Trust Framework Policy"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -607,10 +603,6 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework"
       }
     ]
   },

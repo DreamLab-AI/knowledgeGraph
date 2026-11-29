@@ -404,12 +404,12 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
         "id": "urn:ngm:class:model-architecture",
         "label": "Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -460,14 +460,6 @@
         "label": "Neural Networks"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
-      },
-      {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
@@ -478,6 +470,14 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "implements": [
@@ -708,16 +708,16 @@
         "label": "Attention Mechanism"
       },
       {
+        "id": "urn:ngm:class:batch-normalisation",
+        "label": "Batch Normalisation"
+      },
+      {
         "id": "urn:ngm:class:convolutional-neural-network",
         "label": "Convolutional Neural Network"
       },
       {
-        "id": "urn:ngm:class:diffusion-model",
-        "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:deep-learning-framework",
+        "label": "Deep Learning Framework"
       }
     ]
   },

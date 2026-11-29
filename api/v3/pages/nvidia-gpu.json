@@ -207,16 +207,8 @@
         "label": "Device Driver"
       },
       {
-        "id": "urn:ngm:class:gpu-driver",
-        "label": "GPU Driver"
-      },
-      {
         "id": "urn:ngm:class:parallel-programming-model",
         "label": "Parallel Programming Model"
-      },
-      {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader"
       },
       {
         "id": "urn:ngm:class:video-memory",
@@ -233,6 +225,14 @@
       {
         "id": "urn:ngm:class:power-supply",
         "label": "Power Supply"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       }
     ],
     "enables": [
@@ -273,10 +273,6 @@
       {
         "id": "urn:ngm:class:central-processing-unit",
         "label": "Central Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:open-gl",
-        "label": "OpenGL"
       },
       {
         "id": "urn:ngm:class:pcie-bus",
@@ -507,24 +503,24 @@
         "label": "CUDA"
       },
       {
+        "id": "urn:ngm:class:gpu-driver",
+        "label": "GPU Driver"
+      },
+      {
         "id": "urn:ngm:class:graphics-pipeline",
         "label": "Graphics Pipeline"
       },
       {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
+      },
+      {
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
+      },
+      {
         "id": "urn:ngm:class:tensor-core",
         "label": "Tensor Core"
-      },
-      {
-        "id": "urn:ngm:class:fpga",
-        "label": "FPGA"
-      },
-      {
-        "id": "urn:ngm:class:printed-circuit-board",
-        "label": "Printed Circuit Board"
-      },
-      {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
       }
     ]
   },

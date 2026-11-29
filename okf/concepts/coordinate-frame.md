@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:collision-detection
   - urn:ngm:class:inverse-kinematics
 dependsOn:
-  - urn:ngm:class:exteroceptive-sensor
   - urn:ngm:class:inertial-measurement-unit
 contrastsWith:
   - urn:ngm:class:coordinate-system

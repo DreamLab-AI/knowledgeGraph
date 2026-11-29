@@ -426,16 +426,16 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       }
     ],
     "implements": [

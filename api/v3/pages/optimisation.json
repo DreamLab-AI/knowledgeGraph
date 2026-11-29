@@ -52,14 +52,6 @@
       {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
-      {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
       }
     ],
     "enables": [
@@ -161,6 +153,14 @@
       {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
+      },
+      {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       }
     ]
   },
@@ -233,10 +233,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -263,6 +259,10 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -529,12 +529,12 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       },
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ]
   },

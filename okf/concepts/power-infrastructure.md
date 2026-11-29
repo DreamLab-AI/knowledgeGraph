@@ -15,12 +15,10 @@ hasPart:
   - urn:ngm:class:power-supply
 requires:
   - urn:ngm:class:redundancy
-  - urn:ngm:class:capacity-planning
 enables:
   - urn:ngm:class:high-availability
 dependsOn:
   - urn:ngm:class:electrical-power
-  - urn:ngm:class:renewable-energy
 contrastsWith:
   - urn:ngm:class:cooling-system
 uses:
@@ -33,6 +31,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:carbon-footprint
   - urn:ngm:class:renewable-energy
+  - urn:ngm:class:capacity-planning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

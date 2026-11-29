@@ -343,10 +343,6 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -369,6 +365,10 @@
       {
         "id": "urn:ngm:class:network-connectivity",
         "label": "Network Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "implements": [

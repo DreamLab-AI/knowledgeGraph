@@ -378,16 +378,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:design-software",
@@ -408,6 +400,14 @@
       {
         "id": "urn:ngm:class:3-d-geometry",
         "label": "3D Geometry"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
       }
     ],
     "enables": [
@@ -714,6 +714,10 @@
         "label": "Parametric Design Methodology"
       },
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
@@ -726,12 +730,8 @@
         "label": "Numerical Methods"
       },
       {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-hard-problems",
-        "label": "Mathematical Hard Problems"
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       }
     ]
   },

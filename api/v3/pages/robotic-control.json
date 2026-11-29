@@ -507,6 +507,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
       },
@@ -533,10 +537,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
       }
     ]
   },

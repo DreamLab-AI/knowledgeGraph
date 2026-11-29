@@ -181,10 +181,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -199,6 +195,10 @@
       {
         "id": "urn:ngm:class:clearing-and-settlement",
         "label": "Clearing and Settlement"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       }
     ],
     "enables": [
@@ -423,16 +423,16 @@
         "label": "Ethereum"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
       },
       {
         "id": "urn:ngm:class:sidechain",
         "label": "Sidechain"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ]
   },

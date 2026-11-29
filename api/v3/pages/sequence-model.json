@@ -149,8 +149,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -425,8 +425,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       }
     ]
   },

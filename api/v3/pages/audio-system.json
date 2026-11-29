@@ -56,10 +56,6 @@
       {
         "id": "urn:ngm:class:acoustic-model",
         "label": "Acoustic Model"
-      },
-      {
-        "id": "urn:ngm:class:audio-driver",
-        "label": "Audio Driver"
       }
     ],
     "enables": [
@@ -162,6 +158,10 @@
       {
         "id": "urn:ngm:class:binaural-audio",
         "label": "Binaural Audio"
+      },
+      {
+        "id": "urn:ngm:class:audio-driver",
+        "label": "Audio Driver"
       }
     ]
   },

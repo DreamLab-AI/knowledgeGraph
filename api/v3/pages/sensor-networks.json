@@ -147,10 +147,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -177,6 +173,10 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -429,6 +429,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -455,10 +459,6 @@
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
-      },
-      {
-        "id": "urn:ngm:class:robot-sensor",
-        "label": "Robot Sensor"
       }
     ]
   },

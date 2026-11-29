@@ -120,10 +120,6 @@
       {
         "id": "urn:ngm:class:sanctions-screening",
         "label": "Sanctions Screening"
-      },
-      {
-        "id": "urn:ngm:class:beneficial-ownership",
-        "label": "Beneficial Ownership"
       }
     ],
     "implements": [],
@@ -225,6 +221,10 @@
       {
         "id": "urn:ngm:class:anti-money-laundering",
         "label": "AML/CFT"
+      },
+      {
+        "id": "urn:ngm:class:beneficial-ownership",
+        "label": "Beneficial Ownership"
       }
     ]
   },
@@ -460,8 +460,8 @@
         "label": "Capture Device"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Mechanism"
+        "id": "urn:ngm:class:database-lookup",
+        "label": "Database Lookup"
       }
     ],
     "enables": [
@@ -784,6 +784,10 @@
         "label": "Reporting"
       },
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Mechanism"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -798,10 +802,6 @@
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:presentation-attack-detection",
-        "label": "Presentation Attack Detection"
       }
     ]
   },

@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:data-annotation
 requires:
   - urn:ngm:class:data-governance
-  - urn:ngm:class:data-labelling
   - urn:ngm:class:data-preprocessing
 enables:
   - urn:ngm:class:model-training
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:foundation-model
 dependsOn:
   - urn:ngm:class:data-collection
-  - urn:ngm:class:training-data-repository
 contrastsWith:
   - urn:ngm:class:validation-dataset
   - urn:ngm:class:test-dataset
@@ -40,6 +38,8 @@ uses:
 relatedTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:data-centric-ai
+  - urn:ngm:class:data-labelling
+  - urn:ngm:class:training-data-repository
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

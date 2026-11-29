@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:atomic-broadcast
-  - urn:ngm:class:deterministic-execution
 enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:strong-consistency
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:cap-theorem
   - urn:ngm:class:replication-protocol
+  - urn:ngm:class:deterministic-execution
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

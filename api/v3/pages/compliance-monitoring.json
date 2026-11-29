@@ -506,10 +506,6 @@
         "label": "Data Standardisation"
       },
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
       },
@@ -528,6 +524,10 @@
       {
         "id": "urn:ngm:class:ai-risk-assessment",
         "label": "AI Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "implements": [

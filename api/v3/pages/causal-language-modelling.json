@@ -431,10 +431,6 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:data-augmentation",
-        "label": "Data Augmentation"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -449,6 +445,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
       }
     ],
     "implements": [
@@ -651,6 +651,10 @@
         "label": "Synthetic Data Generation"
       },
       {
+        "id": "urn:ngm:class:data-augmentation",
+        "label": "Data Augmentation"
+      },
+      {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
       },
@@ -673,10 +677,6 @@
       {
         "id": "urn:ngm:class:foundation-model",
         "label": "Foundation Model"
-      },
-      {
-        "id": "urn:ngm:class:lo-ra-do-ra-etc",
-        "label": "Low-Rank Adaptation Variants"
       }
     ]
   },

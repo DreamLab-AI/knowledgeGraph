@@ -610,10 +610,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:obstacle-avoidance",
-        "label": "Obstacle Avoidance"
-      },
-      {
         "id": "urn:ngm:class:optimal-control",
         "label": "Optimal Control"
       },
@@ -640,6 +636,10 @@
       {
         "id": "urn:ngm:class:convex-optimisation",
         "label": "Convex Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:hamilton-jacobi-bellman-equation",
+        "label": "Hamilton-Jacobi-Bellman Equation"
       }
     ],
     "implements": [
@@ -882,16 +882,16 @@
         "label": "Nav2"
       },
       {
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
+      },
+      {
         "id": "urn:ngm:class:robot-operating-system",
         "label": "Robot Operating System"
       },
       {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber-Physical System"
-      },
-      {
-        "id": "urn:ngm:class:functional-safety",
-        "label": "Functional Safety"
       }
     ]
   },

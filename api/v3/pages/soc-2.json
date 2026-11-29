@@ -215,12 +215,12 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -415,6 +415,10 @@
         "label": "Corporate Governance"
       },
       {
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
+      },
+      {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
       },
@@ -425,10 +429,6 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ]
   },

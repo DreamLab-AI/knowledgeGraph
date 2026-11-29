@@ -27,10 +27,8 @@ hasPart:
 requires:
   - urn:ngm:class:deduplication
   - urn:ngm:class:data-quality
-  - urn:ngm:class:licensing
   - urn:ngm:class:web-scraping
   - urn:ngm:class:data-governance
-  - urn:ngm:class:provenance-tracking
   - urn:ngm:class:annotation-standards
 enables:
   - urn:ngm:class:transfer-learning
@@ -41,12 +39,9 @@ enables:
   - urn:ngm:class:model-training
   - urn:ngm:class:reinforcement-learning-from-human-feedback
 dependsOn:
-  - urn:ngm:class:common-crawl
   - urn:ngm:class:web-scraping
-  - urn:ngm:class:natural-language-processing
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:compute-infrastructure
-  - urn:ngm:class:neural-network-text-tokenisation
 implements:
   - urn:ngm:class:locality-sensitive-hashing
   - urn:ngm:class:minhash
@@ -98,6 +93,11 @@ relatedTo:
   - urn:ngm:class:data-labelling
   - urn:ngm:class:data-curation
   - urn:ngm:class:overfitting
+  - urn:ngm:class:common-crawl
+  - urn:ngm:class:licensing
+  - urn:ngm:class:natural-language-processing
+  - urn:ngm:class:neural-network-text-tokenisation
+  - urn:ngm:class:provenance-tracking
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

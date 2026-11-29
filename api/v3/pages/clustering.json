@@ -452,10 +452,6 @@
         "label": "Unlabeled Data"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -474,6 +470,10 @@
       {
         "id": "urn:ngm:class:concentration-inequalities",
         "label": "Concentration Inequalities"
+      },
+      {
+        "id": "urn:ngm:class:measure-theory",
+        "label": "Measure Theory"
       }
     ],
     "enables": [
@@ -764,6 +764,10 @@
         "label": "Semi-Supervised Learning"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
@@ -782,10 +786,6 @@
       {
         "id": "urn:ngm:class:data-science",
         "label": "Data Science"
-      },
-      {
-        "id": "urn:ngm:class:pattern-recognition",
-        "label": "Pattern Recognition"
       }
     ]
   },

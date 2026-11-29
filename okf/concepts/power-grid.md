@@ -13,9 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:power-supply
   - urn:ngm:class:power-systems
-requires:
-  - urn:ngm:class:power-management
-  - urn:ngm:class:power-distribution-unit
 enables:
   - urn:ngm:class:renewable-energy-integration
 dependsOn:
@@ -31,6 +28,8 @@ supports:
 relatedTo:
   - urn:ngm:class:smart-grid
   - urn:ngm:class:heliophysics
+  - urn:ngm:class:power-distribution-unit
+  - urn:ngm:class:power-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

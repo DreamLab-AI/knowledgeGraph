@@ -19,7 +19,6 @@ hasPart:
   - urn:ngm:class:radar
 requires:
   - urn:ngm:class:signal-processing
-  - urn:ngm:class:analog-to-digital-converter
 enables:
   - urn:ngm:class:perception
   - urn:ngm:class:sensor-fusion
@@ -65,6 +64,7 @@ relatedTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:sensor-technology
   - urn:ngm:class:machine-learning
+  - urn:ngm:class:analog-to-digital-converter
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

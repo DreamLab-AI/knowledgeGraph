@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:gps",
         "label": "GPS"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
       }
     ],
     "enables": [
@@ -52,12 +48,7 @@
         "label": "Spatial Computing"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [
@@ -102,6 +93,10 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
       }
     ]
   },

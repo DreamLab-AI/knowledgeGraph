@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:quantisation",
-        "label": "Quantisation"
-      },
-      {
         "id": "urn:ngm:class:inference-runtime",
         "label": "Inference Runtime"
       }
@@ -154,6 +150,10 @@
       {
         "id": "urn:ngm:class:inference-infrastructure",
         "label": "Inference Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       }
     ]
   },

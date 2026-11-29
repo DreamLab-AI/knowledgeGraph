@@ -94,10 +94,6 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
       },
@@ -273,6 +269,10 @@
       {
         "id": "urn:ngm:class:hallucination",
         "label": "Hallucination"
+      },
+      {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
       }
     ]
   },
@@ -374,12 +374,12 @@
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:deep-learning-framework",
-        "label": "Deep Learning Framework"
+        "id": "urn:ngm:class:model-architecture",
+        "label": "Model Architecture"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -430,16 +430,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -448,6 +440,14 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "implements": [

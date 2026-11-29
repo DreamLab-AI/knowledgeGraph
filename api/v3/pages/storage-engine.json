@@ -242,10 +242,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:acid-properties",
-        "label": "ACID Properties"
-      },
-      {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
       },
@@ -402,6 +398,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Backup and Recovery"
       },
@@ -428,10 +428,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ]
   },

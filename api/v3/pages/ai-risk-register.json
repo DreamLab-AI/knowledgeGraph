@@ -304,10 +304,6 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "AI Transparency"
-      },
-      {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
       }
     ],
     "implements": [

@@ -237,10 +237,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:cryptographic-key-management",
-        "label": "Cryptographic Key Management"
-      },
-      {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
       },
@@ -253,20 +249,24 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
       },
       {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
       }
     ],
     "enables": [
@@ -545,6 +545,10 @@
         "label": "Certificate Authority"
       },
       {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
@@ -561,16 +565,12 @@
         "label": "Key Type"
       },
       {
-        "id": "urn:ngm:class:homomorphic-encryption",
-        "label": "Homomorphic Encryption"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
       },
       {
-        "id": "urn:ngm:class:multi-party-computation",
-        "label": "Multi-Party Computation"
-      },
-      {
-        "id": "urn:ngm:class:threshold-cryptography",
-        "label": "Threshold Cryptography"
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
       }
     ]
   },

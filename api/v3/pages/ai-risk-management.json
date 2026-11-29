@@ -246,12 +246,6 @@
         "label": "Predictive Analytics"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      }
-    ],
     "implements": [
       {
         "id": "urn:ngm:class:iso-iec-23894",
@@ -336,12 +330,12 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Register"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       }
     ]
   },

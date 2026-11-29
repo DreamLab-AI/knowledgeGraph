@@ -182,10 +182,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
@@ -208,6 +204,10 @@
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -430,6 +430,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:impedance-control",
         "label": "Impedance Control"
       },
@@ -456,10 +460,6 @@
       {
         "id": "urn:ngm:class:robo-safety-and-standards",
         "label": "Safety and Standards"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },

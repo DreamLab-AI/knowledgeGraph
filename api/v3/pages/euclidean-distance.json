@@ -382,16 +382,8 @@
         "label": "Statistics"
       },
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -400,6 +392,14 @@
       {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -458,16 +458,16 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
-      },
-      {
         "id": "urn:ngm:class:sampling-theory",
         "label": "Sampling Theory"
       },
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "implements": [
@@ -702,8 +702,8 @@
         "label": "Similarity Learning"
       },
       {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
       }
     ]
   },

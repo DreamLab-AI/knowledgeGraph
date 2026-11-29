@@ -501,16 +501,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
         "id": "urn:ngm:class:data-schema",
         "label": "Data Schema"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensor-network",
-        "label": "IoT Sensor Network"
       },
       {
         "id": "urn:ngm:class:event-store",
@@ -531,6 +523,14 @@
       {
         "id": "urn:ngm:class:labelled-dataset",
         "label": "Labelled Dataset"
+      },
+      {
+        "id": "urn:ngm:class:monitoring",
+        "label": "Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "enables": [
@@ -573,14 +573,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL Pipeline"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -599,6 +591,14 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:secure-boot",
+        "label": "Secure Boot"
       }
     ],
     "implements": [
@@ -833,8 +833,16 @@
         "label": "Active Learning"
       },
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
+      },
+      {
         "id": "urn:ngm:class:data-centric-ai",
         "label": "Data-Centric AI"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
       },
       {
         "id": "urn:ngm:class:data-provenance",
@@ -845,20 +853,12 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:markov-chain-monte-carlo",
-        "label": "Markov Chain Monte Carlo"
+        "id": "urn:ngm:class:etl-pipeline",
+        "label": "ETL Pipeline"
       },
       {
-        "id": "urn:ngm:class:prediction-markets",
-        "label": "Prediction Markets"
-      },
-      {
-        "id": "urn:ngm:class:domain-driven-design",
-        "label": "Domain Driven Design"
-      },
-      {
-        "id": "urn:ngm:class:event-driven-architecture",
-        "label": "Event Driven Architecture"
+        "id": "urn:ngm:class:io-t-sensor-network",
+        "label": "IoT Sensor Network"
       }
     ]
   },

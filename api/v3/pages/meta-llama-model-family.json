@@ -226,10 +226,6 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
@@ -252,6 +248,10 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -298,16 +298,8 @@
         "label": "Self-Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
       },
       {
         "id": "urn:ngm:class:stochastic-gradient-descent",
@@ -320,6 +312,14 @@
       {
         "id": "urn:ngm:class:large-language-model-training",
         "label": "Large Language Model Training"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
       }
     ],
     "implements": [
@@ -538,6 +538,10 @@
         "label": "Constitutional AI"
       },
       {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
+      },
+      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
@@ -556,10 +560,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ]
   },

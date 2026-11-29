@@ -15,7 +15,6 @@ hasPart:
 requires:
   - urn:ngm:class:system-architecture
   - urn:ngm:class:adversary-model
-  - urn:ngm:class:asset-inventory
   - urn:ngm:class:data-flow-diagram
 enables:
   - urn:ngm:class:vulnerability-management
@@ -53,6 +52,7 @@ relatedTo:
   - urn:ngm:class:threat-surface-map
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:regulatory-compliance
+  - urn:ngm:class:asset-inventory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 

@@ -199,10 +199,6 @@
         "label": "Thermal Management"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -217,6 +213,10 @@
       {
         "id": "urn:ngm:class:task-scheduling",
         "label": "Task Scheduling"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -259,16 +259,8 @@
         "label": "Feedback Control"
       },
       {
-        "id": "urn:ngm:class:pulse-width-modulation",
-        "label": "Pulse Width Modulation"
-      },
-      {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:rtos",
@@ -285,6 +277,14 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:control-algorithm",
+        "label": "Control Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:power-supply",
+        "label": "Power Supply"
       }
     ],
     "implements": [
@@ -487,6 +487,10 @@
         "label": "Energy Harvesting"
       },
       {
+        "id": "urn:ngm:class:pulse-width-modulation",
+        "label": "Pulse Width Modulation"
+      },
+      {
         "id": "urn:ngm:class:command-and-data-handling",
         "label": "Command and Data Handling"
       },
@@ -503,16 +507,12 @@
         "label": "FPGA"
       },
       {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
+      },
+      {
         "id": "urn:ngm:class:hardware-security",
         "label": "Hardware Security"
-      },
-      {
-        "id": "urn:ngm:class:real-time",
-        "label": "Real-Time System"
-      },
-      {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
       }
     ]
   },

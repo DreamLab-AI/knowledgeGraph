@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:differentiable-function",
         "label": "Differentiable Function"
-      },
-      {
-        "id": "urn:ngm:class:learning-rate",
-        "label": "Learning Rate"
       }
     ],
     "enables": [
@@ -72,12 +68,7 @@
         "label": "Convergence"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      }
-    ],
+    "dependsOn": [],
     "implements": [
       {
         "id": "urn:ngm:class:first-order-optimisation",
@@ -141,6 +132,14 @@
       {
         "id": "urn:ngm:class:weight-initialisation",
         "label": "Weight Initialisation"
+      },
+      {
+        "id": "urn:ngm:class:learning-rate",
+        "label": "Learning Rate"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       }
     ]
   },

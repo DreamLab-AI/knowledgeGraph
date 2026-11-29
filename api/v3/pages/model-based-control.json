@@ -483,10 +483,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
@@ -513,6 +509,10 @@
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "enables": [
@@ -579,8 +579,8 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
+        "id": "urn:ngm:class:z-transform",
+        "label": "Z-Transform"
       }
     ],
     "implements": [
@@ -823,6 +823,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:estimation-theory",
         "label": "Estimation Theory"
       },
@@ -837,10 +841,6 @@
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:system-identification",
-        "label": "System Identification"
       }
     ]
   },

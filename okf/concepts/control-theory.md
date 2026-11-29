@@ -27,7 +27,6 @@ hasPart:
   - urn:ngm:class:optimal-control
   - urn:ngm:class:robust-control
 requires:
-  - urn:ngm:class:actuator
   - urn:ngm:class:differential-equations
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:optimisation
@@ -46,7 +45,6 @@ dependsOn:
   - urn:ngm:class:lyapunov-stability-theory
   - urn:ngm:class:laplace-transform
   - urn:ngm:class:z-transform
-  - urn:ngm:class:state-space-representation
   - urn:ngm:class:riccati-equation
   - urn:ngm:class:convex-optimisation
   - urn:ngm:class:hamilton-jacobi-bellman-equation
@@ -98,6 +96,8 @@ relatedTo:
   - urn:ngm:class:system-identification
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:signal-processing
+  - urn:ngm:class:actuator
+  - urn:ngm:class:state-space-representation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

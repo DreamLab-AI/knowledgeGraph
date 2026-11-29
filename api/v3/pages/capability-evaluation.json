@@ -179,16 +179,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
@@ -209,6 +201,14 @@
       {
         "id": "urn:ngm:class:prompt-sensitivity",
         "label": "Prompt Sensitivity"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -251,18 +251,6 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -277,6 +265,18 @@
       {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
@@ -479,6 +479,10 @@
         "label": "AI Ethics"
       },
       {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
         "id": "urn:ngm:class:ai-research-area",
         "label": "AI Research Area"
       },
@@ -495,12 +499,8 @@
         "label": "Bias and Fairness"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       }
     ]
   },

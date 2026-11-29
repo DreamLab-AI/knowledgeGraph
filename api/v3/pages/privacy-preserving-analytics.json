@@ -451,10 +451,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -481,6 +477,10 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [

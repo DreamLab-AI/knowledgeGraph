@@ -810,10 +810,6 @@
         "label": "Computational Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       },
@@ -828,6 +824,10 @@
       {
         "id": "urn:ngm:class:secure-logging",
         "label": "Secure Logging"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
       }
     ],
     "implements": [

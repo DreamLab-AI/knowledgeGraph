@@ -93,10 +93,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Label"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -144,10 +140,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
@@ -223,8 +215,16 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Label"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:regularisation",
@@ -235,20 +235,12 @@
         "label": "AI Application"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

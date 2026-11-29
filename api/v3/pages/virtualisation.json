@@ -36,16 +36,7 @@
         "label": "Virtual Machine"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Compute Resources"
-      },
-      {
-        "id": "urn:ngm:class:resource-management",
-        "label": "Resource Management"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -108,6 +99,14 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resources"
+      },
+      {
+        "id": "urn:ngm:class:resource-management",
+        "label": "Resource Management"
       }
     ]
   },

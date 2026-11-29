@@ -12,14 +12,9 @@ is-a:
 hasPart:
   - urn:ngm:class:cryptography
   - urn:ngm:class:firmware
-requires:
-  - urn:ngm:class:key-management
-  - urn:ngm:class:hardware-security-module
 enables:
   - urn:ngm:class:authentication
   - urn:ngm:class:digital-signature
-dependsOn:
-  - urn:ngm:class:trust-anchor
 uses:
   - urn:ngm:class:encryption
   - urn:ngm:class:certificate-authority
@@ -34,6 +29,9 @@ relatedTo:
   - urn:ngm:class:side-channel-attack
   - urn:ngm:class:trusted-execution-environment
   - urn:ngm:class:remote-attestation
+  - urn:ngm:class:hardware-security-module
+  - urn:ngm:class:key-management
+  - urn:ngm:class:trust-anchor
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -15,7 +15,6 @@ requires:
   - urn:ngm:class:gas
   - urn:ngm:class:blockchain-transaction
   - urn:ngm:class:mempool
-  - urn:ngm:class:eip-1559
 enables:
   - urn:ngm:class:gas-fee-market
   - urn:ngm:class:burning-mechanism
@@ -33,6 +32,7 @@ relatedTo:
   - urn:ngm:class:priority-fee
   - urn:ngm:class:block-reward
   - urn:ngm:class:blockchain-economics
+  - urn:ngm:class:eip-1559
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

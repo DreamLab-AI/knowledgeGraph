@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:responsible-ai
 dependsOn:
   - urn:ngm:class:interpretability
-  - urn:ngm:class:ai-monitoring
 contrastsWith:
   - urn:ngm:class:automation-bias
   - urn:ngm:class:autonomous-ai-agents
@@ -44,6 +43,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:ai-alignment
   - urn:ngm:class:decision-support
+  - urn:ngm:class:ai-monitoring
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

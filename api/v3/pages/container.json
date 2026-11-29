@@ -122,10 +122,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:orchestration",
-        "label": "Orchestration"
-      },
-      {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
       },
@@ -307,6 +303,10 @@
       {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       }
     ]
   },
@@ -470,10 +470,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       },
       {
         "id": "urn:ngm:class:open-source-software",

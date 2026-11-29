@@ -40,12 +40,7 @@
         "label": "Mean Absolute Error"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Label"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:gradient-descent",
@@ -61,10 +56,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
@@ -131,6 +122,14 @@
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
+      },
+      {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Label"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ]
   },
@@ -239,10 +238,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:ai-governance",

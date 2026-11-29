@@ -203,10 +203,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
-      },
-      {
         "id": "urn:ngm:class:formal-language",
         "label": "Formal Language"
       },
@@ -233,6 +229,10 @@
       {
         "id": "urn:ngm:class:mathematical-optimisation",
         "label": "Mathematical Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
       }
     ],
     "enables": [
@@ -531,6 +531,14 @@
         "label": "Algorithmic Framework"
       },
       {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structure"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
@@ -541,14 +549,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:cellular-automata",
-        "label": "Cellular Automata"
       }
     ]
   },

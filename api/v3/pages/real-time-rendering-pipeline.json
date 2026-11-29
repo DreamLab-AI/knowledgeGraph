@@ -365,12 +365,12 @@
         "label": "Texture Sampler"
       },
       {
-        "id": "urn:ngm:class:vertex-buffer",
-        "label": "Vertex Buffer"
-      },
-      {
         "id": "urn:ngm:class:3-d-geometry",
         "label": "3D Geometry"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
       }
     ],
     "enables": [

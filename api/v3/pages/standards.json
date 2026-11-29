@@ -46,10 +46,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Protocols"
       }

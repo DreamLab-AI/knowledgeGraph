@@ -171,10 +171,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
         "id": "urn:ngm:class:linguistics",
         "label": "Linguistics"
       },
@@ -321,6 +317,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -347,10 +347,6 @@
       {
         "id": "urn:ngm:class:cognitive-bias",
         "label": "Cognitive Bias"
-      },
-      {
-        "id": "urn:ngm:class:consciousness",
-        "label": "Consciousness"
       }
     ]
   },

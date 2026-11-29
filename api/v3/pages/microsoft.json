@@ -220,10 +220,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -246,6 +242,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -476,6 +476,10 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
@@ -494,10 +498,6 @@
       {
         "id": "urn:ngm:class:linearizability",
         "label": "Linearizability"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ]
   },

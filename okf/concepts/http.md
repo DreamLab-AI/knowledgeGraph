@@ -16,7 +16,6 @@ requires:
   - urn:ngm:class:transport-layer
   - urn:ngm:class:tcp
   - urn:ngm:class:dns
-  - urn:ngm:class:client-server-architecture
 enables:
   - urn:ngm:class:api
   - urn:ngm:class:restful-api
@@ -73,6 +72,7 @@ relatedTo:
   - urn:ngm:class:openapi
   - urn:ngm:class:caching
   - urn:ngm:class:load-balancer
+  - urn:ngm:class:client-server-architecture
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

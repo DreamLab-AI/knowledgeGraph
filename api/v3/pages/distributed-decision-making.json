@@ -459,10 +459,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -479,12 +475,16 @@
         "label": "Game Theory"
       },
       {
-        "id": "urn:ngm:class:preference-aggregation",
-        "label": "Preference Aggregation"
-      },
-      {
         "id": "urn:ngm:class:agent-communication-language",
         "label": "Agent Communication Language"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "enables": [
@@ -799,16 +799,16 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-security",
-        "label": "Distributed Systems Security"
       }
     ]
   },

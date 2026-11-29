@@ -18,9 +18,6 @@ hasPart:
   - urn:ngm:class:zero-knowledge-proof
 requires:
   - urn:ngm:class:encryption-scheme
-  - urn:ngm:class:key-management
-  - urn:ngm:class:hash-function
-  - urn:ngm:class:digital-signature
 enables:
   - urn:ngm:class:consensus-protocol
   - urn:ngm:class:cryptographic-protocol
@@ -54,6 +51,9 @@ relatedTo:
   - urn:ngm:class:homomorphic-encryption
   - urn:ngm:class:multi-party-computation
   - urn:ngm:class:threshold-cryptography
+  - urn:ngm:class:digital-signature
+  - urn:ngm:class:hash-function
+  - urn:ngm:class:key-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

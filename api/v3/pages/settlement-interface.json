@@ -190,10 +190,6 @@
         "label": "Central Bank"
       },
       {
-        "id": "urn:ngm:class:central-securities-depository",
-        "label": "Central Securities Depository"
-      },
-      {
         "id": "urn:ngm:class:payment-system",
         "label": "Payment System"
       },
@@ -338,6 +334,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:central-securities-depository",
+        "label": "Central Securities Depository"
+      },
+      {
         "id": "urn:ngm:class:correspondent-banking",
         "label": "Correspondent Banking"
       },
@@ -364,10 +364,6 @@
       {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       }
     ]
   },

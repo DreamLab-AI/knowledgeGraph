@@ -475,8 +475,8 @@
         "label": "Low-Latency Network"
       },
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
+        "id": "urn:ngm:class:intellectual-property-policy",
+        "label": "Intellectual Property Policy"
       }
     ],
     "enables": [

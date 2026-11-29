@@ -110,10 +110,6 @@
         "label": "Time Synchronisation"
       },
       {
-        "id": "urn:ngm:class:edge-orchestration",
-        "label": "Edge Orchestration"
-      },
-      {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
       },
@@ -128,10 +124,6 @@
       {
         "id": "urn:ngm:class:bandwidth",
         "label": "Bandwidth"
-      },
-      {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
       },
       {
         "id": "urn:ngm:class:latency-management-protocol",
@@ -177,10 +169,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:network-function-virtualization",
-        "label": "Network Function Virtualisation"
-      },
       {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
@@ -448,6 +436,18 @@
       {
         "id": "urn:ngm:class:network-slicing",
         "label": "Network Slicing"
+      },
+      {
+        "id": "urn:ngm:class:edge-orchestration",
+        "label": "Edge Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
+      },
+      {
+        "id": "urn:ngm:class:real-time-processing",
+        "label": "Real-time Processing"
       }
     ]
   },
@@ -632,12 +632,12 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
-      },
-      {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:commercial-off-the-shelf-hardware",
+        "label": "Commercial Off-the-Shelf Hardware"
       }
     ],
     "implements": [

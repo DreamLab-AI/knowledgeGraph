@@ -146,8 +146,8 @@
         "label": "Mathematical Reasoning"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -190,10 +190,6 @@
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
-      },
-      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
@@ -216,6 +212,10 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "implements": [
@@ -450,8 +450,8 @@
         "label": "Measure Theory"
       },
       {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       }
     ]
   },

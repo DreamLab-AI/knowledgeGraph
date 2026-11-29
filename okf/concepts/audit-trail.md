@@ -43,7 +43,6 @@ dependsOn:
   - urn:ngm:class:logging-protocol
   - urn:ngm:class:event-schema
   - urn:ngm:class:time-synchronization-service
-  - urn:ngm:class:siem
   - urn:ngm:class:identity-and-access-management
 contrastsWith:
   - urn:ngm:class:mutable-log
@@ -88,6 +87,7 @@ relatedTo:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:chain-of-custody
   - urn:ngm:class:evidence-management
+  - urn:ngm:class:siem
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

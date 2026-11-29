@@ -62,10 +62,6 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash",
         "label": "Cryptographic Hash"
       },
@@ -265,6 +261,10 @@
       {
         "id": "urn:ngm:class:linearizability",
         "label": "Linearizability"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       }
     ]
   },

@@ -27,16 +27,11 @@ hasPart:
   - urn:ngm:class:verifiable-data-registry
 requires:
   - urn:ngm:class:public-key-cryptography
-  - urn:ngm:class:did-document
-  - urn:ngm:class:did-method
-  - urn:ngm:class:did-resolution
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:key-management-system
   - urn:ngm:class:verifiable-data-registry
-  - urn:ngm:class:did-resolution
   - urn:ngm:class:public-key
   - urn:ngm:class:cryptography
-  - urn:ngm:class:did-resolver
   - urn:ngm:class:public-key-infrastructure
 enables:
   - urn:ngm:class:verifiable-credentials
@@ -127,6 +122,10 @@ relatedTo:
   - urn:ngm:class:identity
   - urn:ngm:class:trust-framework
   - urn:ngm:class:authentication
+  - urn:ngm:class:did-document
+  - urn:ngm:class:did-method
+  - urn:ngm:class:did-resolution
+  - urn:ngm:class:did-resolver
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -90,10 +90,6 @@
         "label": "Blockchain"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public Key Cryptography"
       }
@@ -176,6 +172,10 @@
       {
         "id": "urn:ngm:class:51-attack",
         "label": "51 Percent Attack"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },
@@ -392,12 +392,12 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Synchronised Clock"
+      },
+      {
+        "id": "urn:ngm:class:validator-registry",
+        "label": "Validator Registry"
       }
     ],
     "enables": [

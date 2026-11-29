@@ -29,7 +29,6 @@ enables:
   - urn:ngm:class:compliance
 dependsOn:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:digital-identity
   - urn:ngm:class:secure-token-service
 contrastsWith:
   - urn:ngm:class:authentication
@@ -58,6 +57,7 @@ relatedTo:
   - urn:ngm:class:separation-of-duties
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:audit
+  - urn:ngm:class:digital-identity
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

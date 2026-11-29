@@ -222,16 +222,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
@@ -252,6 +244,14 @@
       {
         "id": "urn:ngm:class:prompt-sensitivity",
         "label": "Prompt Sensitivity"
+      },
+      {
+        "id": "urn:ngm:class:data-annotation",
+        "label": "Data Annotation"
+      },
+      {
+        "id": "urn:ngm:class:data-cleaning",
+        "label": "Data Cleaning"
       }
     ],
     "enables": [
@@ -294,18 +294,6 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -320,6 +308,18 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:data-management-system",
+        "label": "Data Management System"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
       }
     ],
     "implements": [
@@ -566,6 +566,10 @@
         "label": "AI Ethics"
       },
       {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
         "id": "urn:ngm:class:ai-research-area",
         "label": "AI Research Area"
       },
@@ -582,12 +586,8 @@
         "label": "Bias and Fairness"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
       }
     ]
   },

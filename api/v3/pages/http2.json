@@ -176,10 +176,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:client-server-architecture",
-        "label": "Client-Server Architecture"
-      },
-      {
         "id": "urn:ngm:class:dns",
         "label": "DNS"
       },
@@ -206,6 +202,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -428,6 +428,10 @@
         "label": "Caching"
       },
       {
+        "id": "urn:ngm:class:client-server-architecture",
+        "label": "Client-Server Architecture"
+      },
+      {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
       },
@@ -450,10 +454,6 @@
       {
         "id": "urn:ngm:class:quic",
         "label": "QUIC"
-      },
-      {
-        "id": "urn:ngm:class:http",
-        "label": "HTTP"
       }
     ]
   },

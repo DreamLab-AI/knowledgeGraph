@@ -132,10 +132,6 @@
       {
         "id": "urn:ngm:class:tabular-data",
         "label": "Tabular Data"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
       }
     ],
     "implements": [
@@ -286,6 +282,10 @@
       {
         "id": "urn:ngm:class:uk-gdpr",
         "label": "UK GDPR"
+      },
+      {
+        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
+        "label": "Multimodal Learning"
       }
     ]
   },
@@ -404,10 +404,6 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
-      },
-      {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
       },
@@ -418,6 +414,10 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
       }
     ],
     "enables": [
@@ -724,8 +724,8 @@
         "label": "Feature Store"
       },
       {
-        "id": "urn:ngm:class:monitoring-dashboard",
-        "label": "Monitoring Dashboard"
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
       }
     ]
   },

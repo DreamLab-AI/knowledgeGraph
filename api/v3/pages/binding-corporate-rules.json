@@ -179,8 +179,8 @@
         "label": "Zero-Knowledge Proof"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:data-ownership",
+        "label": "Data Ownership"
       }
     ],
     "enables": [
@@ -237,10 +237,6 @@
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
       },
       {
         "id": "urn:ngm:class:organisational-policy",
@@ -427,8 +423,8 @@
         "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
       }
     ]
   },

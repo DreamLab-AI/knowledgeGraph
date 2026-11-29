@@ -10,7 +10,6 @@ quality: 0.72
 is-a:
   - urn:ngm:class:financial-regulation
 requires:
-  - urn:ngm:class:securities-regulation
   - urn:ngm:class:broker-dealer-registration
 enables:
   - urn:ngm:class:regulatory-reporting

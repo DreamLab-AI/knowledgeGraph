@@ -46,24 +46,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:xr-accessibility-guideline",
-        "label": "Accessibility Guideline"
-      },
-      {
-        "id": "urn:ngm:class:user-interface-standard",
-        "label": "User Interface Standard"
-      },
-      {
         "id": "urn:ngm:class:assistive-technology",
         "label": "Assistive Technology"
-      },
-      {
-        "id": "urn:ngm:class:assistive-technology-integration",
-        "label": "Assistive Technology Integration"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
       },
       {
         "id": "urn:ngm:class:multi-modal-interfaces",
@@ -206,6 +190,22 @@
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
+      },
+      {
+        "id": "urn:ngm:class:assistive-technology-integration",
+        "label": "Assistive Technology Integration"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:user-interface-standard",
+        "label": "User Interface Standard"
+      },
+      {
+        "id": "urn:ngm:class:xr-accessibility-guideline",
+        "label": "Accessibility Guideline"
       }
     ]
   },

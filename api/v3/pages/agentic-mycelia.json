@@ -190,16 +190,8 @@
         "label": "Interoperability"
       },
       {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
-      },
-      {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       },
       {
         "id": "urn:ngm:class:networking",
@@ -208,6 +200,14 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
       }
     ],
     "enables": [
@@ -266,16 +266,16 @@
         "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
-      },
-      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       }
     ],
     "implements": [
@@ -510,12 +510,12 @@
         "label": "Standards and Interoperability"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:container-orchestration",
+        "label": "Container Orchestration"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ]
   },

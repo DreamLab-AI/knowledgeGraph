@@ -180,10 +180,6 @@
         "label": "Technical Standard"
       },
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Protocols"
       },
@@ -206,6 +202,10 @@
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
       }
     ],
     "enables": [

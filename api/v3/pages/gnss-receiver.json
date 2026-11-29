@@ -197,10 +197,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -227,6 +223,10 @@
       {
         "id": "urn:ngm:class:probabilistic-inference",
         "label": "Probabilistic Inference"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -505,6 +505,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -531,10 +535,6 @@
       {
         "id": "urn:ngm:class:gps",
         "label": "GPS"
-      },
-      {
-        "id": "urn:ngm:class:inertial-measurement-unit",
-        "label": "Inertial Measurement Unit"
       }
     ]
   },

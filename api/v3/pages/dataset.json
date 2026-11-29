@@ -90,10 +90,6 @@
         "label": "Data Lineage"
       },
       {
-        "id": "urn:ngm:class:data-labelling",
-        "label": "Data Labelling"
-      },
-      {
         "id": "urn:ngm:class:data-provenance",
         "label": "Data Provenance"
       },
@@ -322,6 +318,10 @@
       {
         "id": "urn:ngm:class:validation-dataset",
         "label": "Validation Dataset"
+      },
+      {
+        "id": "urn:ngm:class:data-labelling",
+        "label": "Data Labelling"
       }
     ]
   },

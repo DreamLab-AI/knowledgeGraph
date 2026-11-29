@@ -224,16 +224,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
       },
       {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -254,6 +250,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -516,6 +516,10 @@
         "label": "API Design"
       },
       {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
         "id": "urn:ngm:class:digital-sovereignty",
         "label": "Digital Sovereignty"
       },
@@ -528,16 +532,12 @@
         "label": "Open Data"
       },
       {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
+      },
+      {
         "id": "urn:ngm:class:open-source-software",
         "label": "Open Source Software"
-      },
-      {
-        "id": "urn:ngm:class:protocol",
-        "label": "Protocol"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards"
       }
     ]
   },

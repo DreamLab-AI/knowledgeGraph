@@ -48,24 +48,7 @@
         "label": "Trade Secret"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      },
-      {
-        "id": "urn:ngm:class:regulation",
-        "label": "Regulation"
-      },
-      {
-        "id": "urn:ngm:class:legal-compliance",
-        "label": "Legal Compliance"
-      },
-      {
-        "id": "urn:ngm:class:digital-rights-management",
-        "label": "Digital Rights Management"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:licensing",
@@ -88,16 +71,7 @@
         "label": "Creative Commons"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:regulation",
-        "label": "Regulation"
-      },
-      {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -223,6 +197,22 @@
       {
         "id": "urn:ngm:class:fair-use",
         "label": "Fair Use"
+      },
+      {
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
+      },
+      {
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
+      },
+      {
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
+      },
+      {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       }
     ]
   },
@@ -294,10 +284,6 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
       },
@@ -320,6 +306,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -462,6 +452,10 @@
         "label": "Corporate Governance"
       },
       {
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
+      },
+      {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
       },
@@ -480,10 +474,6 @@
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
       }
     ]
   },

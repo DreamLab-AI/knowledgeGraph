@@ -643,10 +643,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -673,6 +669,10 @@
       {
         "id": "urn:ngm:class:graph-algorithms",
         "label": "Graph Algorithms"
+      },
+      {
+        "id": "urn:ngm:class:graph-data-model",
+        "label": "Graph Data Model"
       }
     ],
     "enables": [
@@ -983,6 +983,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -1001,10 +1005,6 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web-linked-data-standard-standards",
-        "label": "Semantic Web Standards"
       }
     ]
   },

@@ -548,10 +548,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
@@ -564,10 +560,6 @@
         "label": "Timing Synchronisation"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -578,6 +570,14 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:physics-engine",
+        "label": "Physics Engine"
       }
     ],
     "enables": [
@@ -632,10 +632,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -646,6 +642,10 @@
       {
         "id": "urn:ngm:class:service-discovery",
         "label": "Service Discovery"
+      },
+      {
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       }
     ],
     "implements": [
@@ -868,6 +868,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:command-and-data-handling",
         "label": "Command and Data Handling"
       },
@@ -882,10 +886,6 @@
       {
         "id": "urn:ngm:class:fpga",
         "label": "FPGA"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security",
-        "label": "Hardware Security"
       }
     ]
   },

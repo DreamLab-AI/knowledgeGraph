@@ -16,7 +16,6 @@ requires:
   - urn:ngm:class:technical-standard
   - urn:ngm:class:interoperability-standard
   - urn:ngm:class:protocol-compatibility
-  - urn:ngm:class:api-gateway
   - urn:ngm:class:message-broker
   - urn:ngm:class:data-transformation
 enables:
@@ -70,6 +69,7 @@ relatedTo:
   - urn:ngm:class:microservices
   - urn:ngm:class:service-oriented-architecture
   - urn:ngm:class:enterprise-service-bus
+  - urn:ngm:class:api-gateway
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

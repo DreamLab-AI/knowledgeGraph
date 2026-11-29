@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:message-broker
   - urn:ngm:class:message-channel
 requires:
-  - urn:ngm:class:serialisation
   - urn:ngm:class:network-transport
 enables:
   - urn:ngm:class:distributed-computing
@@ -41,6 +40,7 @@ relatedTo:
   - urn:ngm:class:protocol-buffer
   - urn:ngm:class:apache-kafka
   - urn:ngm:class:process-calculus
+  - urn:ngm:class:serialisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

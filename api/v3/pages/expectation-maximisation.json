@@ -316,10 +316,6 @@
         "label": "Sampling"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -342,6 +338,10 @@
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -388,10 +388,6 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
-      },
-      {
         "id": "urn:ngm:class:sampling-theory",
         "label": "Sampling Theory"
       },
@@ -410,6 +406,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "implements": [

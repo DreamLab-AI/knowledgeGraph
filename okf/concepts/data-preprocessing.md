@@ -38,7 +38,6 @@ enables:
 dependsOn:
   - urn:ngm:class:data-distribution
   - urn:ngm:class:tabular-data
-  - urn:ngm:class:multimodal-ai-architecture-learning
 implements:
   - urn:ngm:class:feature-store
   - urn:ngm:class:mlops
@@ -79,6 +78,7 @@ relatedTo:
   - urn:ngm:class:differential-privacy
   - urn:ngm:class:federated-learning
   - urn:ngm:class:uk-gdpr
+  - urn:ngm:class:multimodal-ai-architecture-learning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

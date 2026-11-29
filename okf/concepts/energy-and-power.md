@@ -28,7 +28,6 @@ hasPart:
   - urn:ngm:class:grid-connection
   - urn:ngm:class:carbon-intensity
 requires:
-  - urn:ngm:class:demand-forecasting
   - urn:ngm:class:grid-infrastructure
   - urn:ngm:class:transmission-network
   - urn:ngm:class:generation-capacity
@@ -46,12 +45,9 @@ enables:
   - urn:ngm:class:electrification
   - urn:ngm:class:ai-training-infrastructure
 dependsOn:
-  - urn:ngm:class:carbon-neutral-blockchain
-  - urn:ngm:class:circular-economy
   - urn:ngm:class:climate-policy
   - urn:ngm:class:energy-storage
   - urn:ngm:class:transmission-infrastructure
-  - urn:ngm:class:regulatory-framework
 implements:
   - urn:ngm:class:carbon-offsetting
   - urn:ngm:class:demand-response
@@ -100,6 +96,10 @@ relatedTo:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:cognitive-ai
   - urn:ngm:class:competition-in-ai
+  - urn:ngm:class:carbon-neutral-blockchain
+  - urn:ngm:class:circular-economy
+  - urn:ngm:class:demand-forecasting
+  - urn:ngm:class:regulatory-framework
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 

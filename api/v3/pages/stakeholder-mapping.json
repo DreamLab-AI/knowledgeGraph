@@ -128,10 +128,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:impact-assessment",
-        "label": "Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
       },
@@ -158,6 +154,10 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       }
     ],
     "enables": [
@@ -396,6 +396,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:impact-assessment",
+        "label": "Impact Assessment"
+      },
+      {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
       },
@@ -422,10 +426,6 @@
       {
         "id": "urn:ngm:class:trust",
         "label": "Trust"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ]
   },

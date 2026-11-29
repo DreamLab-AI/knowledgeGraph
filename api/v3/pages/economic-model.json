@@ -426,10 +426,6 @@
         "label": "Market Institutions"
       },
       {
-        "id": "urn:ngm:class:property-rights",
-        "label": "Property Rights"
-      },
-      {
         "id": "urn:ngm:class:social-choice-theory",
         "label": "Social Choice Theory"
       },
@@ -444,6 +440,10 @@
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
+      },
+      {
+        "id": "urn:ngm:class:discretisation",
+        "label": "Discretisation"
       }
     ],
     "enables": [

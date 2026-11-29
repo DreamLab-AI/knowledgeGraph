@@ -46,10 +46,6 @@
         "label": "Optical Calibration Target"
       },
       {
-        "id": "urn:ngm:class:colour-management",
-        "label": "Colour Management"
-      },
-      {
         "id": "urn:ngm:class:display-metrology",
         "label": "Display Metrology"
       }
@@ -150,6 +146,10 @@
       {
         "id": "urn:ngm:class:retinal-display",
         "label": "Retinal Display"
+      },
+      {
+        "id": "urn:ngm:class:colour-management",
+        "label": "Colour Management"
       }
     ]
   },
@@ -247,16 +247,16 @@
         "label": "Device Driver"
       },
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -301,10 +301,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
       }
     ],
     "contrastsWith": [
@@ -485,12 +481,12 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
-        "label": "AI Upscaling and Super-Resolution"
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
       }
     ]
   },

@@ -414,10 +414,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -432,6 +428,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       }
     ],
     "enables": [

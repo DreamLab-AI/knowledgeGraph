@@ -243,10 +243,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
       },
@@ -273,6 +269,10 @@
       {
         "id": "urn:ngm:class:mathematical-foundations",
         "label": "Mathematical Foundations"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
       }
     ],
     "enables": [
@@ -331,16 +331,16 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
-      },
-      {
         "id": "urn:ngm:class:z-transform",
         "label": "Z-Transform"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-science",
+        "label": "Mathematical Science"
       }
     ],
     "implements": [
@@ -567,6 +567,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
+      },
+      {
         "id": "urn:ngm:class:estimation-theory",
         "label": "Estimation Theory"
       },
@@ -581,10 +585,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
-      },
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
       }
     ]
   },

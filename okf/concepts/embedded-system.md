@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:real-time-operating-system
   - urn:ngm:class:firmware
 requires:
-  - urn:ngm:class:hardware-abstraction-layer
   - urn:ngm:class:real-time-scheduling
 enables:
   - urn:ngm:class:automation
@@ -29,7 +28,6 @@ enables:
   - urn:ngm:class:industrial-automation
 dependsOn:
   - urn:ngm:class:firmware
-  - urn:ngm:class:hardware-abstraction-layer
   - urn:ngm:class:rtos
 implements:
   - urn:ngm:class:control-loop
@@ -63,6 +61,7 @@ relatedTo:
   - urn:ngm:class:control-system
   - urn:ngm:class:hardware-security
   - urn:ngm:class:command-and-data-handling
+  - urn:ngm:class:hardware-abstraction-layer
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

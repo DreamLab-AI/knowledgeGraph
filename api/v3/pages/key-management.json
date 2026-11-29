@@ -52,10 +52,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
       }
     ],
     "enables": [
@@ -149,6 +145,10 @@
       {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
       }
     ]
   },

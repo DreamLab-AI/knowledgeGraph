@@ -13,8 +13,6 @@ is-a:
 hasPart:
   - urn:ngm:class:ipv6
   - urn:ngm:class:dns
-requires:
-  - urn:ngm:class:routing-protocol
 enables:
   - urn:ngm:class:tcp
   - urn:ngm:class:udp
@@ -31,6 +29,7 @@ supports:
   - urn:ngm:class:networking
 relatedTo:
   - urn:ngm:class:communication-protocol
+  - urn:ngm:class:routing-protocol
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

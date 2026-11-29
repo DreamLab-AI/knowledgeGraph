@@ -169,10 +169,6 @@
         "label": "Intellectual Property Policy"
       },
       {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
-      },
-      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
       },
@@ -187,6 +183,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [

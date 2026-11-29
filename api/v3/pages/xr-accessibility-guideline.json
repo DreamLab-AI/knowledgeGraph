@@ -154,24 +154,24 @@
         "label": "Assistive Technology"
       },
       {
-        "id": "urn:ngm:class:assistive-technology-integration",
-        "label": "Assistive Technology Integration"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
-      },
-      {
         "id": "urn:ngm:class:multi-modal-interfaces",
         "label": "Multi-Modal Interfaces"
       },
       {
-        "id": "urn:ngm:class:user-interface-standard",
-        "label": "User Interface Standard"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -396,12 +396,12 @@
         "label": "AI Governance and Ethics"
       },
       {
-        "id": "urn:ngm:class:design-standards",
-        "label": "Design Standards"
+        "id": "urn:ngm:class:assistive-technology-integration",
+        "label": "Assistive Technology Integration"
       },
       {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
+        "id": "urn:ngm:class:design-standards",
+        "label": "Design Standards"
       }
     ]
   },

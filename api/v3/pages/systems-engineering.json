@@ -54,10 +54,6 @@
         "label": "Model-Based Systems Engineering"
       },
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-analysis",
         "label": "Stakeholder Analysis"
       }
@@ -161,6 +157,10 @@
       {
         "id": "urn:ngm:class:systems-thinking",
         "label": "Systems Thinking"
+      },
+      {
+        "id": "urn:ngm:class:configuration-management",
+        "label": "Configuration Management"
       }
     ]
   },

@@ -213,16 +213,16 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [

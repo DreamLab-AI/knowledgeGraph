@@ -453,10 +453,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },
@@ -483,6 +479,10 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:behavioral-modeling",
+        "label": "Behavioural Modelling"
       }
     ],
     "implements": [

@@ -33,10 +33,6 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       }
@@ -63,10 +59,6 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
       },
       {
         "id": "urn:ngm:class:key-management",
@@ -156,6 +148,14 @@
       {
         "id": "urn:ngm:class:gnss-spoofing",
         "label": "GNSS Spoofing"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication"
       }
     ]
   },
@@ -222,10 +222,6 @@
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
-      },
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
@@ -415,6 +411,10 @@
         "label": "Data Governance"
       },
       {
+        "id": "urn:ngm:class:digital-certificate",
+        "label": "Digital Certificates"
+      },
+      {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
@@ -433,10 +433,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

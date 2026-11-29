@@ -268,10 +268,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:multithreading",
-        "label": "Multithreading"
-      },
-      {
         "id": "urn:ngm:class:byzantine-generals-problem",
         "label": "Byzantine Generals Problem"
       },
@@ -294,10 +290,6 @@
       {
         "id": "urn:ngm:class:two-generals-problem",
         "label": "Two Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -502,6 +494,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:multithreading",
+        "label": "Multithreading"
+      },
+      {
         "id": "urn:ngm:class:parallel-processing",
         "label": "Parallel Processing"
       },
@@ -528,10 +524,6 @@
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Computing"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ]
   },

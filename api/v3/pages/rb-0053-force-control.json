@@ -173,10 +173,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
@@ -199,6 +195,10 @@
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -429,6 +429,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -447,10 +451,6 @@
       {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
       }
     ]
   },

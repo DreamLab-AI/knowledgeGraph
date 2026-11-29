@@ -395,10 +395,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
-      },
-      {
         "id": "urn:ngm:class:software-development",
         "label": "Software Development"
       },
@@ -415,16 +411,20 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
       {
         "id": "urn:ngm:class:communication-infrastructure",
         "label": "Communication Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanisms"
+      },
+      {
+        "id": "urn:ngm:class:tele-151-real-time-protocols",
+        "label": "Real-Time Protocols"
       }
     ],
     "enables": [

@@ -165,10 +165,6 @@
         "label": "Graph Theory"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
-      },
-      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
       },
@@ -333,6 +329,10 @@
         "label": "Constraint"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -347,10 +347,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

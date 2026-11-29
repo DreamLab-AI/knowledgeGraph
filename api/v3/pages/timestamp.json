@@ -63,10 +63,6 @@
       {
         "id": "urn:ngm:class:consensus-protocol",
         "label": "Consensus Protocol"
-      },
-      {
-        "id": "urn:ngm:class:proof-of-work",
-        "label": "Proof Of Work"
       }
     ],
     "implements": [],
@@ -150,6 +146,10 @@
       {
         "id": "urn:ngm:class:block",
         "label": "Block"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-work",
+        "label": "Proof Of Work"
       }
     ]
   },

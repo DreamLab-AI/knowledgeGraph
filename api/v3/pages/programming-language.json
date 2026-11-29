@@ -202,10 +202,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -232,6 +228,10 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -388,6 +388,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -414,10 +418,6 @@
       {
         "id": "urn:ngm:class:test-driven-development",
         "label": "Test-Driven Development"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },

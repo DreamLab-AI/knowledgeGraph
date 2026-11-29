@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:physical-security
   - urn:ngm:class:high-speed-network-connectivity
   - urn:ngm:class:power-grid
-  - urn:ngm:class:renewable-energy
 enables:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:model-training
@@ -59,6 +58,7 @@ relatedTo:
   - urn:ngm:class:geographic-distribution
   - urn:ngm:class:data-storage
   - urn:ngm:class:computational-infrastructure
+  - urn:ngm:class:renewable-energy
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

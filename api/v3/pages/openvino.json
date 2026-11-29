@@ -155,10 +155,6 @@
         "label": "Machine Learning Model"
       },
       {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
       },
@@ -177,6 +173,10 @@
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:model-weights",
+        "label": "Model Weights"
       }
     ],
     "enables": [
@@ -223,10 +223,6 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:compute-resources",
         "label": "Compute Resource"
       },
@@ -235,16 +231,20 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:trained-model",
+        "label": "Trained Model"
+      },
+      {
+        "id": "urn:ngm:class:feature-store",
+        "label": "Feature Store"
       }
     ],
     "implements": [
@@ -487,20 +487,20 @@
         "label": "Neural Processing Unit"
       },
       {
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
+      },
+      {
         "id": "urn:ngm:class:throughput",
         "label": "Throughput"
       },
       {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
       }
     ]
   },

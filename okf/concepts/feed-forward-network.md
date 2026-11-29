@@ -25,7 +25,6 @@ hasPart:
   - urn:ngm:class:output-layer
 requires:
   - urn:ngm:class:automatic-differentiation
-  - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:weight-initialisation
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:training-data
@@ -75,6 +74,7 @@ relatedTo:
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:autoencoder
   - urn:ngm:class:transformer-architecture
+  - urn:ngm:class:hyperparameter-tuning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

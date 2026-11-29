@@ -121,24 +121,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
-        "id": "urn:ngm:class:data-classification",
-        "label": "Data Classification"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
-      },
-      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
-      },
-      {
-        "id": "urn:ngm:class:metadata-registry",
-        "label": "Metadata Registry"
       },
       {
         "id": "urn:ngm:class:data-security",
@@ -147,6 +131,22 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -184,10 +184,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
       {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
@@ -321,32 +317,32 @@
         "label": "AI Governance Framework"
       },
       {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
+      },
+      {
         "id": "urn:ngm:class:data-archiving",
         "label": "Data Archiving"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-classification",
+        "label": "Data Classification"
       },
       {
         "id": "urn:ngm:class:data-ethics",
         "label": "Data Ethics"
       },
       {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
         "id": "urn:ngm:class:data-privacy",
         "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:data-security",
-        "label": "Data Security"
-      },
-      {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
-      },
-      {
-        "id": "urn:ngm:class:information-governance",
-        "label": "Information Governance"
       }
     ]
   },

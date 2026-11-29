@@ -487,10 +487,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
@@ -517,6 +513,10 @@
       {
         "id": "urn:ngm:class:digital-credentials",
         "label": "Digital Credentials"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "enables": [
@@ -555,20 +555,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -585,6 +577,14 @@
       {
         "id": "urn:ngm:class:data-protection-law",
         "label": "Data Protection Law"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-identifier",
+        "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity Governance"
       }
     ],
     "implements": [
@@ -807,6 +807,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -823,20 +827,16 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
         "id": "urn:ngm:class:hyperledger-indy",
         "label": "Hyperledger Indy"
       },
       {
         "id": "urn:ngm:class:security-architecture",
         "label": "Security Architecture"
-      },
-      {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure"
-      },
-      {
-        "id": "urn:ngm:class:zero-trust-architecture",
-        "label": "Zero Trust Architecture"
       }
     ]
   },

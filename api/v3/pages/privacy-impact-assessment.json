@@ -42,10 +42,6 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:data-protection-officer",
-        "label": "Data Protection Officer"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-consultation",
         "label": "Stakeholder Consultation"
       }
@@ -132,6 +128,10 @@
       {
         "id": "urn:ngm:class:data-subject-rights",
         "label": "Data Subject Rights"
+      },
+      {
+        "id": "urn:ngm:class:data-protection-officer",
+        "label": "Data Protection Officer"
       }
     ]
   },
@@ -380,8 +380,8 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modeling"
       }
     ],
     "implements": [

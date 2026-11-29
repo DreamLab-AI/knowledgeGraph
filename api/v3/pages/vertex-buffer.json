@@ -325,10 +325,6 @@
         "label": "Memory Bandwidth"
       },
       {
-        "id": "urn:ngm:class:scene-graph",
-        "label": "Scene Graph"
-      },
-      {
         "id": "urn:ngm:class:shader-compilation",
         "label": "Shader Compilation"
       },
@@ -339,6 +335,10 @@
       {
         "id": "urn:ngm:class:3-d-geometry",
         "label": "3D Geometry"
+      },
+      {
+        "id": "urn:ngm:class:linear-algebra",
+        "label": "Linear Algebra"
       }
     ],
     "enables": [

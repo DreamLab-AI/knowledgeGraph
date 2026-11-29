@@ -32,7 +32,6 @@ hasPart:
   - urn:ngm:class:validation-process
   - urn:ngm:class:hyperparameter-tuning
 requires:
-  - urn:ngm:class:gpu-cluster
   - urn:ngm:class:tokeniser
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:data-pipeline
@@ -56,7 +55,6 @@ enables:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:transfer-learning
 dependsOn:
-  - urn:ngm:class:scaling-laws
   - urn:ngm:class:information-theory
   - urn:ngm:class:numerical-methods
   - urn:ngm:class:linear-algebra
@@ -130,6 +128,8 @@ relatedTo:
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:overfitting
   - urn:ngm:class:distributed-training
+  - urn:ngm:class:gpu-cluster
+  - urn:ngm:class:scaling-laws
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

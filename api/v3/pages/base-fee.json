@@ -47,10 +47,6 @@
       {
         "id": "urn:ngm:class:mempool",
         "label": "Mempool"
-      },
-      {
-        "id": "urn:ngm:class:eip-1559",
-        "label": "EIP-1559"
       }
     ],
     "enables": [
@@ -117,6 +113,10 @@
       {
         "id": "urn:ngm:class:blockchain-economics",
         "label": "Blockchain Economics"
+      },
+      {
+        "id": "urn:ngm:class:eip-1559",
+        "label": "EIP-1559"
       }
     ]
   },

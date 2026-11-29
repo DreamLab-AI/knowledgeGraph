@@ -50,10 +50,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:semantic-parsing",
-        "label": "Semantic Parsing"
-      },
-      {
         "id": "urn:ngm:class:syntactic-parsing",
         "label": "Syntactic Parsing"
       }
@@ -140,6 +136,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:semantic-parsing",
+        "label": "Semantic Parsing"
       }
     ]
   },

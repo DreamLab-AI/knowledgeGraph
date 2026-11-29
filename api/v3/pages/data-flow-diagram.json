@@ -202,10 +202,6 @@
         "label": "Adversary Model"
       },
       {
-        "id": "urn:ngm:class:asset-inventory",
-        "label": "Asset Inventory"
-      },
-      {
         "id": "urn:ngm:class:system-architecture",
         "label": "System Architecture"
       },
@@ -228,6 +224,10 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
+      },
+      {
+        "id": "urn:ngm:class:documentation",
+        "label": "Documentation"
       }
     ],
     "enables": [
@@ -518,6 +518,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:asset-inventory",
+        "label": "Asset Inventory"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
       },
@@ -544,10 +548,6 @@
       {
         "id": "urn:ngm:class:ai-liability",
         "label": "AI Liability"
-      },
-      {
-        "id": "urn:ngm:class:ai-risk",
-        "label": "AI Risk"
       }
     ]
   },

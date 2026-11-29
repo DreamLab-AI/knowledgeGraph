@@ -328,10 +328,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -358,6 +354,10 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "enables": [
@@ -582,6 +582,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
@@ -608,10 +612,6 @@
       {
         "id": "urn:ngm:class:ai-agent",
         "label": "AI Agent"
-      },
-      {
-        "id": "urn:ngm:class:ai-research",
-        "label": "AI Research"
       }
     ]
   },

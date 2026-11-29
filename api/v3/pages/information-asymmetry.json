@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:signalling",
         "label": "Signalling"
-      },
-      {
-        "id": "urn:ngm:class:sanctions-screening",
-        "label": "Screening"
       }
     ],
     "enables": [
@@ -130,6 +126,10 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "Transparency"
+      },
+      {
+        "id": "urn:ngm:class:sanctions-screening",
+        "label": "Screening"
       }
     ]
   },

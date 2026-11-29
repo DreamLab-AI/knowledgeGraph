@@ -147,16 +147,16 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "enables": [

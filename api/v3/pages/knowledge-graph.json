@@ -66,14 +66,6 @@
         "label": "Schema Definition"
       },
       {
-        "id": "urn:ngm:class:triple-store",
-        "label": "Triple Store"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
@@ -122,16 +114,8 @@
         "label": "Reasoning Service"
       },
       {
-        "id": "urn:ngm:class:entity-resolution",
-        "label": "Entity Resolution"
-      },
-      {
         "id": "urn:ngm:class:schema",
         "label": "Schema"
-      },
-      {
-        "id": "urn:ngm:class:named-entity-recognition",
-        "label": "Named Entity Recognition"
       }
     ],
     "implements": [
@@ -215,6 +199,22 @@
       {
         "id": "urn:ngm:class:knowledge-graph-embedding",
         "label": "Knowledge Graph Embedding"
+      },
+      {
+        "id": "urn:ngm:class:entity-resolution",
+        "label": "Entity Resolution"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:named-entity-recognition",
+        "label": "Named Entity Recognition"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
       }
     ]
   },
@@ -266,10 +266,6 @@
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
       {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
@@ -396,6 +392,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
       {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"

@@ -20,9 +20,7 @@ hasPart:
   - urn:ngm:class:dns
 requires:
   - urn:ngm:class:physical-layer
-  - urn:ngm:class:network-security
   - urn:ngm:class:identity-and-access-management
-  - urn:ngm:class:quality-of-service
   - urn:ngm:class:traffic-engineering
 enables:
   - urn:ngm:class:cloud-computing
@@ -34,9 +32,6 @@ enables:
 dependsOn:
   - urn:ngm:class:telecommunications-infrastructure
   - urn:ngm:class:power-infrastructure
-  - urn:ngm:class:latency
-  - urn:ngm:class:bandwidth-adaptation
-  - urn:ngm:class:network-protocol
   - urn:ngm:class:optical-fibre
 contrastsWith:
   - urn:ngm:class:overlay-network
@@ -63,6 +58,10 @@ relatedTo:
   - urn:ngm:class:network-topology
   - urn:ngm:class:quality-of-service
   - urn:ngm:class:5-g-network
+  - urn:ngm:class:bandwidth-adaptation
+  - urn:ngm:class:latency
+  - urn:ngm:class:network-protocol
+  - urn:ngm:class:network-security
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 

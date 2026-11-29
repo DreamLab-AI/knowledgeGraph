@@ -289,8 +289,8 @@
         "label": "Set Theory"
       },
       {
-        "id": "urn:ngm:class:disaster-recovery",
-        "label": "Disaster Recovery"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [

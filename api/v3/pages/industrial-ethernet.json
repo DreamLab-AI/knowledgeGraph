@@ -128,10 +128,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:network-switch",
-        "label": "Network Switch"
-      },
-      {
         "id": "urn:ngm:class:network-addressing",
         "label": "Network Addressing"
       },
@@ -372,6 +368,10 @@
         "label": "Bandwidth"
       },
       {
+        "id": "urn:ngm:class:network-switch",
+        "label": "Network Switch"
+      },
+      {
         "id": "urn:ngm:class:latency",
         "label": "Latency"
       },
@@ -394,10 +394,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },

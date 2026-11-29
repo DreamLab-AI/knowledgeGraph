@@ -193,16 +193,8 @@
         "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
       },
       {
         "id": "urn:ngm:class:hardware-security-module",
@@ -215,6 +207,14 @@
       {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
       }
     ],
     "enables": [
@@ -469,8 +469,20 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -479,18 +491,6 @@
       {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
       }
     ]
   },

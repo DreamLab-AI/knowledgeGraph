@@ -365,8 +365,8 @@
         "label": "Labeled Dataset"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -405,10 +405,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:classification-threshold",
-        "label": "Classification Threshold"
-      },
-      {
         "id": "urn:ngm:class:cross-validation",
         "label": "Cross-Validation"
       },
@@ -435,6 +431,10 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "implements": [
@@ -641,6 +641,10 @@
         "label": "AutoML"
       },
       {
+        "id": "urn:ngm:class:classification-threshold",
+        "label": "Classification Threshold"
+      },
+      {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
       },
@@ -663,10 +667,6 @@
       {
         "id": "urn:ngm:class:probabilistic-inference",
         "label": "Probabilistic Inference"
-      },
-      {
-        "id": "urn:ngm:class:representation-learning",
-        "label": "Representation Learning"
       }
     ]
   },

@@ -253,10 +253,6 @@
         "label": "Inference Runtime"
       },
       {
-        "id": "urn:ngm:class:quantisation",
-        "label": "Quantisation"
-      },
-      {
         "id": "urn:ngm:class:cooling-system",
         "label": "Cooling System"
       },
@@ -279,6 +275,10 @@
       {
         "id": "urn:ngm:class:power-grid",
         "label": "Power Grid"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -529,12 +529,12 @@
         "label": "Nvidia Blackwell GPUs"
       },
       {
-        "id": "urn:ngm:class:energy-consumption",
-        "label": "Energy Consumption"
+        "id": "urn:ngm:class:quantisation",
+        "label": "Quantisation"
       },
       {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:energy-consumption",
+        "label": "Energy Consumption"
       }
     ]
   },

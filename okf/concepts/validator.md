@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:validator-committee
 requires:
   - urn:ngm:class:proof-of-stake
-  - urn:ngm:class:staking
   - urn:ngm:class:digital-signature
   - urn:ngm:class:cryptographic-key
 enables:
@@ -23,7 +22,6 @@ enables:
   - urn:ngm:class:finality
   - urn:ngm:class:decentralised-network
 dependsOn:
-  - urn:ngm:class:slashing
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:block
 contrastsWith:
@@ -39,6 +37,8 @@ relatedTo:
   - urn:ngm:class:tokenomics
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:governance
+  - urn:ngm:class:slashing
+  - urn:ngm:class:staking
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

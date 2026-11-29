@@ -32,12 +32,7 @@
         "label": "Motion Model"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:motion-model",
-        "label": "Motion Model"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:optimal-control",
@@ -106,6 +101,10 @@
       {
         "id": "urn:ngm:class:optimal-control",
         "label": "Optimal Control"
+      },
+      {
+        "id": "urn:ngm:class:motion-model",
+        "label": "Motion Model"
       }
     ]
   },

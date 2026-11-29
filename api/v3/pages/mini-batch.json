@@ -224,10 +224,6 @@
       {
         "id": "urn:ngm:class:computation-graph",
         "label": "Computation Graph"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       }
     ],
     "implements": [
@@ -334,20 +330,20 @@
         "label": "Transfer Learning"
       },
       {
+        "id": "urn:ngm:class:learning-rate",
+        "label": "Learning Rate"
+      },
+      {
         "id": "urn:ngm:class:momentum",
         "label": "Momentum"
       },
       {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
+      },
+      {
         "id": "urn:ngm:class:rmsprop",
         "label": "RMSProp"
-      },
-      {
-        "id": "urn:ngm:class:weight-initialisation",
-        "label": "Weight Initialisation"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },

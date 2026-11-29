@@ -345,16 +345,8 @@
         "label": "Differentiable Function"
       },
       {
-        "id": "urn:ngm:class:learning-rate",
-        "label": "Learning Rate"
-      },
-      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -404,10 +396,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
       {
         "id": "urn:ngm:class:automatic-differentiation",
         "label": "Automatic Differentiation"
@@ -509,8 +497,16 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:learning-rate",
+        "label": "Learning Rate"
+      },
+      {
         "id": "urn:ngm:class:momentum",
         "label": "Momentum"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:rmsprop",
@@ -531,14 +527,6 @@
       {
         "id": "urn:ngm:class:genetic-algorithm",
         "label": "Genetic Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter",
-        "label": "Hyperparameter"
-      },
-      {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
       }
     ]
   },

@@ -122,10 +122,6 @@
         "label": "Measurement Tools"
       },
       {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Monitoring System"
-      },
-      {
         "id": "urn:ngm:class:timestamp-synchronization",
         "label": "Timestamp Synchronization"
       },
@@ -146,8 +142,12 @@
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
+        "id": "urn:ngm:class:physical-layer",
+        "label": "Physical Layer"
+      },
+      {
+        "id": "urn:ngm:class:traffic-engineering",
+        "label": "Traffic Engineering"
       }
     ],
     "enables": [
@@ -210,12 +210,12 @@
         "label": "Propagation Delay"
       },
       {
-        "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing Protocol"
-      },
-      {
         "id": "urn:ngm:class:packet-switching",
         "label": "Packet Switching"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing"
       }
     ],
     "implements": [
@@ -402,16 +402,16 @@
         "label": "Load Balancing"
       },
       {
+        "id": "urn:ngm:class:monitoring-system",
+        "label": "Monitoring System"
+      },
+      {
         "id": "urn:ngm:class:round-trip-time",
         "label": "Round-Trip Time"
       },
       {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:internet-infrastructure",
-        "label": "Internet Infrastructure"
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       }
     ]
   },

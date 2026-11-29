@@ -53,10 +53,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       }
@@ -128,6 +124,10 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ]
   },
@@ -231,10 +231,6 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -245,6 +241,10 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
       }
     ],
     "enables": [
@@ -461,16 +461,16 @@
         "label": "Lidar"
       },
       {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
-      },
-      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous Systems"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:orchestration",
+        "label": "Orchestration"
       }
     ]
   },

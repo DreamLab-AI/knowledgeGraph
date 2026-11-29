@@ -40,12 +40,7 @@
         "label": "Linearizability"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:replication-protocol",
-        "label": "Replication Protocol"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -53,10 +48,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:replication-protocol",
-        "label": "Replication Protocol"
-      },
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
@@ -110,6 +101,10 @@
       {
         "id": "urn:ngm:class:vector-clock",
         "label": "Vector Clock"
+      },
+      {
+        "id": "urn:ngm:class:replication-protocol",
+        "label": "Replication Protocol"
       }
     ]
   },
@@ -295,6 +290,10 @@
         "label": "Peer-to-Peer Network"
       },
       {
+        "id": "urn:ngm:class:replication-protocol",
+        "label": "Replication Protocol"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-security",
         "label": "Cryptographic Security"
       },
@@ -313,10 +312,6 @@
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
       }
     ],
     "enables": [

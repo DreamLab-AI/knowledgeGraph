@@ -109,10 +109,6 @@
         "label": "Conditional Probability"
       },
       {
-        "id": "urn:ngm:class:probabilistic-model",
-        "label": "Probabilistic Model"
-      },
-      {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
       }
@@ -211,6 +207,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-model",
+        "label": "Probabilistic Model"
       }
     ]
   },
@@ -355,10 +355,6 @@
       {
         "id": "urn:ngm:class:set-theory",
         "label": "Axiomatic Set Theory"
-      },
-      {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
       },
       {
         "id": "urn:ngm:class:sampling-theory",

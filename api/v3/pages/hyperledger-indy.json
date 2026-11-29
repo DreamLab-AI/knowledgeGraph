@@ -102,10 +102,6 @@
         "label": "Cryptographic Accumulator"
       },
       {
-        "id": "urn:ngm:class:hyperledger-aries",
-        "label": "Hyperledger Aries"
-      },
-      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       },
@@ -686,10 +682,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -704,6 +696,10 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:decentralised-storage",
+        "label": "Decentralised Storage"
       }
     ],
     "enables": [

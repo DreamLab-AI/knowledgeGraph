@@ -94,10 +94,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:shader-language",
-        "label": "Shader Language"
-      },
-      {
         "id": "urn:ngm:class:driver-compiler",
         "label": "Driver Compiler"
       }
@@ -484,8 +480,8 @@
         "label": "Instruction Set Architecture"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [

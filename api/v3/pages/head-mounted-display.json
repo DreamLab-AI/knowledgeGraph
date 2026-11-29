@@ -241,10 +241,6 @@
         "label": "Six Degrees of Freedom"
       },
       {
-        "id": "urn:ngm:class:web-xr-api",
-        "label": "WebXR API"
-      },
-      {
         "id": "urn:ngm:class:wireless-connectivity",
         "label": "Wireless Connectivity"
       },
@@ -259,6 +255,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -441,6 +441,10 @@
         "label": "Field of View"
       },
       {
+        "id": "urn:ngm:class:web-xr-api",
+        "label": "WebXR API"
+      },
+      {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
         "label": "AI Upscaling and Super-Resolution"
       },
@@ -463,10 +467,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
       }
     ]
   },

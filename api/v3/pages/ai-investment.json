@@ -441,16 +441,8 @@
         "label": "Incentive Structures"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
-      },
-      {
         "id": "urn:ngm:class:market-institutions",
         "label": "Market Institutions"
-      },
-      {
-        "id": "urn:ngm:class:property-rights",
-        "label": "Property Rights"
       },
       {
         "id": "urn:ngm:class:social-choice-theory",
@@ -459,6 +451,14 @@
       {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:capital-markets",
+        "label": "Capital Markets"
       }
     ],
     "enables": [
@@ -501,10 +501,6 @@
         "label": "Behavioural Science"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -527,6 +523,10 @@
       {
         "id": "urn:ngm:class:financial-infrastructure",
         "label": "Financial Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       }
     ],
     "implements": [

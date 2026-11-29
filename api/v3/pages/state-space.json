@@ -248,10 +248,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
       },
@@ -278,6 +274,10 @@
       {
         "id": "urn:ngm:class:mathematical-foundations",
         "label": "Mathematical Foundations"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
       }
     ],
     "enables": [
@@ -336,16 +336,16 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
-      },
-      {
         "id": "urn:ngm:class:z-transform",
         "label": "Z-Transform"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-science",
+        "label": "Mathematical Science"
       }
     ],
     "implements": [
@@ -560,6 +560,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
+      },
+      {
         "id": "urn:ngm:class:estimation-theory",
         "label": "Estimation Theory"
       },
@@ -580,16 +584,12 @@
         "label": "Signal Processing"
       },
       {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State-Space Representation"
+      },
+      {
         "id": "urn:ngm:class:system-identification",
         "label": "System Identification"
-      },
-      {
-        "id": "urn:ngm:class:loss-function",
-        "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-foundations",
-        "label": "Mathematical Foundations"
       }
     ]
   },

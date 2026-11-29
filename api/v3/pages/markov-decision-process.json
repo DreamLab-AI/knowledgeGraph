@@ -58,16 +58,8 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
-      },
-      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
-      },
-      {
-        "id": "urn:ngm:class:action-space",
-        "label": "Action Space"
       }
     ],
     "enables": [
@@ -139,6 +131,14 @@
       {
         "id": "urn:ngm:class:temporal-difference-learning",
         "label": "Temporal Difference Learning"
+      },
+      {
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
+      },
+      {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
       }
     ]
   },

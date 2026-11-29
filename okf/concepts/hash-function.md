@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:round-function
   - urn:ngm:class:output-truncation
 requires:
-  - urn:ngm:class:avalanche-effect
   - urn:ngm:class:determinism
   - urn:ngm:class:cryptography
   - urn:ngm:class:computational-security
@@ -97,6 +96,7 @@ relatedTo:
   - urn:ngm:class:length-extension-attack
   - urn:ngm:class:hmac
   - urn:ngm:class:cryptography
+  - urn:ngm:class:avalanche-effect
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

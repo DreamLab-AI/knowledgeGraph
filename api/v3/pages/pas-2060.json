@@ -210,8 +210,8 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
       }
     ],
     "enables": [

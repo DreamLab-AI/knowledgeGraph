@@ -473,14 +473,6 @@
         "label": "Logic"
       },
       {
-        "id": "urn:ngm:class:formal-language",
-        "label": "Formal Language"
-      },
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -491,6 +483,14 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -733,12 +733,12 @@
         "label": "Philosophy"
       },
       {
-        "id": "urn:ngm:class:information-extraction",
-        "label": "Information Extraction"
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
       },
       {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
+        "id": "urn:ngm:class:information-extraction",
+        "label": "Information Extraction"
       }
     ]
   },

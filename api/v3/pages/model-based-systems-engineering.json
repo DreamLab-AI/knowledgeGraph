@@ -128,10 +128,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-analysis",
         "label": "Stakeholder Analysis"
       },
@@ -158,6 +154,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -322,6 +322,10 @@
         "label": "Complexity Theory"
       },
       {
+        "id": "urn:ngm:class:configuration-management",
+        "label": "Configuration Management"
+      },
+      {
         "id": "urn:ngm:class:lifecycle-management",
         "label": "Lifecycle Management"
       },
@@ -344,10 +348,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

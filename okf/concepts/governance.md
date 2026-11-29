@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:transparency
   - urn:ngm:class:risk-management
 requires:
-  - urn:ngm:class:institutional-trust
   - urn:ngm:class:stakeholder-participation
   - urn:ngm:class:enforcement-mechanism
 enables:
@@ -42,6 +41,7 @@ relatedTo:
   - urn:ngm:class:multi-stakeholder-governance
   - urn:ngm:class:algorithmic-accountability
   - urn:ngm:class:public-administration
+  - urn:ngm:class:institutional-trust
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -58,10 +58,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
       },
@@ -99,6 +95,10 @@
       {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance"
+      },
+      {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       }
     ]
   },
@@ -150,6 +150,10 @@
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
+      },
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"

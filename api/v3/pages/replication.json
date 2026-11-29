@@ -66,10 +66,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:write-ahead-logging",
-        "label": "Write-Ahead Log"
-      },
-      {
         "id": "urn:ngm:class:leader-election",
         "label": "Leader Election"
       },
@@ -158,6 +154,10 @@
       {
         "id": "urn:ngm:class:database",
         "label": "Database"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Log"
       }
     ]
   },
@@ -283,16 +283,8 @@
         "label": "Idempotency"
       },
       {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Monitoring System"
-      },
-      {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
-      },
-      {
-        "id": "urn:ngm:class:storage-infrastructure",
-        "label": "Storage Infrastructure"
       },
       {
         "id": "urn:ngm:class:time-synchronisation",
@@ -305,6 +297,14 @@
       {
         "id": "urn:ngm:class:probabilistic-risk-assessment",
         "label": "Probabilistic Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       }
     ],
     "enables": [

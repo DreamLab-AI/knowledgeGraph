@@ -156,10 +156,6 @@
         "label": "Data Acquisition"
       },
       {
-        "id": "urn:ngm:class:sensor-calibration",
-        "label": "Sensor Calibration"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Time Synchronisation"
       },
@@ -176,12 +172,16 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:discrete-mathematics",
+        "label": "Discrete Mathematics"
       }
     ],
     "enables": [
@@ -404,6 +404,10 @@
         "label": "Multimodal Perception"
       },
       {
+        "id": "urn:ngm:class:sensor-calibration",
+        "label": "Sensor Calibration"
+      },
+      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -422,10 +426,6 @@
       {
         "id": "urn:ngm:class:visual-odometry",
         "label": "Visual Odometry"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ]
   },

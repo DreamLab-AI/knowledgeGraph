@@ -10,10 +10,8 @@ quality: 0.74
 is-a:
   - urn:ngm:class:cryptography
 requires:
-  - urn:ngm:class:key-management
   - urn:ngm:class:cryptography
   - urn:ngm:class:random-number-generation
-  - urn:ngm:class:public-key-infrastructure
 enables:
   - urn:ngm:class:data-protection
   - urn:ngm:class:confidential-computing
@@ -45,6 +43,8 @@ relatedTo:
   - urn:ngm:class:zero-knowledge
   - urn:ngm:class:access-control
   - urn:ngm:class:homomorphic-encryption
+  - urn:ngm:class:key-management
+  - urn:ngm:class:public-key-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

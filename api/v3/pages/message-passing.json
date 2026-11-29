@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:serialisation",
-        "label": "Serialisation"
-      },
-      {
         "id": "urn:ngm:class:network-transport",
         "label": "Network Transport"
       }
@@ -140,6 +136,10 @@
       {
         "id": "urn:ngm:class:process-calculus",
         "label": "Process Calculus"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Serialisation"
       }
     ]
   },
@@ -286,12 +286,12 @@
         "label": "Network Physical Layer"
       },
       {
-        "id": "urn:ngm:class:synchronisation",
-        "label": "Synchronisation Mechanism"
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
       },
       {
-        "id": "urn:ngm:class:safety-metrics",
-        "label": "Safety Metrics"
+        "id": "urn:ngm:class:synchronisation",
+        "label": "Synchronisation Mechanism"
       }
     ],
     "enables": [

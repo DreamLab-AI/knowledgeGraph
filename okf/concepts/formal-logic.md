@@ -9,8 +9,6 @@ maturity: mature
 quality: 0.62
 is-a:
   - urn:ngm:class:logic
-requires:
-  - urn:ngm:class:knowledge-representation
 enables:
   - urn:ngm:class:automated-reasoning
   - urn:ngm:class:inference

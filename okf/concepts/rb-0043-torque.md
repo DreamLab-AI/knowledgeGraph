@@ -10,9 +10,6 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robot-dynamics
-dependsOn:
-  - urn:ngm:class:rb-0022-robot-dynamics
-  - urn:ngm:class:computed-torque-control
 uses:
   - urn:ngm:class:actuator
   - urn:ngm:class:servo-motor
@@ -21,6 +18,8 @@ relatedTo:
   - urn:ngm:class:rb-0044-velocity
   - urn:ngm:class:rb-0045-acceleration
   - urn:ngm:class:rb-0067-force-torque-sensor
+  - urn:ngm:class:computed-torque-control
+  - urn:ngm:class:rb-0022-robot-dynamics
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

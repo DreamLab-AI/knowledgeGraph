@@ -195,10 +195,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:model-based-systems-engineering",
         "label": "Model-Based Systems Engineering"
       },
@@ -213,6 +209,10 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [

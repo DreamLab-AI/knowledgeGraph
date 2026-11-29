@@ -530,10 +530,6 @@
         "label": "Calculus"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
         "id": "urn:ngm:class:floating-point-arithmetic",
         "label": "Floating-Point Arithmetic"
       },
@@ -556,6 +552,10 @@
       {
         "id": "urn:ngm:class:probability-space",
         "label": "Probability Space"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "enables": [
@@ -866,6 +866,10 @@
         "label": "Convex Optimisation"
       },
       {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
         "id": "urn:ngm:class:parallel-computing",
         "label": "Parallel Computing"
       },
@@ -880,10 +884,6 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
-      },
-      {
-        "id": "urn:ngm:class:ergodic-theory",
-        "label": "Ergodic Theory"
       }
     ]
   },

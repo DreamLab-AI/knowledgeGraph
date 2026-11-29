@@ -9,15 +9,14 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:robo-actuation-and-control
-requires:
-  - urn:ngm:class:forward-kinematics
-  - urn:ngm:class:inverse-kinematics
 enables:
   - urn:ngm:class:motion-planning
   - urn:ngm:class:trajectory-planning
 relatedTo:
   - urn:ngm:class:differential-kinematics
   - urn:ngm:class:sensor-fusion
+  - urn:ngm:class:forward-kinematics
+  - urn:ngm:class:inverse-kinematics
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

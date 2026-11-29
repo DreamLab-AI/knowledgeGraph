@@ -423,10 +423,6 @@
         "label": "Feature Representation"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -439,16 +435,20 @@
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:deep-learning-framework",
-        "label": "Deep Learning Framework"
-      },
-      {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:model-architecture",
+        "label": "Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:common-crawl",
+        "label": "Common Crawl"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
       }
     ],
     "enables": [
@@ -507,16 +507,16 @@
         "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
-      },
-      {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model-training",
+        "label": "Large Language Model Training"
       }
     ],
     "implements": [
@@ -747,16 +747,16 @@
         "label": "Model Compression"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
       }
     ]
   },

@@ -236,10 +236,6 @@
         "label": "Container Runtime"
       },
       {
-        "id": "urn:ngm:class:edge-orchestration",
-        "label": "Edge Orchestration"
-      },
-      {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
       },
@@ -252,8 +248,12 @@
         "label": "Network Layer"
       },
       {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
+        "id": "urn:ngm:class:technology-infrastructure-domain-layer",
+        "label": "Infrastructure Layer"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
       }
     ],
     "enables": [
@@ -312,16 +312,16 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:network-function-virtualization",
-        "label": "Network Function Virtualisation"
-      },
-      {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
       },
       {
         "id": "urn:ngm:class:time-sensitive-networking",
         "label": "Time-Sensitive Networking"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "implements": [
@@ -564,20 +564,20 @@
         "label": "Distributed Architecture"
       },
       {
+        "id": "urn:ngm:class:edge-orchestration",
+        "label": "Edge Orchestration"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
+      },
+      {
         "id": "urn:ngm:class:network-slicing",
         "label": "Network Slicing"
-      },
-      {
-        "id": "urn:ngm:class:sc-platform-and-environment",
-        "label": "Platform and Environment"
-      },
-      {
-        "id": "urn:ngm:class:tiny-ml",
-        "label": "TinyML"
       }
     ]
   },

@@ -163,10 +163,6 @@
         "label": "Graphics API"
       },
       {
-        "id": "urn:ngm:class:shader-compiler",
-        "label": "Shader Compiler"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -189,6 +185,10 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -385,6 +385,10 @@
         "label": "GPU"
       },
       {
+        "id": "urn:ngm:class:shader-compiler",
+        "label": "Shader Compiler"
+      },
+      {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
       },
@@ -407,10 +411,6 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },

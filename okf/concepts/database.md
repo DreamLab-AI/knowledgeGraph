@@ -30,8 +30,6 @@ requires:
   - urn:ngm:class:operating-system
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:storage-systems
-  - urn:ngm:class:concurrency-control
-  - urn:ngm:class:query-processing
 enables:
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:data-engineering
@@ -45,7 +43,6 @@ enables:
   - urn:ngm:class:real-time-processing
 dependsOn:
   - urn:ngm:class:scalability
-  - urn:ngm:class:disaster-recovery
   - urn:ngm:class:distributed-system
   - urn:ngm:class:operating-system
 implements:
@@ -93,6 +90,9 @@ relatedTo:
   - urn:ngm:class:cloud-database
   - urn:ngm:class:event-streaming
   - urn:ngm:class:data-modelling
+  - urn:ngm:class:concurrency-control
+  - urn:ngm:class:disaster-recovery
+  - urn:ngm:class:query-processing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

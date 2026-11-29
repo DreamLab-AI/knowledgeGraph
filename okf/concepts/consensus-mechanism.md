@@ -31,7 +31,6 @@ hasPart:
   - urn:ngm:class:tendermint
   - urn:ngm:class:delegated-proof-of-stake
 requires:
-  - urn:ngm:class:incentive-mechanism
   - urn:ngm:class:time-synchronisation
   - urn:ngm:class:validator-registry
   - urn:ngm:class:blockchain-network
@@ -58,8 +57,6 @@ dependsOn:
   - urn:ngm:class:cap-theorem
   - urn:ngm:class:game-theory
   - urn:ngm:class:cryptographic-hash-function
-  - urn:ngm:class:verifiable-random-function
-  - urn:ngm:class:threshold-signature-scheme
   - urn:ngm:class:network-synchrony-model
   - urn:ngm:class:cryptography
   - urn:ngm:class:digital-signature
@@ -129,6 +126,9 @@ relatedTo:
   - urn:ngm:class:mev
   - urn:ngm:class:distributed-system
   - urn:ngm:class:validator-node
+  - urn:ngm:class:incentive-mechanism
+  - urn:ngm:class:threshold-signature-scheme
+  - urn:ngm:class:verifiable-random-function
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

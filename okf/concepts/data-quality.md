@@ -22,9 +22,6 @@ enables:
   - urn:ngm:class:master-data-management
   - urn:ngm:class:business-intelligence
   - urn:ngm:class:regulatory-compliance
-dependsOn:
-  - urn:ngm:class:data-integration
-  - urn:ngm:class:etl-pipeline
 contrastsWith:
   - urn:ngm:class:data-debt
   - urn:ngm:class:dark-data
@@ -52,6 +49,8 @@ relatedTo:
   - urn:ngm:class:quality-screening
   - urn:ngm:class:missing-value
   - urn:ngm:class:measurement-accuracy
+  - urn:ngm:class:data-integration
+  - urn:ngm:class:etl-pipeline
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

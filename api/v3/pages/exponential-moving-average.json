@@ -393,6 +393,10 @@
         "label": "Reproducibility"
       },
       {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection"
+      },
+      {
         "id": "urn:ngm:class:data-science",
         "label": "Data Science"
       },
@@ -407,10 +411,6 @@
       {
         "id": "urn:ngm:class:bayesian-decision-theory",
         "label": "Bayesian Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
       }
     ]
   },

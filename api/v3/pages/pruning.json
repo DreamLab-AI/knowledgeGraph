@@ -276,10 +276,6 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
       },
@@ -294,6 +290,10 @@
       {
         "id": "urn:ngm:class:model-serialisation",
         "label": "Model Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
       }
     ],
     "enables": [

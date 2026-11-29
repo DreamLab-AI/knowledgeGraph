@@ -86,16 +86,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
       },
       {
         "id": "urn:ngm:class:cryptographic-primitive",
@@ -104,14 +96,6 @@
       {
         "id": "urn:ngm:class:trusted-timestamping",
         "label": "Trusted Time Source"
-      },
-      {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -467,6 +451,18 @@
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       }
     ]
   },
@@ -539,6 +535,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -557,10 +557,6 @@
       {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
       },
       {
         "id": "urn:ngm:class:stakeholder-participation",
@@ -767,8 +763,8 @@
         "label": "Corporate Governance"
       },
       {
-        "id": "urn:ngm:class:multi-stakeholder-governance",
-        "label": "Multi-Stakeholder Governance"
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
       }
     ]
   },

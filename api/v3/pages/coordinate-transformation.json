@@ -130,10 +130,6 @@
         "label": "Homogeneous Transformation"
       },
       {
-        "id": "urn:ngm:class:spatial-mapping",
-        "label": "Spatial Mapping"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -156,6 +152,10 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -342,6 +342,10 @@
         "label": "Projection Model"
       },
       {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
+      },
+      {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
         "label": "AI Upscaling and Super-Resolution"
       },
@@ -356,10 +360,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
       }
     ]
   },

@@ -163,24 +163,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:digital-rights-management",
-        "label": "Digital Rights Management"
-      },
-      {
-        "id": "urn:ngm:class:legal-compliance",
-        "label": "Legal Compliance"
-      },
-      {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      },
-      {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
       },
       {
         "id": "urn:ngm:class:stakeholder-participation",
@@ -193,6 +177,22 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -230,14 +230,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      },
-      {
-        "id": "urn:ngm:class:regulation",
-        "label": "Regulation"
-      },
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
@@ -397,32 +389,32 @@
         "label": "Digital Rights"
       },
       {
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
+      },
+      {
         "id": "urn:ngm:class:fair-use",
         "label": "Fair Use"
+      },
+      {
+        "id": "urn:ngm:class:legal-compliance",
+        "label": "Legal Compliance"
       },
       {
         "id": "urn:ngm:class:legal-framework",
         "label": "Legal Framework"
       },
       {
+        "id": "urn:ngm:class:licensing",
+        "label": "Licensing"
+      },
+      {
         "id": "urn:ngm:class:patent",
         "label": "Patent"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
-      },
-      {
-        "id": "urn:ngm:class:tokenization",
-        "label": "Tokenization"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:corporate-governance",
-        "label": "Corporate Governance"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       }
     ]
   },

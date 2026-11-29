@@ -550,10 +550,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Protocols"
       },
@@ -580,6 +576,10 @@
       {
         "id": "urn:ngm:class:governance-token",
         "label": "Governance Token"
+      },
+      {
+        "id": "urn:ngm:class:voting",
+        "label": "Voting"
       }
     ],
     "enables": [
@@ -646,8 +646,8 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC Protocol"
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
       }
     ],
     "implements": [

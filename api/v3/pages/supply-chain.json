@@ -54,10 +54,6 @@
         "label": "Provenance Tracking"
       },
       {
-        "id": "urn:ngm:class:logistics-optimisation",
-        "label": "Logistics Optimization"
-      },
-      {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
       }
@@ -81,10 +77,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:enterprise-resource-planning",
-        "label": "Enterprise Resource Planning"
-      },
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
@@ -289,6 +281,14 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-resource-planning",
+        "label": "Enterprise Resource Planning"
+      },
+      {
+        "id": "urn:ngm:class:logistics-optimisation",
+        "label": "Logistics Optimization"
       }
     ]
   },

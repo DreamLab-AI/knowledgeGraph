@@ -66,10 +66,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
-      },
-      {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
       },
@@ -218,6 +214,10 @@
       {
         "id": "urn:ngm:class:uncertainty-quantification",
         "label": "Uncertainty Quantification"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ]
   },
@@ -330,10 +330,6 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",

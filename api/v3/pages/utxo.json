@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:transaction-input",
         "label": "Transaction Input"
-      },
-      {
-        "id": "urn:ngm:class:transaction-validation",
-        "label": "Transaction Validation"
       }
     ],
     "enables": [
@@ -92,10 +88,6 @@
       {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:transaction-validation",
-        "label": "Transaction Validation"
       }
     ],
     "implements": [
@@ -215,6 +207,10 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
+      },
+      {
+        "id": "urn:ngm:class:transaction-validation",
+        "label": "Transaction Validation"
       }
     ]
   },
@@ -390,10 +386,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -412,6 +404,10 @@
       {
         "id": "urn:ngm:class:distributed-protocol",
         "label": "Distributed Protocol"
+      },
+      {
+        "id": "urn:ngm:class:network-participation",
+        "label": "Network Participation"
       }
     ],
     "enables": [
@@ -730,6 +726,10 @@
         "label": "Ethereum"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
       },
@@ -744,10 +744,6 @@
       {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:atomic-swap",
-        "label": "Atomic Swap"
       }
     ]
   },

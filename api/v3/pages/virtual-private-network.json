@@ -239,10 +239,6 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:authentication-mechanism",
-        "label": "Authentication Mechanism"
-      },
-      {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
@@ -265,6 +261,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -451,6 +451,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:authentication-mechanism",
+        "label": "Authentication Mechanism"
+      },
+      {
         "id": "urn:ngm:class:endpoint-security",
         "label": "Endpoint Security"
       },
@@ -477,10 +481,6 @@
       {
         "id": "urn:ngm:class:privacy",
         "label": "Privacy"
-      },
-      {
-        "id": "urn:ngm:class:vulnerability",
-        "label": "Vulnerability"
       }
     ]
   },

@@ -82,10 +82,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:pulse-width-modulation",
-        "label": "Pulse Width Modulation"
-      },
-      {
         "id": "urn:ngm:class:feedback-control",
         "label": "Feedback Control"
       }
@@ -175,6 +171,10 @@
       {
         "id": "urn:ngm:class:microcontroller",
         "label": "Microcontroller"
+      },
+      {
+        "id": "urn:ngm:class:pulse-width-modulation",
+        "label": "Pulse Width Modulation"
       }
     ]
   },
@@ -297,10 +297,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -327,6 +323,10 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -369,10 +369,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -395,6 +391,10 @@
       {
         "id": "urn:ngm:class:power-supply",
         "label": "Power Supply"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "implements": [
@@ -597,6 +597,10 @@
         "label": "FPGA"
       },
       {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
+      },
+      {
         "id": "urn:ngm:class:hardware-security",
         "label": "Hardware Security"
       },
@@ -607,10 +611,6 @@
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System-on-Chip"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ]
   },

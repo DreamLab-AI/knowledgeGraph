@@ -601,8 +601,8 @@
         "label": "AI Audit"
       },
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "enables": [
@@ -640,10 +640,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"

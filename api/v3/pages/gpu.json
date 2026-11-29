@@ -54,14 +54,6 @@
         "label": "Parallel Programming Model"
       },
       {
-        "id": "urn:ngm:class:gpu-driver",
-        "label": "GPU Driver"
-      },
-      {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader"
-      },
-      {
         "id": "urn:ngm:class:video-memory",
         "label": "Video Memory"
       },
@@ -116,10 +108,6 @@
       {
         "id": "urn:ngm:class:central-processing-unit",
         "label": "Central Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:open-gl",
-        "label": "OpenGL"
       }
     ],
     "implements": [
@@ -244,6 +232,18 @@
       {
         "id": "urn:ngm:class:tensor-core",
         "label": "Tensor Core"
+      },
+      {
+        "id": "urn:ngm:class:gpu-driver",
+        "label": "GPU Driver"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
+      },
+      {
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
       }
     ]
   },
@@ -325,6 +325,10 @@
         "label": "Rendering Pipeline"
       },
       {
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -347,10 +351,6 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
-      },
-      {
-        "id": "urn:ngm:class:sensor-fusion",
-        "label": "Sensor Fusion"
       }
     ],
     "enables": [

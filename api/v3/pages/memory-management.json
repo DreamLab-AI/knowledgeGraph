@@ -238,10 +238,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
       }
@@ -370,6 +366,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
       },
@@ -396,10 +396,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ]
   },

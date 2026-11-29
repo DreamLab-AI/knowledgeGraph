@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:relation-extraction
   - urn:ngm:class:semantic-role-labelling
 requires:
-  - urn:ngm:class:semantic-parsing
   - urn:ngm:class:syntactic-parsing
 enables:
   - urn:ngm:class:question-answering
@@ -41,6 +40,7 @@ relatedTo:
   - urn:ngm:class:large-language-model
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:transfer-learning
+  - urn:ngm:class:semantic-parsing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -164,10 +164,6 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
       },
@@ -190,6 +186,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -344,6 +344,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
@@ -370,10 +374,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },

@@ -478,10 +478,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -508,6 +504,10 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:data-portability",
+        "label": "Data Portability"
       }
     ],
     "enables": [
@@ -546,10 +546,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -566,16 +562,20 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "implements": [

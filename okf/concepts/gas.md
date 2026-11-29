@@ -16,9 +16,6 @@ hasPart:
   - urn:ngm:class:gas-fee-market
   - urn:ngm:class:base-fee
   - urn:ngm:class:priority-fee
-requires:
-  - urn:ngm:class:ethereum-account
-  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 enables:
   - urn:ngm:class:blockchain-transaction
   - urn:ngm:class:smart-contract-execution
@@ -47,6 +44,8 @@ relatedTo:
   - urn:ngm:class:fee-market
   - urn:ngm:class:tokenomics
   - urn:ngm:class:ethereum
+  - urn:ngm:class:ethereum-account
+  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

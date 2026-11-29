@@ -31,12 +31,10 @@ requires:
   - urn:ngm:class:5-g-network
   - urn:ngm:class:container-runtime
   - urn:ngm:class:time-synchronisation
-  - urn:ngm:class:edge-orchestration
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:technology-infrastructure-domain-layer
   - urn:ngm:class:network-layer
   - urn:ngm:class:bandwidth
-  - urn:ngm:class:real-time-processing
   - urn:ngm:class:latency-management-protocol
 enables:
   - urn:ngm:class:data-sovereignty
@@ -49,7 +47,6 @@ enables:
   - urn:ngm:class:offline-operation
   - urn:ngm:class:immersive-experience
 dependsOn:
-  - urn:ngm:class:network-function-virtualization
   - urn:ngm:class:software-defined-networking
   - urn:ngm:class:containerisation
   - urn:ngm:class:kubernetes
@@ -121,6 +118,9 @@ relatedTo:
   - urn:ngm:class:sc-platform-and-environment
   - urn:ngm:class:distributed-architecture
   - urn:ngm:class:network-slicing
+  - urn:ngm:class:edge-orchestration
+  - urn:ngm:class:network-function-virtualization
+  - urn:ngm:class:real-time-processing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

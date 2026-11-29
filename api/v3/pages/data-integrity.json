@@ -35,10 +35,6 @@
       {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
-      },
-      {
-        "id": "urn:ngm:class:write-ahead-logging",
-        "label": "Write-Ahead Logging"
       }
     ],
     "enables": [
@@ -60,10 +56,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:acid-properties",
-        "label": "ACID Transactions"
-      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -152,6 +144,14 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Transactions"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
       }
     ]
   },
@@ -290,16 +290,6 @@
         "label": "Distributed Collaboration"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      }
-    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:dark-data",
@@ -430,12 +420,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
+      },
+      {
         "id": "urn:ngm:class:data-mesh",
         "label": "Data Mesh"
       },
       {
         "id": "urn:ngm:class:data-observability",
         "label": "Data Observability"
+      },
+      {
+        "id": "urn:ngm:class:etl-pipeline",
+        "label": "ETL"
       },
       {
         "id": "urn:ngm:class:measurement-accuracy",
@@ -452,14 +450,6 @@
       {
         "id": "urn:ngm:class:quality-screening",
         "label": "Quality Screening"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
       }
     ]
   },

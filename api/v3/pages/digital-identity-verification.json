@@ -29,10 +29,6 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "Know Your Customer"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hashing"
       },
@@ -148,6 +144,10 @@
       {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
+      },
+      {
+        "id": "urn:ngm:class:know-your-customer",
+        "label": "Know Your Customer"
       }
     ]
   },
@@ -436,10 +436,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:know-your-customer",
-        "label": "KYC Know Your Customer"
-      },
-      {
         "id": "urn:ngm:class:decentralised-identity",
         "label": "Decentralised Identity"
       },
@@ -458,6 +454,10 @@
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:zero-knowledge-proof",
+        "label": "Zero-Knowledge Proof"
       },
       {
         "id": "urn:ngm:class:confidential-computing",

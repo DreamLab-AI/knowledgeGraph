@@ -385,20 +385,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
-      },
-      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
       },
       {
         "id": "urn:ngm:class:heuristic-function",
         "label": "Heuristic Function"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
       },
       {
         "id": "urn:ngm:class:formal-language",
@@ -415,6 +407,14 @@
       {
         "id": "urn:ngm:class:computational-geometry",
         "label": "Computational Geometry"
+      },
+      {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
+        "id": "urn:ngm:class:discretisation",
+        "label": "Discretisation"
       }
     ],
     "enables": [
@@ -737,12 +737,12 @@
         "label": "Constraint"
       },
       {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
       },
       {
-        "id": "urn:ngm:class:monte-carlo-tree-search",
-        "label": "Monte Carlo Tree Search"
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
       }
     ]
   },

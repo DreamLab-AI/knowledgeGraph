@@ -80,10 +80,6 @@
       {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
       }
     ],
     "implements": [
@@ -140,6 +136,10 @@
       {
         "id": "urn:ngm:class:block-production",
         "label": "Block Production"
+      },
+      {
+        "id": "urn:ngm:class:sybil-resistance",
+        "label": "Sybil Resistance"
       }
     ]
   },
@@ -193,10 +193,6 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
       },
       {
         "id": "urn:ngm:class:network-node",

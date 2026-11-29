@@ -226,14 +226,6 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
       },
@@ -248,6 +240,14 @@
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [

@@ -38,10 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:rational-agent",
-        "label": "Rational Agent"
-      },
-      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       }
@@ -105,6 +101,10 @@
       {
         "id": "urn:ngm:class:microeconomics",
         "label": "Microeconomics"
+      },
+      {
+        "id": "urn:ngm:class:rational-agent",
+        "label": "Rational Agent"
       }
     ]
   },

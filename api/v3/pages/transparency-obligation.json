@@ -121,12 +121,12 @@
         "label": "AI Audit"
       },
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
+      },
+      {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       },
       {
         "id": "urn:ngm:class:interpretability",
@@ -323,6 +323,10 @@
         "label": "AI Governance Framework"
       },
       {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
+      },
+      {
         "id": "urn:ngm:class:ai-risk-management",
         "label": "AI Risk Management"
       },
@@ -341,10 +345,6 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "Transparency"
-      },
-      {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
       }
     ]
   },

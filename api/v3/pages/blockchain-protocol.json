@@ -581,10 +581,6 @@
         "label": "Computational Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
       },
@@ -595,6 +591,10 @@
       {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:number-theory",
+        "label": "Number Theory"
       }
     ],
     "implements": [

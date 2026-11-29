@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
       }
     ],
     "enables": [
@@ -149,6 +145,10 @@
       {
         "id": "urn:ngm:class:execution-model",
         "label": "Execution Model"
+      },
+      {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       }
     ]
   },

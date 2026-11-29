@@ -56,18 +56,6 @@
       {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
-      },
-      {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
       }
     ],
     "enables": [
@@ -183,6 +171,18 @@
       {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       }
     ]
   },
@@ -516,8 +516,8 @@
         "label": "Corporate Governance"
       },
       {
-        "id": "urn:ngm:class:multi-stakeholder-governance",
-        "label": "Multi-Stakeholder Governance"
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
       }
     ]
   },

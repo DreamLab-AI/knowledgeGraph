@@ -167,14 +167,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Compute Resources"
-      },
-      {
-        "id": "urn:ngm:class:resource-management",
-        "label": "Resource Management"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -197,6 +189,14 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -361,6 +361,14 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resources"
+      },
+      {
+        "id": "urn:ngm:class:resource-management",
+        "label": "Resource Management"
+      },
+      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -379,14 +387,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ]
   },

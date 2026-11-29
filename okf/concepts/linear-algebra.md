@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:eigenvalue
   - urn:ngm:class:vector-space
 requires:
-  - urn:ngm:class:calculus
   - urn:ngm:class:set-theory
 enables:
   - urn:ngm:class:machine-learning
@@ -40,6 +39,7 @@ relatedTo:
   - urn:ngm:class:probability-theory
   - urn:ngm:class:statistics
   - urn:ngm:class:spectral-unmixing
+  - urn:ngm:class:calculus
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -208,12 +208,12 @@
         "label": "Device Driver"
       },
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       },
       {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
       }
     ],
     "enables": [
@@ -262,10 +262,6 @@
       {
         "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
       }
     ],
     "contrastsWith": [
@@ -446,12 +442,12 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
-        "label": "AI Upscaling and Super-Resolution"
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:virtual-reality",
-        "label": "Virtual Reality"
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
       }
     ]
   },

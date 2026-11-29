@@ -413,16 +413,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:held-out-test-set",
@@ -443,6 +435,14 @@
       {
         "id": "urn:ngm:class:annotation-pipelines",
         "label": "Annotation Pipelines"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "enables": [
@@ -481,18 +481,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -511,6 +499,18 @@
       {
         "id": "urn:ngm:class:data-provenance",
         "label": "Data Provenance"
+      },
+      {
+        "id": "urn:ngm:class:documentation",
+        "label": "Documentation"
+      },
+      {
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:construct-validity",
+        "label": "Construct Validity"
       }
     ],
     "implements": [
@@ -757,16 +757,16 @@
         "label": "Bias and Fairness"
       },
       {
+        "id": "urn:ngm:class:empirical-experimental-design-tracking",
+        "label": "Experiment Tracking"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
       },
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ]
   },

@@ -254,10 +254,6 @@
         "label": "Policy Engine"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
@@ -266,8 +262,12 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:trusted-timestamping",
+        "label": "Trusted Time Source"
       }
     ],
     "enables": [
@@ -310,10 +310,6 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
-      },
-      {
         "id": "urn:ngm:class:secure-token-service",
         "label": "Secure Token Service"
       },
@@ -336,6 +332,10 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:secure-boot",
+        "label": "Secure Boot"
       }
     ],
     "implements": [
@@ -552,6 +552,10 @@
         "label": "Data Governance"
       },
       {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
+      },
+      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
@@ -564,16 +568,12 @@
         "label": "Separation of Duties"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
-      },
-      {
-        "id": "urn:ngm:class:authorisation-mechanism",
-        "label": "Authorisation Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:governance-control",
-        "label": "Governance Control"
       }
     ]
   },

@@ -430,10 +430,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -448,6 +444,10 @@
       {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:distributed-hash-table",
+        "label": "Distributed Hash Table"
       }
     ],
     "enables": [
@@ -778,16 +778,16 @@
         "label": "Ethereum"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:sidechain",
         "label": "Sidechain"
       },
       {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
-      },
-      {
-        "id": "urn:ngm:class:crypto-anarchism",
-        "label": "Crypto Anarchism"
       }
     ]
   },

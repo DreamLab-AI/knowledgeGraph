@@ -160,10 +160,6 @@
         "label": "Resource Management"
       },
       {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Compute Resources"
-      },
-      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
@@ -178,6 +174,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -238,10 +238,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "implements": [
@@ -464,20 +460,20 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resources"
+      },
+      {
         "id": "urn:ngm:class:hypervisor",
         "label": "Hypervisor"
       },
       {
+        "id": "urn:ngm:class:resource-management",
+        "label": "Resource Management"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

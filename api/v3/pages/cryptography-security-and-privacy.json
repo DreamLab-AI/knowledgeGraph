@@ -607,10 +607,6 @@
         "label": "Mathematical Science"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
       },
@@ -621,6 +617,10 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "implements": [

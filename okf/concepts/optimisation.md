@@ -17,8 +17,6 @@ hasPart:
   - urn:ngm:class:linear-programming
 requires:
   - urn:ngm:class:loss-function
-  - urn:ngm:class:objective-function
-  - urn:ngm:class:constraint
 enables:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning
@@ -47,6 +45,8 @@ relatedTo:
   - urn:ngm:class:game-theory
   - urn:ngm:class:information-theory
   - urn:ngm:class:supply-chain-management
+  - urn:ngm:class:constraint
+  - urn:ngm:class:objective-function
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

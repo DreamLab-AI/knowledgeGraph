@@ -28,7 +28,6 @@ requires:
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:directory-service
   - urn:ngm:class:hardware-security-module
-  - urn:ngm:class:api-gateway
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:risk-assessment
 enables:
@@ -48,8 +47,6 @@ dependsOn:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:cryptographic-protocol
   - urn:ngm:class:public-key-infrastructure
-  - urn:ngm:class:graph-database
-  - urn:ngm:class:api-gateway
   - urn:ngm:class:metadata-management
   - urn:ngm:class:distributed-system
 implements:
@@ -107,6 +104,8 @@ relatedTo:
   - urn:ngm:class:digital-currency
   - urn:ngm:class:smart-contract
   - urn:ngm:class:verifiable-credentials
+  - urn:ngm:class:api-gateway
+  - urn:ngm:class:graph-database
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

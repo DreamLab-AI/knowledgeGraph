@@ -123,10 +123,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -153,6 +149,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -377,6 +377,10 @@
         "label": "Environmental Sensing"
       },
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -399,10 +403,6 @@
       {
         "id": "urn:ngm:class:fpga",
         "label": "FPGA"
-      },
-      {
-        "id": "urn:ngm:class:printed-circuit-board",
-        "label": "Printed Circuit Board"
       }
     ]
   },

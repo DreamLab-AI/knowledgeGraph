@@ -346,6 +346,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection"
+      },
+      {
         "id": "urn:ngm:class:data-science",
         "label": "Data Science"
       },
@@ -372,10 +376,6 @@
       {
         "id": "urn:ngm:class:optimal-transport",
         "label": "Optimal Transport"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
       }
     ]
   },

@@ -110,14 +110,6 @@
         "label": "HBM Memory"
       },
       {
-        "id": "urn:ngm:class:network-fabric",
-        "label": "Network Fabric"
-      },
-      {
-        "id": "urn:ngm:class:semiconductor-supply-chain",
-        "label": "Semiconductor Supply Chain"
-      },
-      {
         "id": "urn:ngm:class:cooling-capacity",
         "label": "Cooling Capacity"
       },
@@ -375,6 +367,14 @@
       {
         "id": "urn:ngm:class:gpu-cluster",
         "label": "GPU Cluster"
+      },
+      {
+        "id": "urn:ngm:class:network-fabric",
+        "label": "Network Fabric"
+      },
+      {
+        "id": "urn:ngm:class:semiconductor-supply-chain",
+        "label": "Semiconductor Supply Chain"
       }
     ]
   },
@@ -460,8 +460,8 @@
         "label": "Power Grid"
       },
       {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [

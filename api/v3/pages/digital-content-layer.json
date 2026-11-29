@@ -196,8 +196,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "enables": [
@@ -256,16 +256,16 @@
         "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
-      },
-      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       }
     ],
     "implements": [
@@ -504,8 +504,8 @@
         "label": "Positioning Navigation and Timing"
       },
       {
-        "id": "urn:ngm:class:kubernetes",
-        "label": "Kubernetes"
+        "id": "urn:ngm:class:container-orchestration",
+        "label": "Container Orchestration"
       }
     ]
   },

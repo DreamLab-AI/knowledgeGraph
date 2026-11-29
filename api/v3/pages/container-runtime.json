@@ -219,12 +219,12 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       }
     ],
     "enables": [
@@ -273,10 +273,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "implements": [

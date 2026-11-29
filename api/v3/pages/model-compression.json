@@ -213,10 +213,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -243,6 +239,10 @@
       {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
       }
     ],
     "enables": [
@@ -533,6 +533,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -559,10 +563,6 @@
       {
         "id": "urn:ngm:class:data-drift",
         "label": "Data Drift"
-      },
-      {
-        "id": "urn:ngm:class:model-versioning",
-        "label": "Model Versioning"
       }
     ]
   },

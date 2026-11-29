@@ -29,10 +29,6 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:securities-regulation",
-        "label": "Securities Registration"
-      },
-      {
         "id": "urn:ngm:class:broker-dealer-registration",
         "label": "Broker-Dealer Registration"
       }
@@ -228,10 +224,6 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
       },
@@ -242,6 +234,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -428,16 +424,16 @@
         "label": "Corporate Governance"
       },
       {
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
+      },
+      {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
       },
       {
         "id": "urn:ngm:class:public-administration",
         "label": "Public Administration"
-      },
-      {
-        "id": "urn:ngm:class:compliance-monitoring",
-        "label": "Compliance Monitoring"
       }
     ]
   },

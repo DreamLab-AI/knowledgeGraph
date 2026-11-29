@@ -160,10 +160,6 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -182,6 +178,10 @@
       {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -220,10 +220,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -238,10 +234,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -478,16 +470,16 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
       {
         "id": "urn:ngm:class:digital-currency",
         "label": "Digital Currency"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
       }
     ]
   },

@@ -206,10 +206,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },

@@ -156,12 +156,12 @@
         "label": "Six Degrees of Freedom"
       },
       {
-        "id": "urn:ngm:class:web-xr-api",
-        "label": "WebXR API"
-      },
-      {
         "id": "urn:ngm:class:wireless-connectivity",
         "label": "Wireless Connectivity"
+      },
+      {
+        "id": "urn:ngm:class:xr-software-platform",
+        "label": "XR Software Platform"
       }
     ],
     "enables": [
@@ -376,6 +376,10 @@
         "label": "Field of View"
       },
       {
+        "id": "urn:ngm:class:web-xr-api",
+        "label": "WebXR API"
+      },
+      {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
         "label": "AI Upscaling and Super-Resolution"
       },
@@ -398,10 +402,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
       }
     ]
   },

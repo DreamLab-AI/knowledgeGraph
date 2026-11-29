@@ -186,10 +186,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -206,16 +202,20 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
       },
       {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "enables": [
@@ -506,6 +506,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -522,20 +526,16 @@
         "label": "API Design"
       },
       {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
         "id": "urn:ngm:class:digital-sovereignty",
         "label": "Digital Sovereignty"
       },
       {
         "id": "urn:ngm:class:frand-licensing",
         "label": "FRAND Licensing"
-      },
-      {
-        "id": "urn:ngm:class:open-data",
-        "label": "Open Data"
-      },
-      {
-        "id": "urn:ngm:class:open-source-software",
-        "label": "Open Source Software"
       }
     ]
   },

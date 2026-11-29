@@ -17,8 +17,6 @@ hasPart:
   - urn:ngm:class:key-pair
 requires:
   - urn:ngm:class:computational-hardness-assumption
-  - urn:ngm:class:key-management
-  - urn:ngm:class:trapdoor-function
   - urn:ngm:class:random-number-generation
 enables:
   - urn:ngm:class:digital-signature
@@ -30,7 +28,6 @@ enables:
   - urn:ngm:class:authentication
 dependsOn:
   - urn:ngm:class:number-theory
-  - urn:ngm:class:key-management
   - urn:ngm:class:hardware-security-module
 implements:
   - urn:ngm:class:elliptic-curve-cryptography
@@ -65,6 +62,7 @@ relatedTo:
   - urn:ngm:class:key-management
   - urn:ngm:class:fido2
   - urn:ngm:class:certificate-transparency
+  - urn:ngm:class:trapdoor-function
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

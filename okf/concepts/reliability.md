@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:sc-content-and-assets
 requires:
   - urn:ngm:class:monitoring
-  - urn:ngm:class:software-testing
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:redundancy
   - urn:ngm:class:validation-ai-0095
@@ -21,7 +20,6 @@ enables:
   - urn:ngm:class:service-level-agreement
 dependsOn:
   - urn:ngm:class:data-quality
-  - urn:ngm:class:continuous-integration
 contrastsWith:
   - urn:ngm:class:robustness
 bridgesTo:
@@ -38,6 +36,8 @@ relatedTo:
   - urn:ngm:class:quality-assurance
   - urn:ngm:class:uncertainty-quantification
   - urn:ngm:class:observability
+  - urn:ngm:class:continuous-integration
+  - urn:ngm:class:software-testing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:30:00Z"}
 ---
 

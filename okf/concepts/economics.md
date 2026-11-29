@@ -29,9 +29,7 @@ requires:
   - urn:ngm:class:contract-theory
   - urn:ngm:class:game-theory
   - urn:ngm:class:incentive-structures
-  - urn:ngm:class:information-asymmetry
   - urn:ngm:class:social-choice-theory
-  - urn:ngm:class:property-rights
   - urn:ngm:class:market-institutions
 enables:
   - urn:ngm:class:platform-regulation
@@ -50,7 +48,6 @@ dependsOn:
   - urn:ngm:class:statistics
   - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:behavioural-science
-  - urn:ngm:class:causal-inference
   - urn:ngm:class:econometrics
 implements:
   - urn:ngm:class:auction-theory
@@ -108,6 +105,9 @@ relatedTo:
   - urn:ngm:class:cbdc-frameworks
   - urn:ngm:class:instruction-following-conversational-ai-system
   - urn:ngm:class:cli-multi-agent-systems
+  - urn:ngm:class:causal-inference
+  - urn:ngm:class:information-asymmetry
+  - urn:ngm:class:property-rights
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 

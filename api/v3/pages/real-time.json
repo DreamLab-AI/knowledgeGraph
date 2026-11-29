@@ -541,8 +541,8 @@
         "label": "Real-Time Scheduling"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       }
     ],
     "enables": [
@@ -585,10 +585,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -611,6 +607,10 @@
       {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
       }
     ],
     "implements": [

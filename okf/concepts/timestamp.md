@@ -20,7 +20,6 @@ enables:
   - urn:ngm:class:data-provenance
 dependsOn:
   - urn:ngm:class:consensus-protocol
-  - urn:ngm:class:proof-of-work
 contrastsWith:
   - urn:ngm:class:logical-clock
   - urn:ngm:class:vector-clock
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:blockchain-transaction
   - urn:ngm:class:audit-trail
   - urn:ngm:class:block
+  - urn:ngm:class:proof-of-work
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

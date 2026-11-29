@@ -315,10 +315,6 @@
         "label": "Predictive Model"
       },
       {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -493,6 +489,10 @@
         "label": "Explainable AI"
       },
       {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
+      {
         "id": "urn:ngm:class:uncertainty-quantification",
         "label": "Uncertainty Quantification"
       },
@@ -503,10 +503,6 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:transparency",
-        "label": "Transparency"
       },
       {
         "id": "urn:ngm:class:ai-governance",

@@ -49,10 +49,6 @@
         "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:crypto-asset-service-provider",
-        "label": "Crypto Asset Service Provider"
-      },
-      {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
       },
@@ -303,6 +299,10 @@
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:crypto-asset-service-provider",
+        "label": "Crypto Asset Service Provider"
       }
     ]
   },

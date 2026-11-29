@@ -682,16 +682,16 @@
         "label": "Rule of Law"
       },
       {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
         "id": "urn:ngm:class:optical-fibre",
         "label": "Optical Fibre"
+      },
+      {
+        "id": "urn:ngm:class:power-infrastructure",
+        "label": "Power Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
       }
     ],
     "implements": [

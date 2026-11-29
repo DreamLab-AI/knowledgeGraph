@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:challenge-response-protocol
   - urn:ngm:class:authenticated-encryption
 dependsOn:
-  - urn:ngm:class:difficulty-target
   - urn:ngm:class:merkle-root
 contrastsWith:
   - urn:ngm:class:salt
@@ -44,6 +43,7 @@ relatedTo:
   - urn:ngm:class:block-header
   - urn:ngm:class:cryptographic-security
   - urn:ngm:class:message-authentication-code
+  - urn:ngm:class:difficulty-target
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

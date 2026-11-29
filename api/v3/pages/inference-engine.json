@@ -74,10 +74,6 @@
         "label": "GPU Computing"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:inference-hardware",
         "label": "Inference Hardware"
       }
@@ -149,6 +145,10 @@
       {
         "id": "urn:ngm:class:kv-cache",
         "label": "KV Cache"
+      },
+      {
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       }
     ]
   },
@@ -280,10 +280,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
       },
       {
         "id": "urn:ngm:class:model-training",

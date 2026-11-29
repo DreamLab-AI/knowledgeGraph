@@ -208,10 +208,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -222,6 +218,10 @@
       {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Clock Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -262,10 +262,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "implements": [
@@ -448,6 +444,10 @@
         "label": "Earth Observation Data Cube"
       },
       {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
         "id": "urn:ngm:class:multi-cloud",
         "label": "Multi-Cloud"
       },
@@ -460,12 +460,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       }
     ]
   },

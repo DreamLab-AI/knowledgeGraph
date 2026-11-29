@@ -174,20 +174,12 @@
         "label": "Instrumentation"
       },
       {
-        "id": "urn:ngm:class:time-series-database",
-        "label": "Time-Series Database"
-      },
-      {
         "id": "urn:ngm:class:data-collection",
         "label": "Failure Data Collection"
       },
       {
         "id": "urn:ngm:class:probabilistic-risk-assessment",
         "label": "Probabilistic Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
       },
       {
         "id": "urn:ngm:class:model-based-systems-engineering",
@@ -200,6 +192,14 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -240,10 +240,6 @@
       {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
-      },
-      {
-        "id": "urn:ngm:class:service-level-objective",
-        "label": "Service Level Objective"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -432,8 +428,16 @@
         "label": "Kubernetes"
       },
       {
+        "id": "urn:ngm:class:service-level-objective",
+        "label": "Service Level Objective"
+      },
+      {
         "id": "urn:ngm:class:service-mesh",
         "label": "Service Mesh"
+      },
+      {
+        "id": "urn:ngm:class:time-series-database",
+        "label": "Time-Series Database"
       },
       {
         "id": "urn:ngm:class:availability",
@@ -446,14 +450,6 @@
       {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Complexity Theory"
-      },
-      {
-        "id": "urn:ngm:class:lifecycle-management",
-        "label": "Lifecycle Management"
-      },
-      {
-        "id": "urn:ngm:class:systems-thinking",
-        "label": "Systems Thinking"
       }
     ]
   },

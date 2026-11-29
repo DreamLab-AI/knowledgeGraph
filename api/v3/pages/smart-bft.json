@@ -121,10 +121,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -171,10 +167,6 @@
       {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
       }
     ],
     "implements": [
@@ -285,6 +277,10 @@
         "label": "Paxos"
       },
       {
+        "id": "urn:ngm:class:sybil-resistance",
+        "label": "Sybil Resistance"
+      },
+      {
         "id": "urn:ngm:class:validator-node",
         "label": "Validator Node"
       },
@@ -295,10 +291,6 @@
       {
         "id": "urn:ngm:class:blockchain-governance",
         "label": "Blockchain Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-scalability",
-        "label": "Blockchain Scalability"
       }
     ]
   },

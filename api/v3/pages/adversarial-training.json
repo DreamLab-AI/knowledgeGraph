@@ -228,10 +228,6 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:gpu-cluster",
-        "label": "GPU Cluster"
-      },
-      {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
       },
@@ -242,6 +238,10 @@
       {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
+      },
+      {
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimiser"
       }
     ],
     "enables": [

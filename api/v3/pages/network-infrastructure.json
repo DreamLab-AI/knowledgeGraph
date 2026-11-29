@@ -66,16 +66,8 @@
         "label": "Physical Layer"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
       },
       {
         "id": "urn:ngm:class:traffic-engineering",
@@ -116,18 +108,6 @@
       {
         "id": "urn:ngm:class:power-infrastructure",
         "label": "Power Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       },
       {
         "id": "urn:ngm:class:optical-fibre",
@@ -222,6 +202,22 @@
       {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Networks"
+      },
+      {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       }
     ]
   },

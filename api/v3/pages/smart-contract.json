@@ -124,10 +124,6 @@
       {
         "id": "urn:ngm:class:blockchain-consensus",
         "label": "Blockchain Consensus"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-oracle",
-        "label": "Blockchain Oracle"
       }
     ],
     "enables": [
@@ -484,6 +480,10 @@
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
       }
     ]
   },
@@ -644,10 +644,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -664,8 +660,12 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       }
     ],
     "enables": [

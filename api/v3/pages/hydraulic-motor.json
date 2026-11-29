@@ -38,10 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hydraulic-cylinder",
-        "label": "Hydraulic Cylinder"
-      },
-      {
         "id": "urn:ngm:class:servo-control",
         "label": "Servo Control"
       }
@@ -93,6 +89,10 @@
       {
         "id": "urn:ngm:class:robotics-systems",
         "label": "Robotics Systems"
+      },
+      {
+        "id": "urn:ngm:class:hydraulic-cylinder",
+        "label": "Hydraulic Cylinder"
       }
     ]
   },

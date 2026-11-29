@@ -50,14 +50,6 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
-      },
-      {
         "id": "urn:ngm:class:networking",
         "label": "Networking"
       }
@@ -84,10 +76,6 @@
       {
         "id": "urn:ngm:class:infrastructure-as-code",
         "label": "Infrastructure as Code"
-      },
-      {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
       }
     ],
     "implements": [
@@ -149,6 +137,18 @@
       {
         "id": "urn:ngm:class:model-architecture",
         "label": "Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:container-orchestration",
+        "label": "Container Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:service-mesh",
+        "label": "Service Mesh"
       }
     ]
   },

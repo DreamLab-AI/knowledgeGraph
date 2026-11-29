@@ -243,14 +243,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:microcontroller",
-        "label": "Microcontroller"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -261,6 +253,14 @@
       {
         "id": "urn:ngm:class:priority-scheduling",
         "label": "Priority Scheduling"
+      },
+      {
+        "id": "urn:ngm:class:task-scheduling",
+        "label": "Task Scheduling"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -307,10 +307,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -329,6 +325,10 @@
       {
         "id": "urn:ngm:class:control-algorithm",
         "label": "Control Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:power-supply",
+        "label": "Power Supply"
       }
     ],
     "implements": [

@@ -542,10 +542,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -572,6 +568,10 @@
       {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Time Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-accelerator",
+        "label": "GPU Accelerator"
       }
     ],
     "enables": [
@@ -898,6 +898,10 @@
         "label": "Visual Odometry"
       },
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -908,10 +912,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:sensor-technology",
-        "label": "Sensor Technology"
       }
     ]
   },

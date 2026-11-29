@@ -9,13 +9,9 @@ maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:wireless-communication
-requires:
-  - urn:ngm:class:spectrum-allocation
 enables:
   - urn:ngm:class:wi-fi
   - urn:ngm:class:cellular-network
-dependsOn:
-  - urn:ngm:class:spectrum-allocation
 contrastsWith:
   - urn:ngm:class:bandwidth
 bridgesTo:
@@ -33,6 +29,7 @@ relatedTo:
   - urn:ngm:class:bandwidth
   - urn:ngm:class:spectrum-management
   - urn:ngm:class:gnss-interference
+  - urn:ngm:class:spectrum-allocation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

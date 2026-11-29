@@ -232,16 +232,12 @@
         "label": "Message Format"
       },
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
       },
       {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
       },
       {
         "id": "urn:ngm:class:governance-framework",
@@ -254,6 +250,10 @@
       {
         "id": "urn:ngm:class:standards-conformance-testing",
         "label": "Conformance Testing"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -536,16 +536,16 @@
         "label": "API Design"
       },
       {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
         "id": "urn:ngm:class:digital-sovereignty",
         "label": "Digital Sovereignty"
       },
       {
         "id": "urn:ngm:class:frand-licensing",
         "label": "FRAND Licensing"
-      },
-      {
-        "id": "urn:ngm:class:open-data",
-        "label": "Open Data"
       }
     ]
   },

@@ -669,12 +669,12 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
-      },
-      {
         "id": "urn:ngm:class:5-g-network",
         "label": "5G Network"
+      },
+      {
+        "id": "urn:ngm:class:5g-core",
+        "label": "5G Core"
       }
     ],
     "implements": [

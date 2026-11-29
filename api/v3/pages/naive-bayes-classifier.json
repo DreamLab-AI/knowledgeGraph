@@ -245,12 +245,12 @@
         "label": "Utility Theory"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
-      },
-      {
         "id": "urn:ngm:class:sampling-theory",
         "label": "Sampling Theory"
+      },
+      {
+        "id": "urn:ngm:class:lebesgue-integration",
+        "label": "Lebesgue Integration"
       }
     ],
     "implements": [

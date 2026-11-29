@@ -136,10 +136,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
-      },
-      {
         "id": "urn:ngm:class:gps",
         "label": "GPS"
       },
@@ -166,6 +162,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -203,10 +203,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
-      },
       {
         "id": "urn:ngm:class:global-positioning-system",
         "label": "Global Positioning System"
@@ -362,6 +358,10 @@
         "label": "Geographic Information System"
       },
       {
+        "id": "urn:ngm:class:geospatial-data",
+        "label": "Geospatial Data"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -384,10 +384,6 @@
       {
         "id": "urn:ngm:class:sc-standards-and-interop",
         "label": "Standards and Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:spatial-data-structure",
-        "label": "Spatial Data Structure"
       }
     ]
   },

@@ -19,7 +19,6 @@ hasPart:
 requires:
   - urn:ngm:class:network-protocol
   - urn:ngm:class:fault-tolerance
-  - urn:ngm:class:data-replication
   - urn:ngm:class:cryptographic-hash
   - urn:ngm:class:time-synchronisation
 enables:
@@ -73,6 +72,7 @@ relatedTo:
   - urn:ngm:class:distributed-systems-security
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:linearizability
+  - urn:ngm:class:data-replication
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

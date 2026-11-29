@@ -193,16 +193,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:compute-resources",
-        "label": "Compute Resources"
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       },
       {
         "id": "urn:ngm:class:resource-management",
         "label": "Resource Management"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure",
-        "label": "Infrastructure"
       },
       {
         "id": "urn:ngm:class:kubernetes",
@@ -223,6 +219,10 @@
       {
         "id": "urn:ngm:class:central-processing-unit",
         "label": "Central Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:memory",
+        "label": "Memory"
       }
     ],
     "enables": [
@@ -279,10 +279,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "implements": [
@@ -485,8 +481,16 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resources"
+      },
+      {
         "id": "urn:ngm:class:hypervisor",
         "label": "Hypervisor"
+      },
+      {
+        "id": "urn:ngm:class:resource-management",
+        "label": "Resource Management"
       },
       {
         "id": "urn:ngm:class:microservices",
@@ -503,14 +507,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability"
       }
     ]
   },

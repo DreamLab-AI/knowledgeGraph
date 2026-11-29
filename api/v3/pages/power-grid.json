@@ -40,16 +40,7 @@
         "label": "Power Systems"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
-      },
-      {
-        "id": "urn:ngm:class:power-distribution-unit",
-        "label": "Power Distribution Unit"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:renewable-energy-integration",
@@ -100,6 +91,14 @@
       {
         "id": "urn:ngm:class:heliophysics",
         "label": "Heliophysics"
+      },
+      {
+        "id": "urn:ngm:class:power-distribution-unit",
+        "label": "Power Distribution Unit"
+      },
+      {
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
       }
     ]
   },
@@ -182,10 +181,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:capacity-planning",
-        "label": "Capacity Planning"
-      },
-      {
         "id": "urn:ngm:class:redundancy",
         "label": "Redundancy"
       },
@@ -202,16 +197,20 @@
         "label": "Physical Security"
       },
       {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
-      },
-      {
         "id": "urn:ngm:class:cooling-system",
         "label": "Cooling Systems"
       },
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -249,10 +248,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
-      },
       {
         "id": "urn:ngm:class:fibre-optic-network",
         "label": "Fibre Optic Network"
@@ -434,6 +429,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:capacity-planning",
+        "label": "Capacity Planning"
+      },
+      {
         "id": "urn:ngm:class:carbon-footprint",
         "label": "Carbon Footprint"
       },
@@ -460,10 +459,6 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
-      },
-      {
-        "id": "urn:ngm:class:geographic-distribution",
-        "label": "Geographic Distribution"
       }
     ]
   },

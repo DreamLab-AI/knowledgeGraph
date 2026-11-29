@@ -161,10 +161,6 @@
         "label": "Formal Language"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -327,6 +323,10 @@
       {
         "id": "urn:ngm:class:upper-ontology",
         "label": "Upper Ontology"
+      },
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
       },
       {
         "id": "urn:ngm:class:information-extraction",

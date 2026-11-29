@@ -158,24 +158,12 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -184,6 +172,18 @@
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "enables": [
@@ -434,12 +434,20 @@
         "label": "Homomorphic Encryption"
       },
       {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
+      {
         "id": "urn:ngm:class:message-authentication-code",
         "label": "Message Authentication Code"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
         "label": "Public-Key Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -452,14 +460,6 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
       }
     ]
   },

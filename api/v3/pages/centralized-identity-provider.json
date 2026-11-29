@@ -539,8 +539,8 @@
         "label": "Relying Party"
       },
       {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation"
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
       }
     ]
   },

@@ -148,10 +148,6 @@
       {
         "id": "urn:ngm:class:probability-calibration",
         "label": "Probability Calibration"
-      },
-      {
-        "id": "urn:ngm:class:classification-threshold",
-        "label": "Classification Threshold"
       }
     ],
     "implements": [
@@ -359,6 +355,10 @@
       {
         "id": "urn:ngm:class:ensemble-methods",
         "label": "Ensemble Method"
+      },
+      {
+        "id": "urn:ngm:class:classification-threshold",
+        "label": "Classification Threshold"
       }
     ]
   },
@@ -420,10 +420,6 @@
         "label": "Labeled Dataset"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -446,6 +442,10 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -708,6 +708,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -718,10 +722,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
       }
     ]
   },

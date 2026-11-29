@@ -531,10 +531,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -547,8 +543,12 @@
         "label": "Clock Synchronisation"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
+        "id": "urn:ngm:class:data-transformation",
+        "label": "Data Transformation"
+      },
+      {
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
     "enables": [
@@ -843,6 +843,10 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
@@ -857,10 +861,6 @@
       {
         "id": "urn:ngm:class:distributed-systems-theory",
         "label": "Distributed Systems Theory"
-      },
-      {
-        "id": "urn:ngm:class:linearizability",
-        "label": "Linearizability"
       }
     ]
   },

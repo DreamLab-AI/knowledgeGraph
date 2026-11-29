@@ -397,10 +397,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:proof-theory",
         "label": "Proof Theory"
       },
@@ -593,6 +589,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -619,10 +619,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

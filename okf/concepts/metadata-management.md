@@ -26,14 +26,6 @@ hasPart:
   - urn:ngm:class:business-glossary
   - urn:ngm:class:metadata-model
   - urn:ngm:class:quality-scorecard
-requires:
-  - urn:ngm:class:apache-kafka
-  - urn:ngm:class:data-warehouse
-  - urn:ngm:class:event-streaming
-  - urn:ngm:class:api-gateway
-  - urn:ngm:class:data-lake
-  - urn:ngm:class:graph-database
-  - urn:ngm:class:identity-provider
 enables:
   - urn:ngm:class:data-discovery
   - urn:ngm:class:data-fabric
@@ -47,8 +39,6 @@ enables:
 dependsOn:
   - urn:ngm:class:ontology
   - urn:ngm:class:knowledge-graph
-  - urn:ngm:class:graph-database
-  - urn:ngm:class:event-streaming
   - urn:ngm:class:schema-evolution
   - urn:ngm:class:rdf
   - urn:ngm:class:owl
@@ -107,6 +97,13 @@ relatedTo:
   - urn:ngm:class:dataops
   - urn:ngm:class:active-metadata
   - urn:ngm:class:master-data-management
+  - urn:ngm:class:api-gateway
+  - urn:ngm:class:apache-kafka
+  - urn:ngm:class:data-lake
+  - urn:ngm:class:data-warehouse
+  - urn:ngm:class:event-streaming
+  - urn:ngm:class:graph-database
+  - urn:ngm:class:identity-provider
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

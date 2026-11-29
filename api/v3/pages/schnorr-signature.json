@@ -454,20 +454,12 @@
         "label": "Asymmetric Encryption"
       },
       {
-        "id": "urn:ngm:class:certificate-authority",
-        "label": "Certificate Authority"
-      },
-      {
         "id": "urn:ngm:class:computational-hardness-assumption",
         "label": "Computational Hardness Assumption"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       },
       {
         "id": "urn:ngm:class:random-number-generator",
@@ -480,6 +472,14 @@
       {
         "id": "urn:ngm:class:trusted-key-distribution",
         "label": "Trusted Key Distribution"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-security",
+        "label": "Cryptographic Security"
+      },
+      {
+        "id": "urn:ngm:class:distributed-protocol",
+        "label": "Distributed Protocol"
       }
     ],
     "enables": [
@@ -542,12 +542,12 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-protocol",
         "label": "Cryptographic Protocol"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ],
     "implements": [
@@ -794,6 +794,10 @@
         "label": "BLS Signature"
       },
       {
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
+      },
+      {
         "id": "urn:ngm:class:certificate-transparency",
         "label": "Certificate Transparency"
       },
@@ -810,16 +814,12 @@
         "label": "Multisignature"
       },
       {
-        "id": "urn:ngm:class:verifiable-random-function",
-        "label": "Verifiable Random Function"
+        "id": "urn:ngm:class:private-key",
+        "label": "Private Key"
       },
       {
-        "id": "urn:ngm:class:network-component",
-        "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:homomorphic-encryption",
-        "label": "Homomorphic Encryption"
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ]
   },

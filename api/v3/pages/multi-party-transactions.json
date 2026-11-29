@@ -148,10 +148,6 @@
         "label": "Public-Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:transaction-fee",
-        "label": "Transaction Fee"
-      },
-      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
@@ -160,8 +156,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "enables": [
@@ -412,16 +412,16 @@
         "label": "Layer 2"
       },
       {
+        "id": "urn:ngm:class:transaction-fee",
+        "label": "Transaction Fee"
+      },
+      {
         "id": "urn:ngm:class:transaction-throughput",
         "label": "Transaction Throughput"
       },
       {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
       }
     ]
   },

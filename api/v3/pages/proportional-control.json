@@ -362,8 +362,8 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
+        "id": "urn:ngm:class:z-transform",
+        "label": "Z-Transform"
       }
     ],
     "implements": [

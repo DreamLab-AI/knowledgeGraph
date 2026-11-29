@@ -517,6 +517,10 @@
         "label": "Deforestation Monitoring"
       },
       {
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
+      },
+      {
         "id": "urn:ngm:class:science-based-targets",
         "label": "Science Based Targets"
       },
@@ -535,10 +539,6 @@
       {
         "id": "urn:ngm:class:waste-management",
         "label": "Waste Management"
-      },
-      {
-        "id": "urn:ngm:class:climate-risk",
-        "label": "Climate Risk"
       }
     ]
   },

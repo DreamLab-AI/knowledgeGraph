@@ -260,10 +260,6 @@
         "label": "Representation Learning"
       },
       {
-        "id": "urn:ngm:class:data-augmentation",
-        "label": "Data Augmentation"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -286,6 +282,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "implements": [
@@ -508,12 +508,12 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
+        "id": "urn:ngm:class:data-augmentation",
+        "label": "Data Augmentation"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       }
     ]
   },

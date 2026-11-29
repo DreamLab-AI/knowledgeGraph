@@ -195,16 +195,16 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
       }
     ],
     "enables": [
@@ -267,12 +267,12 @@
         "label": "Unicode"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "implements": [

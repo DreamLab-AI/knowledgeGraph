@@ -443,10 +443,6 @@
         "label": "Production Rules"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -629,6 +625,10 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -647,10 +647,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

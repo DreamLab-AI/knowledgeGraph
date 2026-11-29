@@ -34,10 +34,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
         "id": "urn:ngm:class:differentiability",
         "label": "Differentiability"
       }
@@ -130,6 +126,10 @@
       {
         "id": "urn:ngm:class:batch-normalisation",
         "label": "Batch Normalisation"
+      },
+      {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       }
     ]
   },

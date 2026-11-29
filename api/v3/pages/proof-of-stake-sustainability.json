@@ -339,8 +339,8 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [

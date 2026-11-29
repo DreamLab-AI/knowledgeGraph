@@ -16,8 +16,6 @@ hasPart:
   - urn:ngm:class:load-balancer
 requires:
   - urn:ngm:class:distributed-system
-  - urn:ngm:class:edge-computing
-  - urn:ngm:class:container-orchestration
   - urn:ngm:class:networking
 enables:
   - urn:ngm:class:machine-learning-discipline-infrastructure
@@ -26,7 +24,6 @@ enables:
 dependsOn:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:infrastructure-as-code
-  - urn:ngm:class:service-mesh
 implements:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:multi-tenancy
@@ -44,6 +41,9 @@ relatedTo:
   - urn:ngm:class:kubernetes
   - urn:ngm:class:security-architecture
   - urn:ngm:class:model-architecture
+  - urn:ngm:class:container-orchestration
+  - urn:ngm:class:edge-computing
+  - urn:ngm:class:service-mesh
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

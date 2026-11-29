@@ -213,10 +213,6 @@
         "label": "Programmable Logic Controllers"
       },
       {
-        "id": "urn:ngm:class:ai-monitoring",
-        "label": "AI Monitoring"
-      },
-      {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
       },
@@ -435,16 +431,16 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:ai-monitoring",
+        "label": "AI Monitoring"
+      },
+      {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support Systems"
       },
       {
         "id": "urn:ngm:class:bias-mitigation-techniques",
         "label": "Bias Mitigation"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
       }
     ]
   },

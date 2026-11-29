@@ -27,12 +27,7 @@
   "maturity": "emerging",
   "relationships": {
     "hasPart": [],
-    "requires": [
-      {
-        "id": "urn:ngm:class:rb-0087-safety-standard",
-        "label": "rb 0087 safety standard"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:rb-0096-safeguarding",
@@ -43,12 +38,7 @@
         "label": "rb 0103 collaborative operation"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:rb-0088-iso-13482-compliance",
-        "label": "rb 0088 iso 13482 compliance"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
@@ -76,6 +66,14 @@
       {
         "id": "urn:ngm:class:functional-safety",
         "label": "Functional Safety"
+      },
+      {
+        "id": "urn:ngm:class:rb-0087-safety-standard",
+        "label": "rb 0087 safety standard"
+      },
+      {
+        "id": "urn:ngm:class:rb-0088-iso-13482-compliance",
+        "label": "rb 0088 iso 13482 compliance"
       }
     ]
   },
@@ -183,16 +181,16 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:discrete-mathematics",
+        "label": "Discrete Mathematics"
       }
     ],
     "enables": [

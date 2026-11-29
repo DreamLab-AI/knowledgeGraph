@@ -235,16 +235,16 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
-      },
-      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
       {
         "id": "urn:ngm:class:data-versioning",
         "label": "Data Versioning"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -291,10 +291,6 @@
         "label": "Data Distribution"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-learning",
-        "label": "Multimodal Learning"
-      },
-      {
         "id": "urn:ngm:class:tabular-data",
         "label": "Tabular Data"
       },
@@ -313,6 +309,10 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
       }
     ],
     "implements": [

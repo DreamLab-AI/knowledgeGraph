@@ -22,7 +22,6 @@ enables:
   - urn:ngm:class:autonomous-system
   - urn:ngm:class:autonomous-vehicle
 dependsOn:
-  - urn:ngm:class:obstacle-avoidance
   - urn:ngm:class:graph-search
   - urn:ngm:class:optimal-control
 contrastsWith:
@@ -54,6 +53,7 @@ relatedTo:
   - urn:ngm:class:nav2
   - urn:ngm:class:robot-operating-system
   - urn:ngm:class:kinematics
+  - urn:ngm:class:obstacle-avoidance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 

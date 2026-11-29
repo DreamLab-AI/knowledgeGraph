@@ -506,14 +506,6 @@
         "label": "Data Quality Assurance"
       },
       {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      },
-      {
-        "id": "urn:ngm:class:provenance-tracking",
-        "label": "Provenance Tracking"
-      },
-      {
         "id": "urn:ngm:class:open-license",
         "label": "Open License"
       },
@@ -524,6 +516,14 @@
       {
         "id": "urn:ngm:class:high-performance-computing",
         "label": "High-Performance Computing"
+      },
+      {
+        "id": "urn:ngm:class:networking-fabric",
+        "label": "Networking Fabric"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "enables": [
@@ -570,14 +570,6 @@
         "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
-      },
-      {
         "id": "urn:ngm:class:web-scraping",
         "label": "Web Scraping"
       },
@@ -590,8 +582,16 @@
         "label": "Data Centre"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:organisational-policy",
+        "label": "Organisational Policy"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       }
     ],
     "implements": [

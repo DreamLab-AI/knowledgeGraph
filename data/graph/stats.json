@@ -25,9 +25,9 @@
     "crossDomain": 676
   },
   "edges": {
-    "declared": 146365,
+    "declared": 146335,
     "declaredBackbone": 13216,
-    "declaredRelations": 133149,
+    "declaredRelations": 133119,
     "resolvable": 113811,
     "backbone": 12565,
     "relations": 101246

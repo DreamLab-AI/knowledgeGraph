@@ -181,10 +181,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:data-drift",
-        "label": "Data Drift"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       }
@@ -253,6 +249,10 @@
         "label": "Calibration"
       },
       {
+        "id": "urn:ngm:class:data-drift",
+        "label": "Data Drift"
+      },
+      {
         "id": "urn:ngm:class:explainability",
         "label": "Explainability"
       },
@@ -263,10 +263,6 @@
       {
         "id": "urn:ngm:class:robustness",
         "label": "Robustness"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

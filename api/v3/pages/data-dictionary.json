@@ -241,36 +241,36 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:apache-kafka",
-        "label": "Apache Kafka"
-      },
-      {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
-      },
-      {
-        "id": "urn:ngm:class:data-warehouse",
-        "label": "Data Warehouse"
-      },
-      {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-ownership",
+        "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
+      },
+      {
+        "id": "urn:ngm:class:data-storage",
+        "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:data-cataloguing",
+        "label": "Data Cataloguing"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:it-strategy",
+        "label": "IT Strategy"
       }
     ],
     "enables": [
@@ -309,14 +309,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -337,8 +329,16 @@
         "label": "Schema Evolution"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:organisational-policy",
+        "label": "Organisational Policy"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-integration",
+        "label": "Enterprise Integration"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "implements": [
@@ -565,6 +565,14 @@
         "label": "Active Metadata"
       },
       {
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:data-contracts",
         "label": "Data Contracts"
       },
@@ -573,24 +581,16 @@
         "label": "Data Fabric"
       },
       {
+        "id": "urn:ngm:class:data-lake",
+        "label": "Data Lake"
+      },
+      {
         "id": "urn:ngm:class:data-mesh",
         "label": "Data Mesh"
       },
       {
         "id": "urn:ngm:class:data-observability",
         "label": "Data Observability"
-      },
-      {
-        "id": "urn:ngm:class:dataops",
-        "label": "DataOps"
-      },
-      {
-        "id": "urn:ngm:class:feature-store",
-        "label": "Feature Store"
-      },
-      {
-        "id": "urn:ngm:class:master-data-management",
-        "label": "Master Data Management"
       }
     ]
   },

@@ -233,20 +233,20 @@
         "label": "Idempotency"
       },
       {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Monitoring System"
-      },
-      {
         "id": "urn:ngm:class:network-layer",
         "label": "Network Layer"
       },
       {
-        "id": "urn:ngm:class:storage-infrastructure",
-        "label": "Storage Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Time Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Failure Data Collection"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-risk-assessment",
+        "label": "Probabilistic Risk Assessment"
       }
     ],
     "enables": [
@@ -297,10 +297,6 @@
         "label": "Leader Election"
       },
       {
-        "id": "urn:ngm:class:write-ahead-logging",
-        "label": "Write-Ahead Log"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       },
@@ -315,6 +311,10 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocols"
       }
     ],
     "implements": [
@@ -561,12 +561,12 @@
         "label": "RAFT Consensus"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Log"
       },
       {
-        "id": "urn:ngm:class:byzantine-generals-problem",
-        "label": "Byzantine Generals Problem"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ]
   },

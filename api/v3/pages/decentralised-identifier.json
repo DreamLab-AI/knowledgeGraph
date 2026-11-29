@@ -94,18 +94,6 @@
         "label": "Public-Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:did-document",
-        "label": "DID Document"
-      },
-      {
-        "id": "urn:ngm:class:did-method",
-        "label": "DID Method"
-      },
-      {
-        "id": "urn:ngm:class:did-resolution",
-        "label": "DID Resolution"
-      },
-      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
       },
@@ -118,20 +106,12 @@
         "label": "Verifiable Data Registry"
       },
       {
-        "id": "urn:ngm:class:did-resolution",
-        "label": "DID Resolution Protocol"
-      },
-      {
         "id": "urn:ngm:class:public-key",
         "label": "Public Key"
       },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:did-resolver",
-        "label": "DID Resolver"
       },
       {
         "id": "urn:ngm:class:public-key-infrastructure",
@@ -478,6 +458,22 @@
       {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:did-document",
+        "label": "DID Document"
+      },
+      {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolution",
+        "label": "DID Resolution"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
       }
     ]
   },

@@ -185,10 +185,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
       }
@@ -345,6 +341,10 @@
         "label": "Performance Optimization"
       },
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
       },
@@ -359,10 +359,6 @@
       {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
       }
     ]
   },

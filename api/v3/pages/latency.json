@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:monitoring-system",
-        "label": "Monitoring System"
-      },
-      {
         "id": "urn:ngm:class:measurement-tools",
         "label": "Measurement Tools"
       },
@@ -80,10 +76,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing Protocol"
       },
       {
         "id": "urn:ngm:class:bandwidth",
@@ -176,6 +168,14 @@
       {
         "id": "urn:ngm:class:load-balancing",
         "label": "Load Balancing"
+      },
+      {
+        "id": "urn:ngm:class:monitoring-system",
+        "label": "Monitoring System"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       }
     ]
   },
@@ -269,20 +269,20 @@
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
       },
       {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
-      },
-      {
         "id": "urn:ngm:class:traffic-engineering",
         "label": "Traffic Engineering"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -325,12 +325,8 @@
         "label": "Packet Switching"
       },
       {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing"
       },
       {
         "id": "urn:ngm:class:optical-fibre",
@@ -517,12 +513,12 @@
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:network-topology",
-        "label": "Network Topology"
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       }
     ]
   },

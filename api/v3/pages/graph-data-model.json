@@ -34,10 +34,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:schema",
         "label": "Schema"
       }
@@ -91,6 +87,10 @@
       {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
       }
     ]
   },

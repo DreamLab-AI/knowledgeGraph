@@ -273,10 +273,6 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:trapdoor-function",
-        "label": "Trapdoor Function"
-      },
-      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
@@ -289,12 +285,16 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -601,16 +601,16 @@
         "label": "Transport Layer Security"
       },
       {
+        "id": "urn:ngm:class:trapdoor-function",
+        "label": "Trapdoor Function"
+      },
+      {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
       },
       {
         "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Blockchain Interoperability"
-      },
-      {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
       }
     ]
   },

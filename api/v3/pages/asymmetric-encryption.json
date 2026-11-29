@@ -54,14 +54,6 @@
         "label": "Mathematical Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Private Key Management"
-      },
-      {
-        "id": "urn:ngm:class:trapdoor-function",
-        "label": "Trapdoor Function"
-      },
-      {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
       }
@@ -100,10 +92,6 @@
       {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:hardware-security-module",
@@ -227,6 +215,10 @@
       {
         "id": "urn:ngm:class:certificate-transparency",
         "label": "Certificate Transparency"
+      },
+      {
+        "id": "urn:ngm:class:trapdoor-function",
+        "label": "Trapdoor Function"
       }
     ]
   },
@@ -336,10 +328,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -352,8 +340,12 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
+        "id": "urn:ngm:class:encryption-scheme",
+        "label": "Encryption Scheme"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       }
     ],
     "enables": [

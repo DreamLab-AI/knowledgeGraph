@@ -428,8 +428,8 @@
         "label": "Proof Theory"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
+        "id": "urn:ngm:class:formal-logic",
+        "label": "Formal Logic"
       }
     ],
     "enables": [
@@ -676,8 +676,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:mathematics",
-        "label": "Mathematics"
+        "id": "urn:ngm:class:formal-language",
+        "label": "Formal Language"
       }
     ]
   },

@@ -533,6 +533,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -559,10 +563,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
       }
     ]
   },

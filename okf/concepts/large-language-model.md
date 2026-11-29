@@ -27,7 +27,6 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:compute-infrastructure
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:distributed-training
   - urn:ngm:class:gpu-compute
   - urn:ngm:class:large-scale-datasets
   - urn:ngm:class:model-optimization
@@ -75,6 +74,7 @@ relatedTo:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:hallucination
+  - urn:ngm:class:distributed-training
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

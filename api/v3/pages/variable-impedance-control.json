@@ -227,12 +227,12 @@
         "label": "Virtual Dynamics Model"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
+      },
+      {
+        "id": "urn:ngm:class:sensor-input",
+        "label": "Sensor Input"
       }
     ],
     "enables": [

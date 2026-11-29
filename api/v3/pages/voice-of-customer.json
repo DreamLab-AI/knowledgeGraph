@@ -27,12 +27,7 @@
   "maturity": "draft",
   "relationships": {
     "hasPart": [],
-    "requires": [
-      {
-        "id": "urn:ngm:class:customer-experience-management",
-        "label": "Customer Experience Management"
-      }
-    ],
+    "requires": [],
     "enables": [],
     "dependsOn": [],
     "implements": [],
@@ -47,7 +42,12 @@
         "label": "Customer Experience"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:customer-experience-management",
+        "label": "Customer Experience Management"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {

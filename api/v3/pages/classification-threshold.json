@@ -508,16 +508,8 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
-      },
-      {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
       },
       {
         "id": "urn:ngm:class:ground-truth-labels",
@@ -526,6 +518,14 @@
       {
         "id": "urn:ngm:class:held-out-test-set",
         "label": "Held-Out Test Set"
+      },
+      {
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
+      },
+      {
+        "id": "urn:ngm:class:labelled-data",
+        "label": "Labelled Data"
       }
     ],
     "enables": [
@@ -568,18 +568,6 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -594,6 +582,18 @@
       {
         "id": "urn:ngm:class:utility-theory",
         "label": "Utility Theory"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:sampling-theory",
+        "label": "Sampling Theory"
       }
     ],
     "implements": [
@@ -812,6 +812,10 @@
         "label": "AI Ethics"
       },
       {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
+      },
+      {
         "id": "urn:ngm:class:ai-research-area",
         "label": "AI Research Area"
       },
@@ -822,10 +826,6 @@
       {
         "id": "urn:ngm:class:bias",
         "label": "Bias"
-      },
-      {
-        "id": "urn:ngm:class:bias-and-fairness",
-        "label": "Bias and Fairness"
       }
     ]
   },

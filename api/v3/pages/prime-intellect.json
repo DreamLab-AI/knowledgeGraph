@@ -738,12 +738,12 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
-      },
-      {
         "id": "urn:ngm:class:model-aggregation",
         "label": "Model Aggregation"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "implements": [

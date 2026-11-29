@@ -34,20 +34,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
-      },
-      {
-        "id": "urn:ngm:class:audit-mechanism",
-        "label": "Audit Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:documentation-standards",
-        "label": "Documentation Standards"
       },
       {
         "id": "urn:ngm:class:stakeholder-communication",
@@ -169,6 +157,18 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:audit-mechanism",
+        "label": "Audit Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:documentation-standards",
+        "label": "Documentation Standards"
+      },
+      {
+        "id": "urn:ngm:class:ai-model-card",
+        "label": "Model Card"
       }
     ]
   },

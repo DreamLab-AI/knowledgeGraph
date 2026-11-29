@@ -538,14 +538,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
       },
@@ -568,6 +560,14 @@
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ],
     "enables": [
@@ -834,16 +834,16 @@
         "label": "Ergonomics"
       },
       {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
+      },
+      {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
+      },
+      {
         "id": "urn:ngm:class:service-design",
         "label": "Service Design"
-      },
-      {
-        "id": "urn:ngm:class:algorithmic-accountability",
-        "label": "Algorithmic Accountability"
-      },
-      {
-        "id": "urn:ngm:class:content-discovery",
-        "label": "Content Discovery"
       }
     ]
   },

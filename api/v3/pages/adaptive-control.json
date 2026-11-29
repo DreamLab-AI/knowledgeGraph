@@ -555,6 +555,10 @@
         "label": "System Identification"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -573,10 +577,6 @@
       {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:machine-vision",
-        "label": "Machine Vision"
       }
     ]
   },

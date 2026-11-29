@@ -114,10 +114,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:gpu-cluster",
-        "label": "GPU Cluster"
-      },
-      {
         "id": "urn:ngm:class:tokeniser",
         "label": "Tokeniser"
       },
@@ -205,10 +201,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:scaling-laws",
-        "label": "Scaling Laws"
-      },
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
@@ -487,6 +479,14 @@
       {
         "id": "urn:ngm:class:distributed-training",
         "label": "Distributed Training"
+      },
+      {
+        "id": "urn:ngm:class:gpu-cluster",
+        "label": "GPU Cluster"
+      },
+      {
+        "id": "urn:ngm:class:scaling-laws",
+        "label": "Scaling Laws"
       }
     ]
   },
@@ -574,18 +574,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -598,12 +586,24 @@
         "label": "Optimisation Algorithm"
       },
       {
-        "id": "urn:ngm:class:deep-learning-framework",
-        "label": "Deep Learning Framework"
-      },
-      {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:model-architecture",
+        "label": "Model Architecture"
+      },
+      {
+        "id": "urn:ngm:class:common-crawl",
+        "label": "Common Crawl"
+      },
+      {
+        "id": "urn:ngm:class:self-supervised-learning",
+        "label": "Self-Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -654,10 +654,6 @@
         "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:batch-normalisation",
-        "label": "Batch Normalisation"
-      },
-      {
         "id": "urn:ngm:class:stochastic-gradient-descent",
         "label": "Stochastic Gradient Descent"
       },
@@ -672,6 +668,10 @@
       {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
       }
     ],
     "implements": [
@@ -906,8 +906,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
       }
     ]
   },

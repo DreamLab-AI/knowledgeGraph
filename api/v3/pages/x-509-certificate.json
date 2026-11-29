@@ -76,10 +76,6 @@
       {
         "id": "urn:ngm:class:certificate-revocation-list",
         "label": "Certificate Revocation List"
-      },
-      {
-        "id": "urn:ngm:class:online-certificate-status-protocol",
-        "label": "Online Certificate Status Protocol"
       }
     ],
     "implements": [
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:certificate-authority",
         "label": "Intermediate Certificate Authority"
+      },
+      {
+        "id": "urn:ngm:class:online-certificate-status-protocol",
+        "label": "Online Certificate Status Protocol"
       }
     ]
   },
@@ -409,10 +409,6 @@
         "label": "Certificate Transparency"
       },
       {
-        "id": "urn:ngm:class:online-certificate-status-protocol",
-        "label": "Online Certificate Status Protocol"
-      },
-      {
         "id": "urn:ngm:class:ai-security",
         "label": "AI Security"
       },
@@ -435,6 +431,10 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
+      },
+      {
+        "id": "urn:ngm:class:affective-computing",
+        "label": "Affective Computing"
       }
     ]
   },

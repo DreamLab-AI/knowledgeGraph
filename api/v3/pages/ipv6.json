@@ -390,6 +390,10 @@
         "label": "Communication Protocol"
       },
       {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -412,10 +416,6 @@
       {
         "id": "urn:ngm:class:infra-computing-and-cloud",
         "label": "Computing and Cloud"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ]
   },

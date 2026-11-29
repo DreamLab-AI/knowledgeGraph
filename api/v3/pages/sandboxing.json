@@ -249,12 +249,12 @@
         "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
-      },
-      {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "implements": [

@@ -33,16 +33,7 @@
     "hasPart": [],
     "requires": [],
     "enables": [],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:rb-0022-robot-dynamics",
-        "label": "rb 0022 robot dynamics"
-      },
-      {
-        "id": "urn:ngm:class:computed-torque-control",
-        "label": "Computed Torque Control"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
@@ -75,6 +66,14 @@
       {
         "id": "urn:ngm:class:rb-0067-force-torque-sensor",
         "label": "rb 0067 force torque sensor"
+      },
+      {
+        "id": "urn:ngm:class:computed-torque-control",
+        "label": "Computed Torque Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-0022-robot-dynamics",
+        "label": "rb 0022 robot dynamics"
       }
     ]
   },
@@ -190,8 +189,8 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [

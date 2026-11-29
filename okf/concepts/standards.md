@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:standards-compliance
   - urn:ngm:class:standards-conformance
 requires:
-  - urn:ngm:class:interoperability
   - urn:ngm:class:open-data
 enables:
   - urn:ngm:class:cross-platform-compatibility

@@ -236,14 +236,6 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -254,6 +246,14 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -310,10 +310,6 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
       }
     ],
     "implements": [
@@ -532,16 +528,16 @@
         "label": "Identity Provider"
       },
       {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
       },
       {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication"
       }
     ]
   },

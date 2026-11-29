@@ -242,10 +242,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator Output"
-      },
-      {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
       },
@@ -268,6 +264,10 @@
       {
         "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
         "label": "Localisation and Mapping"
+      },
+      {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -490,6 +490,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
@@ -516,10 +520,6 @@
       {
         "id": "urn:ngm:class:robo-navigation-and-planning",
         "label": "Navigation and Planning"
-      },
-      {
-        "id": "urn:ngm:class:robo-safety-and-standards",
-        "label": "Safety and Standards"
       }
     ]
   },

@@ -255,16 +255,16 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:random-number-generation",
         "label": "Random Number Generation"
       },
       {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
@@ -543,8 +543,8 @@
         "label": "Homomorphic Encryption"
       },
       {
-        "id": "urn:ngm:class:message-authentication-code",
-        "label": "Message Authentication Code"
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       }
     ]
   },

@@ -46,10 +46,6 @@
         "label": "CUDA"
       },
       {
-        "id": "urn:ngm:class:nvlink",
-        "label": "NVLink"
-      },
-      {
         "id": "urn:ngm:class:high-bandwidth-memory",
         "label": "High Bandwidth Memory"
       },
@@ -165,6 +161,10 @@
       {
         "id": "urn:ngm:class:model-parallelism",
         "label": "Model Parallelism"
+      },
+      {
+        "id": "urn:ngm:class:nvlink",
+        "label": "NVLink"
       }
     ]
   },

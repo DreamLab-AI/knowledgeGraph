@@ -779,12 +779,12 @@
         "label": "Financial Market Infrastructure"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
+      },
+      {
+        "id": "urn:ngm:class:api",
+        "label": "API"
       }
     ],
     "implements": [

@@ -394,10 +394,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:reward-signal",
-        "label": "Reward Signal"
-      },
-      {
         "id": "urn:ngm:class:dynamical-systems",
         "label": "Dynamical Systems"
       },
@@ -424,6 +420,10 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -726,16 +726,16 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
+        "id": "urn:ngm:class:reward-signal",
+        "label": "Reward Signal"
+      },
+      {
         "id": "urn:ngm:class:collective-intelligence",
         "label": "Collective Intelligence"
       },
       {
         "id": "urn:ngm:class:complex-adaptive-systems",
         "label": "Complex Adaptive Systems"
-      },
-      {
-        "id": "urn:ngm:class:emergence",
-        "label": "Emergence"
       }
     ]
   },

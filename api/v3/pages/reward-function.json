@@ -46,10 +46,6 @@
         "label": "State Space"
       },
       {
-        "id": "urn:ngm:class:action-space",
-        "label": "Action Space"
-      },
-      {
         "id": "urn:ngm:class:environment-model",
         "label": "Environment Model"
       }
@@ -174,6 +170,10 @@
       {
         "id": "urn:ngm:class:exploration-exploitation-tradeoff",
         "label": "Exploration Exploitation Tradeoff"
+      },
+      {
+        "id": "urn:ngm:class:action-space",
+        "label": "Action Space"
       }
     ]
   },
@@ -255,14 +255,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:reward-signal",
-        "label": "Reward Signal"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -281,6 +273,14 @@
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -575,12 +575,12 @@
         "label": "Multi-Agent System"
       },
       {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
+        "id": "urn:ngm:class:reward-signal",
+        "label": "Reward Signal"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
       }
     ]
   },

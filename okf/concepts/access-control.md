@@ -25,13 +25,9 @@ hasPart:
   - urn:ngm:class:policy-engine
   - urn:ngm:class:attribute-evaluation
 requires:
-  - urn:ngm:class:identity-management
   - urn:ngm:class:cryptography
-  - urn:ngm:class:authentication
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:trusted-timestamping
-  - urn:ngm:class:api-gateway
-  - urn:ngm:class:identity-provider
   - urn:ngm:class:metadata-management
   - urn:ngm:class:cryptographic-primitive
 enables:
@@ -125,6 +121,9 @@ relatedTo:
   - urn:ngm:class:secrets-management
   - urn:ngm:class:single-sign-on
   - urn:ngm:class:identity-management
+  - urn:ngm:class:api-gateway
+  - urn:ngm:class:authentication
+  - urn:ngm:class:identity-provider
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

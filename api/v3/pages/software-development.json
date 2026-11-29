@@ -110,10 +110,6 @@
         "label": "Containerisation"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
-      {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
       }
@@ -299,10 +295,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
       },
@@ -329,6 +321,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [

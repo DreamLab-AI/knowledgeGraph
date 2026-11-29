@@ -376,24 +376,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
-      {
         "id": "urn:ngm:class:graph-theory",
         "label": "Graph Theory"
-      },
-      {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
       },
       {
         "id": "urn:ngm:class:state-space",
@@ -406,6 +394,18 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       }
     ],
     "enables": [
@@ -664,12 +664,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -686,14 +694,6 @@
       {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Complexity Theory"
-      },
-      {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning",
-        "label": "Reinforcement Learning"
       }
     ]
   },

@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:differentiable-function
   - urn:ngm:class:activation-function
   - urn:ngm:class:loss-function
-  - urn:ngm:class:computation-graph
 enables:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:gradient-descent
@@ -35,7 +34,6 @@ enables:
   - urn:ngm:class:differentiable-architecture
   - urn:ngm:class:reinforcement-learning
 dependsOn:
-  - urn:ngm:class:computation-graph
   - urn:ngm:class:loss-function
 implements:
   - urn:ngm:class:backpropagation
@@ -70,6 +68,7 @@ relatedTo:
   - urn:ngm:class:numerical-methods
   - urn:ngm:class:automated-reasoning
   - urn:ngm:class:adam-optimiser
+  - urn:ngm:class:computation-graph
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

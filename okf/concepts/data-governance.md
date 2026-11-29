@@ -19,11 +19,7 @@ hasPart:
   - urn:ngm:class:data-classification
 requires:
   - urn:ngm:class:access-control
-  - urn:ngm:class:data-classification
   - urn:ngm:class:data-ownership
-  - urn:ngm:class:data-lineage
-  - urn:ngm:class:metadata-registry
-  - urn:ngm:class:data-catalogue
 enables:
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:data-interoperability
@@ -34,7 +30,6 @@ enables:
   - urn:ngm:class:compliance-monitoring
   - urn:ngm:class:regulatory-reporting
 dependsOn:
-  - urn:ngm:class:data-architecture
   - urn:ngm:class:organisational-policy
 contrastsWith:
   - urn:ngm:class:data-anarchy
@@ -65,6 +60,11 @@ relatedTo:
   - urn:ngm:class:data-protection
   - urn:ngm:class:ai-governance-framework
   - urn:ngm:class:data-ethics
+  - urn:ngm:class:data-architecture
+  - urn:ngm:class:data-catalogue
+  - urn:ngm:class:data-classification
+  - urn:ngm:class:data-lineage
+  - urn:ngm:class:metadata-registry
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

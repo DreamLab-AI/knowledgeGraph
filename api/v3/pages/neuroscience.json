@@ -47,12 +47,7 @@
         "label": "Neural Network"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -101,6 +96,10 @@
       {
         "id": "urn:ngm:class:perception",
         "label": "Perception"
+      },
+      {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
       }
     ]
   },

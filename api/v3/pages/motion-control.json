@@ -604,16 +604,16 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
-      },
-      {
         "id": "urn:ngm:class:z-transform",
         "label": "Z-Transform"
       },
       {
         "id": "urn:ngm:class:industrial-ethernet",
         "label": "Industrial Ethernet"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "implements": [
@@ -860,12 +860,12 @@
         "label": "Machine Vision"
       },
       {
-        "id": "urn:ngm:class:estimation-theory",
-        "label": "Estimation Theory"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:game-theory",
-        "label": "Game Theory"
+        "id": "urn:ngm:class:estimation-theory",
+        "label": "Estimation Theory"
       }
     ]
   },

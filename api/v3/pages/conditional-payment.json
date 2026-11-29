@@ -285,10 +285,6 @@
         "label": "Blockchain Consensus"
       },
       {
-        "id": "urn:ngm:class:blockchain-oracle",
-        "label": "Blockchain Oracle"
-      },
-      {
         "id": "urn:ngm:class:compiler",
         "label": "Compiler"
       },
@@ -307,6 +303,10 @@
       {
         "id": "urn:ngm:class:gas",
         "label": "Gas"
+      },
+      {
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
       }
     ],
     "enables": [
@@ -633,6 +633,10 @@
         "label": "Blockchain Network"
       },
       {
+        "id": "urn:ngm:class:blockchain-oracle",
+        "label": "Blockchain Oracle"
+      },
+      {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
       },
@@ -643,10 +647,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
       }
     ]
   },

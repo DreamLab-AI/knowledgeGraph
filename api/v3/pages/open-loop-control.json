@@ -421,6 +421,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -435,10 +439,6 @@
       {
         "id": "urn:ngm:class:machine-vision",
         "label": "Machine Vision"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
       }
     ]
   },

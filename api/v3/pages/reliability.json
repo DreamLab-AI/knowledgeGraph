@@ -33,10 +33,6 @@
         "label": "Monitoring"
       },
       {
-        "id": "urn:ngm:class:software-testing",
-        "label": "Software Testing"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -67,10 +63,6 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
-      },
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
       }
     ],
     "implements": [],
@@ -128,6 +120,14 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
+      },
+      {
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
       }
     ]
   },

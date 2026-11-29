@@ -293,16 +293,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -317,12 +309,20 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "enables": [
@@ -577,6 +577,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
@@ -589,6 +593,10 @@
         "label": "Numerical Methods"
       },
       {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
       },
@@ -599,14 +607,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

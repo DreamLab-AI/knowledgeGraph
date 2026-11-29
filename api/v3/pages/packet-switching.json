@@ -32,12 +32,7 @@
         "label": "Routing Protocol"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing Protocol"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:quality-of-service",
@@ -96,6 +91,10 @@
       {
         "id": "urn:ngm:class:store-and-forward-communication",
         "label": "Store-and-forward Communication"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       }
     ]
   },

@@ -312,10 +312,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -342,6 +338,10 @@
       {
         "id": "urn:ngm:class:model-deployment",
         "label": "Model Deployment"
+      },
+      {
+        "id": "urn:ngm:class:rest-api",
+        "label": "REST API"
       }
     ],
     "enables": [
@@ -628,6 +628,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -654,10 +658,6 @@
       {
         "id": "urn:ngm:class:model-registry",
         "label": "Model Registry"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

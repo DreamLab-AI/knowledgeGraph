@@ -40,12 +40,7 @@
         "label": "DNS"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing Protocol"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:tcp",
@@ -100,6 +95,10 @@
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:routing-protocol",
+        "label": "Routing Protocol"
       }
     ]
   },

@@ -208,10 +208,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-labelling",
-        "label": "Data Labelling"
-      },
-      {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
       },
@@ -224,8 +220,12 @@
         "label": "Generative Model"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -544,6 +544,10 @@
         "label": "Data Ethics"
       },
       {
+        "id": "urn:ngm:class:data-labelling",
+        "label": "Data Labelling"
+      },
+      {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
       },
@@ -558,10 +562,6 @@
       {
         "id": "urn:ngm:class:imbalanced-data",
         "label": "Imbalanced Data"
-      },
-      {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
       }
     ]
   },

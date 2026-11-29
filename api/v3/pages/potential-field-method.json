@@ -270,10 +270,6 @@
         "label": "Graph Search"
       },
       {
-        "id": "urn:ngm:class:obstacle-avoidance",
-        "label": "Obstacle Avoidance"
-      },
-      {
         "id": "urn:ngm:class:optimal-control",
         "label": "Optimal Control"
       },
@@ -482,6 +478,10 @@
         "label": "Nav2"
       },
       {
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
+      },
+      {
         "id": "urn:ngm:class:robot-operating-system",
         "label": "Robot Operating System"
       },
@@ -496,10 +496,6 @@
       {
         "id": "urn:ngm:class:task-planning",
         "label": "Task Planning"
-      },
-      {
-        "id": "urn:ngm:class:robo-actuation-and-control",
-        "label": "Actuation and Control"
       }
     ]
   },

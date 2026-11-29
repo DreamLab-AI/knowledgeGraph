@@ -47,10 +47,6 @@
       {
         "id": "urn:ngm:class:taxonomy",
         "label": "Taxonomy Development"
-      },
-      {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "Metadata Standard"
       }
     ],
     "enables": [
@@ -171,6 +167,10 @@
       {
         "id": "urn:ngm:class:knowledge-organization",
         "label": "Knowledge Organization"
+      },
+      {
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
       }
     ]
   },

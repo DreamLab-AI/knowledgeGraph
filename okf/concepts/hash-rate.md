@@ -21,7 +21,6 @@ enables:
   - urn:ngm:class:double-spend-prevention
 dependsOn:
   - urn:ngm:class:mining
-  - urn:ngm:class:mining-pool
   - urn:ngm:class:block-reward
 contrastsWith:
   - urn:ngm:class:proof-of-stake

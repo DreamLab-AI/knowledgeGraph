@@ -23,8 +23,6 @@ enables:
   - urn:ngm:class:real-world-asset-tokenisation
 dependsOn:
   - urn:ngm:class:oracle-network
-  - urn:ngm:class:automated-market-maker
-  - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:staking
 contrastsWith:
   - urn:ngm:class:price-discovery
@@ -43,6 +41,8 @@ relatedTo:
   - urn:ngm:class:flash-loan
   - urn:ngm:class:mev
   - urn:ngm:class:proof-of-reserves
+  - urn:ngm:class:automated-market-maker
+  - urn:ngm:class:decentralised-exchange
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:locking-script
   - urn:ngm:class:transaction-input
-  - urn:ngm:class:transaction-validation
 enables:
   - urn:ngm:class:bitcoin-proof-of-work-protocol
   - urn:ngm:class:transaction-validation
@@ -28,7 +27,6 @@ enables:
   - urn:ngm:class:wallet
 dependsOn:
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:transaction-validation
 implements:
   - urn:ngm:class:utxo-model
 contrastsWith:
@@ -62,6 +60,7 @@ relatedTo:
   - urn:ngm:class:double-spending
   - urn:ngm:class:mining
   - urn:ngm:class:cryptocurrency
+  - urn:ngm:class:transaction-validation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

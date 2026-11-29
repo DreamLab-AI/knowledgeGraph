@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:signature-validator
 requires:
   - urn:ngm:class:metadata
-  - urn:ngm:class:timestamp-authority
   - urn:ngm:class:digital-signature
 enables:
   - urn:ngm:class:compliance-audit
@@ -46,6 +45,7 @@ partOf:
   - urn:ngm:class:trust-framework
 relatedTo:
   - urn:ngm:class:data-lineage
+  - urn:ngm:class:timestamp-authority
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -200,10 +200,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:data-transformation",
         "label": "Data Transformation"
       },
@@ -230,6 +226,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -406,6 +406,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:data-standards",
         "label": "Data Standards"
       },
@@ -432,10 +436,6 @@
       {
         "id": "urn:ngm:class:spacecraft-integration",
         "label": "Spacecraft Integration"
-      },
-      {
-        "id": "urn:ngm:class:system-capability",
-        "label": "System Capability"
       }
     ]
   },

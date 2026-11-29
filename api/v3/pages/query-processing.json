@@ -160,10 +160,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:concurrency-control",
-        "label": "Concurrency Control"
-      },
-      {
         "id": "urn:ngm:class:data-integrity",
         "label": "Data Integrity"
       },
@@ -190,6 +186,10 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
       }
     ],
     "enables": [
@@ -227,10 +227,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:disaster-recovery",
-        "label": "Disaster Recovery"
-      },
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
@@ -426,6 +422,10 @@
         "label": "Cloud Database"
       },
       {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
+      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -442,12 +442,8 @@
         "label": "Data Warehouse"
       },
       {
-        "id": "urn:ngm:class:distributed-databases",
-        "label": "Distributed Database"
-      },
-      {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
+        "id": "urn:ngm:class:disaster-recovery",
+        "label": "Disaster Recovery"
       }
     ]
   },

@@ -36,12 +36,7 @@
         "label": "Data Link Layer"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:network-switch",
-        "label": "Network Switch"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:local-area-network",
@@ -140,6 +135,10 @@
       {
         "id": "urn:ngm:class:bandwidth",
         "label": "Bandwidth"
+      },
+      {
+        "id": "urn:ngm:class:network-switch",
+        "label": "Network Switch"
       }
     ]
   },

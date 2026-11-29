@@ -12,12 +12,8 @@ is-a:
 hasPart:
   - urn:ngm:class:stakeholder-analysis
   - urn:ngm:class:risk-assessment
-requires:
-  - urn:ngm:class:stakeholder-analysis
 enables:
   - urn:ngm:class:software-testing
-dependsOn:
-  - urn:ngm:class:stakeholder-analysis
 implements:
   - urn:ngm:class:quality-assurance
 bridgesTo:
@@ -34,6 +30,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:systems-engineering
   - urn:ngm:class:mission-design
+  - urn:ngm:class:stakeholder-analysis
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

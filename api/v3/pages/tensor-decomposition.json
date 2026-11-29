@@ -116,10 +116,6 @@
         "label": "Statistical Analysis"
       },
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
       },
@@ -314,16 +310,16 @@
         "label": "Tensor Processing Unit"
       },
       {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
       {
         "id": "urn:ngm:class:spectral-unmixing",
         "label": "Spectral Unmixing"
-      },
-      {
-        "id": "urn:ngm:class:statistics",
-        "label": "Statistics"
       }
     ]
   },

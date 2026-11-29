@@ -66,10 +66,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
         "id": "urn:ngm:class:uk-research-and-innovation",
         "label": "UK Research and Innovation"
       }
@@ -153,6 +149,10 @@
       {
         "id": "urn:ngm:class:carnegie-mellon-university",
         "label": "Carnegie Mellon University"
+      },
+      {
+        "id": "urn:ngm:class:alan-turing-institute",
+        "label": "Alan Turing Institute"
       }
     ]
   },

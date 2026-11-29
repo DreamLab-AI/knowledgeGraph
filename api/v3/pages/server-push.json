@@ -121,10 +121,6 @@
         "label": "Transport Layer Security"
       },
       {
-        "id": "urn:ngm:class:client-server-architecture",
-        "label": "Client-Server Architecture"
-      },
-      {
         "id": "urn:ngm:class:dns",
         "label": "DNS"
       },
@@ -143,6 +139,10 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
       }
     ],
     "enables": [
@@ -401,6 +401,10 @@
         "label": "Caching"
       },
       {
+        "id": "urn:ngm:class:client-server-architecture",
+        "label": "Client-Server Architecture"
+      },
+      {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
       },
@@ -411,10 +415,6 @@
       {
         "id": "urn:ngm:class:http2",
         "label": "HTTP/2"
-      },
-      {
-        "id": "urn:ngm:class:load-balancer",
-        "label": "Load Balancer"
       }
     ]
   },

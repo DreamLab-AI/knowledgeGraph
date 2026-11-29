@@ -31,10 +31,6 @@
       {
         "id": "urn:ngm:class:image-preprocessing",
         "label": "Image Preprocessing"
-      },
-      {
-        "id": "urn:ngm:class:ransac",
-        "label": "RANSAC"
       }
     ],
     "enables": [
@@ -139,6 +135,10 @@
       {
         "id": "urn:ngm:class:image-retrieval",
         "label": "Image Retrieval"
+      },
+      {
+        "id": "urn:ngm:class:ransac",
+        "label": "RANSAC"
       }
     ]
   },

@@ -504,16 +504,16 @@
         "label": "System Identification"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator Output"
+      },
+      {
         "id": "urn:ngm:class:control-theory",
         "label": "Control Theory"
       },
       {
         "id": "urn:ngm:class:impedance-control",
         "label": "Impedance Control"
-      },
-      {
-        "id": "urn:ngm:class:kinematics",
-        "label": "Kinematics"
       }
     ]
   },

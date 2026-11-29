@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
         "id": "urn:ngm:class:compliance",
         "label": "Compliance Programme"
       },
@@ -146,6 +142,10 @@
       {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
       }
     ]
   },

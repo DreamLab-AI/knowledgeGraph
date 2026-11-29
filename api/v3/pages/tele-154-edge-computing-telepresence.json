@@ -220,12 +220,12 @@
         "label": "Container Runtime"
       },
       {
-        "id": "urn:ngm:class:edge-orchestration",
-        "label": "Edge Orchestration"
-      },
-      {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:latency-management-protocol",
+        "label": "Latency Management"
       }
     ],
     "enables": [
@@ -292,8 +292,8 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:network-function-virtualization",
-        "label": "Network Function Virtualisation"
+        "id": "urn:ngm:class:software-defined-networking",
+        "label": "Software-Defined Networking"
       }
     ],
     "implements": [

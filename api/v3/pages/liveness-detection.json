@@ -331,12 +331,12 @@
         "label": "Capture Device"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Mechanism"
-      },
-      {
         "id": "urn:ngm:class:database-lookup",
         "label": "Database Lookup"
+      },
+      {
+        "id": "urn:ngm:class:identity-evidence",
+        "label": "Identity Evidence"
       }
     ],
     "enables": [
@@ -655,6 +655,10 @@
         "label": "Privacy-Preserving Authentication"
       },
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Mechanism"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -665,10 +669,6 @@
       {
         "id": "urn:ngm:class:digital-identity-wallet",
         "label": "Digital Identity Wallet"
-      },
-      {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
       }
     ]
   },

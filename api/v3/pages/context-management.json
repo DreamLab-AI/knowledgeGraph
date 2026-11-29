@@ -275,10 +275,6 @@
         "label": "Compute Infrastructure"
       },
       {
-        "id": "urn:ngm:class:distributed-training",
-        "label": "Distributed Training"
-      },
-      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
@@ -301,6 +297,10 @@
       {
         "id": "urn:ngm:class:pretraining",
         "label": "Pretraining"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -619,6 +619,10 @@
         "label": "Constitutional AI"
       },
       {
+        "id": "urn:ngm:class:distributed-training",
+        "label": "Distributed Training"
+      },
+      {
         "id": "urn:ngm:class:fine-tuning",
         "label": "Fine-Tuning"
       },
@@ -637,10 +641,6 @@
       {
         "id": "urn:ngm:class:agent",
         "label": "Agent"
-      },
-      {
-        "id": "urn:ngm:class:agentic-ai",
-        "label": "Agentic AI"
       }
     ]
   },

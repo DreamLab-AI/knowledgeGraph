@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:identity-governance-and-administration
 requires:
   - urn:ngm:class:cryptography
-  - urn:ngm:class:digital-certificate
 enables:
   - urn:ngm:class:access-control
   - urn:ngm:class:zero-trust-architecture
@@ -48,6 +47,7 @@ relatedTo:
   - urn:ngm:class:identity-management
   - urn:ngm:class:cybersecurity
   - urn:ngm:class:data-governance
+  - urn:ngm:class:digital-certificate
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

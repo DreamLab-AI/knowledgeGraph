@@ -26,7 +26,6 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:loss-function
   - urn:ngm:class:neural-network
-  - urn:ngm:class:transformer-architecture
   - urn:ngm:class:gpu-computing
 enables:
   - urn:ngm:class:semantic-search
@@ -44,12 +43,8 @@ enables:
   - urn:ngm:class:zero-shot-learning
   - urn:ngm:class:knowledge-graph
 dependsOn:
-  - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:encoder
   - urn:ngm:class:loss-function
-  - urn:ngm:class:contrastive-learning
   - urn:ngm:class:backpropagation
-  - urn:ngm:class:attention-mechanism
 implements:
   - urn:ngm:class:contrastive-learning
   - urn:ngm:class:self-supervised-learning
@@ -116,6 +111,10 @@ relatedTo:
   - urn:ngm:class:latent-diffusion
   - urn:ngm:class:fine-tuning
   - urn:ngm:class:natural-language-processing
+  - urn:ngm:class:attention-mechanism
+  - urn:ngm:class:contrastive-learning
+  - urn:ngm:class:encoder
+  - urn:ngm:class:transformer-architecture
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:ip-addressing",
         "label": "IP Addressing"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       }
     ],
     "enables": [
@@ -204,6 +200,10 @@
       {
         "id": "urn:ngm:class:security",
         "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ]
   },

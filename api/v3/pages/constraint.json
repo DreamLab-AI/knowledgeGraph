@@ -360,10 +360,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -388,8 +384,12 @@
         "label": "Temporal Logic"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       }
     ],
     "enables": [
@@ -618,6 +618,10 @@
         "label": "AI Application"
       },
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
       },
@@ -640,10 +644,6 @@
       {
         "id": "urn:ngm:class:responsible-ai",
         "label": "Responsible AI"
-      },
-      {
-        "id": "urn:ngm:class:audit-trail",
-        "label": "Audit Trail"
       }
     ]
   },

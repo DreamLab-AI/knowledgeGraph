@@ -129,10 +129,6 @@
         "label": "Acoustic Model"
       },
       {
-        "id": "urn:ngm:class:audio-driver",
-        "label": "Audio Driver"
-      },
-      {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
@@ -317,6 +313,10 @@
         "label": "Ambisonics"
       },
       {
+        "id": "urn:ngm:class:audio-driver",
+        "label": "Audio Driver"
+      },
+      {
         "id": "urn:ngm:class:audio-processing-system",
         "label": "Audio Processing System"
       },
@@ -339,10 +339,6 @@
       {
         "id": "urn:ngm:class:gravitational-wave",
         "label": "Gravitational Wave"
-      },
-      {
-        "id": "urn:ngm:class:noise-reduction",
-        "label": "Noise Reduction"
       }
     ]
   },

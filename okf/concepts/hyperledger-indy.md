@@ -29,7 +29,6 @@ hasPart:
   - urn:ngm:class:genesis-transaction-file
 requires:
   - urn:ngm:class:cryptographic-accumulator
-  - urn:ngm:class:hyperledger-aries
   - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:steward-network
   - urn:ngm:class:genesis-pool-configuration

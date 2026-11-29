@@ -159,10 +159,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Protocols"
       },
@@ -189,6 +185,10 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "enables": [

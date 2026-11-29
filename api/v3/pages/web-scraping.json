@@ -147,10 +147,6 @@
         "label": "Distributed Storage"
       },
       {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
@@ -173,6 +169,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -343,6 +343,10 @@
         "label": "Feature Store"
       },
       {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
+      },
+      {
         "id": "urn:ngm:class:monitoring-dashboard",
         "label": "Monitoring Dashboard"
       },
@@ -353,10 +357,6 @@
       {
         "id": "urn:ngm:class:data-product-version",
         "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ]
   },

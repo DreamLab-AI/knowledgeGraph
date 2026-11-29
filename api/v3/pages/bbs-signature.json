@@ -261,10 +261,6 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:trapdoor-function",
-        "label": "Trapdoor Function"
-      },
-      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
@@ -275,6 +271,10 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -315,10 +315,6 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:number-theory",

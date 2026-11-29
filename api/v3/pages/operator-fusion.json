@@ -195,10 +195,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:knowledge-distillation",
-        "label": "Knowledge Distillation"
-      },
-      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
       },
@@ -225,6 +221,10 @@
       {
         "id": "urn:ngm:class:networking-fabric",
         "label": "Networking Fabric"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -515,6 +515,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:knowledge-distillation",
+        "label": "Knowledge Distillation"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -541,10 +545,6 @@
       {
         "id": "urn:ngm:class:model-registry",
         "label": "Model Registry"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

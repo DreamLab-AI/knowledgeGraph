@@ -42,7 +42,6 @@ dependsOn:
   - urn:ngm:class:cross-validation
   - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:probability-calibration
-  - urn:ngm:class:classification-threshold
 implements:
   - urn:ngm:class:pac-learning
   - urn:ngm:class:statistical-decision-theory
@@ -98,6 +97,7 @@ relatedTo:
   - urn:ngm:class:continual-learning
   - urn:ngm:class:auto-ml
   - urn:ngm:class:ensemble-methods
+  - urn:ngm:class:classification-threshold
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

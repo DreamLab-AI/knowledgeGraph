@@ -38,10 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:character-rigging",
-        "label": "Character Rigging"
-      },
-      {
         "id": "urn:ngm:class:character-model",
         "label": "Character Model"
       }
@@ -108,6 +104,10 @@
       {
         "id": "urn:ngm:class:computer-graphics",
         "label": "Computer Graphics"
+      },
+      {
+        "id": "urn:ngm:class:character-rigging",
+        "label": "Character Rigging"
       }
     ]
   },

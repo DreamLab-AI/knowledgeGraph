@@ -154,10 +154,6 @@
         "label": "Time Synchronization Service"
       },
       {
-        "id": "urn:ngm:class:siem",
-        "label": "SIEM"
-      },
-      {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       }
@@ -319,6 +315,10 @@
       {
         "id": "urn:ngm:class:evidence-management",
         "label": "Evidence Management"
+      },
+      {
+        "id": "urn:ngm:class:siem",
+        "label": "SIEM"
       }
     ]
   },

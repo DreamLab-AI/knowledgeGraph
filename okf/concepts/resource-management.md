@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:fault-tolerance
 dependsOn:
   - urn:ngm:class:virtualisation
-  - urn:ngm:class:containerisation
 implements:
   - urn:ngm:class:quality-of-service
   - urn:ngm:class:service-level-agreement
@@ -46,6 +45,7 @@ relatedTo:
   - urn:ngm:class:content-delivery-network
   - urn:ngm:class:cost-optimisation
   - urn:ngm:class:devops
+  - urn:ngm:class:containerisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

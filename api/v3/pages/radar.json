@@ -225,10 +225,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
       },
@@ -255,6 +251,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -471,6 +471,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
+      },
+      {
         "id": "urn:ngm:class:data-acquisition",
         "label": "Data Acquisition"
       },
@@ -497,10 +501,6 @@
       {
         "id": "urn:ngm:class:printed-circuit-board",
         "label": "Printed Circuit Board"
-      },
-      {
-        "id": "urn:ngm:class:system-on-chip",
-        "label": "System-on-Chip"
       }
     ]
   },

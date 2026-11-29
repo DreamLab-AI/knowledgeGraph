@@ -210,10 +210,6 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:authentication-mechanism",
-        "label": "Authentication Mechanism"
-      },
-      {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
@@ -236,6 +232,10 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -426,6 +426,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:authentication-mechanism",
+        "label": "Authentication Mechanism"
+      },
+      {
         "id": "urn:ngm:class:endpoint-security",
         "label": "Endpoint Security"
       },
@@ -452,10 +456,6 @@
       {
         "id": "urn:ngm:class:ground-station",
         "label": "Ground Station"
-      },
-      {
-        "id": "urn:ngm:class:privacy",
-        "label": "Privacy"
       }
     ]
   },

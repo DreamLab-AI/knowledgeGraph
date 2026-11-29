@@ -424,10 +424,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -454,6 +450,10 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:documentation",
+        "label": "Documentation"
       }
     ],
     "enables": [
@@ -491,10 +491,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
@@ -744,6 +740,10 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -758,10 +758,6 @@
       {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
-      },
-      {
-        "id": "urn:ngm:class:refactoring",
-        "label": "Refactoring"
       }
     ]
   },

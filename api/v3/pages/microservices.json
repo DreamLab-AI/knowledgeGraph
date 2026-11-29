@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:continuous-integration",
         "label": "Continuous Integration and Delivery"
-      },
-      {
-        "id": "urn:ngm:class:distributed-tracing",
-        "label": "Distributed Tracing"
       }
     ],
     "enables": [
@@ -211,6 +207,10 @@
       {
         "id": "urn:ngm:class:circuit-breaker-pattern",
         "label": "Circuit Breaker Pattern"
+      },
+      {
+        "id": "urn:ngm:class:distributed-tracing",
+        "label": "Distributed Tracing"
       }
     ]
   },

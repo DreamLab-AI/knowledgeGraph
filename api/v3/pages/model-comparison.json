@@ -209,10 +209,6 @@
         "label": "Annotation Schema"
       },
       {
-        "id": "urn:ngm:class:evaluation-harness",
-        "label": "Evaluation Protocol"
-      },
-      {
         "id": "urn:ngm:class:ground-truth-labels",
         "label": "Ground Truth Label"
       },
@@ -221,20 +217,24 @@
         "label": "Test Dataset"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
       },
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
-      },
-      {
         "id": "urn:ngm:class:held-out-test-set",
         "label": "Held-Out Test Set"
+      },
+      {
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
+      },
+      {
+        "id": "urn:ngm:class:labelled-data",
+        "label": "Labelled Data"
+      },
+      {
+        "id": "urn:ngm:class:prompt-sensitivity",
+        "label": "Prompt Sensitivity"
       }
     ],
     "enables": [
@@ -289,20 +289,20 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:data-pipeline",
+        "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:feature-engineering",
+        "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:audit-logging",
+        "label": "Logging"
       }
     ],
     "implements": [
@@ -529,16 +529,16 @@
         "label": "Distributional Shift"
       },
       {
+        "id": "urn:ngm:class:evaluation-harness",
+        "label": "Evaluation Protocol"
+      },
+      {
         "id": "urn:ngm:class:goodharts-law",
         "label": "Goodhart's Law"
       },
       {
         "id": "urn:ngm:class:ai-benchmark-epistemological-critique",
         "label": "AI Benchmark Epistemological Critique"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ]
   },

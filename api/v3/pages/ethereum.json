@@ -933,12 +933,12 @@
         "label": "Blockchain Protocol"
       },
       {
-        "id": "urn:ngm:class:eclipse-attack",
-        "label": "Eclipse Attack"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:finality",
-        "label": "Finality"
+        "id": "urn:ngm:class:eclipse-attack",
+        "label": "Eclipse Attack"
       }
     ]
   },

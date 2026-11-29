@@ -131,14 +131,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:deterministic-execution",
-        "label": "Deterministic Execution"
-      },
-      {
-        "id": "urn:ngm:class:gas-metering",
-        "label": "Gas Metering"
-      },
-      {
         "id": "urn:ngm:class:sandboxed-execution",
         "label": "Sandboxed Execution"
       },
@@ -161,6 +153,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -325,8 +321,16 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:deterministic-execution",
+        "label": "Deterministic Execution"
+      },
+      {
         "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
         "label": "Ethereum Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:gas-metering",
+        "label": "Gas Metering"
       },
       {
         "id": "urn:ngm:class:smart-contract-execution",
@@ -347,14 +351,6 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ]
   },

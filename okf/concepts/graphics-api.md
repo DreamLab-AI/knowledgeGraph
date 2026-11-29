@@ -27,7 +27,6 @@ requires:
   - urn:ngm:class:device-drivers
   - urn:ngm:class:gpu
   - urn:ngm:class:operating-system
-  - urn:ngm:class:shader-language
   - urn:ngm:class:driver-compiler
 enables:
   - urn:ngm:class:cross-platform-rendering

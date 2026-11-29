@@ -31,10 +31,6 @@
       {
         "id": "urn:ngm:class:requirements-engineering",
         "label": "Requirements Engineering"
-      },
-      {
-        "id": "urn:ngm:class:impact-assessment",
-        "label": "Impact Assessment"
       }
     ],
     "enables": [
@@ -106,6 +102,10 @@
       {
         "id": "urn:ngm:class:stakeholder-theory",
         "label": "Stakeholder Theory"
+      },
+      {
+        "id": "urn:ngm:class:impact-assessment",
+        "label": "Impact Assessment"
       }
     ]
   },

@@ -433,16 +433,16 @@
         "label": "Timestamp"
       },
       {
-        "id": "urn:ngm:class:timestamp-authority",
-        "label": "Timestamp Authority"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:data-security",
         "label": "Data Security"
+      },
+      {
+        "id": "urn:ngm:class:data-storage",
+        "label": "Data Storage"
       }
     ],
     "enables": [
@@ -701,16 +701,16 @@
         "label": "Provenance Tracking"
       },
       {
+        "id": "urn:ngm:class:timestamp-authority",
+        "label": "Timestamp Authority"
+      },
+      {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
       },
       {
         "id": "urn:ngm:class:data-product-version",
         "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ]
   },

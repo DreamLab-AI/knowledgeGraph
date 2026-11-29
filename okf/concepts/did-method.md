@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:decentralised-identity
 requires:
   - urn:ngm:class:decentralised-identifier
-  - urn:ngm:class:did-document
   - urn:ngm:class:verifiable-data-registry
   - urn:ngm:class:public-key-infrastructure
 enables:
@@ -40,6 +39,7 @@ relatedTo:
   - urn:ngm:class:did-resolver
   - urn:ngm:class:digital-identity-wallet
   - urn:ngm:class:zero-knowledge-proof
+  - urn:ngm:class:did-document
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

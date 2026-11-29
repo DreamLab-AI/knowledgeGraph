@@ -145,8 +145,8 @@
         "label": "Data Protection Officer"
       },
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [

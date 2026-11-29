@@ -92,36 +92,7 @@
         "label": "Quality Scorecard"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:apache-kafka",
-        "label": "Apache Kafka"
-      },
-      {
-        "id": "urn:ngm:class:data-warehouse",
-        "label": "Data Warehouse"
-      },
-      {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
-      },
-      {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:data-lake",
-        "label": "Data Lake"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:data-discovery",
@@ -168,14 +139,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
       },
       {
         "id": "urn:ngm:class:schema-evolution",
@@ -395,6 +358,34 @@
       {
         "id": "urn:ngm:class:master-data-management",
         "label": "Master Data Management"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:apache-kafka",
+        "label": "Apache Kafka"
+      },
+      {
+        "id": "urn:ngm:class:data-lake",
+        "label": "Data Lake"
+      },
+      {
+        "id": "urn:ngm:class:data-warehouse",
+        "label": "Data Warehouse"
+      },
+      {
+        "id": "urn:ngm:class:event-streaming",
+        "label": "Event Streaming"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       }
     ]
   },
@@ -517,16 +508,16 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:data-ownership",
+        "label": "Data Ownership"
       },
       {
-        "id": "urn:ngm:class:data-classification",
-        "label": "Data Classification"
+        "id": "urn:ngm:class:metadata",
+        "label": "Metadata"
       },
       {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
+        "id": "urn:ngm:class:content-strategy",
+        "label": "Content Strategy"
       }
     ],
     "enables": [
@@ -565,18 +556,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
       },
@@ -595,6 +574,18 @@
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "implements": [

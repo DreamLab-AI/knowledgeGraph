@@ -419,10 +419,6 @@
         "label": "Graph Theory"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
-      },
-      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
       },
@@ -445,6 +441,10 @@
       {
         "id": "urn:ngm:class:training-dataset",
         "label": "Labeled Dataset"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -731,6 +731,10 @@
         "label": "Constraint"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
@@ -741,10 +745,6 @@
       {
         "id": "urn:ngm:class:probabilistic-reasoning",
         "label": "Probabilistic Reasoning"
-      },
-      {
-        "id": "urn:ngm:class:machine-translation",
-        "label": "Machine Translation"
       }
     ]
   },

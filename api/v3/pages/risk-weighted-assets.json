@@ -29,10 +29,6 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:capital-adequacy",
-        "label": "Capital Adequacy"
-      },
-      {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
       }
@@ -104,6 +100,10 @@
       {
         "id": "urn:ngm:class:financial-regulation",
         "label": "Financial Regulation"
+      },
+      {
+        "id": "urn:ngm:class:capital-adequacy",
+        "label": "Capital Adequacy"
       }
     ]
   },

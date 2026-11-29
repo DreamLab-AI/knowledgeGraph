@@ -253,20 +253,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
@@ -281,8 +269,20 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       }
     ],
     "enables": [
@@ -541,6 +541,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
@@ -563,14 +571,6 @@
       {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
-      },
-      {
-        "id": "urn:ngm:class:ethereum",
-        "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:layer-2-scaling",
-        "label": "Layer 2 Scaling"
       }
     ]
   },

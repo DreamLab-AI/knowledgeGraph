@@ -10,8 +10,6 @@ quality: 0.65
 is-a:
   - urn:ngm:class:computing-infrastructure
 requires:
-  - urn:ngm:class:gas-metering
-  - urn:ngm:class:deterministic-execution
   - urn:ngm:class:sandboxed-execution
 enables:
   - urn:ngm:class:smart-contract
@@ -40,6 +38,8 @@ relatedTo:
   - urn:ngm:class:smart-contract-execution
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:web-assembly
+  - urn:ngm:class:deterministic-execution
+  - urn:ngm:class:gas-metering
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

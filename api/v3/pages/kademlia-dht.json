@@ -224,10 +224,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -238,6 +234,10 @@
       {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Clock Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -468,6 +468,10 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
@@ -478,10 +482,6 @@
       {
         "id": "urn:ngm:class:distributed-systems-security",
         "label": "Distributed Systems Security"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-theory",
-        "label": "Distributed Systems Theory"
       }
     ]
   },

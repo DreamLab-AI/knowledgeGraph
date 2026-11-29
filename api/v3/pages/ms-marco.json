@@ -226,12 +226,12 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-labelling",
-        "label": "Data Labelling"
-      },
-      {
         "id": "urn:ngm:class:data-preprocessing",
         "label": "Data Preprocessing"
+      },
+      {
+        "id": "urn:ngm:class:data-cleaning",
+        "label": "Data Cleaning"
       }
     ],
     "enables": [
@@ -298,8 +298,8 @@
         "label": "Data Collection"
       },
       {
-        "id": "urn:ngm:class:training-data-repository",
-        "label": "Training Data Repository"
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
       }
     ],
     "implements": [

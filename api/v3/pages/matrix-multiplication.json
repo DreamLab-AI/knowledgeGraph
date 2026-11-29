@@ -151,10 +151,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
       },
@@ -260,6 +256,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"

@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:physical-layer
 requires:
   - urn:ngm:class:ip-addressing
-  - urn:ngm:class:dns
   - urn:ngm:class:network-interface
 enables:
   - urn:ngm:class:peer-to-peer-network
@@ -45,6 +44,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:network-security
   - urn:ngm:class:quality-of-service
+  - urn:ngm:class:dns
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:12:19Z"}
 ---
 

@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:demonstration-data
   - urn:ngm:class:preference-dataset
 requires:
-  - urn:ngm:class:supervised-fine-tuning
   - urn:ngm:class:human-annotator
 enables:
   - urn:ngm:class:reward-model
@@ -39,6 +38,7 @@ relatedTo:
   - urn:ngm:class:model-performance
   - urn:ngm:class:bias-mitigation-techniques
   - urn:ngm:class:instruction-following
+  - urn:ngm:class:supervised-fine-tuning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:59:51Z"}
 ---
 

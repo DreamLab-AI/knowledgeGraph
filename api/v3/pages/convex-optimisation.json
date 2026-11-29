@@ -405,16 +405,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:mathematical-foundations",
@@ -429,12 +421,20 @@
         "label": "Mathematical Reasoning"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
         "id": "urn:ngm:class:floating-point-arithmetic",
         "label": "Floating-Point Arithmetic"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -701,12 +701,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
       {
         "id": "urn:ngm:class:numerical-methods",
         "label": "Numerical Methods"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:supply-chain-management",
@@ -723,14 +731,6 @@
       {
         "id": "urn:ngm:class:mathematical-foundations",
         "label": "Mathematical Foundations"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-hard-problems",
-        "label": "Mathematical Hard Problems"
-      },
-      {
-        "id": "urn:ngm:class:mathematical-reasoning",
-        "label": "Mathematical Reasoning"
       }
     ]
   },

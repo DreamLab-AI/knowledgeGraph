@@ -207,10 +207,6 @@
         "label": "Distributed Computing"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
         "id": "urn:ngm:class:open-source-software",
         "label": "Open Source Software"
       }
@@ -431,12 +427,12 @@
         "label": "Earth Observation Data Cube"
       },
       {
-        "id": "urn:ngm:class:multi-cloud",
-        "label": "Multi-Cloud"
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:multi-cloud",
+        "label": "Multi-Cloud"
       }
     ]
   },

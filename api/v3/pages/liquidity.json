@@ -38,14 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:market-depth",
-        "label": "Market Depth"
-      },
-      {
-        "id": "urn:ngm:class:bid-ask-spread",
-        "label": "Bid-Ask Spread"
-      },
-      {
         "id": "urn:ngm:class:liquidity-provider",
         "label": "Liquidity Provider"
       },
@@ -72,12 +64,7 @@
         "label": "Token Swap"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:market-making",
-        "label": "Market Making"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -133,6 +120,18 @@
       {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
+      },
+      {
+        "id": "urn:ngm:class:bid-ask-spread",
+        "label": "Bid-Ask Spread"
+      },
+      {
+        "id": "urn:ngm:class:market-depth",
+        "label": "Market Depth"
+      },
+      {
+        "id": "urn:ngm:class:market-making",
+        "label": "Market Making"
       }
     ]
   },

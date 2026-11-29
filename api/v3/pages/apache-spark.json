@@ -278,10 +278,6 @@
       {
         "id": "urn:ngm:class:two-generals-problem",
         "label": "Two Generals Problem"
-      },
-      {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
       }
     ],
     "implements": [
@@ -498,8 +494,8 @@
         "label": "Peer-to-Peer Computing"
       },
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ]
   },

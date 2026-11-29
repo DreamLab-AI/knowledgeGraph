@@ -146,16 +146,16 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
       },
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -193,10 +193,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
       {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"

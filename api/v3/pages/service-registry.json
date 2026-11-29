@@ -32,12 +32,7 @@
         "label": "API Gateway"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:service-discovery",
-        "label": "Service Discovery"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:service-discovery",
@@ -93,6 +88,10 @@
       {
         "id": "urn:ngm:class:orchestration",
         "label": "Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:service-discovery",
+        "label": "Service Discovery"
       }
     ]
   },

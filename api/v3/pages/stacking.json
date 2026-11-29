@@ -142,10 +142,6 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
       },
@@ -156,6 +152,10 @@
       {
         "id": "urn:ngm:class:data-curation",
         "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "enables": [
@@ -430,8 +430,8 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
       }
     ]
   },

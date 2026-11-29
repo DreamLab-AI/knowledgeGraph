@@ -18,7 +18,6 @@ hasPart:
   - urn:ngm:class:compliance-framework
   - urn:ngm:class:compliance-audit-trail
 requires:
-  - urn:ngm:class:ai-impact-assessment
   - urn:ngm:class:human-oversight
   - urn:ngm:class:ai-audit
 relatedTo:
@@ -27,6 +26,7 @@ relatedTo:
   - urn:ngm:class:data-protection
   - urn:ngm:class:ai-governance
   - urn:ngm:class:compliance
+  - urn:ngm:class:ai-impact-assessment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

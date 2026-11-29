@@ -165,10 +165,6 @@
         "label": "Calculus"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
         "id": "urn:ngm:class:floating-point-arithmetic",
         "label": "Floating-Point Arithmetic"
       },
@@ -179,6 +175,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -319,6 +319,10 @@
       {
         "id": "urn:ngm:class:convex-optimisation",
         "label": "Convex Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       },
       {
         "id": "urn:ngm:class:monte-carlo-methods",

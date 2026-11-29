@@ -72,16 +72,7 @@
         "label": "Regulatory Compliance"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -175,6 +166,14 @@
       {
         "id": "urn:ngm:class:measurement-accuracy",
         "label": "Measurement Accuracy"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
+      },
+      {
+        "id": "urn:ngm:class:etl-pipeline",
+        "label": "ETL"
       }
     ]
   },
@@ -412,10 +411,6 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
         "id": "urn:ngm:class:information-management",
         "label": "Information Management"
       },
@@ -430,6 +425,10 @@
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
       }
     ]
   },

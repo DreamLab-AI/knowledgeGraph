@@ -230,10 +230,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:model-based-systems-engineering",
         "label": "Model-Based Systems Engineering"
       },
@@ -260,6 +256,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -420,6 +420,10 @@
         "label": "Complexity Theory"
       },
       {
+        "id": "urn:ngm:class:configuration-management",
+        "label": "Configuration Management"
+      },
+      {
         "id": "urn:ngm:class:lifecycle-management",
         "label": "Lifecycle Management"
       },
@@ -442,10 +446,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

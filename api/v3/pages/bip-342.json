@@ -31,10 +31,6 @@
       {
         "id": "urn:ngm:class:bip-340-schnorr-keypair",
         "label": "BIP-340 Schnorr Keypair"
-      },
-      {
-        "id": "urn:ngm:class:bip-341",
-        "label": "BIP-341"
       }
     ],
     "enables": [
@@ -129,6 +125,10 @@
       {
         "id": "urn:ngm:class:bip-340-schnorr-keypair",
         "label": "BIP-340 Schnorr Keypair"
+      },
+      {
+        "id": "urn:ngm:class:bip-341",
+        "label": "BIP-341"
       }
     ]
   },

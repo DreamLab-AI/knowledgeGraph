@@ -302,10 +302,6 @@
         "label": "Network Transport"
       },
       {
-        "id": "urn:ngm:class:serialisation",
-        "label": "Serialisation"
-      },
-      {
         "id": "urn:ngm:class:bandwidth",
         "label": "Bandwidth Constraints"
       },
@@ -316,6 +312,10 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency Tolerance"
       }
     ],
     "enables": [

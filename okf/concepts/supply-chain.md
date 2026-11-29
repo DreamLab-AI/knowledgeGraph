@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:demand-forecasting
 requires:
   - urn:ngm:class:provenance-tracking
-  - urn:ngm:class:logistics-optimisation
   - urn:ngm:class:risk-management
 enables:
   - urn:ngm:class:just-in-time-manufacturing
@@ -25,7 +24,6 @@ enables:
   - urn:ngm:class:trade-compliance
   - urn:ngm:class:sustainability-reporting
 dependsOn:
-  - urn:ngm:class:enterprise-resource-planning
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:data-integration
 contrastsWith:
@@ -79,6 +77,8 @@ relatedTo:
   - urn:ngm:class:global-trade
   - urn:ngm:class:international-trade
   - urn:ngm:class:data-management
+  - urn:ngm:class:enterprise-resource-planning
+  - urn:ngm:class:logistics-optimisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

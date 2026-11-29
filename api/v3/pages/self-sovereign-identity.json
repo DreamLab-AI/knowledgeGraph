@@ -735,10 +735,6 @@
         "label": "Computational Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
         "id": "urn:ngm:class:data-protection-law",
         "label": "Data Protection Law"
       },
@@ -757,6 +753,10 @@
       {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "implements": [

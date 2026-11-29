@@ -150,14 +150,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
       },
@@ -340,6 +332,14 @@
         "label": "Ergonomics"
       },
       {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
+      },
+      {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
+      },
+      {
         "id": "urn:ngm:class:service-design",
         "label": "Service Design"
       },
@@ -354,14 +354,6 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

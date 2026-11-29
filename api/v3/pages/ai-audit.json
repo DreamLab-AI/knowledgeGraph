@@ -34,10 +34,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-documentation-standards",
-        "label": "AI Documentation"
-      },
-      {
         "id": "urn:ngm:class:access-to-systems-and-personnel",
         "label": "access to systems and personnel"
       }
@@ -127,6 +123,10 @@
       {
         "id": "urn:ngm:class:algorithmic-accountability",
         "label": "Algorithmic Accountability"
+      },
+      {
+        "id": "urn:ngm:class:ai-documentation-standards",
+        "label": "AI Documentation"
       }
     ]
   },

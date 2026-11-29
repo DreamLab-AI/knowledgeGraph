@@ -142,10 +142,6 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:rational-agent",
-        "label": "Rational Agent"
-      },
-      {
         "id": "urn:ngm:class:objective-function",
         "label": "Objective Function"
       },
@@ -168,6 +164,10 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-modelling",
+        "label": "Mathematical Modelling"
       }
     ],
     "enables": [
@@ -454,6 +454,10 @@
         "label": "Microeconomics"
       },
       {
+        "id": "urn:ngm:class:rational-agent",
+        "label": "Rational Agent"
+      },
+      {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
       },
@@ -476,10 +480,6 @@
       {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
-      },
-      {
-        "id": "urn:ngm:class:large-language-model",
-        "label": "Large Language Model"
       }
     ]
   },

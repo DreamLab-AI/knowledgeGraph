@@ -338,8 +338,8 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Synchronised Clock"
       }
     ],
     "enables": [

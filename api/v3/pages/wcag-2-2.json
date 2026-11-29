@@ -130,24 +130,8 @@
         "label": "Assistive Technology"
       },
       {
-        "id": "urn:ngm:class:assistive-technology-integration",
-        "label": "Assistive Technology Integration"
-      },
-      {
-        "id": "urn:ngm:class:eye-tracking",
-        "label": "Eye Tracking"
-      },
-      {
         "id": "urn:ngm:class:multi-modal-interfaces",
         "label": "Multi-Modal Interfaces"
-      },
-      {
-        "id": "urn:ngm:class:user-interface-standard",
-        "label": "User Interface Standard"
-      },
-      {
-        "id": "urn:ngm:class:xr-accessibility-guideline",
-        "label": "Accessibility Guideline"
       },
       {
         "id": "urn:ngm:class:privacy-framework",
@@ -156,6 +140,22 @@
       {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
+      },
+      {
+        "id": "urn:ngm:class:depth-sensing",
+        "label": "Depth Sensing"
+      },
+      {
+        "id": "urn:ngm:class:low-latency",
+        "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -356,6 +356,10 @@
         "label": "AI Governance and Ethics"
       },
       {
+        "id": "urn:ngm:class:assistive-technology-integration",
+        "label": "Assistive Technology Integration"
+      },
+      {
         "id": "urn:ngm:class:design-standards",
         "label": "Design Standards"
       },
@@ -364,20 +368,16 @@
         "label": "Extended Reality"
       },
       {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
         "id": "urn:ngm:class:middleware-layer",
         "label": "Middleware Layer"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
-      },
-      {
-        "id": "urn:ngm:class:compliance-framework",
-        "label": "Compliance Framework"
       }
     ]
   },

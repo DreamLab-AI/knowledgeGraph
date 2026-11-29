@@ -548,12 +548,12 @@
         "label": "Two Generals Problem"
       },
       {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
+      },
+      {
+        "id": "urn:ngm:class:deep-speed",
+        "label": "DeepSpeed"
       }
     ],
     "implements": [
@@ -796,8 +796,8 @@
         "label": "Peer-to-Peer Computing"
       },
       {
-        "id": "urn:ngm:class:checkpoint-recovery",
-        "label": "Checkpoint Recovery"
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ]
   },

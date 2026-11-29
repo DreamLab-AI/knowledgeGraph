@@ -74,10 +74,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:vector-database",
-        "label": "Vector Database"
-      },
-      {
         "id": "urn:ngm:class:embedding-model",
         "label": "Embedding Model"
       }
@@ -132,6 +128,10 @@
       {
         "id": "urn:ngm:class:quantisation",
         "label": "Quantisation"
+      },
+      {
+        "id": "urn:ngm:class:vector-database",
+        "label": "Vector Database"
       }
     ]
   },
@@ -191,10 +191,6 @@
       {
         "id": "urn:ngm:class:graph-theory",
         "label": "Graph Theory"
-      },
-      {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
       },
       {
         "id": "urn:ngm:class:state-space",
@@ -365,6 +361,10 @@
         "label": "Constraint"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
@@ -375,10 +375,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

@@ -286,8 +286,8 @@
         "label": "Random Number Generator"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
       }
     ],
     "enables": [
@@ -330,10 +330,6 @@
         "label": "Computational Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -356,6 +352,10 @@
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "implements": [
@@ -586,20 +586,20 @@
         "label": "Post-Quantum Cryptography"
       },
       {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
       },
       {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
-      },
-      {
-        "id": "urn:ngm:class:threshold-cryptography",
-        "label": "Threshold Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
       }
     ]
   },

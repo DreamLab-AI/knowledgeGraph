@@ -98,10 +98,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:semantic-parsing",
-        "label": "Semantic Parsing"
-      },
-      {
         "id": "urn:ngm:class:syntactic-parsing",
         "label": "Syntactic Parsing"
       },
@@ -258,6 +254,10 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:semantic-parsing",
+        "label": "Semantic Parsing"
       },
       {
         "id": "urn:ngm:class:transfer-learning",

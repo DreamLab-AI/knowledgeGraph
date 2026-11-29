@@ -23,7 +23,6 @@ enables:
   - urn:ngm:class:ai-deployment
 dependsOn:
   - urn:ngm:class:gpu-computing
-  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:inference-hardware
 contrastsWith:
   - urn:ngm:class:training-framework
@@ -44,6 +43,7 @@ relatedTo:
   - urn:ngm:class:model-compression
   - urn:ngm:class:neural-processing-unit
   - urn:ngm:class:kv-cache
+  - urn:ngm:class:tensor-processing-unit
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -589,10 +589,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -605,8 +601,12 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:peer-discovery",
+        "label": "Peer Discovery"
       }
     ],
     "enables": [
@@ -661,10 +661,6 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC Protocol"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
       },
@@ -675,6 +671,10 @@
       {
         "id": "urn:ngm:class:network-synchrony",
         "label": "Network Synchrony"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "implements": [

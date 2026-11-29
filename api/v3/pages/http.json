@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:dns",
         "label": "DNS"
-      },
-      {
-        "id": "urn:ngm:class:client-server-architecture",
-        "label": "Client-Server Architecture"
       }
     ],
     "enables": [
@@ -256,6 +252,10 @@
       {
         "id": "urn:ngm:class:load-balancer",
         "label": "Load Balancer"
+      },
+      {
+        "id": "urn:ngm:class:client-server-architecture",
+        "label": "Client-Server Architecture"
       }
     ]
   },

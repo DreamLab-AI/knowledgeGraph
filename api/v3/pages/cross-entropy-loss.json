@@ -298,10 +298,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Label"
-      },
-      {
         "id": "urn:ngm:class:sampling",
         "label": "Sampling"
       },
@@ -328,6 +324,10 @@
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
+      },
+      {
+        "id": "urn:ngm:class:real-analysis",
+        "label": "Real Analysis"
       }
     ],
     "enables": [
@@ -366,16 +366,8 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
       },
       {
         "id": "urn:ngm:class:sampling-theory",
@@ -538,8 +530,16 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Label"
+      },
+      {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       },
       {
         "id": "urn:ngm:class:regularisation",
@@ -556,14 +556,6 @@
       {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
       }
     ]
   },

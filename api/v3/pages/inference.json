@@ -160,10 +160,6 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
       }
     ],
     "implements": [
@@ -368,6 +364,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-deployment",
+        "label": "Model Deployment"
       }
     ]
   },

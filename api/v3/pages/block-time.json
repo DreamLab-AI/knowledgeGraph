@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
-      },
-      {
-        "id": "urn:ngm:class:mining-pool",
-        "label": "Mining Pool"
       }
     ],
     "implements": [
@@ -184,6 +180,10 @@
       {
         "id": "urn:ngm:class:orphan-block",
         "label": "Orphan Block"
+      },
+      {
+        "id": "urn:ngm:class:mining-pool",
+        "label": "Mining Pool"
       }
     ]
   },

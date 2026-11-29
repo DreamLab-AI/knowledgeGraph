@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:high-bandwidth-memory
 requires:
   - urn:ngm:class:cuda
-  - urn:ngm:class:nvlink
   - urn:ngm:class:high-bandwidth-memory
   - urn:ngm:class:gpu-memory-management
 enables:
@@ -48,6 +47,7 @@ relatedTo:
   - urn:ngm:class:energy-consumption
   - urn:ngm:class:data-centre
   - urn:ngm:class:model-parallelism
+  - urn:ngm:class:nvlink
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

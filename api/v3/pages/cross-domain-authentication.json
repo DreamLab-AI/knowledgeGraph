@@ -172,16 +172,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
       },
       {
         "id": "urn:ngm:class:data-centre",
@@ -198,6 +190,14 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -242,10 +242,6 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
       }
     ],
     "implements": [
@@ -430,20 +426,20 @@
         "label": "Identity Provider"
       },
       {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
       },
       {
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication"
+      },
+      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ]
   },

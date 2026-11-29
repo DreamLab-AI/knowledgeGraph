@@ -162,10 +162,6 @@
         "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -224,10 +220,6 @@
       {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       }
     ],
     "implements": [
@@ -322,12 +314,12 @@
         "label": "Hyperparameter Tuning"
       },
       {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       },
       {
-        "id": "urn:ngm:class:simulated-annealing",
-        "label": "Simulated Annealing"
+        "id": "urn:ngm:class:overfitting",
+        "label": "Overfitting"
       }
     ]
   },

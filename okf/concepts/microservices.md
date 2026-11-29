@@ -21,7 +21,6 @@ requires:
   - urn:ngm:class:continuous-delivery
   - urn:ngm:class:observability
   - urn:ngm:class:continuous-integration
-  - urn:ngm:class:distributed-tracing
 enables:
   - urn:ngm:class:devops
   - urn:ngm:class:scalability
@@ -61,6 +60,7 @@ relatedTo:
   - urn:ngm:class:twelve-factor-app
   - urn:ngm:class:system-architecture
   - urn:ngm:class:circuit-breaker-pattern
+  - urn:ngm:class:distributed-tracing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

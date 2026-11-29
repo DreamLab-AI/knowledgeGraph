@@ -159,10 +159,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
-      },
-      {
         "id": "urn:ngm:class:differentiability",
         "label": "Differentiability"
       },
@@ -277,6 +273,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
+      },
+      {
         "id": "urn:ngm:class:batch-normalisation",
         "label": "Batch Normalisation"
       },
@@ -303,10 +303,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

@@ -337,10 +337,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -355,6 +351,10 @@
       {
         "id": "urn:ngm:class:key-generation-algorithm",
         "label": "Key Generation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:private-key",
+        "label": "Private Key"
       }
     ],
     "enables": [
@@ -677,6 +677,10 @@
         "label": "Distributed Ledger"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
       },
@@ -691,10 +695,6 @@
       {
         "id": "urn:ngm:class:cryptographic-key",
         "label": "Cryptographic Key"
-      },
-      {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificate"
       }
     ]
   },

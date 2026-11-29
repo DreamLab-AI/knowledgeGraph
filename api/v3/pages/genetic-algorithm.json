@@ -211,20 +211,20 @@
         "label": "Sampling"
       },
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },
       {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
-      },
-      {
         "id": "urn:ngm:class:graph-theory",
         "label": "Graph Theory"
+      },
+      {
+        "id": "urn:ngm:class:state-space",
+        "label": "State Space"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [

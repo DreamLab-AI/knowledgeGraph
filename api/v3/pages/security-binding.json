@@ -178,8 +178,8 @@
         "label": "Trusted Setup"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
+        "id": "urn:ngm:class:encryption-scheme",
+        "label": "Encryption Scheme"
       }
     ],
     "enables": [

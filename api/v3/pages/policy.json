@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
       }
     ],
     "enables": [
@@ -87,6 +83,10 @@
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
+      },
+      {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
       }
     ]
   },

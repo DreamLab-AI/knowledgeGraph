@@ -50,10 +50,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:formal-language",
-        "label": "Formal Language"
-      },
-      {
         "id": "urn:ngm:class:proof-theory",
         "label": "Proof Theory"
       }
@@ -149,6 +145,10 @@
       {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:formal-language",
+        "label": "Formal Language"
       }
     ]
   },
@@ -200,10 +200,6 @@
       }
     ],
     "requires": [
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
       {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
@@ -338,6 +334,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
       {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"

@@ -54,10 +54,6 @@
         "label": "Data Acquisition"
       },
       {
-        "id": "urn:ngm:class:sensor-calibration",
-        "label": "Sensor Calibration"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Time Synchronisation"
       }
@@ -170,6 +166,10 @@
       {
         "id": "urn:ngm:class:multimodal-perception",
         "label": "Multimodal Perception"
+      },
+      {
+        "id": "urn:ngm:class:sensor-calibration",
+        "label": "Sensor Calibration"
       }
     ]
   },
@@ -273,10 +273,6 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -287,6 +283,10 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
       }
     ],
     "enables": [

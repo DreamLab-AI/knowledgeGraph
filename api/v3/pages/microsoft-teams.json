@@ -209,10 +209,6 @@
         "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
-      },
-      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
       },

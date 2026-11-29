@@ -12,9 +12,6 @@ is-a:
   - urn:ngm:class:operating-system
 hasPart:
   - urn:ngm:class:virtual-machine
-requires:
-  - urn:ngm:class:compute-resources
-  - urn:ngm:class:resource-management
 enables:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:scalability
@@ -33,6 +30,8 @@ supports:
 relatedTo:
   - urn:ngm:class:hypervisor
   - urn:ngm:class:cloud-computing
+  - urn:ngm:class:compute-resources
+  - urn:ngm:class:resource-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

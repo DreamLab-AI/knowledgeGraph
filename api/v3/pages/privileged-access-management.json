@@ -401,6 +401,10 @@
         "label": "Data Governance"
       },
       {
+        "id": "urn:ngm:class:digital-certificate",
+        "label": "Digital Certificates"
+      },
+      {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
       },
@@ -419,10 +423,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

@@ -410,10 +410,6 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
       },
@@ -436,6 +432,10 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:node-operators",
+        "label": "Node Operators"
       }
     ],
     "implements": [
@@ -690,6 +690,10 @@
         "label": "Paxos"
       },
       {
+        "id": "urn:ngm:class:sybil-resistance",
+        "label": "Sybil Resistance"
+      },
+      {
         "id": "urn:ngm:class:validator-node",
         "label": "Validator Node"
       },
@@ -700,10 +704,6 @@
       {
         "id": "urn:ngm:class:bc-defi-and-economics",
         "label": "DeFi and Economics"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-governance",
-        "label": "Blockchain Governance"
       }
     ]
   },

@@ -168,10 +168,6 @@
         "label": "Identity Provider"
       },
       {
-        "id": "urn:ngm:class:privacy-policy",
-        "label": "Privacy Policy"
-      },
-      {
         "id": "urn:ngm:class:user-authentication",
         "label": "User Authentication"
       },
@@ -190,6 +186,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -324,6 +324,10 @@
         "label": "Personal Data Store"
       },
       {
+        "id": "urn:ngm:class:privacy-policy",
+        "label": "Privacy Policy"
+      },
+      {
         "id": "urn:ngm:class:user-consent-token",
         "label": "User Consent Token"
       },
@@ -338,10 +342,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:software-engineering",
-        "label": "Software Engineering"
       }
     ]
   },

@@ -184,10 +184,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:shader-language",
-        "label": "Shader Language"
-      },
-      {
         "id": "urn:ngm:class:authentication",
         "label": "Authentication"
       },
@@ -198,6 +194,10 @@
       {
         "id": "urn:ngm:class:serialisation",
         "label": "Data Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:driver-software",
+        "label": "Driver Software"
       }
     ],
     "enables": [

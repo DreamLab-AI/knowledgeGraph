@@ -18,7 +18,6 @@ requires:
   - urn:ngm:class:encryption
   - urn:ngm:class:random-number-generation
   - urn:ngm:class:key-derivation-function
-  - urn:ngm:class:cryptographic-key-management
 enables:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:authentication
@@ -70,6 +69,7 @@ relatedTo:
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:certificate-authority
   - urn:ngm:class:hardware-security-module
+  - urn:ngm:class:cryptographic-key-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 

@@ -42,16 +42,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:io-t-sensor-network",
-        "label": "IoT Sensor Network"
-      },
-      {
         "id": "urn:ngm:class:data-schema",
         "label": "Data Schema"
-      },
-      {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
       }
     ],
     "enables": [
@@ -80,14 +72,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL Pipeline"
       }
     ],
     "implements": [],
@@ -140,6 +124,22 @@
       {
         "id": "urn:ngm:class:data-centric-ai",
         "label": "Data-Centric AI"
+      },
+      {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
+      },
+      {
+        "id": "urn:ngm:class:etl-pipeline",
+        "label": "ETL Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:io-t-sensor-network",
+        "label": "IoT Sensor Network"
       }
     ]
   },
@@ -381,10 +381,6 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
-      },
-      {
         "id": "urn:ngm:class:information-management",
         "label": "Information Management"
       },
@@ -399,6 +395,10 @@
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
       }
     ]
   },

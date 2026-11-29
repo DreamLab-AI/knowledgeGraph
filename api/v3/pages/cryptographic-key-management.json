@@ -231,20 +231,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
-      },
-      {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
-      },
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:authentication",
@@ -261,6 +249,18 @@
       {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modelling"
+      },
+      {
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -495,8 +495,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -513,18 +525,6 @@
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-security",
-        "label": "Supply Chain Security"
-      },
-      {
-        "id": "urn:ngm:class:surveillance",
-        "label": "Surveillance"
       }
     ]
   },

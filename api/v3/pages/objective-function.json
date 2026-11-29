@@ -179,16 +179,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -209,6 +201,14 @@
       {
         "id": "urn:ngm:class:data-curation",
         "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -463,6 +463,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
@@ -489,10 +493,6 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

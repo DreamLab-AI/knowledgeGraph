@@ -167,10 +167,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:reward-signal",
-        "label": "Reward Signal"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -183,10 +179,6 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
       },
@@ -197,6 +189,14 @@
       {
         "id": "urn:ngm:class:data-curation",
         "label": "Data Curation"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
       }
     ],
     "enables": [
@@ -463,6 +463,10 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
+        "id": "urn:ngm:class:reward-signal",
+        "label": "Reward Signal"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -477,10 +481,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

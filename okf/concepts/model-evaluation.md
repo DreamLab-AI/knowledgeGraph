@@ -22,12 +22,10 @@ hasPart:
 requires:
   - urn:ngm:class:labelled-data
   - urn:ngm:class:ground-truth-labels
-  - urn:ngm:class:empirical-experimental-design-tracking
   - urn:ngm:class:held-out-test-set
   - urn:ngm:class:human-oracle
   - urn:ngm:class:calibration
   - urn:ngm:class:prompt-sensitivity
-  - urn:ngm:class:ai-model-card
 enables:
   - urn:ngm:class:model-deployment
   - urn:ngm:class:model-selection
@@ -43,10 +41,7 @@ enables:
   - urn:ngm:class:regulatory-compliance
 dependsOn:
   - urn:ngm:class:training-data
-  - urn:ngm:class:machine-learning-discipline-pipeline
   - urn:ngm:class:large-language-model
-  - urn:ngm:class:reinforcement-learning-from-human-feedback
-  - urn:ngm:class:reward-model
 implements:
   - urn:ngm:class:elo-rating
   - urn:ngm:class:bradley-terry-model
@@ -105,6 +100,11 @@ relatedTo:
   - urn:ngm:class:ai-benchmark-epistemological-critique
   - urn:ngm:class:prompt-sensitivity
   - urn:ngm:class:task-complexity
+  - urn:ngm:class:empirical-experimental-design-tracking
+  - urn:ngm:class:machine-learning-discipline-pipeline
+  - urn:ngm:class:ai-model-card
+  - urn:ngm:class:reinforcement-learning-from-human-feedback
+  - urn:ngm:class:reward-model
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

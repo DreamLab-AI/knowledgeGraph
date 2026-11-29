@@ -50,10 +50,6 @@
         "label": "Protocol Compatibility"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:message-broker",
         "label": "Message Broker"
       },
@@ -247,6 +243,10 @@
       {
         "id": "urn:ngm:class:enterprise-service-bus",
         "label": "Enterprise Service Bus"
+      },
+      {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
       }
     ]
   },

@@ -88,10 +88,6 @@
       {
         "id": "urn:ngm:class:optimal-control",
         "label": "Optimal Control"
-      },
-      {
-        "id": "urn:ngm:class:obstacle-avoidance",
-        "label": "Obstacle Avoidance"
       }
     ],
     "implements": [],
@@ -162,6 +158,10 @@
       {
         "id": "urn:ngm:class:trajectory-control",
         "label": "Trajectory Control"
+      },
+      {
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
       }
     ]
   },
@@ -274,16 +274,16 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
       {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
+      },
+      {
+        "id": "urn:ngm:class:discrete-mathematics",
+        "label": "Discrete Mathematics"
       }
     ],
     "enables": [

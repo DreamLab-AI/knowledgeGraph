@@ -205,10 +205,6 @@
         "label": "Decentralised Identifier"
       },
       {
-        "id": "urn:ngm:class:did-document",
-        "label": "DID Document"
-      },
-      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       },
@@ -231,6 +227,10 @@
       {
         "id": "urn:ngm:class:did-method",
         "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
       }
     ],
     "enables": [
@@ -485,6 +485,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:did-document",
+        "label": "DID Document"
+      },
+      {
         "id": "urn:ngm:class:did-resolver",
         "label": "DID Resolver"
       },
@@ -511,10 +515,6 @@
       {
         "id": "urn:ngm:class:federated-identity",
         "label": "Federated Identity"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
       }
     ]
   },

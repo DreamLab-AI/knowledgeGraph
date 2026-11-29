@@ -62,10 +62,6 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:early-stopping",
-        "label": "Early Stopping"
-      },
-      {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
       }
@@ -128,6 +124,10 @@
       {
         "id": "urn:ngm:class:underfitting",
         "label": "Underfitting"
+      },
+      {
+        "id": "urn:ngm:class:early-stopping",
+        "label": "Early Stopping"
       }
     ]
   },

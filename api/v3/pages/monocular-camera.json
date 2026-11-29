@@ -229,10 +229,6 @@
         "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -243,6 +239,10 @@
       {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
+      },
+      {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       }
     ],
     "enables": [
@@ -280,10 +280,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
@@ -529,6 +525,10 @@
         "label": "Visual Odometry"
       },
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
       },
@@ -539,10 +539,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
       }
     ]
   },

@@ -32,7 +32,6 @@ enables:
 dependsOn:
   - urn:ngm:class:cloud-computing
   - urn:ngm:class:containerisation
-  - urn:ngm:class:agile-software-development
   - urn:ngm:class:project-management
 implements:
   - urn:ngm:class:devops

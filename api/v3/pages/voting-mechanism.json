@@ -54,10 +54,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:governance-token",
-        "label": "Governance Token"
-      },
-      {
         "id": "urn:ngm:class:sybil-resistance",
         "label": "Sybil Resistance"
       },
@@ -151,6 +147,10 @@
       {
         "id": "urn:ngm:class:governance-attack",
         "label": "Governance Attack"
+      },
+      {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
       }
     ]
   },
@@ -208,10 +208,6 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
       },
       {
         "id": "urn:ngm:class:network-node",

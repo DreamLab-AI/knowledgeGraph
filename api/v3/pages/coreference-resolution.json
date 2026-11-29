@@ -433,6 +433,10 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:semantic-parsing",
+        "label": "Semantic Parsing"
+      },
+      {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
       },

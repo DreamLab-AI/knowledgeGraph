@@ -198,16 +198,8 @@
         "label": "Incentive Structures"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
-      },
-      {
         "id": "urn:ngm:class:market-institutions",
         "label": "Market Institutions"
-      },
-      {
-        "id": "urn:ngm:class:property-rights",
-        "label": "Property Rights"
       },
       {
         "id": "urn:ngm:class:social-choice-theory",
@@ -216,6 +208,14 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-foundations",
+        "label": "Mathematical Foundations"
       }
     ],
     "enables": [
@@ -258,10 +258,6 @@
         "label": "Behavioural Science"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -284,6 +280,10 @@
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-science",
+        "label": "Mathematical Science"
       }
     ],
     "implements": [

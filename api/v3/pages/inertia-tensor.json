@@ -39,12 +39,7 @@
         "label": "Dynamics"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:manipulator",
-        "label": "Manipulator"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -97,6 +92,10 @@
       {
         "id": "urn:ngm:class:inverse-kinematics",
         "label": "Inverse Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:manipulator",
+        "label": "Manipulator"
       }
     ]
   },
@@ -213,12 +212,12 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
+      },
+      {
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       }
     ],
     "enables": [

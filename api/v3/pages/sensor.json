@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
       }
     ],
     "enables": [
@@ -227,6 +223,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
       }
     ]
   },

@@ -197,10 +197,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:interoperability",
-        "label": "Interoperability"
-      },
-      {
         "id": "urn:ngm:class:open-data",
         "label": "Open Protocols"
       },
@@ -227,6 +223,10 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:real-time-synchronisation",
+        "label": "Real-time Synchronization"
       }
     ],
     "enables": [

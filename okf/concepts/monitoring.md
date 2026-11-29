@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:alerting
   - urn:ngm:class:dashboarding
 requires:
-  - urn:ngm:class:time-series-database
   - urn:ngm:class:instrumentation
 enables:
   - urn:ngm:class:reliability-engineering
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:capacity-planning
   - urn:ngm:class:autoscaling
 dependsOn:
-  - urn:ngm:class:service-level-objective
   - urn:ngm:class:real-time-computing
 contrastsWith:
   - urn:ngm:class:observability
@@ -46,6 +44,8 @@ relatedTo:
   - urn:ngm:class:service-mesh
   - urn:ngm:class:kubernetes
   - urn:ngm:class:chaos-engineering
+  - urn:ngm:class:service-level-objective
+  - urn:ngm:class:time-series-database
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

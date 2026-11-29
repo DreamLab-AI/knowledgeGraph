@@ -32,12 +32,7 @@
         "label": "Rigid Body Dynamics"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:physics-simulation",
-        "label": "Physics Simulation"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:physics-simulation",
@@ -96,6 +91,10 @@
       {
         "id": "urn:ngm:class:collision-detection",
         "label": "Collision Detection"
+      },
+      {
+        "id": "urn:ngm:class:physics-simulation",
+        "label": "Physics Simulation"
       }
     ]
   },

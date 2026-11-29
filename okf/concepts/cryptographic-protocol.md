@@ -36,7 +36,6 @@ enables:
   - urn:ngm:class:non-repudiation
 dependsOn:
   - urn:ngm:class:computational-hardness-assumption
-  - urn:ngm:class:elliptic-curve-cryptography
 implements:
   - urn:ngm:class:security-framework
   - urn:ngm:class:trust-model
@@ -77,6 +76,7 @@ relatedTo:
   - urn:ngm:class:digital-infrastructure
   - urn:ngm:class:formal-verification
   - urn:ngm:class:post-quantum-cryptography
+  - urn:ngm:class:elliptic-curve-cryptography
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

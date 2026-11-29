@@ -29,14 +29,6 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:gas-metering",
-        "label": "Gas Metering"
-      },
-      {
-        "id": "urn:ngm:class:deterministic-execution",
-        "label": "Deterministic Execution"
-      },
-      {
         "id": "urn:ngm:class:sandboxed-execution",
         "label": "Sandboxed Execution"
       }
@@ -133,6 +125,14 @@
       {
         "id": "urn:ngm:class:web-assembly",
         "label": "WebAssembly"
+      },
+      {
+        "id": "urn:ngm:class:deterministic-execution",
+        "label": "Deterministic Execution"
+      },
+      {
+        "id": "urn:ngm:class:gas-metering",
+        "label": "Gas Metering"
       }
     ]
   },

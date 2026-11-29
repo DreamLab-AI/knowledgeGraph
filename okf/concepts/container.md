@@ -35,7 +35,6 @@ enables:
   - urn:ngm:class:high-availability
   - urn:ngm:class:fault-tolerance
 dependsOn:
-  - urn:ngm:class:orchestration
   - urn:ngm:class:kubernetes
   - urn:ngm:class:containerd
   - urn:ngm:class:cri-o
@@ -85,6 +84,7 @@ relatedTo:
   - urn:ngm:class:cloud-native-computing-foundation
   - urn:ngm:class:digital-twin
   - urn:ngm:class:financial-technology
+  - urn:ngm:class:orchestration
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:47:38Z"}
 ---
 

@@ -301,14 +301,6 @@
         "label": "Machine Learning Model"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
-      },
-      {
         "id": "urn:ngm:class:gpu-acceleration",
         "label": "GPU Acceleration"
       },
@@ -323,6 +315,14 @@
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:model-weights",
+        "label": "Model Weights"
+      },
+      {
+        "id": "urn:ngm:class:proof-theory",
+        "label": "Proof Theory"
       }
     ],
     "enables": [
@@ -369,10 +369,6 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
       },
@@ -385,12 +381,16 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:trained-model",
+        "label": "Trained Model"
       }
     ],
     "implements": [
@@ -589,20 +589,20 @@
         "label": "Neural Processing Unit"
       },
       {
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
+      },
+      {
         "id": "urn:ngm:class:throughput",
         "label": "Throughput"
       },
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:neural-symbolic-integration",
-        "label": "Neural-Symbolic Integration"
       }
     ]
   },

@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:emission-schedule",
-        "label": "Emission Schedule"
-      },
-      {
         "id": "urn:ngm:class:supply-cap",
         "label": "Supply Cap"
       }
@@ -87,6 +83,10 @@
       {
         "id": "urn:ngm:class:treasury-management",
         "label": "Treasury Management"
+      },
+      {
+        "id": "urn:ngm:class:emission-schedule",
+        "label": "Emission Schedule"
       }
     ]
   },

@@ -24,7 +24,6 @@ enables:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:consensus-algorithm
 dependsOn:
-  - urn:ngm:class:network-partition
   - urn:ngm:class:asynchronous-communication
 implements:
   - urn:ngm:class:paxos
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:eventual-consistency
   - urn:ngm:class:leader-election
   - urn:ngm:class:two-phase-commit
+  - urn:ngm:class:network-partition
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

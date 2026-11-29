@@ -116,10 +116,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
       },
@@ -300,6 +296,10 @@
         "label": "Execution Model"
       },
       {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
+      },
+      {
         "id": "urn:ngm:class:software-development-kit",
         "label": "Software Development Kit"
       },
@@ -322,10 +322,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },

@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
-      },
-      {
-        "id": "urn:ngm:class:pose-estimation",
-        "label": "Pose Estimation"
       }
     ],
     "enables": [
@@ -152,6 +148,10 @@
       {
         "id": "urn:ngm:class:world-model",
         "label": "World Model"
+      },
+      {
+        "id": "urn:ngm:class:pose-estimation",
+        "label": "Pose Estimation"
       }
     ]
   },

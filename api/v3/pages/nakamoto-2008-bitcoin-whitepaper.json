@@ -268,10 +268,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -290,6 +286,10 @@
       {
         "id": "urn:ngm:class:proof-of-stake",
         "label": "Proof of Stake"
+      },
+      {
+        "id": "urn:ngm:class:proof-of-work",
+        "label": "Proof Of Work"
       }
     ],
     "enables": [
@@ -608,16 +608,16 @@
         "label": "Ethereum"
       },
       {
+        "id": "urn:ngm:class:immutability",
+        "label": "Immutability"
+      },
+      {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
       },
       {
         "id": "urn:ngm:class:sidechain",
         "label": "Sidechain"
-      },
-      {
-        "id": "urn:ngm:class:zero-knowledge-proof",
-        "label": "Zero-Knowledge Proof"
       }
     ]
   },

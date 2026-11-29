@@ -193,10 +193,6 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },

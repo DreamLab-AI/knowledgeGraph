@@ -204,10 +204,6 @@
         "label": "Probabilistic Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:model-based-systems-engineering",
         "label": "Model-Based Systems Engineering"
       },
@@ -222,6 +218,10 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -262,10 +262,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -460,6 +456,10 @@
         "label": "Fault Tolerance"
       },
       {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
+      },
+      {
         "id": "urn:ngm:class:performance",
         "label": "performance"
       },
@@ -480,12 +480,8 @@
         "label": "Complexity Theory"
       },
       {
-        "id": "urn:ngm:class:lifecycle-management",
-        "label": "Lifecycle Management"
-      },
-      {
-        "id": "urn:ngm:class:systems-thinking",
-        "label": "Systems Thinking"
+        "id": "urn:ngm:class:configuration-management",
+        "label": "Configuration Management"
       }
     ]
   },

@@ -597,10 +597,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
       }
@@ -685,6 +681,10 @@
         "label": "Landslide Monitoring"
       },
       {
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Register"
+      },
+      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       },
@@ -695,10 +695,6 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "Transparency"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

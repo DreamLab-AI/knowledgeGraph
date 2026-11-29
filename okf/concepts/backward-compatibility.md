@@ -12,7 +12,6 @@ is-a:
 requires:
   - urn:ngm:class:version-control
   - urn:ngm:class:semantic-versioning
-  - urn:ngm:class:api-versioning
 enables:
   - urn:ngm:class:interoperability
 contrastsWith:
@@ -25,6 +24,7 @@ relatedTo:
   - urn:ngm:class:api-design
   - urn:ngm:class:software-development
   - urn:ngm:class:standards
+  - urn:ngm:class:api-versioning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

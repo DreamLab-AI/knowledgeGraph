@@ -54,16 +54,8 @@
         "label": "User Research"
       },
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
       }
     ],
     "enables": [
@@ -166,6 +158,14 @@
       {
         "id": "urn:ngm:class:design-thinking",
         "label": "Design Thinking"
+      },
+      {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
+      },
+      {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
       }
     ]
   },

@@ -599,12 +599,12 @@
         "label": "Behavioural Science"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:econometrics",
+        "label": "Econometrics"
       }
     ],
     "implements": [

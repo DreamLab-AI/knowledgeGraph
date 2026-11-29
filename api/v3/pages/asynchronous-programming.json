@@ -167,10 +167,6 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -193,6 +189,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -227,12 +227,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:multithreading",
-        "label": "Multithreading"
       }
     ],
     "contrastsWith": [
@@ -383,6 +377,10 @@
         "label": "Parallel Processing"
       },
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Methodology"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
       },
@@ -397,10 +395,6 @@
       {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
-      },
-      {
-        "id": "urn:ngm:class:refactoring",
-        "label": "Refactoring"
       }
     ]
   },

@@ -58,10 +58,6 @@
         "label": "Linear Algebra"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
         "id": "urn:ngm:class:calculus",
         "label": "Calculus"
       },
@@ -168,6 +164,10 @@
       {
         "id": "urn:ngm:class:convex-optimisation",
         "label": "Convex Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
       }
     ]
   },

@@ -21,11 +21,9 @@ hasPart:
   - urn:ngm:class:optimiser
 requires:
   - urn:ngm:class:gpu-compute
-  - urn:ngm:class:hyperparameter-tuning
   - urn:ngm:class:gradient-descent
   - urn:ngm:class:model-architecture
   - urn:ngm:class:training-data
-  - urn:ngm:class:deep-learning-framework
 enables:
   - urn:ngm:class:computer-vision
   - urn:ngm:class:image-classification
@@ -36,8 +34,6 @@ enables:
 dependsOn:
   - urn:ngm:class:backpropagation
   - urn:ngm:class:stochastic-gradient-descent
-  - urn:ngm:class:attention-mechanism
-  - urn:ngm:class:batch-normalisation
 implements:
   - urn:ngm:class:self-supervised-learning
   - urn:ngm:class:reinforcement-learning
@@ -67,6 +63,9 @@ relatedTo:
   - urn:ngm:class:recurrent-neural-network
   - urn:ngm:class:generative-adversarial-network
   - urn:ngm:class:large-language-model
+  - urn:ngm:class:batch-normalisation
+  - urn:ngm:class:deep-learning-framework
+  - urn:ngm:class:hyperparameter-tuning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -26,7 +26,6 @@ requires:
   - urn:ngm:class:data-annotation
   - urn:ngm:class:data-governance
   - urn:ngm:class:data-lineage
-  - urn:ngm:class:data-labelling
   - urn:ngm:class:data-provenance
   - urn:ngm:class:generative-model
 enables:
@@ -88,6 +87,7 @@ relatedTo:
   - urn:ngm:class:data-centric-ai
   - urn:ngm:class:data-ethics
   - urn:ngm:class:validation-dataset
+  - urn:ngm:class:data-labelling
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T22:00:00Z"}
 ---
 

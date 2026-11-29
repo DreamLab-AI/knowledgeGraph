@@ -506,16 +506,16 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC Protocol"
-      },
-      {
         "id": "urn:ngm:class:merkle-tree",
         "label": "Merkle Tree"
       },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public Key Cryptography"
       }
     ],
     "implements": [
@@ -782,12 +782,12 @@
         "label": "Blockchain Protocol"
       },
       {
-        "id": "urn:ngm:class:eclipse-attack",
-        "label": "Eclipse Attack"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:finality",
-        "label": "Finality"
+        "id": "urn:ngm:class:eclipse-attack",
+        "label": "Eclipse Attack"
       }
     ]
   },

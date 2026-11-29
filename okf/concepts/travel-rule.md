@@ -32,7 +32,6 @@ requires:
   - urn:ngm:class:know-your-customer
   - urn:ngm:class:record-keeping
   - urn:ngm:class:sanctions-screening
-  - urn:ngm:class:bc-0456-virtual-asset-service-providers
   - urn:ngm:class:vasp-to-vasp-messaging
   - urn:ngm:class:vasp-registration
 enables:
@@ -99,6 +98,7 @@ relatedTo:
   - urn:ngm:class:cbdc-frameworks
   - urn:ngm:class:digital-identity
   - urn:ngm:class:stablecoin
+  - urn:ngm:class:bc-0456-virtual-asset-service-providers
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 

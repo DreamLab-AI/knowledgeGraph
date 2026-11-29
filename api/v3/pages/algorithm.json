@@ -90,14 +90,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-structure",
-        "label": "Data Structure"
-      },
-      {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
-      },
-      {
         "id": "urn:ngm:class:mathematical-logic",
         "label": "Mathematical Logic"
       },
@@ -256,6 +248,14 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
+      },
+      {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structure"
       }
     ]
   },

@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:data-curation",
         "label": "Data Curation"
-      },
-      {
-        "id": "urn:ngm:class:evaluation-harness",
-        "label": "Evaluation Protocol"
       }
     ],
     "enables": [
@@ -320,6 +316,10 @@
       {
         "id": "urn:ngm:class:annotation-pipelines",
         "label": "Annotation Pipelines"
+      },
+      {
+        "id": "urn:ngm:class:evaluation-harness",
+        "label": "Evaluation Protocol"
       }
     ]
   },

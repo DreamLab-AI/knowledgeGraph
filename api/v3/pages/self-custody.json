@@ -201,10 +201,6 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -377,6 +373,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
@@ -403,10 +403,6 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ]
   },

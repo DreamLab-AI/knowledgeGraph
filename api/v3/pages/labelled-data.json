@@ -227,20 +227,20 @@
         "label": "Deduplication"
       },
       {
-        "id": "urn:ngm:class:licensing",
-        "label": "Licensing"
-      },
-      {
-        "id": "urn:ngm:class:provenance-tracking",
-        "label": "Provenance Tracking"
-      },
-      {
         "id": "urn:ngm:class:web-scraping",
         "label": "Web Scraping"
       },
       {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:high-performance-computing",
+        "label": "High-Performance Computing"
+      },
+      {
+        "id": "urn:ngm:class:networking-fabric",
+        "label": "Networking Fabric"
       }
     ],
     "enables": [
@@ -279,24 +279,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:common-crawl",
-        "label": "Common Crawl"
-      },
-      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
       },
       {
         "id": "urn:ngm:class:web-scraping",
@@ -309,6 +297,18 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:organisational-policy",
+        "label": "Organisational Policy"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       }
     ],
     "implements": [
@@ -559,6 +559,10 @@
         "label": "Benchmark Evaluation"
       },
       {
+        "id": "urn:ngm:class:common-crawl",
+        "label": "Common Crawl"
+      },
+      {
         "id": "urn:ngm:class:competition-in-ai",
         "label": "Competition in AI"
       },
@@ -573,10 +577,6 @@
       {
         "id": "urn:ngm:class:data-labelling",
         "label": "Data Labelling"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights",
-        "label": "Intellectual Property Rights"
       }
     ]
   },

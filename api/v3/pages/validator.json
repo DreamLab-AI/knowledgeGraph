@@ -46,10 +46,6 @@
         "label": "Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:staking",
-        "label": "Staking"
-      },
-      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
       },
@@ -73,10 +69,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:slashing",
-        "label": "Slashing"
-      },
       {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
@@ -135,6 +127,14 @@
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:slashing",
+        "label": "Slashing"
+      },
+      {
+        "id": "urn:ngm:class:staking",
+        "label": "Staking"
       }
     ]
   },
@@ -203,10 +203,6 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
@@ -253,10 +249,6 @@
       {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
       }
     ],
     "implements": [
@@ -367,6 +359,10 @@
         "label": "Paxos"
       },
       {
+        "id": "urn:ngm:class:sybil-resistance",
+        "label": "Sybil Resistance"
+      },
+      {
         "id": "urn:ngm:class:validator-node",
         "label": "Validator Node"
       },
@@ -377,10 +373,6 @@
       {
         "id": "urn:ngm:class:blockchain-governance",
         "label": "Blockchain Governance"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-scalability",
-        "label": "Blockchain Scalability"
       }
     ]
   },

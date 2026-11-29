@@ -493,16 +493,16 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
       {
         "id": "urn:ngm:class:industrial-ethernet",
         "label": "Industrial Ethernet"
+      },
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loops"
       }
     ],
     "implements": [

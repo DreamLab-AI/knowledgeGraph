@@ -182,10 +182,6 @@
         "label": "ESMA"
       },
       {
-        "id": "urn:ngm:class:mi-ca",
-        "label": "MiCA"
-      },
-      {
         "id": "urn:ngm:class:finma",
         "label": "FINMA"
       },
@@ -451,6 +447,10 @@
       {
         "id": "urn:ngm:class:insider-trading",
         "label": "Insider Trading"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
       }
     ]
   },

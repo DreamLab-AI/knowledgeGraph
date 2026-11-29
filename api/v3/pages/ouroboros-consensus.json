@@ -317,16 +317,16 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
       },
       {
         "id": "urn:ngm:class:node",
         "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-network",
+        "label": "Blockchain Network"
       }
     ],
     "enables": [
@@ -373,10 +373,6 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -395,6 +391,10 @@
       {
         "id": "urn:ngm:class:flp-impossibility",
         "label": "FLP Impossibility"
+      },
+      {
+        "id": "urn:ngm:class:game-theory",
+        "label": "Game Theory"
       }
     ],
     "implements": [

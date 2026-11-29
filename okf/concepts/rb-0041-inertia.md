@@ -10,8 +10,6 @@ quality: 0.7
 is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:newton-euler-dynamics
-dependsOn:
-  - urn:ngm:class:rb-0033-payload
 supports:
   - urn:ngm:class:computed-torque-control
   - urn:ngm:class:rb-0094-power-and-force-limiting
@@ -21,6 +19,7 @@ relatedTo:
   - urn:ngm:class:rigid-body-dynamics
   - urn:ngm:class:rb-0043-torque
   - urn:ngm:class:rb-0045-acceleration
+  - urn:ngm:class:rb-0033-payload
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

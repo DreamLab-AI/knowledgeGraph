@@ -126,10 +126,6 @@
         "label": "Acoustic Model"
       },
       {
-        "id": "urn:ngm:class:audio-driver",
-        "label": "Audio Driver"
-      },
-      {
         "id": "urn:ngm:class:digital-signal-processing",
         "label": "Digital Signal Processing"
       },
@@ -152,6 +148,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -362,12 +362,12 @@
         "label": "Ambisonics"
       },
       {
-        "id": "urn:ngm:class:audio-processing-system",
-        "label": "Audio Processing System"
+        "id": "urn:ngm:class:audio-driver",
+        "label": "Audio Driver"
       },
       {
-        "id": "urn:ngm:class:binaural-audio",
-        "label": "Binaural Audio"
+        "id": "urn:ngm:class:audio-processing-system",
+        "label": "Audio Processing System"
       }
     ]
   },

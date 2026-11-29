@@ -495,10 +495,6 @@
         "label": "Annotation Pipelines"
       },
       {
-        "id": "urn:ngm:class:evaluation-harness",
-        "label": "Evaluation Protocol"
-      },
-      {
         "id": "urn:ngm:class:evaluation-metric",
         "label": "Evaluation Metric"
       },
@@ -521,6 +517,10 @@
       {
         "id": "urn:ngm:class:ground-truth",
         "label": "Ground Truth"
+      },
+      {
+        "id": "urn:ngm:class:benchmark-dataset",
+        "label": "Benchmark Dataset"
       }
     ],
     "enables": [

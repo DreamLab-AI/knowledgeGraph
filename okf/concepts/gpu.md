@@ -17,8 +17,6 @@ hasPart:
   - urn:ngm:class:compute-shader
 requires:
   - urn:ngm:class:parallel-programming-model
-  - urn:ngm:class:gpu-driver
-  - urn:ngm:class:shader
   - urn:ngm:class:video-memory
   - urn:ngm:class:device-drivers
 enables:
@@ -34,7 +32,6 @@ enables:
 dependsOn:
   - urn:ngm:class:pcie-bus
   - urn:ngm:class:central-processing-unit
-  - urn:ngm:class:open-gl
 implements:
   - urn:ngm:class:single-instruction-multiple-thread
   - urn:ngm:class:parallel-computing
@@ -70,6 +67,9 @@ relatedTo:
   - urn:ngm:class:computing-infrastructure
   - urn:ngm:class:cuda
   - urn:ngm:class:tensor-core
+  - urn:ngm:class:gpu-driver
+  - urn:ngm:class:open-gl
+  - urn:ngm:class:shader
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -199,16 +199,8 @@
         "label": "Device Driver"
       },
       {
-        "id": "urn:ngm:class:gpu-driver",
-        "label": "GPU Driver"
-      },
-      {
         "id": "urn:ngm:class:parallel-programming-model",
         "label": "Parallel Programming Model"
-      },
-      {
-        "id": "urn:ngm:class:shader",
-        "label": "Shader"
       },
       {
         "id": "urn:ngm:class:video-memory",
@@ -219,12 +211,20 @@
         "label": "Rendering Pipeline"
       },
       {
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -265,10 +265,6 @@
       {
         "id": "urn:ngm:class:central-processing-unit",
         "label": "Central Processing Unit"
-      },
-      {
-        "id": "urn:ngm:class:open-gl",
-        "label": "OpenGL"
       },
       {
         "id": "urn:ngm:class:pcie-bus",
@@ -471,8 +467,20 @@
         "label": "Computing Infrastructure"
       },
       {
+        "id": "urn:ngm:class:gpu-driver",
+        "label": "GPU Driver"
+      },
+      {
         "id": "urn:ngm:class:graphics-pipeline",
         "label": "Graphics Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:open-gl",
+        "label": "OpenGL"
+      },
+      {
+        "id": "urn:ngm:class:shader",
+        "label": "Shader"
       },
       {
         "id": "urn:ngm:class:tensor-core",
@@ -481,18 +489,6 @@
       {
         "id": "urn:ngm:class:display-technology",
         "label": "Display Technology"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },

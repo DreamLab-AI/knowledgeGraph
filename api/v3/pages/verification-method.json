@@ -439,20 +439,20 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:did-document",
-        "label": "DID Document"
-      },
-      {
-        "id": "urn:ngm:class:did-resolution",
-        "label": "DID Resolution"
-      },
-      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
       },
       {
         "id": "urn:ngm:class:key-management-system",
         "label": "Key Management System"
+      },
+      {
+        "id": "urn:ngm:class:public-key",
+        "label": "Public Key"
+      },
+      {
+        "id": "urn:ngm:class:public-key-cryptography",
+        "label": "Public-Key Cryptography"
       }
     ],
     "enables": [

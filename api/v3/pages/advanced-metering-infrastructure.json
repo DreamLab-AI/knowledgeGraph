@@ -207,12 +207,12 @@
         "label": "Real-Time Operating System"
       },
       {
-        "id": "urn:ngm:class:thermal-management",
-        "label": "Thermal Management"
+        "id": "urn:ngm:class:real-time-scheduling",
+        "label": "Real-Time Scheduling"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
+        "id": "urn:ngm:class:deterministic-networking",
+        "label": "Deterministic Networking"
       }
     ],
     "enables": [
@@ -267,10 +267,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -281,6 +277,10 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       }
     ],
     "implements": [

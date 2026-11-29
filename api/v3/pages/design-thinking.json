@@ -131,10 +131,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
       },
@@ -268,6 +264,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
       {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"

@@ -462,10 +462,6 @@
         "label": "Tokenisation"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -484,6 +480,10 @@
       {
         "id": "urn:ngm:class:metadata",
         "label": "Metadata"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -782,6 +782,10 @@
         "label": "Approximate Nearest Neighbour"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -796,10 +800,6 @@
       {
         "id": "urn:ngm:class:enterprise-search",
         "label": "Enterprise Search"
-      },
-      {
-        "id": "urn:ngm:class:explicit-knowledge",
-        "label": "Explicit Knowledge"
       }
     ]
   },

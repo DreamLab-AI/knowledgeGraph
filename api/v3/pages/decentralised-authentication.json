@@ -264,10 +264,6 @@
         "label": "Authentication"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
-      },
-      {
         "id": "urn:ngm:class:public-key-infrastructure",
         "label": "Public Key Infrastructure"
       },
@@ -290,6 +286,10 @@
       {
         "id": "urn:ngm:class:hash-function",
         "label": "Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:random-number-generator",
+        "label": "Random Number Generator"
       }
     ],
     "enables": [
@@ -336,16 +336,8 @@
         "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
-      },
-      {
         "id": "urn:ngm:class:computational-hardness-assumption",
         "label": "Computational Hardness Assumption"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
       },
       {
         "id": "urn:ngm:class:computational-complexity-theory",
@@ -358,6 +350,14 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:secure-boot",
+        "label": "Secure Boot"
       }
     ],
     "implements": [
@@ -592,8 +592,16 @@
         "label": "GNSS Spoofing"
       },
       {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
+      },
+      {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
+      },
+      {
+        "id": "urn:ngm:class:secure-communication",
+        "label": "Secure Communication"
       },
       {
         "id": "urn:ngm:class:threat-modelling",
@@ -602,14 +610,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:formal-verification",
-        "label": "Formal Verification"
       }
     ]
   },

@@ -137,12 +137,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network-architecture",
+        "label": "Neural Network Architecture"
       }
     ],
     "enables": [
@@ -181,10 +181,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:classification-threshold",
-        "label": "Classification Threshold"
-      },
-      {
         "id": "urn:ngm:class:cross-validation",
         "label": "Cross-Validation"
       },
@@ -211,6 +207,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:signal-processing",
+        "label": "Signal Processing"
       }
     ],
     "implements": [
@@ -429,6 +429,10 @@
         "label": "Class Imbalance"
       },
       {
+        "id": "urn:ngm:class:classification-threshold",
+        "label": "Classification Threshold"
+      },
+      {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
       },
@@ -443,10 +447,6 @@
       {
         "id": "urn:ngm:class:ensemble-methods",
         "label": "Ensemble Method"
-      },
-      {
-        "id": "urn:ngm:class:few-shot-learning",
-        "label": "Few-Shot Learning"
       }
     ]
   },

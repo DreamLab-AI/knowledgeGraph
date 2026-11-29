@@ -439,12 +439,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
-      },
-      {
         "id": "urn:ngm:class:data-modelling",
         "label": "Data Modelling"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "enables": [
@@ -677,12 +677,12 @@
         "label": "Earth Observation Data Cube"
       },
       {
-        "id": "urn:ngm:class:monitoring-dashboard",
-        "label": "Monitoring Dashboard"
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
+        "id": "urn:ngm:class:monitoring-dashboard",
+        "label": "Monitoring Dashboard"
       }
     ]
   },

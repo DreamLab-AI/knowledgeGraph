@@ -206,12 +206,12 @@
         "label": "Metadata"
       },
       {
-        "id": "urn:ngm:class:timestamp-authority",
-        "label": "Timestamp Authority"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
       }
     ],
     "enables": [
@@ -466,6 +466,10 @@
         "label": "Provenance Tracking"
       },
       {
+        "id": "urn:ngm:class:timestamp-authority",
+        "label": "Timestamp Authority"
+      },
+      {
         "id": "urn:ngm:class:data-architecture",
         "label": "Data Architecture"
       },
@@ -476,10 +480,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ]
   },

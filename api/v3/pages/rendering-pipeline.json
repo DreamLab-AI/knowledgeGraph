@@ -130,10 +130,6 @@
         "label": "Shader Compilation"
       },
       {
-        "id": "urn:ngm:class:vertex-buffer",
-        "label": "Vertex Buffer"
-      },
-      {
         "id": "urn:ngm:class:graphics-api",
         "label": "Graphics API"
       },
@@ -144,10 +140,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:scene-graph",
-        "label": "Scene Graph"
       }
     ],
     "enables": [
@@ -471,6 +463,14 @@
       {
         "id": "urn:ngm:class:occlusion-culling",
         "label": "Occlusion Culling"
+      },
+      {
+        "id": "urn:ngm:class:scene-graph",
+        "label": "Scene Graph"
+      },
+      {
+        "id": "urn:ngm:class:vertex-buffer",
+        "label": "Vertex Buffer"
       }
     ]
   },
@@ -658,10 +658,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:depth-buffer",
-        "label": "Depth Buffer"
-      },
-      {
         "id": "urn:ngm:class:cuda",
         "label": "CUDA"
       },
@@ -674,10 +670,6 @@
         "label": "High Bandwidth Memory"
       },
       {
-        "id": "urn:ngm:class:nvlink",
-        "label": "NVLink"
-      },
-      {
         "id": "urn:ngm:class:gpu-architecture",
         "label": "GPU Architecture"
       },
@@ -688,6 +680,14 @@
       {
         "id": "urn:ngm:class:hardware-abstraction-layer",
         "label": "Hardware Abstraction Layer"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:priority-inheritance",
+        "label": "Priority Inheritance"
       }
     ],
     "enables": [
@@ -1014,6 +1014,10 @@
         "label": "Antialiasing"
       },
       {
+        "id": "urn:ngm:class:depth-buffer",
+        "label": "Depth Buffer"
+      },
+      {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
       },
@@ -1024,10 +1028,6 @@
       {
         "id": "urn:ngm:class:energy-consumption",
         "label": "Energy Consumption"
-      },
-      {
-        "id": "urn:ngm:class:model-parallelism",
-        "label": "Model Parallelism"
       }
     ]
   },

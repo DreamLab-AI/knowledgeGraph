@@ -469,8 +469,8 @@
         "label": "Sampling"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
+        "id": "urn:ngm:class:sampling-theory",
+        "label": "Sampling Theory"
       }
     ],
     "implements": [

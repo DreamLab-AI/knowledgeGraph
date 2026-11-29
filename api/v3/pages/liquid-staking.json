@@ -382,10 +382,6 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -400,6 +396,10 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:flp-impossibility",
+        "label": "FLP Impossibility"
       }
     ],
     "implements": [
@@ -650,8 +650,8 @@
         "label": "Finality"
       },
       {
-        "id": "urn:ngm:class:staking",
-        "label": "Staking"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },

@@ -403,10 +403,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -433,6 +429,10 @@
       {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
+      },
+      {
+        "id": "urn:ngm:class:monte-carlo-methods",
+        "label": "Monte Carlo Methods"
       }
     ],
     "enables": [
@@ -723,6 +723,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -749,10 +753,6 @@
       {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Process"
       }
     ]
   },

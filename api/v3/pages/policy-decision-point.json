@@ -215,14 +215,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:authentication",
-        "label": "Authentication"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
@@ -231,20 +223,28 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
-      },
-      {
         "id": "urn:ngm:class:metadata-management",
         "label": "Metadata Management"
       },
       {
         "id": "urn:ngm:class:trusted-timestamping",
         "label": "Trusted Time Source"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-key-management",
+        "label": "Cryptographic Key Management"
+      },
+      {
+        "id": "urn:ngm:class:encryption",
+        "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "enables": [
@@ -521,6 +521,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
       },
@@ -541,16 +549,8 @@
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:information-security-system",
-        "label": "Information Security System"
-      },
-      {
-        "id": "urn:ngm:class:multi-factor-authentication",
-        "label": "Multi-Factor Authentication"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
       }
     ]
   },

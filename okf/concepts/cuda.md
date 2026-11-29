@@ -14,9 +14,6 @@ hasPart:
   - urn:ngm:class:cublas
   - urn:ngm:class:cudnn
   - urn:ngm:class:nccl
-requires:
-  - urn:ngm:class:gpu-compute
-  - urn:ngm:class:nvidia-gpu
 enables:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:model-training
@@ -45,6 +42,8 @@ relatedTo:
   - urn:ngm:class:py-torch
   - urn:ngm:class:tensor-flow
   - urn:ngm:class:memory-bandwidth
+  - urn:ngm:class:gpu-compute
+  - urn:ngm:class:nvidia-gpu
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

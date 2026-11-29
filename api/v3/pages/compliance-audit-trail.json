@@ -369,20 +369,20 @@
         "label": "Transparency"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
-      },
-      {
-        "id": "urn:ngm:class:data-classification",
-        "label": "Data Classification"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
-      },
-      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:explainability",
+        "label": "Explainability (AI-0063)"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -420,10 +420,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
       {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
@@ -615,8 +611,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:data-archiving",
-        "label": "Data Archiving"
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
       }
     ]
   },

@@ -50,10 +50,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:authentication-mechanism",
-        "label": "Authentication Mechanism"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
@@ -161,6 +157,10 @@
       {
         "id": "urn:ngm:class:vulnerability-management",
         "label": "Vulnerability Management"
+      },
+      {
+        "id": "urn:ngm:class:authentication-mechanism",
+        "label": "Authentication Mechanism"
       }
     ]
   },

@@ -27,16 +27,7 @@
   "maturity": "emerging",
   "relationships": {
     "hasPart": [],
-    "requires": [
-      {
-        "id": "urn:ngm:class:forward-kinematics",
-        "label": "Forward Kinematics"
-      },
-      {
-        "id": "urn:ngm:class:inverse-kinematics",
-        "label": "Inverse Kinematics"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:motion-planning",
@@ -63,6 +54,14 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:forward-kinematics",
+        "label": "Forward Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:inverse-kinematics",
+        "label": "Inverse Kinematics"
       }
     ]
   },
@@ -166,10 +165,6 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -180,6 +175,10 @@
       {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Logic"
       }
     ],
     "enables": [

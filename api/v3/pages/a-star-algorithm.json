@@ -364,10 +364,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
-      },
-      {
         "id": "urn:ngm:class:data-structure",
         "label": "Graph Data Structure"
       },
@@ -586,6 +582,10 @@
         "label": "Constraint"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
@@ -600,10 +600,6 @@
       {
         "id": "urn:ngm:class:satisfiability",
         "label": "Satisfiability"
-      },
-      {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
       }
     ]
   },

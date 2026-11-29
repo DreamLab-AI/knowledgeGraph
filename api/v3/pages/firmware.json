@@ -36,16 +36,7 @@
         "label": "Device Driver"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:microcontroller",
-        "label": "Microcontroller"
-      },
-      {
-        "id": "urn:ngm:class:non-volatile-memory",
-        "label": "Non-Volatile Memory"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:hardware-abstraction",
@@ -105,6 +96,14 @@
       {
         "id": "urn:ngm:class:flight-software",
         "label": "Flight Software"
+      },
+      {
+        "id": "urn:ngm:class:microcontroller",
+        "label": "Microcontroller"
+      },
+      {
+        "id": "urn:ngm:class:non-volatile-memory",
+        "label": "Non-Volatile Memory"
       }
     ]
   },
@@ -227,10 +226,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -257,6 +252,10 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -295,10 +294,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -325,6 +320,10 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:wireless-communication",
+        "label": "Wireless Communication"
       }
     ],
     "implements": [
@@ -523,12 +522,12 @@
         "label": "FPGA"
       },
       {
-        "id": "urn:ngm:class:hardware-security",
-        "label": "Hardware Security"
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       },
       {
-        "id": "urn:ngm:class:microcontroller",
-        "label": "Microcontroller"
+        "id": "urn:ngm:class:hardware-security",
+        "label": "Hardware Security"
       },
       {
         "id": "urn:ngm:class:real-time",

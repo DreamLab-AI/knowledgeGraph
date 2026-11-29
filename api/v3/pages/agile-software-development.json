@@ -54,10 +54,6 @@
         "label": "Software Development"
       },
       {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
-      },
-      {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
       }
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:distributed-teams",
         "label": "Distributed Teams"
+      },
+      {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
       }
     ]
   },

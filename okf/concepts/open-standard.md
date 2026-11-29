@@ -16,9 +16,7 @@ hasPart:
   - urn:ngm:class:reference-implementation
   - urn:ngm:class:specification
 requires:
-  - urn:ngm:class:consensus-process
   - urn:ngm:class:intellectual-property-policy
-  - urn:ngm:class:open-governance
 enables:
   - urn:ngm:class:interoperability
   - urn:ngm:class:vendor-neutrality
@@ -69,6 +67,8 @@ relatedTo:
   - urn:ngm:class:standards
   - urn:ngm:class:open-data
   - urn:ngm:class:api-design
+  - urn:ngm:class:consensus-process
+  - urn:ngm:class:open-governance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T21:00:00Z"}
 ---
 

@@ -10,9 +10,7 @@ quality: 0.73
 is-a:
   - urn:ngm:class:data-governance
 requires:
-  - urn:ngm:class:consent-management
   - urn:ngm:class:data-protection
-  - urn:ngm:class:data-minimisation
   - urn:ngm:class:pseudonymisation
 enables:
   - urn:ngm:class:gdpr-compliance
@@ -45,6 +43,8 @@ relatedTo:
   - urn:ngm:class:privacy-engineering
   - urn:ngm:class:security-by-design
   - urn:ngm:class:privacy-controls
+  - urn:ngm:class:consent-management
+  - urn:ngm:class:data-minimisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

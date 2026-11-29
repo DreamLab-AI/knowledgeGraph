@@ -188,14 +188,6 @@
         "label": "Network Protocol"
       },
       {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
         "id": "urn:ngm:class:optical-fibre",
         "label": "Optical Fibre"
       },

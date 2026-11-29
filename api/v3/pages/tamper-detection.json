@@ -156,10 +156,6 @@
         "label": "Encryption"
       },
       {
-        "id": "urn:ngm:class:write-ahead-logging",
-        "label": "Write-Ahead Logging"
-      },
-      {
         "id": "urn:ngm:class:data-cataloguing",
         "label": "Data Cataloguing"
       },
@@ -178,6 +174,10 @@
       {
         "id": "urn:ngm:class:data-storage",
         "label": "Data Storage"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -216,24 +216,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:acid-properties",
-        "label": "ACID Transactions"
-      },
-      {
         "id": "urn:ngm:class:erasure-coding",
         "label": "Erasure Coding"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ],
     "contrastsWith": [
@@ -398,6 +386,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Transactions"
+      },
+      {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
       },
@@ -418,16 +410,12 @@
         "label": "Referential Integrity"
       },
       {
-        "id": "urn:ngm:class:data-mesh",
-        "label": "Data Mesh"
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
       },
       {
-        "id": "urn:ngm:class:data-observability",
-        "label": "Data Observability"
-      },
-      {
-        "id": "urn:ngm:class:measurement-accuracy",
-        "label": "Measurement Accuracy"
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
       }
     ]
   },

@@ -273,10 +273,6 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
       },
@@ -295,6 +291,10 @@
       {
         "id": "urn:ngm:class:gradient-descent",
         "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "enables": [
@@ -333,10 +333,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:data-augmentation",
-        "label": "Data Augmentation"
-      },
-      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -363,6 +359,10 @@
       {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:transfer-learning",
+        "label": "Transfer Learning"
       }
     ],
     "implements": [
@@ -545,6 +545,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:data-augmentation",
+        "label": "Data Augmentation"
+      },
+      {
         "id": "urn:ngm:class:generative-adversarial-network",
         "label": "Generative Adversarial Network"
       },
@@ -571,10 +575,6 @@
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

@@ -168,10 +168,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:schema",
         "label": "Schema"
       },
@@ -198,6 +194,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -348,6 +348,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
         "id": "urn:ngm:class:data-schema",
         "label": "Data Schema"
       },
@@ -374,10 +378,6 @@
       {
         "id": "urn:ngm:class:schema-evolution",
         "label": "Schema Evolution"
-      },
-      {
-        "id": "urn:ngm:class:service-layer",
-        "label": "Service Layer"
       }
     ]
   },

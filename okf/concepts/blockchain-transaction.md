@@ -22,7 +22,6 @@ requires:
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:cryptographic-hash-function
-  - urn:ngm:class:transaction-fee
 enables:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:payment-system
@@ -46,6 +45,7 @@ relatedTo:
   - urn:ngm:class:block
   - urn:ngm:class:layer2
   - urn:ngm:class:transaction-throughput
+  - urn:ngm:class:transaction-fee
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

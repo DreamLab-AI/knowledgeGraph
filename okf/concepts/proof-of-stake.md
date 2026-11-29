@@ -27,7 +27,6 @@ enables:
   - urn:ngm:class:on-chain-governance
 dependsOn:
   - urn:ngm:class:blockchain
-  - urn:ngm:class:smart-contract
   - urn:ngm:class:public-key-cryptography
 contrastsWith:
   - urn:ngm:class:proof-of-work
@@ -50,6 +49,7 @@ relatedTo:
   - urn:ngm:class:liquid-staking
   - urn:ngm:class:blockchain-consensus
   - urn:ngm:class:51-attack
+  - urn:ngm:class:smart-contract
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 

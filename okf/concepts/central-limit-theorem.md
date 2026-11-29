@@ -37,7 +37,6 @@ enables:
   - urn:ngm:class:a-b-testing
 dependsOn:
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:sampling
   - urn:ngm:class:random-variable
   - urn:ngm:class:measure-theory
   - urn:ngm:class:sigma-algebra
@@ -76,6 +75,7 @@ relatedTo:
   - urn:ngm:class:markov-chain-monte-carlo
   - urn:ngm:class:conformal-prediction
   - urn:ngm:class:information-theory
+  - urn:ngm:class:sampling
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 

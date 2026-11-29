@@ -68,10 +68,6 @@
       {
         "id": "urn:ngm:class:confusion-matrix",
         "label": "Confusion Matrix"
-      },
-      {
-        "id": "urn:ngm:class:class-imbalance",
-        "label": "Class Imbalance"
       }
     ],
     "implements": [],
@@ -141,6 +137,10 @@
       {
         "id": "urn:ngm:class:supervised-learning",
         "label": "Supervised Learning"
+      },
+      {
+        "id": "urn:ngm:class:class-imbalance",
+        "label": "Class Imbalance"
       }
     ]
   },
@@ -233,16 +233,16 @@
         "label": "Test Dataset"
       },
       {
-        "id": "urn:ngm:class:ai-model-card",
-        "label": "Model Card"
-      },
-      {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
       },
       {
-        "id": "urn:ngm:class:empirical-experimental-design-tracking",
-        "label": "Experiment Tracking"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
+      },
+      {
+        "id": "urn:ngm:class:human-oracle",
+        "label": "Human Oracle"
       }
     ],
     "enables": [
@@ -281,10 +281,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:data-drift",
-        "label": "Data Drift"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -293,24 +289,28 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
-        "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:reward-model",
-        "label": "Reward Model"
-      },
-      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
+      },
+      {
+        "id": "urn:ngm:class:active-learning",
+        "label": "Active Learning"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
@@ -521,16 +521,16 @@
         "label": "Model Card"
       },
       {
-        "id": "urn:ngm:class:class-imbalance",
-        "label": "Class Imbalance"
-      },
-      {
         "id": "urn:ngm:class:ai-monitoring",
         "label": "AI Monitoring"
       },
       {
         "id": "urn:ngm:class:calibration",
         "label": "Calibration"
+      },
+      {
+        "id": "urn:ngm:class:data-drift",
+        "label": "Data Drift"
       },
       {
         "id": "urn:ngm:class:explainability",

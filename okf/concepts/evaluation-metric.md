@@ -28,7 +28,6 @@ hasPart:
 requires:
   - urn:ngm:class:ground-truth-labels
   - urn:ngm:class:test-dataset
-  - urn:ngm:class:evaluation-harness
   - urn:ngm:class:annotation-schema
 enables:
   - urn:ngm:class:model-comparison
@@ -79,6 +78,7 @@ relatedTo:
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:data-drift
   - urn:ngm:class:distribution-shift
+  - urn:ngm:class:evaluation-harness
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

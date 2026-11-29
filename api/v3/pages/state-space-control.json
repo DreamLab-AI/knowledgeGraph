@@ -276,16 +276,16 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
       },
       {
         "id": "urn:ngm:class:linear-algebra",
         "label": "Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimisation"
       }
     ],
     "enables": [
@@ -352,8 +352,8 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
+        "id": "urn:ngm:class:z-transform",
+        "label": "Z-Transform"
       }
     ],
     "implements": [

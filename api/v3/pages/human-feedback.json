@@ -38,10 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:supervised-fine-tuning",
-        "label": "Supervised Fine Tuning"
-      },
-      {
         "id": "urn:ngm:class:human-annotator",
         "label": "Human Annotator"
       }
@@ -129,6 +125,10 @@
       {
         "id": "urn:ngm:class:instruction-following",
         "label": "Instruction Following"
+      },
+      {
+        "id": "urn:ngm:class:supervised-fine-tuning",
+        "label": "Supervised Fine Tuning"
       }
     ]
   },

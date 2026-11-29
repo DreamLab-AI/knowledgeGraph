@@ -231,10 +231,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
       }
@@ -363,6 +359,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
       },
@@ -389,10 +389,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },

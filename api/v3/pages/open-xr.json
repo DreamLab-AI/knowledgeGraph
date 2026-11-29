@@ -80,10 +80,6 @@
       {
         "id": "urn:ngm:class:xr-runtime-environment",
         "label": "XR Runtime"
-      },
-      {
-        "id": "urn:ngm:class:khronos-open-xr",
-        "label": "Khronos OpenXR"
       }
     ],
     "enables": [
@@ -326,16 +322,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
-      },
-      {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
       },
       {
         "id": "urn:ngm:class:depth-sensing",
@@ -354,8 +342,16 @@
         "label": "Sensor Fusion"
       },
       {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:reference-implementation",
+        "label": "Reference Implementation"
       }
     ],
     "enables": [

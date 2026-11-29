@@ -16,9 +16,6 @@ hasPart:
   - urn:ngm:class:internet-exchange-point
   - urn:ngm:class:network-protocol
   - urn:ngm:class:bandwidth-adaptation
-requires:
-  - urn:ngm:class:spectrum-management
-  - urn:ngm:class:network-security
 enables:
   - urn:ngm:class:remote-communication
   - urn:ngm:class:telecollaboration
@@ -27,7 +24,6 @@ enables:
   - urn:ngm:class:internet-of-things
 dependsOn:
   - urn:ngm:class:grid-infrastructure
-  - urn:ngm:class:software-defined-networking
 contrastsWith:
   - urn:ngm:class:terrestrial-broadcast
 bridgesTo:
@@ -45,6 +41,9 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:network-function-virtualization
   - urn:ngm:class:open-ran
+  - urn:ngm:class:network-security
+  - urn:ngm:class:software-defined-networking
+  - urn:ngm:class:spectrum-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -110,10 +110,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Synchronised Clock"
       },
@@ -212,14 +208,6 @@
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:verifiable-random-function",
-        "label": "Verifiable Random Function"
-      },
-      {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
       },
       {
         "id": "urn:ngm:class:network-synchrony-model",
@@ -483,6 +471,18 @@
       {
         "id": "urn:ngm:class:validator-node",
         "label": "Validator Nodes"
+      },
+      {
+        "id": "urn:ngm:class:incentive-mechanism",
+        "label": "Incentive Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:threshold-signature-scheme",
+        "label": "Threshold Signature"
+      },
+      {
+        "id": "urn:ngm:class:verifiable-random-function",
+        "label": "Verifiable Random Function"
       }
     ]
   },
@@ -657,10 +657,6 @@
         "label": "Atomic Broadcast"
       },
       {
-        "id": "urn:ngm:class:deterministic-execution",
-        "label": "Deterministic Execution"
-      },
-      {
         "id": "urn:ngm:class:leader-election",
         "label": "Leader Election"
       },
@@ -675,6 +671,10 @@
       {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
@@ -981,12 +981,12 @@
         "label": "CAP Theorem"
       },
       {
-        "id": "urn:ngm:class:replication-protocol",
-        "label": "Replication Protocol"
+        "id": "urn:ngm:class:deterministic-execution",
+        "label": "Deterministic Execution"
       },
       {
-        "id": "urn:ngm:class:blockchain-consensus",
-        "label": "Blockchain Consensus"
+        "id": "urn:ngm:class:replication-protocol",
+        "label": "Replication Protocol"
       }
     ]
   },

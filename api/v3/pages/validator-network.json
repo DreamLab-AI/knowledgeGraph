@@ -110,10 +110,6 @@
         "label": "Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:staking",
-        "label": "Staking"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -128,6 +124,10 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -174,16 +174,8 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:slashing",
-        "label": "Slashing"
-      },
-      {
         "id": "urn:ngm:class:network-topology",
         "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
       }
     ],
     "implements": [
@@ -298,8 +290,16 @@
         "label": "Governance"
       },
       {
+        "id": "urn:ngm:class:slashing",
+        "label": "Slashing"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:staking",
+        "label": "Staking"
       },
       {
         "id": "urn:ngm:class:tokenomics",
@@ -312,14 +312,6 @@
       {
         "id": "urn:ngm:class:fork-choice-rule",
         "label": "Fork Choice Rule"
-      },
-      {
-        "id": "urn:ngm:class:leader-election",
-        "label": "Leader Election"
-      },
-      {
-        "id": "urn:ngm:class:paxos",
-        "label": "Paxos"
       }
     ]
   },

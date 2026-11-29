@@ -448,8 +448,8 @@
         "label": "Incentive Structures"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
+        "id": "urn:ngm:class:market-institutions",
+        "label": "Market Institutions"
       }
     ],
     "enables": [
@@ -492,10 +492,6 @@
         "label": "Behavioural Science"
       },
       {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -518,6 +514,10 @@
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-science",
+        "label": "Mathematical Science"
       }
     ],
     "implements": [

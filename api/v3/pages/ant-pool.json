@@ -246,10 +246,6 @@
         "label": "Proof Of Work"
       },
       {
-        "id": "urn:ngm:class:stratum-protocol",
-        "label": "Stratum Protocol"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-security",
         "label": "Cryptographic Security"
       },
@@ -268,6 +264,10 @@
       {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -322,10 +322,6 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -336,6 +332,10 @@
       {
         "id": "urn:ngm:class:data-replication",
         "label": "Data Replication"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -598,16 +598,16 @@
         "label": "Mempool"
       },
       {
+        "id": "urn:ngm:class:stratum-protocol",
+        "label": "Stratum Protocol"
+      },
+      {
         "id": "urn:ngm:class:transaction-fee",
         "label": "Transaction Fee"
       },
       {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
-      },
-      {
-        "id": "urn:ngm:class:block-production",
-        "label": "Block Production"
       }
     ]
   },

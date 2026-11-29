@@ -256,16 +256,16 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:compute-resources",
         "label": "Compute Resource"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ],
     "implements": [
@@ -452,8 +452,8 @@
         "label": "Neural Processing Unit"
       },
       {
-        "id": "urn:ngm:class:throughput",
-        "label": "Throughput"
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
       }
     ]
   },

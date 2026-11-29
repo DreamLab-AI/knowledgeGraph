@@ -114,10 +114,6 @@
         "label": "Sanctions Screening"
       },
       {
-        "id": "urn:ngm:class:bc-0456-virtual-asset-service-providers",
-        "label": "Virtual Asset Service Provider"
-      },
-      {
         "id": "urn:ngm:class:vasp-to-vasp-messaging",
         "label": "VASP-to-VASP Messaging"
       },
@@ -363,6 +359,10 @@
       {
         "id": "urn:ngm:class:stablecoin",
         "label": "Stablecoins"
+      },
+      {
+        "id": "urn:ngm:class:bc-0456-virtual-asset-service-providers",
+        "label": "Virtual Asset Service Provider"
       }
     ]
   },

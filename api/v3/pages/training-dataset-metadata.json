@@ -207,8 +207,8 @@
         "label": "Power Grid"
       },
       {
-        "id": "urn:ngm:class:container-orchestration",
-        "label": "Container Orchestration"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "enables": [
@@ -269,10 +269,6 @@
       {
         "id": "urn:ngm:class:infrastructure-as-code",
         "label": "Infrastructure as Code"
-      },
-      {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
       },
       {
         "id": "urn:ngm:class:containerisation",

@@ -60,10 +60,6 @@
       {
         "id": "urn:ngm:class:graph-theory",
         "label": "Graph Theory"
-      },
-      {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
       }
     ],
     "enables": [
@@ -206,6 +202,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
       }
     ]
   },

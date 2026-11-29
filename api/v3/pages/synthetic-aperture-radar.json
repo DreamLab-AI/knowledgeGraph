@@ -156,10 +156,6 @@
         "label": "Sensor Calibration"
       },
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -182,6 +178,10 @@
       {
         "id": "urn:ngm:class:low-latency",
         "label": "Low Latency"
+      },
+      {
+        "id": "urn:ngm:class:real-time-rendering",
+        "label": "Real-Time Rendering"
       }
     ],
     "enables": [
@@ -466,12 +466,12 @@
         "label": "Standards and Interoperability"
       },
       {
-        "id": "urn:ngm:class:data-acquisition",
-        "label": "Data Acquisition"
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:data-acquisition",
+        "label": "Data Acquisition"
       }
     ]
   },

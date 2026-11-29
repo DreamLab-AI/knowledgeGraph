@@ -206,8 +206,8 @@
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
+        "id": "urn:ngm:class:physical-layer",
+        "label": "Physical Layer"
       }
     ],
     "enables": [
@@ -256,14 +256,6 @@
       {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
       },
       {
         "id": "urn:ngm:class:optical-fibre",

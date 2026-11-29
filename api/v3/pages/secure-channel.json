@@ -295,10 +295,6 @@
         "label": "Computational Hardness Assumption"
       },
       {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
-      },
-      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -317,6 +313,10 @@
       {
         "id": "urn:ngm:class:secure-boot",
         "label": "Secure Boot"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
       }
     ],
     "implements": [
@@ -559,16 +559,16 @@
         "label": "Digital Infrastructure"
       },
       {
+        "id": "urn:ngm:class:elliptic-curve-cryptography",
+        "label": "Elliptic Curve Cryptography"
+      },
+      {
         "id": "urn:ngm:class:formal-verification",
         "label": "Formal Verification"
       },
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:homomorphic-encryption",
-        "label": "Homomorphic Encryption"
       }
     ]
   },

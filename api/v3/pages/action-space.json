@@ -563,10 +563,6 @@
         "label": "State Space"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
       },
@@ -581,6 +577,10 @@
       {
         "id": "urn:ngm:class:real-time-computing",
         "label": "Real-Time Computing"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -639,16 +639,16 @@
         "label": "Riccati Equation"
       },
       {
-        "id": "urn:ngm:class:state-space-representation",
-        "label": "State-Space Representation"
-      },
-      {
         "id": "urn:ngm:class:z-transform",
         "label": "Z-Transform"
       },
       {
         "id": "urn:ngm:class:mathematical-hard-problems",
         "label": "Mathematical Hard Problems"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-science",
+        "label": "Mathematical Science"
       }
     ],
     "implements": [
@@ -895,6 +895,10 @@
         "label": "Temporal Difference Learning"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
+      },
+      {
         "id": "urn:ngm:class:estimation-theory",
         "label": "Estimation Theory"
       },
@@ -905,10 +909,6 @@
       {
         "id": "urn:ngm:class:operations-research",
         "label": "Operations Research"
-      },
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
       }
     ]
   },

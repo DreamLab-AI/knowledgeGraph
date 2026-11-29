@@ -24,7 +24,6 @@ requires:
   - urn:ngm:class:vulkan
   - urn:ngm:class:xr-hardware
   - urn:ngm:class:xr-runtime-environment
-  - urn:ngm:class:khronos-open-xr
 enables:
   - urn:ngm:class:hardware-platform-agnostic
   - urn:ngm:class:passthrough-ar

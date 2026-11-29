@@ -98,10 +98,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:bid-ask-spread",
-        "label": "Bid-Ask Spread"
-      },
-      {
         "id": "urn:ngm:class:liquidity-pool",
         "label": "Liquidity Pool"
       },
@@ -128,6 +124,10 @@
       {
         "id": "urn:ngm:class:cryptographic-oracle",
         "label": "Cryptographic Oracle"
+      },
+      {
+        "id": "urn:ngm:class:ethereum",
+        "label": "Ethereum"
       }
     ],
     "enables": [
@@ -166,10 +166,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:market-making",
-        "label": "Market Making"
-      },
-      {
         "id": "urn:ngm:class:blockchain-oracle",
         "label": "Blockchain Oracle"
       },
@@ -196,6 +192,10 @@
       {
         "id": "urn:ngm:class:layer-2-scaling",
         "label": "Layer 2 Scaling"
+      },
+      {
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
       }
     ],
     "implements": [
@@ -388,6 +388,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:bid-ask-spread",
+        "label": "Bid-Ask Spread"
+      },
+      {
+        "id": "urn:ngm:class:market-making",
+        "label": "Market Making"
+      },
+      {
         "id": "urn:ngm:class:market-microstructure",
         "label": "Market Microstructure"
       },
@@ -410,14 +418,6 @@
       {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:btc-layer-3",
-        "label": "BTC Layer 3"
-      },
-      {
-        "id": "urn:ngm:class:carbon-neutral-blockchain",
-        "label": "Carbon Neutral Blockchain"
       }
     ]
   },

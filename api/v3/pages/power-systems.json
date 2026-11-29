@@ -191,10 +191,6 @@
         "label": "Capacity Market"
       },
       {
-        "id": "urn:ngm:class:demand-forecasting",
-        "label": "Demand Forecasting"
-      },
-      {
         "id": "urn:ngm:class:generation-capacity",
         "label": "Generation Capacity"
       },
@@ -213,6 +209,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -251,24 +251,12 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:carbon-neutral-blockchain",
-        "label": "Carbon Neutral Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:circular-economy",
-        "label": "Circular Economy"
-      },
-      {
         "id": "urn:ngm:class:climate-policy",
         "label": "Climate Policy"
       },
       {
         "id": "urn:ngm:class:energy-storage",
         "label": "Energy Storage"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
       },
       {
         "id": "urn:ngm:class:transmission-infrastructure",
@@ -281,6 +269,18 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain-transparency",
+        "label": "Supply Chain Transparency"
+      },
+      {
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
       }
     ],
     "implements": [
@@ -509,16 +509,16 @@
         "label": "Carbon Credit Tracking"
       },
       {
+        "id": "urn:ngm:class:carbon-neutral-blockchain",
+        "label": "Carbon Neutral Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:circular-economy",
+        "label": "Circular Economy"
+      },
+      {
         "id": "urn:ngm:class:cloud-computing",
         "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-ai",
-        "label": "Cognitive AI"
-      },
-      {
-        "id": "urn:ngm:class:competition-in-ai",
-        "label": "Competition in AI"
       }
     ]
   },

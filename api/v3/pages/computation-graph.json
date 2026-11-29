@@ -62,10 +62,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:machine-learning-discipline-framework",
-        "label": "Machine Learning Framework"
-      },
-      {
         "id": "urn:ngm:class:automatic-differentiation",
         "label": "Automatic Differentiation"
       }
@@ -152,6 +148,10 @@
       {
         "id": "urn:ngm:class:gradient",
         "label": "Gradient"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-framework",
+        "label": "Machine Learning Framework"
       }
     ]
   },

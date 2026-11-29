@@ -12,8 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:physical-layer
   - urn:ngm:class:data-link-layer
-requires:
-  - urn:ngm:class:network-switch
 enables:
   - urn:ngm:class:local-area-network
   - urn:ngm:class:data-centre-networking
@@ -44,6 +42,7 @@ partOf:
   - urn:ngm:class:infrastructure
 relatedTo:
   - urn:ngm:class:bandwidth
+  - urn:ngm:class:network-switch
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

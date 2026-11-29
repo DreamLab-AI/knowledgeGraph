@@ -465,10 +465,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -489,12 +485,16 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:reward-signal",
-        "label": "Reward Signal"
-      },
-      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
+      },
+      {
+        "id": "urn:ngm:class:gaussian-process",
+        "label": "Gaussian Process"
+      },
+      {
+        "id": "urn:ngm:class:kernel-function",
+        "label": "Kernel Function"
       }
     ],
     "enables": [
@@ -801,6 +801,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -819,10 +823,6 @@
       {
         "id": "urn:ngm:class:reinforcement-learning-from-human-feedback",
         "label": "Reinforcement Learning from Human Feedback"
-      },
-      {
-        "id": "urn:ngm:class:context-aware-response",
-        "label": "Context Aware Response"
       }
     ]
   },

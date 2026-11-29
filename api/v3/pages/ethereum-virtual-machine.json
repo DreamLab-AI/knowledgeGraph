@@ -50,10 +50,6 @@
         "label": "Gas"
       },
       {
-        "id": "urn:ngm:class:ethereum-account",
-        "label": "Ethereum Account"
-      },
-      {
         "id": "urn:ngm:class:merkle-patricia-trie",
         "label": "Merkle Patricia Trie"
       },
@@ -231,6 +227,10 @@
       {
         "id": "urn:ngm:class:solidity-abi",
         "label": "Solidity ABI"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-account",
+        "label": "Ethereum Account"
       }
     ]
   },
@@ -303,14 +303,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:deterministic-execution",
-        "label": "Deterministic Execution"
-      },
-      {
-        "id": "urn:ngm:class:gas-metering",
-        "label": "Gas Metering"
-      },
-      {
         "id": "urn:ngm:class:sandboxed-execution",
         "label": "Sandboxed Execution"
       },
@@ -333,6 +325,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -485,6 +481,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:deterministic-execution",
+        "label": "Deterministic Execution"
+      },
+      {
+        "id": "urn:ngm:class:gas-metering",
+        "label": "Gas Metering"
+      },
+      {
         "id": "urn:ngm:class:smart-contract-execution",
         "label": "Smart Contract Execution"
       },
@@ -507,14 +511,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
       }
     ]
   },

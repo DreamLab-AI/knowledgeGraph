@@ -190,10 +190,6 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:open-source-licence",
-        "label": "Open Source Licence"
-      },
-      {
         "id": "urn:ngm:class:version-control",
         "label": "Version Control"
       },
@@ -208,6 +204,10 @@
       {
         "id": "urn:ngm:class:software-design-pattern",
         "label": "Software Design Pattern"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
     "enables": [
@@ -252,10 +252,6 @@
       {
         "id": "urn:ngm:class:latency-management-protocol",
         "label": "Latency Management"
-      },
-      {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Development"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -474,6 +470,10 @@
         "label": "Open Hardware"
       },
       {
+        "id": "urn:ngm:class:open-source-licence",
+        "label": "Open Source Licence"
+      },
+      {
         "id": "urn:ngm:class:software-bill-of-materials",
         "label": "Software Bill of Materials"
       },
@@ -484,10 +484,6 @@
       {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:open-source-development",
-        "label": "Open Source Development"
       }
     ]
   },

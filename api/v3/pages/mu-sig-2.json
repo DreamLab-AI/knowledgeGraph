@@ -473,10 +473,6 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
       },
@@ -491,6 +487,10 @@
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       }
     ],
     "implements": [

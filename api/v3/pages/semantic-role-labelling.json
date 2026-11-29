@@ -97,10 +97,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:semantic-parsing",
-        "label": "Semantic Parsing"
-      },
-      {
         "id": "urn:ngm:class:syntactic-parsing",
         "label": "Syntactic Parsing"
       },
@@ -127,6 +123,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -285,6 +285,10 @@
         "label": "Large Language Model"
       },
       {
+        "id": "urn:ngm:class:semantic-parsing",
+        "label": "Semantic Parsing"
+      },
+      {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
       },
@@ -303,10 +307,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

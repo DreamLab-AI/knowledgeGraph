@@ -216,10 +216,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:reward-signal",
-        "label": "Reward Signal"
-      },
-      {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
       },
@@ -232,10 +228,6 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -246,6 +238,14 @@
       {
         "id": "urn:ngm:class:optimisation-algorithm",
         "label": "Optimisation Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
+      },
+      {
+        "id": "urn:ngm:class:compute-resources",
+        "label": "Compute Resources"
       }
     ],
     "enables": [
@@ -544,6 +544,10 @@
         "label": "Reinforcement Learning from Human Feedback"
       },
       {
+        "id": "urn:ngm:class:reward-signal",
+        "label": "Reward Signal"
+      },
+      {
         "id": "urn:ngm:class:curriculum-learning",
         "label": "Curriculum Learning"
       },
@@ -558,10 +562,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
       }
     ]
   },

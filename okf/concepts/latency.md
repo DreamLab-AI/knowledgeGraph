@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:processing-delay
   - urn:ngm:class:transmission-delay
 requires:
-  - urn:ngm:class:monitoring-system
   - urn:ngm:class:measurement-tools
   - urn:ngm:class:timestamp-synchronization
 enables:
@@ -25,7 +24,6 @@ enables:
   - urn:ngm:class:user-experience-tuning
 dependsOn:
   - urn:ngm:class:network-infrastructure
-  - urn:ngm:class:routing-protocol
   - urn:ngm:class:bandwidth
   - urn:ngm:class:physical-layer
   - urn:ngm:class:network-layer
@@ -50,6 +48,8 @@ relatedTo:
   - urn:ngm:class:latency-optimisation
   - urn:ngm:class:caching
   - urn:ngm:class:load-balancing
+  - urn:ngm:class:monitoring-system
+  - urn:ngm:class:routing-protocol
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:05:00Z"}
 ---
 

@@ -26,12 +26,9 @@ requires:
   - urn:ngm:class:computational-hardness-assumption
   - urn:ngm:class:random-number-generator
   - urn:ngm:class:hash-function
-  - urn:ngm:class:public-key-infrastructure
   - urn:ngm:class:trusted-key-distribution
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:asymmetric-encryption
-  - urn:ngm:class:certificate-authority
-  - urn:ngm:class:private-key
   - urn:ngm:class:signature-algorithm
 enables:
   - urn:ngm:class:certificate-authority
@@ -118,6 +115,9 @@ relatedTo:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:electronic-signature
   - urn:ngm:class:cryptography
+  - urn:ngm:class:certificate-authority
+  - urn:ngm:class:private-key
+  - urn:ngm:class:public-key-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

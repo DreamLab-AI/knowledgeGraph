@@ -31,10 +31,6 @@
       {
         "id": "urn:ngm:class:json",
         "label": "JSON"
-      },
-      {
-        "id": "urn:ngm:class:schema-validation",
-        "label": "Schema Validation"
       }
     ],
     "enables": [
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:graphql-schema",
         "label": "GraphQL Schema"
+      },
+      {
+        "id": "urn:ngm:class:schema-validation",
+        "label": "Schema Validation"
       }
     ]
   },

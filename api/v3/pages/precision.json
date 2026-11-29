@@ -52,12 +52,7 @@
         "label": "Threshold Optimisation"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:classification-threshold",
-        "label": "Classification Threshold"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -143,6 +138,10 @@
       {
         "id": "urn:ngm:class:classification-metric",
         "label": "Classification Metric"
+      },
+      {
+        "id": "urn:ngm:class:classification-threshold",
+        "label": "Classification Threshold"
       }
     ]
   },

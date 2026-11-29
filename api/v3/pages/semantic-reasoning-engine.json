@@ -197,10 +197,6 @@
         "label": "Inference Hardware"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:compute-resources",
         "label": "Compute Resource"
       },
@@ -209,16 +205,16 @@
         "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:model-deployment",
-        "label": "Model Deployment"
-      },
-      {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:trained-model",
+        "label": "Trained Model"
       }
     ],
     "implements": [
@@ -377,6 +373,10 @@
         "label": "Neural Processing Unit"
       },
       {
+        "id": "urn:ngm:class:tensor-processing-unit",
+        "label": "Tensor Processing Unit"
+      },
+      {
         "id": "urn:ngm:class:throughput",
         "label": "Throughput"
       },
@@ -387,10 +387,6 @@
       {
         "id": "urn:ngm:class:chain-of-thought",
         "label": "Chain-of-Thought"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ]
   },

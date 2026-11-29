@@ -517,10 +517,6 @@
         "label": "Value Alignment"
       },
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
       },
@@ -535,6 +531,10 @@
       {
         "id": "urn:ngm:class:capability-forecasting",
         "label": "Capability Forecasting"
+      },
+      {
+        "id": "urn:ngm:class:expert-elicitation",
+        "label": "Expert Elicitation"
       }
     ],
     "implements": [

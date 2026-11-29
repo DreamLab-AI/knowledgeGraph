@@ -155,14 +155,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
       },
@@ -345,6 +337,14 @@
         "label": "Ergonomics"
       },
       {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
+      },
+      {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
+      },
+      {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
       },
@@ -359,14 +359,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

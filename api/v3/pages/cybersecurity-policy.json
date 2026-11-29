@@ -186,10 +186,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:compliance",
-        "label": "Compliance"
-      },
-      {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
       },
@@ -216,6 +212,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -376,6 +376,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:compliance",
+        "label": "Compliance"
+      },
+      {
         "id": "urn:ngm:class:markov-decision-process",
         "label": "Markov Decision Process"
       },
@@ -402,10 +406,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:enterprise-architecture",
-        "label": "Enterprise Architecture"
       }
     ]
   },

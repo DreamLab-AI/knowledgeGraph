@@ -134,10 +134,6 @@
         "label": "Lamport Timestamps"
       },
       {
-        "id": "urn:ngm:class:vector-clock",
-        "label": "Vector Clock"
-      },
-      {
         "id": "urn:ngm:class:flp-impossibility",
         "label": "FLP Impossibility"
       },
@@ -334,6 +330,10 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:vector-clock",
+        "label": "Vector Clock"
       }
     ]
   },

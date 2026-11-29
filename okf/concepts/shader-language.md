@@ -18,7 +18,6 @@ hasPart:
 requires:
   - urn:ngm:class:gpu
   - urn:ngm:class:graphics-api
-  - urn:ngm:class:shader-compiler
 enables:
   - urn:ngm:class:physically-based-rendering
   - urn:ngm:class:real-time-rendering
@@ -51,6 +50,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:gpu
   - urn:ngm:class:texture-mapping
+  - urn:ngm:class:shader-compiler
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:00:00Z"}
 ---
 

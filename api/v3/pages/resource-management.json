@@ -72,10 +72,6 @@
       {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "implements": [
@@ -151,6 +147,10 @@
       {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ]
   },

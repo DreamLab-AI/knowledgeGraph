@@ -351,10 +351,6 @@
         "label": "Capture Device"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Mechanism"
-      },
-      {
         "id": "urn:ngm:class:database-lookup",
         "label": "Database Lookup"
       },
@@ -365,6 +361,10 @@
       {
         "id": "urn:ngm:class:optical-character-recognition",
         "label": "Optical Character Recognition"
+      },
+      {
+        "id": "urn:ngm:class:trusted-issuer",
+        "label": "Trusted Issuer"
       }
     ],
     "enables": [
@@ -671,6 +671,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Mechanism"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -697,10 +701,6 @@
       {
         "id": "urn:ngm:class:self-sovereign-identity",
         "label": "Self Sovereign Identity"
-      },
-      {
-        "id": "urn:ngm:class:synthetic-identity-fraud",
-        "label": "Synthetic Identity Fraud"
       }
     ]
   },

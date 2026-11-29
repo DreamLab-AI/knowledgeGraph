@@ -27,10 +27,8 @@ hasPart:
   - urn:ngm:class:heartbeat
 requires:
   - urn:ngm:class:idempotency
-  - urn:ngm:class:monitoring-system
   - urn:ngm:class:time-synchronisation
   - urn:ngm:class:network-layer
-  - urn:ngm:class:storage-infrastructure
   - urn:ngm:class:failure-model
 enables:
   - urn:ngm:class:data-consistency
@@ -109,6 +107,8 @@ relatedTo:
   - urn:ngm:class:spacecraft-redundancy
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:crash-fault-tolerance
+  - urn:ngm:class:monitoring-system
+  - urn:ngm:class:storage-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

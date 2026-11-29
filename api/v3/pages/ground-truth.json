@@ -184,10 +184,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:data-labelling",
-        "label": "Data Labelling"
-      },
-      {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
       },
@@ -198,6 +194,10 @@
       {
         "id": "urn:ngm:class:generative-model",
         "label": "Generative Model"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
       }
     ],
     "enables": [
@@ -516,6 +516,10 @@
         "label": "Data Ethics"
       },
       {
+        "id": "urn:ngm:class:data-labelling",
+        "label": "Data Labelling"
+      },
+      {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
       },
@@ -530,10 +534,6 @@
       {
         "id": "urn:ngm:class:imbalanced-data",
         "label": "Imbalanced Data"
-      },
-      {
-        "id": "urn:ngm:class:overfitting",
-        "label": "Overfitting"
       }
     ]
   },

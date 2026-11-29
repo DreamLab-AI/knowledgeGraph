@@ -583,12 +583,12 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Synchronised Clock"
+      },
+      {
+        "id": "urn:ngm:class:validator-registry",
+        "label": "Validator Registry"
       }
     ],
     "enables": [
@@ -655,8 +655,8 @@
         "label": "Network Synchrony Model"
       },
       {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
       }
     ],
     "implements": [

@@ -272,10 +272,6 @@
         "label": "Internet Protocol Suite"
       },
       {
-        "id": "urn:ngm:class:node",
-        "label": "Node"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-security",
         "label": "Cryptographic Security"
       },
@@ -298,6 +294,10 @@
       {
         "id": "urn:ngm:class:distributed-consensus",
         "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -612,6 +612,10 @@
         "label": "Distributed Ledger"
       },
       {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
       },
@@ -630,10 +634,6 @@
       {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
-      },
-      {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
       }
     ]
   },

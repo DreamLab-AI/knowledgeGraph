@@ -102,16 +102,8 @@
         "label": "Incentive Structures"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
-      },
-      {
         "id": "urn:ngm:class:social-choice-theory",
         "label": "Social Choice Theory"
-      },
-      {
-        "id": "urn:ngm:class:property-rights",
-        "label": "Property Rights"
       },
       {
         "id": "urn:ngm:class:market-institutions",
@@ -180,10 +172,6 @@
       {
         "id": "urn:ngm:class:behavioural-science",
         "label": "Behavioural Science"
-      },
-      {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
       },
       {
         "id": "urn:ngm:class:econometrics",
@@ -402,6 +390,18 @@
       {
         "id": "urn:ngm:class:cli-multi-agent-systems",
         "label": "CLI Multi-Agent Systems"
+      },
+      {
+        "id": "urn:ngm:class:causal-inference",
+        "label": "Causal Inference"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:property-rights",
+        "label": "Property Rights"
       }
     ]
   },

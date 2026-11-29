@@ -218,10 +218,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
       }
@@ -332,12 +328,12 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Register"
       },
       {
-        "id": "urn:ngm:class:ai-governance-framework",
-        "label": "AI Governance Framework"
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
       }
     ]
   },

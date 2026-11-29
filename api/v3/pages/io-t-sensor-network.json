@@ -566,10 +566,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -592,6 +588,10 @@
       {
         "id": "urn:ngm:class:wireless-communication",
         "label": "Wireless Communication"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-naming",
+        "label": "Identity and Naming"
       }
     ],
     "enables": [
@@ -906,8 +906,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
       }
     ]
   },

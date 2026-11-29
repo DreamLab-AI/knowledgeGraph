@@ -64,12 +64,7 @@
         "label": "Continuous Operation"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:power-distribution-unit",
-        "label": "Power Distribution Unit"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [
       {
@@ -122,6 +117,10 @@
       {
         "id": "urn:ngm:class:generator",
         "label": "Generator"
+      },
+      {
+        "id": "urn:ngm:class:power-distribution-unit",
+        "label": "Power Distribution Unit"
       }
     ]
   },

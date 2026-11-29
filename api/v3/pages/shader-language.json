@@ -56,10 +56,6 @@
       {
         "id": "urn:ngm:class:graphics-api",
         "label": "Graphics API"
-      },
-      {
-        "id": "urn:ngm:class:shader-compiler",
-        "label": "Shader Compiler"
       }
     ],
     "enables": [
@@ -171,6 +167,10 @@
       {
         "id": "urn:ngm:class:texture-mapping",
         "label": "Texture Mapping"
+      },
+      {
+        "id": "urn:ngm:class:shader-compiler",
+        "label": "Shader Compiler"
       }
     ]
   },

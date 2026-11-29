@@ -15,11 +15,7 @@ hasPart:
   - urn:ngm:class:compliance-metric
   - urn:ngm:class:testing-protocol
 requires:
-  - urn:ngm:class:xr-accessibility-guideline
-  - urn:ngm:class:user-interface-standard
   - urn:ngm:class:assistive-technology
-  - urn:ngm:class:assistive-technology-integration
-  - urn:ngm:class:eye-tracking
   - urn:ngm:class:multi-modal-interfaces
 enables:
   - urn:ngm:class:equitable-access
@@ -59,6 +55,10 @@ relatedTo:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:user-experience-design
   - urn:ngm:class:accessibility
+  - urn:ngm:class:assistive-technology-integration
+  - urn:ngm:class:eye-tracking
+  - urn:ngm:class:user-interface-standard
+  - urn:ngm:class:xr-accessibility-guideline
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

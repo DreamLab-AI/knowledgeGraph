@@ -467,12 +467,12 @@
         "label": "Statistical Testing"
       },
       {
-        "id": "urn:ngm:class:apache-kafka",
-        "label": "Apache Kafka"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -523,14 +523,6 @@
         "label": "Data Centre"
       },
       {
-        "id": "urn:ngm:class:event-streaming",
-        "label": "Event Streaming"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -541,6 +533,14 @@
       {
         "id": "urn:ngm:class:owl",
         "label": "OWL"
+      },
+      {
+        "id": "urn:ngm:class:rdf",
+        "label": "RDF"
+      },
+      {
+        "id": "urn:ngm:class:schema-evolution",
+        "label": "Schema Evolution"
       }
     ],
     "implements": [

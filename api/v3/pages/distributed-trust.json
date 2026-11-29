@@ -336,12 +336,12 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
-      },
-      {
         "id": "urn:ngm:class:peer-to-peer-network",
         "label": "Peer-to-Peer Network"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Synchronised Clock"
       }
     ],
     "enables": [
@@ -404,12 +404,12 @@
         "label": "Network Synchrony Model"
       },
       {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:verifiable-random-function",
-        "label": "Verifiable Random Function"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -644,16 +644,16 @@
         "label": "Finality"
       },
       {
+        "id": "urn:ngm:class:incentive-mechanism",
+        "label": "Incentive Mechanism"
+      },
+      {
         "id": "urn:ngm:class:mev",
         "label": "MEV"
       },
       {
         "id": "urn:ngm:class:scalability",
         "label": "Throughput Scalability"
-      },
-      {
-        "id": "urn:ngm:class:validator-economics",
-        "label": "Validator Economics"
       }
     ]
   },

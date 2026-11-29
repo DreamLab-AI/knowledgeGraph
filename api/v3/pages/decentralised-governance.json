@@ -529,10 +529,6 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
       },
@@ -541,12 +537,16 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "enables": [

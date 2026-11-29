@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:network-segmentation
   - urn:ngm:class:siem
 requires:
-  - urn:ngm:class:authentication-mechanism
   - urn:ngm:class:access-control
   - urn:ngm:class:identity-management
 enables:
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:endpoint-security
   - urn:ngm:class:threat-intelligence
   - urn:ngm:class:vulnerability-management
+  - urn:ngm:class:authentication-mechanism
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

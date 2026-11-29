@@ -112,16 +112,8 @@
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
-      },
-      {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
       },
       {
         "id": "urn:ngm:class:traffic-engineering",
@@ -138,6 +130,14 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -175,18 +175,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
-      },
       {
         "id": "urn:ngm:class:optical-fibre",
         "label": "Optical Fibre"
@@ -322,8 +310,24 @@
         "label": "5G Networks"
       },
       {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
+      },
+      {
+        "id": "urn:ngm:class:latency",
+        "label": "Latency"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       },
       {
         "id": "urn:ngm:class:network-topology",
@@ -332,22 +336,6 @@
       {
         "id": "urn:ngm:class:quality-of-service",
         "label": "Quality Of Service"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
       }
     ]
   },

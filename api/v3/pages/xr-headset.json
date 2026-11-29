@@ -46,10 +46,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:web-xr-api",
-        "label": "WebXR API"
-      },
-      {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
       },
@@ -151,6 +147,10 @@
       {
         "id": "urn:ngm:class:field-of-view",
         "label": "Field of View"
+      },
+      {
+        "id": "urn:ngm:class:web-xr-api",
+        "label": "WebXR API"
       }
     ]
   },

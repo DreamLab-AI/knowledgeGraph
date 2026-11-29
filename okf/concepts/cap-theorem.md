@@ -11,13 +11,10 @@ is-a:
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
   - urn:ngm:class:partition-tolerance
-requires:
-  - urn:ngm:class:network-partition
 enables:
   - urn:ngm:class:fault-tolerance
   - urn:ngm:class:distributed-database-design
 dependsOn:
-  - urn:ngm:class:replication
   - urn:ngm:class:consensus
 contrastsWith:
   - urn:ngm:class:acid-properties
@@ -35,6 +32,8 @@ relatedTo:
   - urn:ngm:class:raft
   - urn:ngm:class:paxos
   - urn:ngm:class:nosql-database
+  - urn:ngm:class:network-partition
+  - urn:ngm:class:replication
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

@@ -100,10 +100,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:timestamp",
-        "label": "Timestamp"
       }
     ],
     "implements": [],
@@ -226,6 +222,10 @@
       {
         "id": "urn:ngm:class:radio-astronomy",
         "label": "Radio Astronomy"
+      },
+      {
+        "id": "urn:ngm:class:timestamp",
+        "label": "Timestamp"
       }
     ]
   },
@@ -489,10 +489,6 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -511,6 +507,10 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:network-connectivity",
+        "label": "Network Connectivity"
       }
     ],
     "implements": [

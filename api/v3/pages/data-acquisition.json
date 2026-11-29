@@ -167,16 +167,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Management"
-      },
-      {
         "id": "urn:ngm:class:data-schema",
         "label": "Data Schema"
-      },
-      {
-        "id": "urn:ngm:class:io-t-sensor-network",
-        "label": "IoT Sensor Network"
       },
       {
         "id": "urn:ngm:class:access-control",
@@ -197,6 +189,14 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -237,14 +237,6 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
-      },
-      {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL Pipeline"
       }
     ],
     "contrastsWith": [
@@ -363,8 +355,16 @@
         "label": "Active Learning"
       },
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Management"
+      },
+      {
         "id": "urn:ngm:class:data-centric-ai",
         "label": "Data-Centric AI"
+      },
+      {
+        "id": "urn:ngm:class:data-privacy",
+        "label": "Data Privacy"
       },
       {
         "id": "urn:ngm:class:data-provenance",
@@ -375,20 +375,12 @@
         "label": "Data Quality"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
-        "id": "urn:ngm:class:data-product-version",
-        "label": "Data Product Version"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
-      },
-      {
         "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
+        "label": "ETL Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:io-t-sensor-network",
+        "label": "IoT Sensor Network"
       }
     ]
   },

@@ -44,10 +44,6 @@
       {
         "id": "urn:ngm:class:redundancy",
         "label": "Redundancy"
-      },
-      {
-        "id": "urn:ngm:class:capacity-planning",
-        "label": "Capacity Planning"
       }
     ],
     "enables": [
@@ -60,10 +56,6 @@
       {
         "id": "urn:ngm:class:electrical-power",
         "label": "Electrical Power"
-      },
-      {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
       }
     ],
     "implements": [],
@@ -105,6 +97,10 @@
       {
         "id": "urn:ngm:class:renewable-energy",
         "label": "Renewable Energy"
+      },
+      {
+        "id": "urn:ngm:class:capacity-planning",
+        "label": "Capacity Planning"
       }
     ]
   },
@@ -200,8 +196,8 @@
         "label": "Power Grid"
       },
       {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [

@@ -78,10 +78,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
-      },
-      {
         "id": "urn:ngm:class:threat-modelling",
         "label": "Threat Modeling"
       }
@@ -175,6 +171,10 @@
       {
         "id": "urn:ngm:class:landslide-monitoring",
         "label": "Landslide Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:risk-register",
+        "label": "Risk Register"
       }
     ]
   },

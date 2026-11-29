@@ -27,7 +27,6 @@ enables:
   - urn:ngm:class:experimental-design
   - urn:ngm:class:bayesian-inference
 dependsOn:
-  - urn:ngm:class:data-collection
   - urn:ngm:class:sampling-theory
 implements:
   - urn:ngm:class:frequentist-inference
@@ -51,6 +50,7 @@ relatedTo:
   - urn:ngm:class:data-science
   - urn:ngm:class:stochastic-process
   - urn:ngm:class:econometrics
+  - urn:ngm:class:data-collection
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 

@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:temporal-difference-learning
   - urn:ngm:class:value-function
 requires:
-  - urn:ngm:class:reward-signal
   - urn:ngm:class:markov-decision-process
 enables:
   - urn:ngm:class:autonomous-navigation
@@ -44,6 +43,7 @@ relatedTo:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:multi-agent-system
   - urn:ngm:class:imitation-learning
+  - urn:ngm:class:reward-signal
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

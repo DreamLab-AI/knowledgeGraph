@@ -80,10 +80,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
       }
     ],
     "implements": [
@@ -164,6 +160,10 @@
       {
         "id": "urn:ngm:class:service-level-objective",
         "label": "Service Level Objective"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ]
   },
@@ -245,10 +245,6 @@
         "label": "Probabilistic Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:configuration-management",
-        "label": "Configuration Management"
-      },
-      {
         "id": "urn:ngm:class:model-based-systems-engineering",
         "label": "Model-Based Systems Engineering"
       },
@@ -271,6 +267,10 @@
       {
         "id": "urn:ngm:class:hardware",
         "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -485,6 +485,10 @@
         "label": "Complexity Theory"
       },
       {
+        "id": "urn:ngm:class:configuration-management",
+        "label": "Configuration Management"
+      },
+      {
         "id": "urn:ngm:class:lifecycle-management",
         "label": "Lifecycle Management"
       },
@@ -499,10 +503,6 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ]
   },

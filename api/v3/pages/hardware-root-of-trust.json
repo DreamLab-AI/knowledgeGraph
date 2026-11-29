@@ -36,16 +36,7 @@
         "label": "Firmware"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:authentication",
@@ -56,12 +47,7 @@
         "label": "Digital Signature"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:trust-anchor",
-        "label": "Trust Anchor"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
@@ -112,6 +98,18 @@
       {
         "id": "urn:ngm:class:remote-attestation",
         "label": "Remote Attestation"
+      },
+      {
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
+      },
+      {
+        "id": "urn:ngm:class:trust-anchor",
+        "label": "Trust Anchor"
       }
     ]
   },
@@ -208,12 +206,12 @@
         "label": "Enforcement Mechanism"
       },
       {
-        "id": "urn:ngm:class:institutional-trust",
-        "label": "Institutional Trust"
-      },
-      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -404,6 +402,10 @@
         "label": "Corporate Governance"
       },
       {
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
+      },
+      {
         "id": "urn:ngm:class:multi-stakeholder-governance",
         "label": "Multi-Stakeholder Governance"
       },
@@ -414,10 +416,6 @@
       {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
       }
     ]
   },

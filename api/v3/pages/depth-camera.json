@@ -269,10 +269,6 @@
         "label": "Optical Systems"
       },
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
       },
@@ -295,6 +291,10 @@
       {
         "id": "urn:ngm:class:control-system",
         "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
       }
     ],
     "enables": [
@@ -332,10 +332,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
@@ -565,12 +561,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
       },
       {
         "id": "urn:ngm:class:structure-from-motion",
         "label": "Structure-from-Motion"
+      },
+      {
+        "id": "urn:ngm:class:analog-to-digital-converter",
+        "label": "Analog To Digital Converter"
       },
       {
         "id": "urn:ngm:class:data-acquisition",
@@ -587,14 +591,6 @@
       {
         "id": "urn:ngm:class:sensor-technology",
         "label": "Sensor Technology"
-      },
-      {
-        "id": "urn:ngm:class:telemetry",
-        "label": "Telemetry"
-      },
-      {
-        "id": "urn:ngm:class:camera",
-        "label": "Camera"
       }
     ]
   },

@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:photodetector
   - urn:ngm:class:rotating-mirror
 requires:
-  - urn:ngm:class:point-cloud-processing
   - urn:ngm:class:signal-processing
 enables:
   - urn:ngm:class:simultaneous-localisation-and-mapping
@@ -49,6 +48,7 @@ relatedTo:
   - urn:ngm:class:autonomous-driving
   - urn:ngm:class:occupancy-grid
   - urn:ngm:class:reality-capture-system
+  - urn:ngm:class:point-cloud-processing
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

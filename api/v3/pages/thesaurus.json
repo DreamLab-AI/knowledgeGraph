@@ -201,10 +201,6 @@
         "label": "Governance Process"
       },
       {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "Metadata Standard"
-      },
-      {
         "id": "urn:ngm:class:process",
         "label": "Maintenance Process"
       },
@@ -223,6 +219,10 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
       }
     ],
     "enables": [
@@ -481,6 +481,10 @@
         "label": "Knowledge Organization"
       },
       {
+        "id": "urn:ngm:class:metadata-standard",
+        "label": "Metadata Standard"
+      },
+      {
         "id": "urn:ngm:class:sc-standards-and-interop",
         "label": "Standards and Interoperability"
       },
@@ -495,10 +499,6 @@
       {
         "id": "urn:ngm:class:library-science",
         "label": "Library Science"
-      },
-      {
-        "id": "urn:ngm:class:cloud-infrastructure",
-        "label": "Cloud Infrastructure"
       }
     ]
   },

@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:gas-metering
 requires:
   - urn:ngm:class:gas
-  - urn:ngm:class:ethereum-account
   - urn:ngm:class:merkle-patricia-trie
   - urn:ngm:class:ethereum-node
   - urn:ngm:class:consensus-mechanism
@@ -66,6 +65,7 @@ relatedTo:
   - urn:ngm:class:vyper
   - urn:ngm:class:evm-object-format
   - urn:ngm:class:solidity-abi
+  - urn:ngm:class:ethereum-account
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

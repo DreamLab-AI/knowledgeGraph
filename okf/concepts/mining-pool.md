@@ -16,7 +16,6 @@ hasPart:
 requires:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:network-connectivity
-  - urn:ngm:class:stratum-protocol
 enables:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:block-validation
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:mempool
   - urn:ngm:class:51-attack
   - urn:ngm:class:difficulty-adjustment
+  - urn:ngm:class:stratum-protocol
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -54,10 +54,6 @@
         "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:privacy-policy",
-        "label": "Privacy Policy"
-      },
-      {
         "id": "urn:ngm:class:user-authentication",
         "label": "User Authentication"
       },
@@ -148,6 +144,10 @@
       {
         "id": "urn:ngm:class:web-access-control",
         "label": "Web Access Control"
+      },
+      {
+        "id": "urn:ngm:class:privacy-policy",
+        "label": "Privacy Policy"
       }
     ]
   },

@@ -27,12 +27,7 @@
   "maturity": "established",
   "relationships": {
     "hasPart": [],
-    "requires": [
-      {
-        "id": "urn:ngm:class:storage-hardware",
-        "label": "Storage Hardware"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:data-storage-layer",
@@ -118,6 +113,10 @@
       {
         "id": "urn:ngm:class:storage-systems",
         "label": "Storage Systems"
+      },
+      {
+        "id": "urn:ngm:class:storage-hardware",
+        "label": "Storage Hardware"
       }
     ]
   },

@@ -299,12 +299,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
+      },
+      {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -366,10 +366,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
-      },
       {
         "id": "urn:ngm:class:sampling-theory",
         "label": "Sampling Theory"
@@ -493,6 +489,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
@@ -517,12 +517,8 @@
         "label": "Responsible AI"
       },
       {
-        "id": "urn:ngm:class:data-science",
-        "label": "Data Science"
-      },
-      {
-        "id": "urn:ngm:class:econometrics",
-        "label": "Econometrics"
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection"
       }
     ]
   },

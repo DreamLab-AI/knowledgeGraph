@@ -14,9 +14,7 @@ hasPart:
   - urn:ngm:class:sampling
   - urn:ngm:class:data-labelling
 requires:
-  - urn:ngm:class:io-t-sensor-network
   - urn:ngm:class:data-schema
-  - urn:ngm:class:consent-management
 enables:
   - urn:ngm:class:data-processing
   - urn:ngm:class:data-pipeline
@@ -25,8 +23,6 @@ enables:
   - urn:ngm:class:data-analysis
 dependsOn:
   - urn:ngm:class:data-governance
-  - urn:ngm:class:data-privacy
-  - urn:ngm:class:etl-pipeline
 contrastsWith:
   - urn:ngm:class:synthetic-data
 bridgesTo:
@@ -41,6 +37,10 @@ relatedTo:
   - urn:ngm:class:data-quality
   - urn:ngm:class:active-learning
   - urn:ngm:class:data-centric-ai
+  - urn:ngm:class:consent-management
+  - urn:ngm:class:data-privacy
+  - urn:ngm:class:etl-pipeline
+  - urn:ngm:class:io-t-sensor-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

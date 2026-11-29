@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:watchlist-management
 requires:
-  - urn:ngm:class:customer-due-diligence
   - urn:ngm:class:audit-trail
 enables:
   - urn:ngm:class:sanctions-enforcement
@@ -40,6 +39,7 @@ relatedTo:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:know-your-customer
   - urn:ngm:class:correspondent-banking
+  - urn:ngm:class:customer-due-diligence
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

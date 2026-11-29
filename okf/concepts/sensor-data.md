@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:depth-map
 requires:
   - urn:ngm:class:data-acquisition
-  - urn:ngm:class:sensor-calibration
   - urn:ngm:class:time-synchronisation
 enables:
   - urn:ngm:class:sensor-fusion
@@ -50,6 +49,7 @@ relatedTo:
   - urn:ngm:class:signal-processing
   - urn:ngm:class:data-compression
   - urn:ngm:class:multimodal-perception
+  - urn:ngm:class:sensor-calibration
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 

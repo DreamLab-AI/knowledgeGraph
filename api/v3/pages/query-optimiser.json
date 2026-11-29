@@ -172,10 +172,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:concurrency-control",
-        "label": "Concurrency Control"
-      },
-      {
         "id": "urn:ngm:class:data-integrity",
         "label": "Data Integrity"
       },
@@ -192,16 +188,20 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:query-processing",
-        "label": "Query Processing"
-      },
-      {
         "id": "urn:ngm:class:schema",
         "label": "Schema"
       },
       {
         "id": "urn:ngm:class:storage-systems",
         "label": "Storage Systems"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:data-security",
+        "label": "Data Security"
       }
     ],
     "enables": [
@@ -242,10 +242,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:disaster-recovery",
-        "label": "Disaster Recovery"
       },
       {
         "id": "urn:ngm:class:distributed-system",
@@ -460,6 +456,10 @@
         "label": "Cloud Database"
       },
       {
+        "id": "urn:ngm:class:concurrency-control",
+        "label": "Concurrency Control"
+      },
+      {
         "id": "urn:ngm:class:data-lake",
         "label": "Data Lake"
       },
@@ -470,10 +470,6 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
-      },
-      {
-        "id": "urn:ngm:class:data-warehouse",
-        "label": "Data Warehouse"
       }
     ]
   },

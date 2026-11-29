@@ -56,10 +56,6 @@
       {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:congestion-control",
-        "label": "Congestion Control"
       }
     ],
     "implements": [],
@@ -103,6 +99,10 @@
       {
         "id": "urn:ngm:class:content-delivery-network",
         "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:congestion-control",
+        "label": "Congestion Control"
       }
     ]
   },

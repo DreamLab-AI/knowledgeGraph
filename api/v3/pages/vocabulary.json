@@ -27,12 +27,7 @@
   "maturity": "emerging",
   "relationships": {
     "hasPart": [],
-    "requires": [
-      {
-        "id": "urn:ngm:class:neural-network-text-tokenisation",
-        "label": "Neural Network Text Tokenisation"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:natural-language-processing",
@@ -69,7 +64,12 @@
         "label": "Transformer Architecture"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:neural-network-text-tokenisation",
+        "label": "Neural Network Text Tokenisation"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {

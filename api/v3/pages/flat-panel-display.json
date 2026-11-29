@@ -176,10 +176,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:colour-management",
-        "label": "Colour Management"
-      },
-      {
         "id": "urn:ngm:class:display-metrology",
         "label": "Display Metrology"
       },
@@ -206,6 +202,10 @@
       {
         "id": "urn:ngm:class:sensor-input",
         "label": "Sensor Input"
+      },
+      {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
       }
     ],
     "enables": [
@@ -254,10 +254,6 @@
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System-on-Chip"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
       }
     ],
     "contrastsWith": [
@@ -422,6 +418,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:colour-management",
+        "label": "Colour Management"
+      },
+      {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
       },
@@ -448,10 +448,6 @@
       {
         "id": "urn:ngm:class:hardware-and-edge",
         "label": "Hardware and Edge"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
       }
     ]
   },

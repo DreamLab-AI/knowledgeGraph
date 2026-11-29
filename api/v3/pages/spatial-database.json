@@ -124,10 +124,6 @@
         "label": "Data Storage"
       },
       {
-        "id": "urn:ngm:class:concurrency-control",
-        "label": "Concurrency Control"
-      },
-      {
         "id": "urn:ngm:class:data-integrity",
         "label": "Data Integrity"
       },
@@ -142,6 +138,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:schema",
+        "label": "Schema"
       }
     ],
     "enables": [
@@ -179,10 +179,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:disaster-recovery",
-        "label": "Disaster Recovery"
-      },
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"

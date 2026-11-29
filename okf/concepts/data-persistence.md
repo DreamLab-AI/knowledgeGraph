@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:event-sourcing
 requires:
   - urn:ngm:class:database
-  - urn:ngm:class:storage-engine
   - urn:ngm:class:file-system
 enables:
   - urn:ngm:class:fault-tolerance
@@ -24,7 +23,6 @@ enables:
   - urn:ngm:class:audit-logging
   - urn:ngm:class:data-governance
 dependsOn:
-  - urn:ngm:class:acid-properties
   - urn:ngm:class:consensus-algorithm
   - urn:ngm:class:distributed-system
 implements:
@@ -54,6 +52,8 @@ relatedTo:
   - urn:ngm:class:replication
   - urn:ngm:class:serialisation
   - urn:ngm:class:backup-and-recovery
+  - urn:ngm:class:acid-properties
+  - urn:ngm:class:storage-engine
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:00:54Z"}
 ---
 

@@ -74,10 +74,6 @@
         "label": "Payment System"
       },
       {
-        "id": "urn:ngm:class:central-securities-depository",
-        "label": "Central Securities Depository"
-      },
-      {
         "id": "urn:ngm:class:central-bank",
         "label": "Central Bank"
       }
@@ -141,6 +137,10 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
+      },
+      {
+        "id": "urn:ngm:class:central-securities-depository",
+        "label": "Central Securities Depository"
       }
     ]
   },

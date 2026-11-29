@@ -124,10 +124,6 @@
       {
         "id": "urn:ngm:class:computational-hardness-assumption",
         "label": "Computational Hardness Assumption"
-      },
-      {
-        "id": "urn:ngm:class:elliptic-curve-cryptography",
-        "label": "Elliptic Curve Cryptography"
       }
     ],
     "implements": [
@@ -272,6 +268,10 @@
       {
         "id": "urn:ngm:class:post-quantum-cryptography",
         "label": "Post-Quantum Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:elliptic-curve-cryptography",
+        "label": "Elliptic Curve Cryptography"
       }
     ]
   },
@@ -359,10 +359,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
       },
@@ -389,6 +385,10 @@
       {
         "id": "urn:ngm:class:enforcement-mechanism",
         "label": "Enforcement Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
       }
     ],
     "enables": [
@@ -615,8 +615,20 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital-Signature"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash-Function"
+      },
+      {
         "id": "urn:ngm:class:homomorphic-encryption",
         "label": "Homomorphic Encryption"
+      },
+      {
+        "id": "urn:ngm:class:key-management",
+        "label": "Key Management"
       },
       {
         "id": "urn:ngm:class:multi-party-computation",
@@ -633,18 +645,6 @@
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-security",
-        "label": "Supply Chain Security"
-      },
-      {
-        "id": "urn:ngm:class:surveillance",
-        "label": "Surveillance"
       }
     ]
   },

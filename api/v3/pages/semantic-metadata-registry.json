@@ -205,16 +205,16 @@
         "label": "Identity Management"
       },
       {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
+        "id": "urn:ngm:class:data-ownership",
+        "label": "Data Ownership"
       },
       {
-        "id": "urn:ngm:class:data-classification",
-        "label": "Data Classification"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       },
       {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -259,10 +259,6 @@
       {
         "id": "urn:ngm:class:master-data-management",
         "label": "Master Data Management"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
       },
       {
         "id": "urn:ngm:class:organisational-policy",

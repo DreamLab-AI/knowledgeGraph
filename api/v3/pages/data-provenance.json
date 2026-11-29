@@ -54,10 +54,6 @@
         "label": "Metadata"
       },
       {
-        "id": "urn:ngm:class:timestamp-authority",
-        "label": "Timestamp Authority"
-      },
-      {
         "id": "urn:ngm:class:digital-signature",
         "label": "Digital Signature"
       }
@@ -154,6 +150,10 @@
       {
         "id": "urn:ngm:class:data-lineage",
         "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:timestamp-authority",
+        "label": "Timestamp Authority"
       }
     ]
   },

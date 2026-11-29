@@ -130,10 +130,6 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:sampling",
-        "label": "Sampling"
-      },
-      {
         "id": "urn:ngm:class:random-variable",
         "label": "Random Variable"
       },
@@ -274,6 +270,10 @@
       {
         "id": "urn:ngm:class:information-theory",
         "label": "Information Theory"
+      },
+      {
+        "id": "urn:ngm:class:sampling",
+        "label": "Sampling"
       }
     ]
   },

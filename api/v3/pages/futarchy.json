@@ -175,10 +175,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:governance-token",
-        "label": "Governance Token"
-      },
-      {
         "id": "urn:ngm:class:quorum",
         "label": "Quorum"
       },
@@ -199,12 +195,16 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
-      },
-      {
         "id": "urn:ngm:class:network-node",
         "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "enables": [
@@ -347,6 +347,10 @@
         "label": "Governance Attack"
       },
       {
+        "id": "urn:ngm:class:governance-token",
+        "label": "Governance Token"
+      },
+      {
         "id": "urn:ngm:class:mechanism-design",
         "label": "Mechanism Design"
       },
@@ -365,10 +369,6 @@
       {
         "id": "urn:ngm:class:bc-protocol-and-consensus",
         "label": "Protocol and Consensus"
-      },
-      {
-        "id": "urn:ngm:class:regulatory-technology",
-        "label": "Regulatory Technology"
       }
     ]
   },

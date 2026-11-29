@@ -226,10 +226,6 @@
         "label": "Key Management"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -244,6 +240,10 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "enables": [
@@ -290,10 +290,6 @@
         "label": "Trust Framework"
       },
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -310,8 +306,12 @@
         "label": "Distributed System"
       },
       {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
+        "id": "urn:ngm:class:metadata-management",
+        "label": "Metadata Management"
+      },
+      {
+        "id": "urn:ngm:class:public-key-infrastructure",
+        "label": "Public Key Infrastructure"
       }
     ],
     "implements": [
@@ -516,6 +516,10 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -530,10 +534,6 @@
       {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:hyperledger-indy",
-        "label": "Hyperledger Indy"
       }
     ]
   },

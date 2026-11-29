@@ -308,12 +308,12 @@
         "label": "Capture Device"
       },
       {
-        "id": "urn:ngm:class:consent-management",
-        "label": "Consent Mechanism"
-      },
-      {
         "id": "urn:ngm:class:database-lookup",
         "label": "Database Lookup"
+      },
+      {
+        "id": "urn:ngm:class:identity-evidence",
+        "label": "Identity Evidence"
       }
     ],
     "enables": [
@@ -628,6 +628,10 @@
         "label": "Privacy Preserving"
       },
       {
+        "id": "urn:ngm:class:consent-management",
+        "label": "Consent Mechanism"
+      },
+      {
         "id": "urn:ngm:class:decentralised-identifier",
         "label": "Decentralised Identifier"
       },
@@ -646,10 +650,6 @@
       {
         "id": "urn:ngm:class:presentation-attack-detection",
         "label": "Presentation Attack Detection"
-      },
-      {
-        "id": "urn:ngm:class:privacy-preserving-computation",
-        "label": "Privacy-Preserving Computation"
       }
     ]
   },

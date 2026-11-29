@@ -12,10 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:algorithmic-transparency
 requires:
-  - urn:ngm:class:ai-model-card
   - urn:ngm:class:audit-trail
-  - urn:ngm:class:audit-mechanism
-  - urn:ngm:class:documentation-standards
   - urn:ngm:class:stakeholder-communication
 enables:
   - urn:ngm:class:accountability-ai-0068
@@ -49,6 +46,9 @@ relatedTo:
   - urn:ngm:class:privacy
   - urn:ngm:class:human-oversight
   - urn:ngm:class:ai-governance
+  - urn:ngm:class:audit-mechanism
+  - urn:ngm:class:documentation-standards
+  - urn:ngm:class:ai-model-card
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

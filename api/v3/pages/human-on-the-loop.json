@@ -205,10 +205,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:ai-monitoring",
-        "label": "AI Monitoring"
-      },
-      {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
       },
@@ -383,6 +379,10 @@
         "label": "AI Alignment"
       },
       {
+        "id": "urn:ngm:class:ai-monitoring",
+        "label": "AI Monitoring"
+      },
+      {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support Systems"
       },
@@ -405,10 +405,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management"
       }
     ]
   },

@@ -69,10 +69,6 @@
         "label": "Mining"
       },
       {
-        "id": "urn:ngm:class:mining-pool",
-        "label": "Mining Pool"
-      },
-      {
         "id": "urn:ngm:class:block-reward",
         "label": "Block Reward"
       }
@@ -436,10 +432,6 @@
         "label": "Network Topology"
       },
       {
-        "id": "urn:ngm:class:sybil-resistance",
-        "label": "Sybil Resistance"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -454,6 +446,10 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
     "implements": [

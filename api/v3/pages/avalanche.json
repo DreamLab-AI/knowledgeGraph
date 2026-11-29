@@ -429,10 +429,6 @@
         "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:consensus-mechanism",
-        "label": "Consensus Mechanism"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
       },
@@ -453,8 +449,12 @@
         "label": "Network Transport Protocol"
       },
       {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
+        "id": "urn:ngm:class:cryptographic-signature",
+        "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:distributed-agreement",
+        "label": "Distributed Agreement"
       }
     ],
     "enables": [
@@ -513,16 +513,16 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC Protocol"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
       },
       {
         "id": "urn:ngm:class:network-communication",
         "label": "Network Communication Model"
+      },
+      {
+        "id": "urn:ngm:class:network-synchrony",
+        "label": "Network Synchrony"
       }
     ],
     "implements": [
@@ -777,6 +777,10 @@
         "label": "Blockchain Protocol"
       },
       {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
         "id": "urn:ngm:class:eclipse-attack",
         "label": "Eclipse Attack"
       },
@@ -791,10 +795,6 @@
       {
         "id": "urn:ngm:class:mining",
         "label": "Mining"
-      },
-      {
-        "id": "urn:ngm:class:network-topology",
-        "label": "Network Topology"
       }
     ]
   },

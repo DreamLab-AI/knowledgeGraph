@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:package-management
 requires:
   - urn:ngm:class:version-control
-  - urn:ngm:class:open-source-licence
 enables:
   - urn:ngm:class:continuous-integration
   - urn:ngm:class:reproducible-research
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:inner-source
   - urn:ngm:class:software-bill-of-materials
   - urn:ngm:class:open-hardware
+  - urn:ngm:class:open-source-licence
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

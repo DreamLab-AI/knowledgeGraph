@@ -444,10 +444,6 @@
         "label": "AI Audit"
       },
       {
-        "id": "urn:ngm:class:ai-impact-assessment",
-        "label": "AI Impact Assessment"
-      },
-      {
         "id": "urn:ngm:class:human-oversight",
         "label": "Human Oversight"
       },
@@ -470,6 +466,10 @@
       {
         "id": "urn:ngm:class:identity-management",
         "label": "Identity Management"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       }
     ],
     "enables": [
@@ -516,10 +516,6 @@
         "label": "Data Standardisation"
       },
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
       },
@@ -538,6 +534,10 @@
       {
         "id": "urn:ngm:class:responsible-ai-principles",
         "label": "Responsible AI Principles"
+      },
+      {
+        "id": "urn:ngm:class:internet-infrastructure",
+        "label": "Internet Infrastructure"
       }
     ],
     "implements": [
@@ -772,6 +772,10 @@
         "label": "AI Governance Framework"
       },
       {
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
+      },
+      {
         "id": "urn:ngm:class:ai-risk-management",
         "label": "AI Risk Management"
       },
@@ -782,10 +786,6 @@
       {
         "id": "urn:ngm:class:data-protection",
         "label": "Data Protection"
-      },
-      {
-        "id": "urn:ngm:class:open-banking",
-        "label": "Open Banking"
       }
     ]
   },

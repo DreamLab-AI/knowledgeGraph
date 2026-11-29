@@ -46,16 +46,8 @@
         "label": "Data Collection"
       },
       {
-        "id": "urn:ngm:class:emission-factors",
-        "label": "Emission Factors"
-      },
-      {
         "id": "urn:ngm:class:verification-process",
         "label": "Verification Process"
-      },
-      {
-        "id": "urn:ngm:class:ghg-protocol",
-        "label": "GHG Protocol"
       },
       {
         "id": "urn:ngm:class:materiality-assessment",
@@ -157,6 +149,14 @@
       {
         "id": "urn:ngm:class:deforestation-monitoring",
         "label": "Deforestation Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:emission-factors",
+        "label": "Emission Factors"
+      },
+      {
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       }
     ]
   },

@@ -42,10 +42,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:spatial-mapping",
-        "label": "Spatial Mapping"
-      },
-      {
         "id": "urn:ngm:class:homogeneous-transformation",
         "label": "Homogeneous Transformation"
       }
@@ -154,6 +150,10 @@
       {
         "id": "urn:ngm:class:equatorial-coordinate-system",
         "label": "Equatorial Coordinate System"
+      },
+      {
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
       }
     ]
   },

@@ -54,10 +54,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       }
@@ -96,10 +92,6 @@
       {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
-      },
-      {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
       },
       {
         "id": "urn:ngm:class:rtos",
@@ -219,6 +211,10 @@
       {
         "id": "urn:ngm:class:command-and-data-handling",
         "label": "Command and Data Handling"
+      },
+      {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
       }
     ]
   },

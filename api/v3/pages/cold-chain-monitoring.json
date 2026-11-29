@@ -585,12 +585,12 @@
         "label": "Operating System"
       },
       {
-        "id": "urn:ngm:class:analog-to-digital-converter",
-        "label": "Analog To Digital Converter"
-      },
-      {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
       }
     ],
     "enables": [

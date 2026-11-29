@@ -52,12 +52,7 @@
         "label": "Compiler"
       }
     ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:central-processing-unit",
-        "label": "Central Processing Unit"
-      }
-    ],
+    "dependsOn": [],
     "implements": [
       {
         "id": "urn:ngm:class:central-processing-unit",
@@ -116,6 +111,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:central-processing-unit",
+        "label": "Central Processing Unit"
       }
     ]
   },

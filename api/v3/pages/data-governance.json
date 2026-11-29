@@ -62,24 +62,8 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:data-classification",
-        "label": "Data Classification"
-      },
-      {
         "id": "urn:ngm:class:data-ownership",
         "label": "Data Ownership"
-      },
-      {
-        "id": "urn:ngm:class:data-lineage",
-        "label": "Data Lineage"
-      },
-      {
-        "id": "urn:ngm:class:metadata-registry",
-        "label": "Metadata Registry"
-      },
-      {
-        "id": "urn:ngm:class:data-catalogue",
-        "label": "Data Catalogue"
       }
     ],
     "enables": [
@@ -117,10 +101,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
       {
         "id": "urn:ngm:class:organisational-policy",
         "label": "Organisational Policy"
@@ -230,6 +210,26 @@
       {
         "id": "urn:ngm:class:data-ethics",
         "label": "Data Ethics"
+      },
+      {
+        "id": "urn:ngm:class:data-architecture",
+        "label": "Data Architecture"
+      },
+      {
+        "id": "urn:ngm:class:data-catalogue",
+        "label": "Data Catalogue"
+      },
+      {
+        "id": "urn:ngm:class:data-classification",
+        "label": "Data Classification"
+      },
+      {
+        "id": "urn:ngm:class:data-lineage",
+        "label": "Data Lineage"
+      },
+      {
+        "id": "urn:ngm:class:metadata-registry",
+        "label": "Metadata Registry"
       }
     ]
   },
@@ -451,10 +451,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
-      },
-      {
         "id": "urn:ngm:class:data-product-version",
         "label": "Data Product Version"
       },
@@ -481,6 +477,10 @@
       {
         "id": "urn:ngm:class:supply-chain",
         "label": "Supply Chain"
+      },
+      {
+        "id": "urn:ngm:class:devops",
+        "label": "DevOps"
       }
     ]
   },

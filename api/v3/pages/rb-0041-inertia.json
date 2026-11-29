@@ -33,12 +33,7 @@
     "hasPart": [],
     "requires": [],
     "enables": [],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:rb-0033-payload",
-        "label": "rb 0033 payload"
-      }
-    ],
+    "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
     "bridgesTo": [],
@@ -75,6 +70,10 @@
       {
         "id": "urn:ngm:class:rb-0045-acceleration",
         "label": "rb 0045 acceleration"
+      },
+      {
+        "id": "urn:ngm:class:rb-0033-payload",
+        "label": "rb 0033 payload"
       }
     ]
   },
@@ -195,8 +194,8 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
+        "id": "urn:ngm:class:code-review",
+        "label": "Code Review"
       }
     ],
     "enables": [

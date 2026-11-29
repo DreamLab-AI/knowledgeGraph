@@ -115,14 +115,6 @@
         "label": "User Testing"
       },
       {
-        "id": "urn:ngm:class:human-factors",
-        "label": "Human Factors"
-      },
-      {
-        "id": "urn:ngm:class:prototyping",
-        "label": "Prototyping"
-      },
-      {
         "id": "urn:ngm:class:usability-testing",
         "label": "Usability Testing"
       },
@@ -133,6 +125,14 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -359,16 +359,16 @@
         "label": "Ergonomics"
       },
       {
+        "id": "urn:ngm:class:human-factors",
+        "label": "Human Factors"
+      },
+      {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
+      },
+      {
         "id": "urn:ngm:class:service-design",
         "label": "Service Design"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },

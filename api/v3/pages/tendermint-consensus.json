@@ -286,10 +286,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
       },
@@ -306,16 +302,20 @@
         "label": "Quorum"
       },
       {
-        "id": "urn:ngm:class:quorum-system",
-        "label": "Quorum System"
-      },
-      {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:cryptographic-hash-function",
         "label": "Cryptographic Hash Function"
+      },
+      {
+        "id": "urn:ngm:class:distributed-consensus",
+        "label": "Distributed Consensus"
+      },
+      {
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
       }
     ],
     "enables": [
@@ -622,6 +622,10 @@
         "label": "Casper FFG"
       },
       {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
         "id": "urn:ngm:class:hotstuff-protocol",
         "label": "HotStuff Protocol"
       },
@@ -632,10 +636,6 @@
       {
         "id": "urn:ngm:class:pbft",
         "label": "PBFT"
-      },
-      {
-        "id": "urn:ngm:class:proof-of-stake",
-        "label": "Proof of Stake"
       }
     ]
   },

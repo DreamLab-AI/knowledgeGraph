@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
-      },
-      {
-        "id": "urn:ngm:class:depth-buffer",
-        "label": "Depth Buffer"
       }
     ],
     "enables": [
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:anti-aliasing",
         "label": "Antialiasing"
+      },
+      {
+        "id": "urn:ngm:class:depth-buffer",
+        "label": "Depth Buffer"
       }
     ]
   },

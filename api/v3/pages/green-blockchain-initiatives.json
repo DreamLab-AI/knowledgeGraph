@@ -811,16 +811,16 @@
         "label": "Network Theory"
       },
       {
-        "id": "urn:ngm:class:quic",
-        "label": "QUIC Protocol"
-      },
-      {
         "id": "urn:ngm:class:paris-agreement",
         "label": "Paris Agreement"
       },
       {
         "id": "urn:ngm:class:sustainable-development-goals",
         "label": "UN Sustainable Development Goals"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "implements": [
@@ -1087,12 +1087,12 @@
         "label": "Blockchain Protocol"
       },
       {
-        "id": "urn:ngm:class:eclipse-attack",
-        "label": "Eclipse Attack"
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:finality",
-        "label": "Finality"
+        "id": "urn:ngm:class:eclipse-attack",
+        "label": "Eclipse Attack"
       }
     ]
   },

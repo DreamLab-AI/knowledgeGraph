@@ -415,10 +415,6 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
-      },
-      {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
       },
@@ -441,6 +437,10 @@
       {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
+      },
+      {
+        "id": "urn:ngm:class:hash-function",
+        "label": "Hash Function"
       }
     ],
     "implements": [
@@ -683,8 +683,8 @@
         "label": "Liquid Staking"
       },
       {
-        "id": "urn:ngm:class:sustainable-consensus",
-        "label": "Sustainable Consensus"
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
       }
     ]
   },

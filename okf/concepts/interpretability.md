@@ -20,7 +20,6 @@ hasPart:
   - urn:ngm:class:post-hoc-explanation
   - urn:ngm:class:surrogate-model
 requires:
-  - urn:ngm:class:transparency
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:machine-learning
   - urn:ngm:class:predictive-model
@@ -62,6 +61,7 @@ relatedTo:
   - urn:ngm:class:interpretable-ai
   - urn:ngm:class:causal-inference
   - urn:ngm:class:uncertainty-quantification
+  - urn:ngm:class:transparency
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

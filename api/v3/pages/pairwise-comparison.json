@@ -167,10 +167,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -197,6 +193,10 @@
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
+      },
+      {
+        "id": "urn:ngm:class:test-dataset",
+        "label": "Test Dataset"
       }
     ],
     "enables": [
@@ -243,10 +243,6 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:data-drift",
-        "label": "Data Drift"
-      },
-      {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
       },
@@ -265,6 +261,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "implements": [
@@ -455,6 +455,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -471,20 +475,16 @@
         "label": "Calibration"
       },
       {
+        "id": "urn:ngm:class:data-drift",
+        "label": "Data Drift"
+      },
+      {
         "id": "urn:ngm:class:explainability",
         "label": "Explainability"
       },
       {
         "id": "urn:ngm:class:fairness",
         "label": "Fairness"
-      },
-      {
-        "id": "urn:ngm:class:robustness",
-        "label": "Robustness"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

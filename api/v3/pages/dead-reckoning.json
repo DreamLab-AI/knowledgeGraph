@@ -47,10 +47,6 @@
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "Inertial Measurement Unit"
-      },
-      {
-        "id": "urn:ngm:class:odometry",
-        "label": "Odometry"
       }
     ],
     "implements": [],
@@ -108,6 +104,10 @@
       {
         "id": "urn:ngm:class:inertial-measurement-unit",
         "label": "IMU"
+      },
+      {
+        "id": "urn:ngm:class:odometry",
+        "label": "Odometry"
       }
     ]
   },
@@ -291,6 +291,10 @@
         "label": "Loop Closure Detection"
       },
       {
+        "id": "urn:ngm:class:odometry",
+        "label": "Odometry"
+      },
+      {
         "id": "urn:ngm:class:probabilistic-robotics",
         "label": "Probabilistic Robotics"
       },
@@ -309,10 +313,6 @@
       {
         "id": "urn:ngm:class:bayes-theorem",
         "label": "Bayes Theorem"
-      },
-      {
-        "id": "urn:ngm:class:graphical-model",
-        "label": "Graphical Model"
       }
     ],
     "implements": [

@@ -206,10 +206,6 @@
         "label": "Semiconductor Manufacturing"
       },
       {
-        "id": "urn:ngm:class:asic",
-        "label": "ASIC Design"
-      },
-      {
         "id": "urn:ngm:class:signal-integrity",
         "label": "Signal Integrity"
       },
@@ -438,6 +434,10 @@
       {
         "id": "urn:ngm:class:dispersion-compensation",
         "label": "Dispersion Compensation"
+      },
+      {
+        "id": "urn:ngm:class:asic",
+        "label": "ASIC Design"
       }
     ]
   },
@@ -604,20 +604,12 @@
         "label": "Power Infrastructure"
       },
       {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
-      },
-      {
         "id": "urn:ngm:class:optical-fibre",
         "label": "Optical Fibre"
+      },
+      {
+        "id": "urn:ngm:class:telecommunications-infrastructure",
+        "label": "Telecommunications Infrastructure"
       }
     ],
     "implements": [

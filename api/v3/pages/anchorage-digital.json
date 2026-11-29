@@ -139,10 +139,6 @@
         "label": "Access Control"
       },
       {
-        "id": "urn:ngm:class:identity-management",
-        "label": "Identity Management"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -153,6 +149,10 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -347,16 +347,16 @@
         "label": "Social Recovery Wallet"
       },
       {
+        "id": "urn:ngm:class:identity-management",
+        "label": "Identity Management"
+      },
+      {
         "id": "urn:ngm:class:multi-party-computation",
         "label": "Multi-Party Computation"
       },
       {
         "id": "urn:ngm:class:threshold-cryptography",
         "label": "Threshold Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:transport-layer-security",
-        "label": "Transport Layer Security"
       }
     ]
   },

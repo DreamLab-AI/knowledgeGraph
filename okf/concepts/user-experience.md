@@ -17,9 +17,7 @@ hasPart:
   - urn:ngm:class:visual-design
 requires:
   - urn:ngm:class:user-research
-  - urn:ngm:class:human-factors
   - urn:ngm:class:usability-testing
-  - urn:ngm:class:prototyping
 enables:
   - urn:ngm:class:immersive-experience
   - urn:ngm:class:user-engagement
@@ -49,6 +47,8 @@ relatedTo:
   - urn:ngm:class:service-design
   - urn:ngm:class:ergonomics
   - urn:ngm:class:design-thinking
+  - urn:ngm:class:human-factors
+  - urn:ngm:class:prototyping
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

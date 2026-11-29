@@ -32,12 +32,7 @@
         "label": "Partition Tolerance"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:network-partition",
-        "label": "Network Partition"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -49,10 +44,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:replication",
-        "label": "Replication"
-      },
       {
         "id": "urn:ngm:class:consensus",
         "label": "Consensus"
@@ -119,6 +110,14 @@
       {
         "id": "urn:ngm:class:nosql-database",
         "label": "NoSQL Database"
+      },
+      {
+        "id": "urn:ngm:class:network-partition",
+        "label": "Network Partition"
+      },
+      {
+        "id": "urn:ngm:class:replication",
+        "label": "Replication"
       }
     ]
   },

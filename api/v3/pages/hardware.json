@@ -54,16 +54,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
         "id": "urn:ngm:class:device-drivers",
         "label": "Device Driver"
-      },
-      {
-        "id": "urn:ngm:class:power-management",
-        "label": "Power Management"
       }
     ],
     "enables": [
@@ -92,10 +84,6 @@
       {
         "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
       }
     ],
     "implements": [],
@@ -165,6 +153,18 @@
       {
         "id": "urn:ngm:class:hardware-security-module",
         "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
+      },
+      {
+        "id": "urn:ngm:class:supply-chain",
+        "label": "Supply Chain"
       }
     ]
   },

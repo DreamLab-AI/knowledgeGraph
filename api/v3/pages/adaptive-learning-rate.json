@@ -164,12 +164,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:neural-network-architecture",
         "label": "Neural Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:optimisation-algorithm",
+        "label": "Optimisation Algorithm"
       }
     ],
     "enables": [
@@ -208,10 +208,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:optimiser",
-        "label": "Optimiser"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },
@@ -238,6 +234,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
@@ -440,6 +440,10 @@
         "label": "Loss Function"
       },
       {
+        "id": "urn:ngm:class:optimiser",
+        "label": "Optimiser"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
@@ -458,10 +462,6 @@
       {
         "id": "urn:ngm:class:model-selection",
         "label": "Model Selection"
-      },
-      {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
       }
     ]
   },

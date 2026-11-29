@@ -446,16 +446,16 @@
         "label": "Data Protection Officer"
       },
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
         "id": "urn:ngm:class:audit-trail",
         "label": "Audit Trail"
       },
       {
         "id": "urn:ngm:class:explainability",
         "label": "Explainability (AI-0063)"
+      },
+      {
+        "id": "urn:ngm:class:human-oversight",
+        "label": "Human Oversight"
       }
     ],
     "enables": [

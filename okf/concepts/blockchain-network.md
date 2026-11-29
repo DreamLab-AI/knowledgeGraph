@@ -35,7 +35,6 @@ requires:
   - urn:ngm:class:digital-signature
   - urn:ngm:class:peer-discovery
   - urn:ngm:class:public-key-cryptography
-  - urn:ngm:class:consensus-mechanism
 enables:
   - urn:ngm:class:distributed-ledger
   - urn:ngm:class:trustless-settlement
@@ -46,7 +45,6 @@ enables:
   - urn:ngm:class:tokenization
 dependsOn:
   - urn:ngm:class:internet-protocol-suite
-  - urn:ngm:class:quic
   - urn:ngm:class:cryptography
   - urn:ngm:class:game-theory
   - urn:ngm:class:distributed-systems-theory
@@ -102,6 +100,8 @@ relatedTo:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:blockchain-ledger
   - urn:ngm:class:blockchain-protocol
+  - urn:ngm:class:consensus-mechanism
+  - urn:ngm:class:quic
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

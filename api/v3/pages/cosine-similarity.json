@@ -438,10 +438,6 @@
         "label": "Evaluation Metrics"
       },
       {
-        "id": "urn:ngm:class:vector-database",
-        "label": "Vector Database"
-      },
-      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },

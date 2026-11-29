@@ -209,8 +209,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:identity-verification",
-        "label": "Identity Verification"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -263,10 +263,6 @@
       {
         "id": "urn:ngm:class:key-management",
         "label": "Key Management"
-      },
-      {
-        "id": "urn:ngm:class:secure-communication",
-        "label": "Secure Communication"
       }
     ],
     "implements": [

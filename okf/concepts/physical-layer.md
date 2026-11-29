@@ -56,7 +56,6 @@ enables:
   - urn:ngm:class:hyperscale-data-centre
 dependsOn:
   - urn:ngm:class:semiconductor-manufacturing
-  - urn:ngm:class:asic
   - urn:ngm:class:signal-integrity
   - urn:ngm:class:photonics
   - urn:ngm:class:rf-engineering
@@ -117,6 +116,7 @@ relatedTo:
   - urn:ngm:class:switch-fabric
   - urn:ngm:class:propagation-loss
   - urn:ngm:class:dispersion-compensation
+  - urn:ngm:class:asic
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T01:15:00Z"}
 ---
 

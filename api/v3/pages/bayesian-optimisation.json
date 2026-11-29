@@ -475,16 +475,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:constraint",
-        "label": "Constraint"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
-      },
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:automatic-differentiation",
@@ -505,6 +497,14 @@
       {
         "id": "urn:ngm:class:numerical-linear-algebra",
         "label": "Numerical Linear Algebra"
+      },
+      {
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -799,6 +799,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:constraint",
+        "label": "Constraint"
+      },
+      {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
       },
@@ -811,6 +815,10 @@
         "label": "Numerical Methods"
       },
       {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
+      },
+      {
         "id": "urn:ngm:class:supply-chain-management",
         "label": "Supply Chain Management"
       },
@@ -821,14 +829,6 @@
       {
         "id": "urn:ngm:class:causal-model",
         "label": "Causal Model"
-      },
-      {
-        "id": "urn:ngm:class:conformal-prediction",
-        "label": "Conformal Prediction"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Process"
       }
     ]
   },

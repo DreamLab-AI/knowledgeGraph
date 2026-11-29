@@ -118,10 +118,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:data-validation",
-        "label": "Data Validation"
-      },
-      {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
       },
@@ -148,6 +144,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -322,6 +322,10 @@
         "label": "Data Format"
       },
       {
+        "id": "urn:ngm:class:data-validation",
+        "label": "Data Validation"
+      },
+      {
         "id": "urn:ngm:class:metadata",
         "label": "Metadata"
       },
@@ -344,10 +348,6 @@
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:metadata-standard",
-        "label": "Metadata Standard"
       }
     ]
   },

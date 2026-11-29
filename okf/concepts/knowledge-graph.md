@@ -20,8 +20,6 @@ hasPart:
 requires:
   - urn:ngm:class:ontology
   - urn:ngm:class:schema-definition
-  - urn:ngm:class:triple-store
-  - urn:ngm:class:graph-database
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:rdf
 enables:
@@ -35,9 +33,7 @@ dependsOn:
   - urn:ngm:class:rdf-framework
   - urn:ngm:class:sparql-query-engine
   - urn:ngm:class:reasoning-service
-  - urn:ngm:class:entity-resolution
   - urn:ngm:class:schema
-  - urn:ngm:class:named-entity-recognition
 implements:
   - urn:ngm:class:linked-data
 contrastsWith:
@@ -62,6 +58,10 @@ partOf:
 relatedTo:
   - urn:ngm:class:knowledge-base
   - urn:ngm:class:knowledge-graph-embedding
+  - urn:ngm:class:entity-resolution
+  - urn:ngm:class:graph-database
+  - urn:ngm:class:named-entity-recognition
+  - urn:ngm:class:triple-store
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

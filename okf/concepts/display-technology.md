@@ -15,7 +15,6 @@ hasPart:
   - urn:ngm:class:display-driver-ic
 requires:
   - urn:ngm:class:optical-calibration-target
-  - urn:ngm:class:colour-management
   - urn:ngm:class:display-metrology
 enables:
   - urn:ngm:class:augmented-reality
@@ -45,6 +44,7 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:extended-reality
   - urn:ngm:class:retinal-display
+  - urn:ngm:class:colour-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

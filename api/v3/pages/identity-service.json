@@ -113,10 +113,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-key-management",
         "label": "Cryptographic Key Management"
       },
@@ -143,6 +139,10 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
       }
     ],
     "enables": [
@@ -181,10 +181,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -199,10 +195,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -411,6 +403,10 @@
         "label": "Access Control"
       },
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -427,16 +423,12 @@
         "label": "Governance Framework"
       },
       {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
         "id": "urn:ngm:class:hyperledger-indy",
         "label": "Hyperledger Indy"
-      },
-      {
-        "id": "urn:ngm:class:security-architecture",
-        "label": "Security Architecture"
-      },
-      {
-        "id": "urn:ngm:class:selective-disclosure",
-        "label": "Selective Disclosure"
       }
     ]
   },

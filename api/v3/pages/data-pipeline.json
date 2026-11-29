@@ -56,10 +56,6 @@
       {
         "id": "urn:ngm:class:distributed-storage",
         "label": "Distributed Storage"
-      },
-      {
-        "id": "urn:ngm:class:message-queue",
-        "label": "Message Queue"
       }
     ],
     "enables": [
@@ -152,6 +148,10 @@
       {
         "id": "urn:ngm:class:earth-observation-analysis-ready-data",
         "label": "Earth Observation Analysis Ready Data"
+      },
+      {
+        "id": "urn:ngm:class:message-queue",
+        "label": "Message Queue"
       }
     ]
   },

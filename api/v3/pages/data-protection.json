@@ -338,10 +338,6 @@
         "label": "Infrastructure as Code"
       },
       {
-        "id": "urn:ngm:class:service-mesh",
-        "label": "Service Mesh"
-      },
-      {
         "id": "urn:ngm:class:containerisation",
         "label": "Containerisation"
       },

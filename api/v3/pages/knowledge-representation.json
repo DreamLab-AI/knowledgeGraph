@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
-      },
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
       }
     ],
     "enables": [
@@ -145,6 +141,10 @@
       {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
+      },
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
       }
     ]
   },

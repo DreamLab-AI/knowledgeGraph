@@ -493,12 +493,12 @@
         "label": "Container Runtime"
       },
       {
-        "id": "urn:ngm:class:edge-orchestration",
-        "label": "Edge Orchestration"
-      },
-      {
         "id": "urn:ngm:class:hardware-acceleration",
         "label": "Hardware Acceleration"
+      },
+      {
+        "id": "urn:ngm:class:latency-management-protocol",
+        "label": "Latency Management"
       }
     ],
     "enables": [
@@ -833,8 +833,8 @@
         "label": "Distributed Architecture"
       },
       {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
+        "id": "urn:ngm:class:edge-orchestration",
+        "label": "Edge Orchestration"
       }
     ]
   },

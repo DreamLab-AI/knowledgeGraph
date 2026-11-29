@@ -158,10 +158,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:calculus",
-        "label": "Calculus"
-      },
-      {
         "id": "urn:ngm:class:set-theory",
         "label": "Set Theory"
       },
@@ -322,6 +318,10 @@
         "label": "Tensor Processing Unit"
       },
       {
+        "id": "urn:ngm:class:calculus",
+        "label": "Calculus"
+      },
+      {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
       },
@@ -336,10 +336,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

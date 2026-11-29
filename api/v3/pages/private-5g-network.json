@@ -125,14 +125,6 @@
         "label": "Transport Network"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:spectrum-management",
-        "label": "Spectrum Management"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -143,6 +135,14 @@
       {
         "id": "urn:ngm:class:operating-system",
         "label": "Operating System"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -183,10 +183,6 @@
       {
         "id": "urn:ngm:class:grid-infrastructure",
         "label": "Power Grid Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:software-defined-networking",
-        "label": "Software-Defined Networking"
       }
     ],
     "contrastsWith": [
@@ -345,20 +341,20 @@
         "label": "Network Function Virtualisation"
       },
       {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:software-defined-networking",
+        "label": "Software-Defined Networking"
+      },
+      {
+        "id": "urn:ngm:class:spectrum-management",
+        "label": "Spectrum Management"
+      },
+      {
         "id": "urn:ngm:class:cloud-infrastructure",
         "label": "Cloud Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:data-management",
-        "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-security-and-identity",
-        "label": "Security and Identity"
-      },
-      {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
       }
     ]
   },

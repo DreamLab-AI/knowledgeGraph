@@ -474,10 +474,6 @@
         "label": "Random Number Generation"
       },
       {
-        "id": "urn:ngm:class:trapdoor-function",
-        "label": "Trapdoor Function"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-security",
         "label": "Cryptographic Security"
       },
@@ -488,6 +484,10 @@
       {
         "id": "urn:ngm:class:network-participation",
         "label": "Network Participation"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
@@ -530,10 +530,6 @@
         "label": "Hardware Security Module"
       },
       {
-        "id": "urn:ngm:class:key-management",
-        "label": "Key Management"
-      },
-      {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
       },
@@ -556,6 +552,10 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
     "implements": [

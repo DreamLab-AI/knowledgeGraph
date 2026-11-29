@@ -227,10 +227,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -257,6 +253,10 @@
       {
         "id": "urn:ngm:class:kernel-function",
         "label": "Kernel Function"
+      },
+      {
+        "id": "urn:ngm:class:probabilistic-inference",
+        "label": "Probabilistic Inference"
       }
     ],
     "enables": [
@@ -551,6 +551,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -577,10 +581,6 @@
       {
         "id": "urn:ngm:class:kriging",
         "label": "Kriging"
-      },
-      {
-        "id": "urn:ngm:class:multi-fidelity-optimisation",
-        "label": "Multi-Fidelity Optimisation"
       }
     ]
   },

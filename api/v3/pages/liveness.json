@@ -124,16 +124,8 @@
         "label": "Logic"
       },
       {
-        "id": "urn:ngm:class:formal-language",
-        "label": "Formal Language"
-      },
-      {
         "id": "urn:ngm:class:proof-theory",
         "label": "Proof Theory"
-      },
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
       },
       {
         "id": "urn:ngm:class:formal-logic",
@@ -358,6 +350,10 @@
         "label": "Computational Complexity"
       },
       {
+        "id": "urn:ngm:class:formal-language",
+        "label": "Formal Language"
+      },
+      {
         "id": "urn:ngm:class:mathematics",
         "label": "Mathematics"
       },
@@ -366,16 +362,12 @@
         "label": "Philosophy"
       },
       {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:neural-symbolic-integration",
-        "label": "Neural-Symbolic Integration"
       }
     ]
   },

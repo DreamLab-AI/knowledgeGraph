@@ -52,16 +52,7 @@
         "label": "Bandwidth Adaptation"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:spectrum-management",
-        "label": "Spectrum Management"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:remote-communication",
@@ -88,10 +79,6 @@
       {
         "id": "urn:ngm:class:grid-infrastructure",
         "label": "Power Grid Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:software-defined-networking",
-        "label": "Software-Defined Networking"
       }
     ],
     "implements": [],
@@ -153,6 +140,18 @@
       {
         "id": "urn:ngm:class:open-ran",
         "label": "Open RAN"
+      },
+      {
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:software-defined-networking",
+        "label": "Software-Defined Networking"
+      },
+      {
+        "id": "urn:ngm:class:spectrum-management",
+        "label": "Spectrum Management"
       }
     ]
   },

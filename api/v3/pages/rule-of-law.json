@@ -33,10 +33,6 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:legal-framework",
-        "label": "Legal Framework"
-      },
-      {
         "id": "urn:ngm:class:accountability",
         "label": "Accountability"
       }
@@ -71,6 +67,10 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:legal-framework",
+        "label": "Legal Framework"
       }
     ]
   },
@@ -141,10 +141,6 @@
         "label": "Data Protection Officer"
       },
       {
-        "id": "urn:ngm:class:regulatory-framework",
-        "label": "Regulatory Framework"
-      },
-      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -163,6 +159,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -331,16 +331,16 @@
         "label": "Consent Management"
       },
       {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
+      },
+      {
         "id": "urn:ngm:class:devops",
         "label": "DevOps"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },

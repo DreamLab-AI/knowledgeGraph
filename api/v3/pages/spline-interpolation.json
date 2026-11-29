@@ -111,10 +111,6 @@
         "label": "Calculus"
       },
       {
-        "id": "urn:ngm:class:differential-equations",
-        "label": "Differential Equations"
-      },
-      {
         "id": "urn:ngm:class:floating-point-arithmetic",
         "label": "Floating-Point Arithmetic"
       },
@@ -283,6 +279,10 @@
         "label": "Convex Optimisation"
       },
       {
+        "id": "urn:ngm:class:differential-equations",
+        "label": "Differential Equations"
+      },
+      {
         "id": "urn:ngm:class:monte-carlo-methods",
         "label": "Monte Carlo Methods"
       },
@@ -293,10 +293,6 @@
       {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

@@ -46,10 +46,6 @@
         "label": "Adversary Model"
       },
       {
-        "id": "urn:ngm:class:asset-inventory",
-        "label": "Asset Inventory"
-      },
-      {
         "id": "urn:ngm:class:data-flow-diagram",
         "label": "Data Flow Diagram"
       }
@@ -185,6 +181,10 @@
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:asset-inventory",
+        "label": "Asset Inventory"
       }
     ]
   },
@@ -433,8 +433,8 @@
         "label": "Risk Assessment"
       },
       {
-        "id": "urn:ngm:class:risk-register",
-        "label": "Risk Register"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "implements": [

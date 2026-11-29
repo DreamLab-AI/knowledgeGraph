@@ -203,8 +203,8 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:digital-certificate",
-        "label": "Digital Certificates"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [

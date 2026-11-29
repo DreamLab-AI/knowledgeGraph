@@ -290,10 +290,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-algorithm",
-        "label": "Consensus Algorithm"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
       },
@@ -310,16 +306,20 @@
         "label": "Quorum"
       },
       {
-        "id": "urn:ngm:class:quorum-system",
-        "label": "Quorum System"
-      },
-      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
       {
         "id": "urn:ngm:class:consensus",
         "label": "Consensus"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash",
+        "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:digital-signature",
+        "label": "Digital Signature"
       }
     ],
     "enables": [
@@ -618,6 +618,10 @@
         "label": "Casper FFG"
       },
       {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
         "id": "urn:ngm:class:hotstuff-protocol",
         "label": "HotStuff Protocol"
       },
@@ -634,12 +638,8 @@
         "label": "Proof of Stake"
       },
       {
-        "id": "urn:ngm:class:tendermint",
-        "label": "Tendermint"
-      },
-      {
-        "id": "urn:ngm:class:validator-set",
-        "label": "Validator Set"
+        "id": "urn:ngm:class:quorum-system",
+        "label": "Quorum System"
       }
     ]
   },

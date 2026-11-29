@@ -15,20 +15,12 @@ hasPart:
   - urn:ngm:class:licensing
   - urn:ngm:class:trade-mark
   - urn:ngm:class:trade-secret
-requires:
-  - urn:ngm:class:licensing
-  - urn:ngm:class:regulation
-  - urn:ngm:class:legal-compliance
-  - urn:ngm:class:digital-rights-management
 enables:
   - urn:ngm:class:licensing
   - urn:ngm:class:tokenization
   - urn:ngm:class:open-source-licensing
   - urn:ngm:class:technology-transfer
   - urn:ngm:class:creative-commons
-dependsOn:
-  - urn:ngm:class:regulation
-  - urn:ngm:class:licensing
 contrastsWith:
   - urn:ngm:class:open-source
   - urn:ngm:class:creative-commons
@@ -64,6 +56,10 @@ relatedTo:
   - urn:ngm:class:content-moderation
   - urn:ngm:class:regulatory-compliance
   - urn:ngm:class:fair-use
+  - urn:ngm:class:digital-rights-management
+  - urn:ngm:class:legal-compliance
+  - urn:ngm:class:licensing
+  - urn:ngm:class:regulation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

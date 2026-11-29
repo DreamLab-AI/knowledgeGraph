@@ -25,7 +25,6 @@ requires:
   - urn:ngm:class:held-out-test-sets
   - urn:ngm:class:annotation-pipelines
   - urn:ngm:class:data-curation
-  - urn:ngm:class:evaluation-harness
 enables:
   - urn:ngm:class:model-evaluation-results
   - urn:ngm:class:model-performance
@@ -89,6 +88,7 @@ relatedTo:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:foundation-model
   - urn:ngm:class:annotation-pipelines
+  - urn:ngm:class:evaluation-harness
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T23:30:00Z"}
 ---
 

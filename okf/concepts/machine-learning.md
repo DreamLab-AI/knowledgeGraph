@@ -24,7 +24,6 @@ requires:
   - urn:ngm:class:training-data
   - urn:ngm:class:optimisation-algorithm
   - urn:ngm:class:computational-infrastructure
-  - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:neural-network-architecture
 enables:
   - urn:ngm:class:natural-language-processing
@@ -71,6 +70,7 @@ partOf:
 relatedTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:knowledge-representation
+  - urn:ngm:class:ai-infrastructure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

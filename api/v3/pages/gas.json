@@ -52,16 +52,7 @@
         "label": "Priority Fee"
       }
     ],
-    "requires": [
-      {
-        "id": "urn:ngm:class:ethereum-account",
-        "label": "Ethereum Account"
-      },
-      {
-        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
-        "label": "Ethereum Virtual Machine"
-      }
-    ],
+    "requires": [],
     "enables": [
       {
         "id": "urn:ngm:class:blockchain-transaction",
@@ -158,6 +149,14 @@
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-account",
+        "label": "Ethereum Account"
+      },
+      {
+        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
+        "label": "Ethereum Virtual Machine"
       }
     ]
   },

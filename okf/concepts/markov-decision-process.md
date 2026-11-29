@@ -18,9 +18,7 @@ hasPart:
 requires:
   - urn:ngm:class:markov-chain
   - urn:ngm:class:probability-theory
-  - urn:ngm:class:reward-function
   - urn:ngm:class:state-space
-  - urn:ngm:class:action-space
 enables:
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:dynamic-programming
@@ -40,6 +38,8 @@ uses:
 relatedTo:
   - urn:ngm:class:q-learning
   - urn:ngm:class:temporal-difference-learning
+  - urn:ngm:class:action-space
+  - urn:ngm:class:reward-function
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

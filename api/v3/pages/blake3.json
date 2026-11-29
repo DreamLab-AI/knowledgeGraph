@@ -178,10 +178,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:avalanche-effect",
-        "label": "Avalanche Effect"
-      },
-      {
         "id": "urn:ngm:class:collision-resistance",
         "label": "Collision Resistance"
       },
@@ -206,8 +202,12 @@
         "label": "Distributed Consensus"
       },
       {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
+        "id": "urn:ngm:class:network-node",
+        "label": "Network Node"
+      },
+      {
+        "id": "urn:ngm:class:node",
+        "label": "Node"
       }
     ],
     "enables": [
@@ -478,6 +478,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:avalanche-effect",
+        "label": "Avalanche Effect"
+      },
+      {
         "id": "urn:ngm:class:hmac",
         "label": "HMAC"
       },
@@ -504,10 +508,6 @@
       {
         "id": "urn:ngm:class:proof-of-work",
         "label": "Proof Of Work"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
       }
     ]
   },

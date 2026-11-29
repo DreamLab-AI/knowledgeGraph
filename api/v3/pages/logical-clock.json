@@ -185,10 +185,6 @@
         "label": "Cryptographic Hash"
       },
       {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -199,6 +195,10 @@
       {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Clock Synchronisation"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Center"
       }
     ],
     "enables": [
@@ -239,10 +239,6 @@
       {
         "id": "urn:ngm:class:asynchronous-communication",
         "label": "Asynchronous Communication"
-      },
-      {
-        "id": "urn:ngm:class:network-partition",
-        "label": "Network Partition"
       }
     ],
     "implements": [
@@ -409,6 +405,10 @@
         "label": "Leader Election"
       },
       {
+        "id": "urn:ngm:class:network-partition",
+        "label": "Network Partition"
+      },
+      {
         "id": "urn:ngm:class:two-phase-commit",
         "label": "Two-Phase Commit"
       },
@@ -421,16 +421,12 @@
         "label": "Cloud Computing"
       },
       {
+        "id": "urn:ngm:class:data-replication",
+        "label": "Data Replication"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
-      },
-      {
-        "id": "urn:ngm:class:distributed-systems-security",
-        "label": "Distributed Systems Security"
       }
     ]
   },

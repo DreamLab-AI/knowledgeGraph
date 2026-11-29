@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:power-grid",
         "label": "Power Grid"
-      },
-      {
-        "id": "urn:ngm:class:renewable-energy",
-        "label": "Renewable Energy"
       }
     ],
     "enables": [
@@ -203,6 +199,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:renewable-energy",
+        "label": "Renewable Energy"
       }
     ]
   },

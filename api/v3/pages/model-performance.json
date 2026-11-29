@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
-      },
-      {
-        "id": "urn:ngm:class:data-drift",
-        "label": "Data Drift"
       }
     ],
     "implements": [],
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:explainability",
         "label": "Explainability"
+      },
+      {
+        "id": "urn:ngm:class:data-drift",
+        "label": "Data Drift"
       }
     ]
   },

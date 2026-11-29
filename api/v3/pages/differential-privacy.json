@@ -388,16 +388,16 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:digital-signature",
-        "label": "Digital-Signature"
-      },
-      {
         "id": "urn:ngm:class:encryption-scheme",
         "label": "Encryption Scheme"
       },
       {
-        "id": "urn:ngm:class:hash-function",
-        "label": "Hash-Function"
+        "id": "urn:ngm:class:hardware-security-module",
+        "label": "Hardware Security Module"
+      },
+      {
+        "id": "urn:ngm:class:random-number-generation",
+        "label": "Random Number Generation"
       }
     ],
     "enables": [

@@ -164,16 +164,8 @@
         "label": "Identity and Access Management"
       },
       {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
         "id": "urn:ngm:class:physical-layer",
         "label": "Physical Layer"
-      },
-      {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
       },
       {
         "id": "urn:ngm:class:traffic-engineering",
@@ -182,6 +174,14 @@
       {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
+      },
+      {
+        "id": "urn:ngm:class:hardware",
+        "label": "Hardware"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
       }
     ],
     "enables": [
@@ -226,18 +226,6 @@
       {
         "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Technology"
-      },
-      {
-        "id": "urn:ngm:class:bandwidth-adaptation",
-        "label": "Bandwidth Adaptation"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       },
       {
         "id": "urn:ngm:class:optical-fibre",
@@ -432,16 +420,16 @@
         "label": "Telecommunications Infrastructure"
       },
       {
+        "id": "urn:ngm:class:bandwidth-adaptation",
+        "label": "Bandwidth Adaptation"
+      },
+      {
         "id": "urn:ngm:class:cybersecurity",
         "label": "Cybersecurity"
       },
       {
-        "id": "urn:ngm:class:network-topology",
-        "label": "Network Topology"
-      },
-      {
-        "id": "urn:ngm:class:quality-of-service",
-        "label": "Quality Of Service"
+        "id": "urn:ngm:class:network-security",
+        "label": "Network Security"
       }
     ]
   },

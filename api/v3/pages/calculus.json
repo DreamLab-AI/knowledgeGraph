@@ -154,10 +154,6 @@
         "label": "Probability Theory"
       },
       {
-        "id": "urn:ngm:class:numerical-methods",
-        "label": "Numerical Methods"
-      },
-      {
         "id": "urn:ngm:class:real-analysis",
         "label": "Real Analysis"
       },
@@ -310,6 +306,10 @@
       {
         "id": "urn:ngm:class:activation-function",
         "label": "Activation Function"
+      },
+      {
+        "id": "urn:ngm:class:numerical-methods",
+        "label": "Numerical Methods"
       }
     ]
   },
@@ -372,10 +372,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -402,6 +398,10 @@
       {
         "id": "urn:ngm:class:mathematical-reasoning",
         "label": "Mathematical Reasoning"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -652,6 +652,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -678,10 +682,6 @@
       {
         "id": "urn:ngm:class:quantum-computing",
         "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:regularisation",
-        "label": "Regularisation"
       }
     ]
   },

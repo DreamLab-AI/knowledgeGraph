@@ -115,10 +115,6 @@
         "label": "Redundancy"
       },
       {
-        "id": "urn:ngm:class:software-testing",
-        "label": "Software Testing"
-      },
-      {
         "id": "urn:ngm:class:validation-ai-0095",
         "label": "Validation (AI-0095)"
       },
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:real-time-rendering",
         "label": "Real-Time Rendering"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "enables": [
@@ -170,10 +170,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
-      },
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
@@ -299,6 +295,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
+      },
+      {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
       },
@@ -311,6 +311,10 @@
         "label": "Quality Assurance"
       },
       {
+        "id": "urn:ngm:class:software-testing",
+        "label": "Software Testing"
+      },
+      {
         "id": "urn:ngm:class:uncertainty-quantification",
         "label": "Uncertainty Quantification"
       },
@@ -321,14 +325,6 @@
       {
         "id": "urn:ngm:class:digital-asset-management",
         "label": "Digital Asset Management"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ]
   },

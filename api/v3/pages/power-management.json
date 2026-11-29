@@ -48,10 +48,6 @@
       {
         "id": "urn:ngm:class:real-time-operating-system",
         "label": "Real-Time Operating System"
-      },
-      {
-        "id": "urn:ngm:class:thermal-management",
-        "label": "Thermal Management"
       }
     ],
     "enables": [
@@ -154,6 +150,10 @@
       {
         "id": "urn:ngm:class:spacecraft-electrical-power-system",
         "label": "Spacecraft Electrical Power System"
+      },
+      {
+        "id": "urn:ngm:class:thermal-management",
+        "label": "Thermal Management"
       }
     ]
   },
@@ -276,10 +276,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:real-time-scheduling",
         "label": "Real-Time Scheduling"
       },
@@ -306,6 +302,10 @@
       {
         "id": "urn:ngm:class:kinematics",
         "label": "Kinematics"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -348,10 +348,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:hardware-abstraction-layer",
-        "label": "Hardware Abstraction Layer"
-      },
-      {
         "id": "urn:ngm:class:rtos",
         "label": "RTOS"
       },
@@ -374,6 +370,10 @@
       {
         "id": "urn:ngm:class:power-supply",
         "label": "Power Supply"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "implements": [
@@ -576,6 +576,10 @@
         "label": "FPGA"
       },
       {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
+      },
+      {
         "id": "urn:ngm:class:hardware-security",
         "label": "Hardware Security"
       },
@@ -586,10 +590,6 @@
       {
         "id": "urn:ngm:class:real-time",
         "label": "Real-Time System"
-      },
-      {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
       }
     ]
   },

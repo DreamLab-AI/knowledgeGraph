@@ -45,7 +45,6 @@ dependsOn:
   - urn:ngm:class:trained-model
   - urn:ngm:class:compute-resources
   - urn:ngm:class:deep-learning
-  - urn:ngm:class:model-deployment
 implements:
   - urn:ngm:class:model-serving
   - urn:ngm:class:distributed-inference
@@ -101,6 +100,7 @@ relatedTo:
   - urn:ngm:class:batch-processing
   - urn:ngm:class:model-optimization
   - urn:ngm:class:deep-learning
+  - urn:ngm:class:model-deployment
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

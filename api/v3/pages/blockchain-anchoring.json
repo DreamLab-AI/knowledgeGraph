@@ -234,10 +234,6 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:avalanche-effect",
-        "label": "Avalanche Effect"
-      },
-      {
         "id": "urn:ngm:class:collision-resistance",
         "label": "Collision Resistance"
       },
@@ -252,6 +248,10 @@
       {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-hash-function",
+        "label": "Cryptographic Hash Function"
       }
     ],
     "enables": [
@@ -570,6 +570,10 @@
         "label": "Modular Blockchain"
       },
       {
+        "id": "urn:ngm:class:avalanche-effect",
+        "label": "Avalanche Effect"
+      },
+      {
         "id": "urn:ngm:class:hmac",
         "label": "HMAC"
       },
@@ -588,10 +592,6 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
       }
     ]
   },

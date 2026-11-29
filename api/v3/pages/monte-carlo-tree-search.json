@@ -154,10 +154,6 @@
         "label": "Graph Theory"
       },
       {
-        "id": "urn:ngm:class:heuristic-methods",
-        "label": "Heuristic Functions"
-      },
-      {
         "id": "urn:ngm:class:state-space",
         "label": "State Space"
       },
@@ -326,6 +322,10 @@
         "label": "Constraint"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Functions"
+      },
+      {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
@@ -336,10 +336,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

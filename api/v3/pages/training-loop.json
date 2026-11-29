@@ -101,10 +101,6 @@
         "label": "Differentiable Function"
       },
       {
-        "id": "urn:ngm:class:learning-rate",
-        "label": "Learning Rate"
-      },
-      {
         "id": "urn:ngm:class:loss-function",
         "label": "Loss Function"
       },
@@ -153,12 +149,6 @@
       {
         "id": "urn:ngm:class:personalisation",
         "label": "Personalisation"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:objective-function",
-        "label": "Objective Function"
       }
     ],
     "implements": [
@@ -227,8 +217,16 @@
         "label": "Adam Optimiser"
       },
       {
+        "id": "urn:ngm:class:learning-rate",
+        "label": "Learning Rate"
+      },
+      {
         "id": "urn:ngm:class:momentum",
         "label": "Momentum"
+      },
+      {
+        "id": "urn:ngm:class:objective-function",
+        "label": "Objective Function"
       },
       {
         "id": "urn:ngm:class:rmsprop",
@@ -245,14 +243,6 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },

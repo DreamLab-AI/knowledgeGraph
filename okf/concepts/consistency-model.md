@@ -13,12 +13,9 @@ hasPart:
   - urn:ngm:class:strong-consistency
   - urn:ngm:class:eventual-consistency
   - urn:ngm:class:linearizability
-requires:
-  - urn:ngm:class:replication-protocol
 enables:
   - urn:ngm:class:fault-tolerance
 dependsOn:
-  - urn:ngm:class:replication-protocol
   - urn:ngm:class:consensus-mechanism
 contrastsWith:
   - urn:ngm:class:partition-tolerance
@@ -35,6 +32,7 @@ relatedTo:
   - urn:ngm:class:cap-theorem
   - urn:ngm:class:partition-tolerance
   - urn:ngm:class:vector-clock
+  - urn:ngm:class:replication-protocol
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

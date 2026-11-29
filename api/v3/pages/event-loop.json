@@ -192,10 +192,6 @@
         "label": "Hardware"
       },
       {
-        "id": "urn:ngm:class:agile-software-development",
-        "label": "Agile Methodology"
-      },
-      {
         "id": "urn:ngm:class:code-review",
         "label": "Code Review"
       },
@@ -210,6 +206,10 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Logic"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -244,12 +244,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      }
-    ],
-    "dependsOn": [
-      {
-        "id": "urn:ngm:class:multithreading",
-        "label": "Multithreading"
       }
     ],
     "contrastsWith": [
@@ -400,6 +394,10 @@
         "label": "Flow Control"
       },
       {
+        "id": "urn:ngm:class:multithreading",
+        "label": "Multithreading"
+      },
+      {
         "id": "urn:ngm:class:parallel-processing",
         "label": "Parallel Processing"
       },
@@ -418,10 +416,6 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:infra-computing-and-cloud",
-        "label": "Computing and Cloud"
       }
     ]
   },

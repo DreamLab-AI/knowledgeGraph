@@ -17,9 +17,7 @@ hasPart:
   - urn:ngm:class:sensor
   - urn:ngm:class:storage-device
 requires:
-  - urn:ngm:class:operating-system
   - urn:ngm:class:device-drivers
-  - urn:ngm:class:power-management
 enables:
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:embedded-system
@@ -28,7 +26,6 @@ enables:
   - urn:ngm:class:on-device-inference
 dependsOn:
   - urn:ngm:class:semiconductor-manufacturing
-  - urn:ngm:class:supply-chain
 contrastsWith:
   - urn:ngm:class:virtual-machine
   - urn:ngm:class:software
@@ -48,6 +45,9 @@ relatedTo:
   - urn:ngm:class:hardware-and-edge
   - urn:ngm:class:firmware
   - urn:ngm:class:hardware-security-module
+  - urn:ngm:class:operating-system
+  - urn:ngm:class:power-management
+  - urn:ngm:class:supply-chain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

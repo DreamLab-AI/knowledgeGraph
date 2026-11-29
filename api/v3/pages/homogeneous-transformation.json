@@ -166,10 +166,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:spatial-mapping",
-        "label": "Spatial Mapping"
-      },
-      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -196,6 +192,10 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -394,12 +394,12 @@
         "label": "Projection Model"
       },
       {
-        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
-        "label": "AI Upscaling and Super-Resolution"
+        "id": "urn:ngm:class:spatial-mapping",
+        "label": "Spatial Mapping"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:ai-upscaling-and-super-resolution",
+        "label": "AI Upscaling and Super-Resolution"
       }
     ]
   },

@@ -378,10 +378,6 @@
     ],
     "dependsOn": [
       {
-        "id": "urn:ngm:class:beneficial-ownership",
-        "label": "Beneficial Ownership"
-      },
-      {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
       },
@@ -408,6 +404,10 @@
       {
         "id": "urn:ngm:class:cryptographic-signature",
         "label": "Cryptographic Signature"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "implements": [
@@ -654,6 +654,10 @@
         "label": "AML/CFT"
       },
       {
+        "id": "urn:ngm:class:beneficial-ownership",
+        "label": "Beneficial Ownership"
+      },
+      {
         "id": "urn:ngm:class:compliance-framework",
         "label": "Compliance Framework"
       },
@@ -676,10 +680,6 @@
       {
         "id": "urn:ngm:class:ethics",
         "label": "Ethics"
-      },
-      {
-        "id": "urn:ngm:class:reporting",
-        "label": "Reporting"
       }
     ]
   },

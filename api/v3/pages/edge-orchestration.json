@@ -282,12 +282,12 @@
         "label": "Network Layer"
       },
       {
-        "id": "urn:ngm:class:real-time-processing",
-        "label": "Real-time Processing"
-      },
-      {
         "id": "urn:ngm:class:technology-infrastructure-domain-layer",
         "label": "Infrastructure Layer"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Time Synchronisation"
       }
     ],
     "enables": [
@@ -346,16 +346,16 @@
         "label": "Kubernetes"
       },
       {
-        "id": "urn:ngm:class:network-function-virtualization",
-        "label": "Network Function Virtualisation"
-      },
-      {
         "id": "urn:ngm:class:software-defined-networking",
         "label": "Software-Defined Networking"
       },
       {
         "id": "urn:ngm:class:time-sensitive-networking",
         "label": "Time-Sensitive Networking"
+      },
+      {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "implements": [

@@ -50,10 +50,6 @@
         "label": "Database"
       },
       {
-        "id": "urn:ngm:class:storage-engine",
-        "label": "Storage Engine"
-      },
-      {
         "id": "urn:ngm:class:file-system",
         "label": "File System"
       }
@@ -77,10 +73,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:acid-properties",
-        "label": "ACID Properties"
-      },
       {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
@@ -183,6 +175,14 @@
       {
         "id": "urn:ngm:class:backup-and-recovery",
         "label": "Backup and Recovery"
+      },
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:storage-engine",
+        "label": "Storage Engine"
       }
     ]
   },

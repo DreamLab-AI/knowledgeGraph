@@ -17,8 +17,6 @@ requires:
   - urn:ngm:class:classification
 enables:
   - urn:ngm:class:threshold-optimisation
-dependsOn:
-  - urn:ngm:class:classification-threshold
 contrastsWith:
   - urn:ngm:class:recall
   - urn:ngm:class:accuracy
@@ -44,6 +42,7 @@ relatedTo:
   - urn:ngm:class:class-imbalance
   - urn:ngm:class:ai-model-card
   - urn:ngm:class:classification-metric
+  - urn:ngm:class:classification-threshold
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

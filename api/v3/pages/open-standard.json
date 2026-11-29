@@ -50,16 +50,8 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
         "id": "urn:ngm:class:intellectual-property-policy",
         "label": "Intellectual Property Policy"
-      },
-      {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
       }
     ],
     "enables": [
@@ -240,6 +232,14 @@
       {
         "id": "urn:ngm:class:api-design",
         "label": "API Design"
+      },
+      {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
+        "id": "urn:ngm:class:open-governance",
+        "label": "Open Governance"
       }
     ]
   },
@@ -347,6 +347,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:consensus-process",
+        "label": "Consensus Process"
+      },
+      {
         "id": "urn:ngm:class:governance-framework",
         "label": "Governance Framework"
       },
@@ -373,10 +377,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
       }
     ],
     "enables": [

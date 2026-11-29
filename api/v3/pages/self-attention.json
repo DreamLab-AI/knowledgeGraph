@@ -38,10 +38,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:positional-encoding",
-        "label": "Positional Encoding"
-      },
-      {
         "id": "urn:ngm:class:embedding",
         "label": "Input Embeddings"
       }
@@ -143,6 +139,10 @@
       {
         "id": "urn:ngm:class:graph-attention-network",
         "label": "Graph Attention Network"
+      },
+      {
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ]
   },
@@ -233,8 +233,8 @@
         "label": "Neural Network"
       },
       {
-        "id": "urn:ngm:class:softmax-function",
-        "label": "Softmax Function"
+        "id": "urn:ngm:class:positional-encoding",
+        "label": "Positional Encoding"
       }
     ],
     "enables": [

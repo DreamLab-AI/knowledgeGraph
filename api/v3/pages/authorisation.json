@@ -98,10 +98,6 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:digital-identity",
-        "label": "Digital Identity"
-      },
-      {
         "id": "urn:ngm:class:secure-token-service",
         "label": "Secure Token Service"
       }
@@ -205,6 +201,10 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
+      },
+      {
+        "id": "urn:ngm:class:digital-identity",
+        "label": "Digital Identity"
       }
     ]
   },
@@ -287,20 +287,12 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-primitive",
         "label": "Cryptographic Primitive"
       },
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
       },
       {
         "id": "urn:ngm:class:metadata-management",
@@ -317,6 +309,14 @@
       {
         "id": "urn:ngm:class:encryption",
         "label": "Encryption"
+      },
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
+      },
+      {
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
       }
     ],
     "enables": [
@@ -593,6 +593,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
         "id": "urn:ngm:class:authorisation-mechanism",
         "label": "Authorisation Mechanism"
       },
@@ -605,24 +613,16 @@
         "label": "Identity Management"
       },
       {
+        "id": "urn:ngm:class:identity-provider",
+        "label": "Identity Provider"
+      },
+      {
         "id": "urn:ngm:class:information-security-system",
         "label": "Information Security System"
       },
       {
         "id": "urn:ngm:class:multi-factor-authentication",
         "label": "Multi-Factor Authentication"
-      },
-      {
-        "id": "urn:ngm:class:network-security",
-        "label": "Network Security"
-      },
-      {
-        "id": "urn:ngm:class:privileged-access-management",
-        "label": "Privileged Access Management"
-      },
-      {
-        "id": "urn:ngm:class:secrets-management",
-        "label": "Secrets Management"
       }
     ]
   },

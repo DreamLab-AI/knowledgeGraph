@@ -172,10 +172,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ground-truth-labels",
-        "label": "Ground Truth Label"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -223,10 +219,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
-      },
       {
         "id": "urn:ngm:class:training-data",
         "label": "Training Data"
@@ -300,6 +292,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:ground-truth-labels",
+        "label": "Ground Truth Label"
       },
       {
         "id": "urn:ngm:class:hyperparameter-tuning",

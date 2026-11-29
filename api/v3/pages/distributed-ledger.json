@@ -684,10 +684,6 @@
         "label": "Consensus Mechanism"
       },
       {
-        "id": "urn:ngm:class:deterministic-execution",
-        "label": "Deterministic Execution"
-      },
-      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -698,6 +694,10 @@
       {
         "id": "urn:ngm:class:cryptographic-hash",
         "label": "Cryptographic Hash"
+      },
+      {
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Clock Synchronisation"
       }
     ],
     "enables": [

@@ -112,10 +112,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:graph-database",
-        "label": "Graph Database"
-      },
-      {
         "id": "urn:ngm:class:knowledge-representation",
         "label": "Knowledge Representation"
       },
@@ -132,16 +128,20 @@
         "label": "Schema Definition"
       },
       {
-        "id": "urn:ngm:class:triple-store",
-        "label": "Triple Store"
-      },
-      {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
-      },
-      {
         "id": "urn:ngm:class:formal-logic",
         "label": "Formal Logic"
+      },
+      {
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:training-data",
+        "label": "Training Data"
       }
     ],
     "enables": [
@@ -179,14 +179,6 @@
       }
     ],
     "dependsOn": [
-      {
-        "id": "urn:ngm:class:entity-resolution",
-        "label": "Entity Resolution"
-      },
-      {
-        "id": "urn:ngm:class:named-entity-recognition",
-        "label": "Named Entity Recognition"
-      },
       {
         "id": "urn:ngm:class:rdf-framework",
         "label": "RDF Framework"
@@ -334,6 +326,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:entity-resolution",
+        "label": "Entity Resolution"
+      },
+      {
+        "id": "urn:ngm:class:graph-database",
+        "label": "Graph Database"
+      },
+      {
         "id": "urn:ngm:class:knowledge-base",
         "label": "Knowledge Base"
       },
@@ -342,28 +342,20 @@
         "label": "Knowledge Graph Embedding"
       },
       {
+        "id": "urn:ngm:class:named-entity-recognition",
+        "label": "Named Entity Recognition"
+      },
+      {
+        "id": "urn:ngm:class:triple-store",
+        "label": "Triple Store"
+      },
+      {
+        "id": "urn:ngm:class:controlled-vocabulary",
+        "label": "Controlled Vocabulary"
+      },
+      {
         "id": "urn:ngm:class:information-extraction",
         "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:neural-symbolic-integration",
-        "label": "Neural-Symbolic Integration"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },

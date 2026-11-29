@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:ghg-protocol",
-        "label": "GHG Protocol"
       }
     ],
     "enables": [
@@ -100,6 +96,10 @@
       {
         "id": "urn:ngm:class:carbon-footprint",
         "label": "Carbon Footprint"
+      },
+      {
+        "id": "urn:ngm:class:ghg-protocol",
+        "label": "GHG Protocol"
       }
     ]
   },
@@ -196,10 +196,6 @@
         "label": "Data Collection"
       },
       {
-        "id": "urn:ngm:class:emission-factors",
-        "label": "Emission Factors"
-      },
-      {
         "id": "urn:ngm:class:materiality-assessment",
         "label": "Materiality Assessment"
       },
@@ -222,6 +218,10 @@
       {
         "id": "urn:ngm:class:audit",
         "label": "Audit and Assurance"
+      },
+      {
+        "id": "urn:ngm:class:carbon-accounting",
+        "label": "Carbon Accounting"
       }
     ],
     "enables": [
@@ -488,6 +488,10 @@
         "label": "Deforestation Monitoring"
       },
       {
+        "id": "urn:ngm:class:emission-factors",
+        "label": "Emission Factors"
+      },
+      {
         "id": "urn:ngm:class:science-based-targets",
         "label": "Science Based Targets"
       },
@@ -506,10 +510,6 @@
       {
         "id": "urn:ngm:class:waste-management",
         "label": "Waste Management"
-      },
-      {
-        "id": "urn:ngm:class:climate-risk",
-        "label": "Climate Risk"
       }
     ]
   },

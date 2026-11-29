@@ -338,10 +338,6 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:ai-infrastructure",
-        "label": "AI Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -368,6 +364,10 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:data-curation",
+        "label": "Data Curation"
       }
     ],
     "enables": [
@@ -414,10 +414,6 @@
         "label": "Feature Engineering"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
-      },
-      {
         "id": "urn:ngm:class:sampling-theory",
         "label": "Sampling Theory"
       },
@@ -436,6 +432,10 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ],
     "implements": [
@@ -622,6 +622,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
       },
@@ -638,20 +642,16 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection"
+      },
+      {
         "id": "urn:ngm:class:data-science",
         "label": "Data Science"
       },
       {
         "id": "urn:ngm:class:econometrics",
         "label": "Econometrics"
-      },
-      {
-        "id": "urn:ngm:class:stochastic-process",
-        "label": "Stochastic Process"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

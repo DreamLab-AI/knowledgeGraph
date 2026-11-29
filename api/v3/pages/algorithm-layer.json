@@ -395,10 +395,6 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:computational-complexity-theory",
-        "label": "Computational Complexity"
-      },
-      {
         "id": "urn:ngm:class:formal-language",
         "label": "Formal Language"
       },
@@ -413,6 +409,10 @@
       {
         "id": "urn:ngm:class:differential-equations",
         "label": "Differential Equations"
+      },
+      {
+        "id": "urn:ngm:class:discretisation",
+        "label": "Discretisation"
       }
     ],
     "enables": [
@@ -711,16 +711,16 @@
         "label": "Algorithmic Framework"
       },
       {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structure"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:quantum-computing",
-        "label": "Quantum Computing"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

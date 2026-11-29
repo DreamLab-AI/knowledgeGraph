@@ -368,16 +368,16 @@
         "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:incentive-mechanism",
-        "label": "Incentive Mechanism"
-      },
-      {
         "id": "urn:ngm:class:time-synchronisation",
         "label": "Synchronised Clock"
       },
       {
         "id": "urn:ngm:class:validator-registry",
         "label": "Validator Registry"
+      },
+      {
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       }
     ],
     "enables": [
@@ -444,8 +444,8 @@
         "label": "Network Synchrony Model"
       },
       {
-        "id": "urn:ngm:class:threshold-signature-scheme",
-        "label": "Threshold Signature"
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -680,16 +680,16 @@
         "label": "Finality"
       },
       {
+        "id": "urn:ngm:class:incentive-mechanism",
+        "label": "Incentive Mechanism"
+      },
+      {
         "id": "urn:ngm:class:mev",
         "label": "MEV"
       },
       {
         "id": "urn:ngm:class:scalability",
         "label": "Throughput Scalability"
-      },
-      {
-        "id": "urn:ngm:class:validator-economics",
-        "label": "Validator Economics"
       }
     ]
   },

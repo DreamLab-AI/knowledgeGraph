@@ -465,10 +465,6 @@
         "label": "Cryptography"
       },
       {
-        "id": "urn:ngm:class:did-resolution",
-        "label": "DID Resolution"
-      },
-      {
         "id": "urn:ngm:class:json-data-interchange-format-ld",
         "label": "JSON-LD"
       },
@@ -491,6 +487,10 @@
       {
         "id": "urn:ngm:class:credential-storage",
         "label": "Credential Storage"
+      },
+      {
+        "id": "urn:ngm:class:identity-verification",
+        "label": "Identity Verification"
       }
     ],
     "enables": [
@@ -813,6 +813,14 @@
         "label": "Decentralized Identity Foundation"
       },
       {
+        "id": "urn:ngm:class:did-method",
+        "label": "DID Method"
+      },
+      {
+        "id": "urn:ngm:class:did-resolver",
+        "label": "DID Resolver"
+      },
+      {
         "id": "urn:ngm:class:digital-identity-wallet",
         "label": "Digital Identity Wallet"
       },
@@ -823,14 +831,6 @@
       {
         "id": "urn:ngm:class:hyperledger-indy",
         "label": "Hyperledger Indy"
-      },
-      {
-        "id": "urn:ngm:class:identity",
-        "label": "Identity"
-      },
-      {
-        "id": "urn:ngm:class:identity-resolution",
-        "label": "Identity Resolution"
       }
     ]
   },

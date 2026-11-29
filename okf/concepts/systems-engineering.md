@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:interface-management
 requires:
   - urn:ngm:class:model-based-systems-engineering
-  - urn:ngm:class:configuration-management
   - urn:ngm:class:stakeholder-analysis
 enables:
   - urn:ngm:class:infrastructure
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:computational-complexity-theory
   - urn:ngm:class:lifecycle-management
   - urn:ngm:class:systems-thinking
+  - urn:ngm:class:configuration-management
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 
