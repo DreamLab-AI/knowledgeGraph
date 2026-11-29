@@ -50,10 +50,6 @@
       {
         "id": "urn:ngm:class:inference",
         "label": "Inference"
-      },
-      {
-        "id": "urn:ngm:class:inference",
-        "label": "Inference"
       }
     ],
     "dependsOn": [

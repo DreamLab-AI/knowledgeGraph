@@ -134,10 +134,6 @@
         "label": "Foundation Model"
       },
       {
-        "id": "urn:ngm:class:autoregressive-model",
-        "label": "Autoregressive Language Model"
-      },
-      {
         "id": "urn:ngm:class:in-context-learning",
         "label": "In-Context Learning"
       },

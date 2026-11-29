@@ -104,10 +104,6 @@
         "label": "Asset Tokenisation"
       },
       {
-        "id": "urn:ngm:class:decentralised-exchange",
-        "label": "Decentralised Exchange"
-      },
-      {
         "id": "urn:ngm:class:token-composability",
         "label": "Token Composability"
       },
@@ -270,10 +266,6 @@
       {
         "id": "urn:ngm:class:fungible-token",
         "label": "Fungible Token"
-      },
-      {
-        "id": "urn:ngm:class:stablecoin",
-        "label": "Stablecoin"
       },
       {
         "id": "urn:ngm:class:security-token",

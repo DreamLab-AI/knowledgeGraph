@@ -40,7 +40,6 @@ relatedTo:
   - urn:ngm:class:superposition-hypothesis
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:interpretability
-  - urn:ngm:class:interpretability
   - urn:ngm:class:interpretable-ai
   - urn:ngm:class:disentangled-representation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}

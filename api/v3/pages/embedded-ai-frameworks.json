@@ -300,10 +300,6 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
         "id": "urn:ngm:class:edge-ai-security",
         "label": "Edge AI Security"
       },
@@ -354,10 +350,6 @@
       {
         "id": "urn:ngm:class:post-training-quantisation",
         "label": "Post Training Quantisation"
-      },
-      {
-        "id": "urn:ngm:class:quantisation",
-        "label": "Quantisation"
       },
       {
         "id": "urn:ngm:class:pruning",

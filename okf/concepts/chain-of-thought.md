@@ -37,7 +37,6 @@ requires:
   - urn:ngm:class:model-scale
   - urn:ngm:class:transformer-architecture
   - urn:ngm:class:foundation-model
-  - urn:ngm:class:autoregressive-model
   - urn:ngm:class:in-context-learning
   - urn:ngm:class:model-scaling
   - urn:ngm:class:attention-mechanism

@@ -36,10 +36,6 @@
       {
         "id": "urn:ngm:class:trajectory-planning",
         "label": "Trajectory Planning"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-planning",
-        "label": "Trajectory Planning"
       }
     ],
     "dependsOn": [

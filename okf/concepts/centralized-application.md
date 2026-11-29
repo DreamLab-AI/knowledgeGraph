@@ -13,7 +13,6 @@ dependsOn:
   - urn:ngm:class:cloud-computing
 contrastsWith:
   - urn:ngm:class:decentralised-application
-  - urn:ngm:class:decentralised-application
 uses:
   - urn:ngm:class:client-server-architecture
 relatedTo:

@@ -58,10 +58,6 @@
         "label": "Initial Coin Offering"
       },
       {
-        "id": "urn:ngm:class:initial-coin-offering",
-        "label": "Initial Coin Offering"
-      },
-      {
         "id": "urn:ngm:class:security-token-offering",
         "label": "Security Token Offering"
       }

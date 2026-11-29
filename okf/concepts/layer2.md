@@ -25,7 +25,6 @@ requires:
   - urn:ngm:class:layer-1
   - urn:ngm:class:data-availability
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:layer-1
 enables:
   - urn:ngm:class:blockchain-scalability
   - urn:ngm:class:blockchain-interoperability
@@ -78,7 +77,6 @@ relatedTo:
   - urn:ngm:class:blockchain-scalability
   - urn:ngm:class:layer-2-scaling
   - urn:ngm:class:gas-fee-market
-  - urn:ngm:class:lightning-network
   - urn:ngm:class:proto-danksharding
   - urn:ngm:class:arbitrum
   - urn:ngm:class:optimism

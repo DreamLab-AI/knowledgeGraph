@@ -19,7 +19,6 @@ requires:
   - urn:ngm:class:security-policy
   - urn:ngm:class:threat-modelling
   - urn:ngm:class:intrusion-detection
-  - urn:ngm:class:intrusion-detection
 enables:
   - urn:ngm:class:resilience
   - urn:ngm:class:zero-trust-architecture

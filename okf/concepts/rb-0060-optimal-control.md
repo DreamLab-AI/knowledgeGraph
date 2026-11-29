@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:control-theory
 enables:
   - urn:ngm:class:trajectory-planning
-  - urn:ngm:class:trajectory-planning
 dependsOn:
   - urn:ngm:class:computed-torque-control
 uses:

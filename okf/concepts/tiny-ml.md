@@ -35,7 +35,6 @@ relatedTo:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:edge-ai
   - urn:ngm:class:microcontroller
-  - urn:ngm:class:edge-ai
   - urn:ngm:class:edge-inference
   - urn:ngm:class:on-device-inference
   - urn:ngm:class:mlperf

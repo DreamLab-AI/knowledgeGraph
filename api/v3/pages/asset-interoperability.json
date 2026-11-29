@@ -143,10 +143,6 @@
         "label": "Avatar Interoperability"
       },
       {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
-      },
-      {
         "id": "urn:ngm:class:interoperability-standard",
         "label": "Interoperability Standard"
       },

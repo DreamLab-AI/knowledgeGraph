@@ -286,10 +286,6 @@
         "label": "ETSI GR ARF 007"
       },
       {
-        "id": "urn:ngm:class:etsi-gr-arf-010",
-        "label": "ETSI GR ARF 010"
-      },
-      {
         "id": "urn:ngm:class:etsi-gr-arf-012",
         "label": "ETSI GR ARF 012"
       },

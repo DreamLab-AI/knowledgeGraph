@@ -155,10 +155,6 @@
       {
         "id": "urn:ngm:class:linked-data",
         "label": "Linked Data"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       }
     ]
   },

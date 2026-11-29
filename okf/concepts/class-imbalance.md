@@ -30,7 +30,6 @@ enables:
   - urn:ngm:class:medical-diagnosis-ai
   - urn:ngm:class:predictive-maintenance
   - urn:ngm:class:intrusion-detection
-  - urn:ngm:class:intrusion-detection
 dependsOn:
   - urn:ngm:class:data-preprocessing
   - urn:ngm:class:feature-engineering

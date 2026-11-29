@@ -84,10 +84,6 @@
       {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
-      },
-      {
-        "id": "urn:ngm:class:layer-1",
-        "label": "Layer 1"
       }
     ],
     "enables": [
@@ -282,10 +278,6 @@
       {
         "id": "urn:ngm:class:gas-fee-market",
         "label": "Gas Fee Market"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
       },
       {
         "id": "urn:ngm:class:proto-danksharding",

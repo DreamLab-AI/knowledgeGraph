@@ -82,10 +82,6 @@
       {
         "id": "urn:ngm:class:data-integrity-verification",
         "label": "Data Integrity Verification"
-      },
-      {
-        "id": "urn:ngm:class:deduplication",
-        "label": "Deduplication"
       }
     ],
     "dependsOn": [],

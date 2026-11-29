@@ -28,7 +28,6 @@ implements:
   - urn:ngm:class:raft
   - urn:ngm:class:pbft
   - urn:ngm:class:viewstamped-replication
-  - urn:ngm:class:pbft
 contrastsWith:
   - urn:ngm:class:replication
   - urn:ngm:class:eventual-consistency

@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:graph-neural-network",
         "label": "Graph Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:embedding",
-        "label": "Embedding"
       }
     ],
     "supports": [

@@ -24,7 +24,6 @@ bridgesTo:
   - urn:ngm:class:economic-security
 uses:
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:tokenomics
 supports:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:blockchain-governance

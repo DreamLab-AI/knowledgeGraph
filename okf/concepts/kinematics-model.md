@@ -39,7 +39,6 @@ enables:
   - urn:ngm:class:robot-control
   - urn:ngm:class:teleoperation
   - urn:ngm:class:trajectory-generation
-  - urn:ngm:class:visual-servoing
 dependsOn:
   - urn:ngm:class:linear-algebra
   - urn:ngm:class:differential-geometry

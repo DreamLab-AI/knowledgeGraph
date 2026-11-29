@@ -127,10 +127,6 @@
         "label": "Microcontroller"
       },
       {
-        "id": "urn:ngm:class:edge-ai",
-        "label": "Edge AI"
-      },
-      {
         "id": "urn:ngm:class:edge-inference",
         "label": "Edge Inference"
       },

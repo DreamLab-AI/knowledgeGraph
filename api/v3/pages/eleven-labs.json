@@ -230,10 +230,6 @@
         "label": "Automatic Speech Recognition"
       },
       {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
-      },
-      {
         "id": "urn:ngm:class:voice-input",
         "label": "Voice Input"
       },
@@ -394,10 +390,6 @@
       {
         "id": "urn:ngm:class:conversational-ai",
         "label": "Conversational AI"
-      },
-      {
-        "id": "urn:ngm:class:automatic-speech-recognition",
-        "label": "Automatic Speech Recognition"
       },
       {
         "id": "urn:ngm:class:audio-generation",

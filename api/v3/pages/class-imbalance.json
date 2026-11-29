@@ -102,10 +102,6 @@
       {
         "id": "urn:ngm:class:intrusion-detection",
         "label": "Intrusion Detection"
-      },
-      {
-        "id": "urn:ngm:class:intrusion-detection",
-        "label": "Intrusion Detection"
       }
     ],
     "dependsOn": [

@@ -41,10 +41,6 @@
       {
         "id": "urn:ngm:class:identity-provider",
         "label": "Identity Provider"
-      },
-      {
-        "id": "urn:ngm:class:identity-provider",
-        "label": "Identity Provider"
       }
     ]
   },

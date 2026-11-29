@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.8
 is-a:
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:model-evaluation
   - urn:ngm:class:safety-evaluation
   - urn:ngm:class:ai-safety-research
   - urn:ngm:class:benchmark-evaluation

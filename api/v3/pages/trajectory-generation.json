@@ -162,10 +162,6 @@
       {
         "id": "urn:ngm:class:trajectory-control",
         "label": "Trajectory Control"
-      },
-      {
-        "id": "urn:ngm:class:trajectory-planning",
-        "label": "Trajectory Planning"
       }
     ]
   },

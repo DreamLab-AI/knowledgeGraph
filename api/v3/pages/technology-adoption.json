@@ -64,10 +64,6 @@
       {
         "id": "urn:ngm:class:model-training",
         "label": "Model Training"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure",
-        "label": "Infrastructure"
       }
     ],
     "enables": [

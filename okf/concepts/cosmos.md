@@ -18,7 +18,6 @@ requires:
   - urn:ngm:class:validator-node
 enables:
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:cross-chain-asset-transfer
   - urn:ngm:class:interchain-accounts
   - urn:ngm:class:decentralised-finance

@@ -22,10 +22,6 @@
       "label": "Model Evaluation"
     },
     {
-      "id": "urn:ngm:class:model-evaluation",
-      "label": "Model Evaluation"
-    },
-    {
       "id": "urn:ngm:class:safety-evaluation",
       "label": "Safety Evaluation"
     },

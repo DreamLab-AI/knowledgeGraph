@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:stakeholder
   - urn:ngm:class:infrastructure
   - urn:ngm:class:model-training
-  - urn:ngm:class:infrastructure
 enables:
   - urn:ngm:class:innovation-diffusion
   - urn:ngm:class:digital-transformation

@@ -24,7 +24,6 @@ uses:
   - urn:ngm:class:verifiable-credentials
 supports:
   - urn:ngm:class:online-safety-act-2023
-  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:data-minimisation
 standardizedBy:
   - urn:ngm:class:iso

@@ -94,10 +94,6 @@
       {
         "id": "urn:ngm:class:defence-in-depth",
         "label": "Defence In Depth"
-      },
-      {
-        "id": "urn:ngm:class:intrusion-detection",
-        "label": "Intrusion Detection"
       }
     ],
     "supports": [

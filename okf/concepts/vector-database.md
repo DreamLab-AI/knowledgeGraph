@@ -20,7 +20,6 @@ requires:
   - urn:ngm:class:embedding-model
   - urn:ngm:class:embedding
   - urn:ngm:class:nearest-neighbor-search
-  - urn:ngm:class:embedding
   - urn:ngm:class:vector-index
 enables:
   - urn:ngm:class:retrieval-augmented-generation

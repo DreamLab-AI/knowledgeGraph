@@ -87,10 +87,6 @@
         "label": "Finality"
       },
       {
-        "id": "urn:ngm:class:finality",
-        "label": "Finality"
-      },
-      {
         "id": "urn:ngm:class:selfish-mining",
         "label": "Selfish Mining"
       },

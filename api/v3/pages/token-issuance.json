@@ -90,10 +90,6 @@
       {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
       }
     ],
     "relatedTo": [

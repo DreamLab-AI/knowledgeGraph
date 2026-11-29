@@ -2,14 +2,14 @@
 okf_version: "0.2"
 type: Index
 title: NarrativeGoldmine Knowledge Bundle
-generation: visionGraph@8ac842ff7d5836e6fb894d35b65c4b4d2b6cda73
+generation: visionGraph@870a4f12e4547b6c2994a12c3b970047a2359777
 vocabulary_version: 3
 concept_count: 9276
 ---
 
 # NarrativeGoldmine Knowledge Bundle
 
-9276 concepts, exported from generation `visionGraph@8ac842ff7d5836e6fb894d35b65c4b4d2b6cda73`.
+9276 concepts, exported from generation `visionGraph@870a4f12e4547b6c2994a12c3b970047a2359777`.
 
 - [1Hive](concepts/1-hive.md) — `urn:ngm:class:1-hive`
 - [1inch](concepts/1-inch.md) — `urn:ngm:class:1-inch`

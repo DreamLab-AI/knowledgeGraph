@@ -12217,7 +12217,7 @@
     "title": "Agreement Protocol",
     "domain": "blockchain",
     "domain_name": "Blockchain",
-    "definition": "An Agreement Protocol is a distributed protocol specifically designed to enable multiple independent nodes to reach consensus on a single value, decision, or sequence of events despite the presence of failures, network asynchrony, and potentially malicious participants. Agreement protocols must satisfy safety (all honest nodes agree on the same value), liveness (the protocol eventually terminates), and validity (the agreed value was proposed by some participant), and their design space is constrained by impossibility results such as the FLP theorem and Byzantine Agreement bounds.",
+    "definition": "An Agreement Protocol is a distributed protocol specifically designed to enable multiple independent nodes to reach consensus on a single value, decision, or sequence of events despite the presence of failures, network asynchrony, and potentially malicious participants. Agreement protocols must satisfy safety (all honest nodes agree on the same value), liveness (the protocol eventually terminates), and validity (the agreed value was proposed by some participant), and their design space is constrained by impossibility results such as the FLP theorem and Byzantine Agreement bounds requiring at least 3f+1 nodes to tolerate f Byzantine failures.",
     "entityType": "Class",
     "qualityScore": 0.0,
     "maturity": "established",
@@ -30482,7 +30482,6 @@
       "Capability Elicitation"
     ],
     "is_subclass_of": [
-      "Model Evaluation",
       "Model Evaluation",
       "Safety Evaluation",
       "AI Safety Research",
@@ -52790,7 +52789,6 @@
     ],
     "is_subclass_of": [
       "Parallel Processing",
-      "Distributed Training",
       "Distributed Training"
     ],
     "wikilinks": []
@@ -57643,8 +57641,7 @@
     "is_subclass_of": [
       "Distributed Computing",
       "Distributed Training",
-      "Federated Learning",
-      "Distributed Training"
+      "Federated Learning"
     ],
     "wikilinks": []
   },
@@ -74379,7 +74376,6 @@
       "Evaluation Protocol"
     ],
     "is_subclass_of": [
-      "Model Evaluation",
       "Model Evaluation",
       "Benchmarks",
       "Reproducibility"
@@ -93067,7 +93063,6 @@
       "Human Evaluation"
     ],
     "is_subclass_of": [
-      "Model Evaluation",
       "Model Evaluation"
     ],
     "wikilinks": []
@@ -108615,7 +108610,6 @@
       "LLM Evaluation"
     ],
     "is_subclass_of": [
-      "Model Evaluation",
       "Model Evaluation"
     ],
     "wikilinks": []
@@ -170806,7 +170800,6 @@
       "Sensitivity"
     ],
     "is_subclass_of": [
-      "Model Evaluation",
       "Model Evaluation"
     ],
     "wikilinks": [
@@ -190956,7 +190949,6 @@
       "Tezos"
     ],
     "is_subclass_of": [
-      "Layer 1",
       "Layer 1"
     ],
     "wikilinks": [

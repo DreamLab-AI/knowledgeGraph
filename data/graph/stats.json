@@ -20,14 +20,14 @@
   "uncategorised": 4,
   "domainless": 0,
   "bridging": {
-    "multiParent": 2141,
+    "multiParent": 2137,
     "crossCategory": 1180,
     "crossDomain": 676
   },
   "edges": {
-    "declared": 146430,
-    "declaredBackbone": 13224,
-    "declaredRelations": 133206,
+    "declared": 146365,
+    "declaredBackbone": 13216,
+    "declaredRelations": 133149,
     "resolvable": 113811,
     "backbone": 12565,
     "relations": 101246

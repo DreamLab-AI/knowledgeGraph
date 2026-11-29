@@ -36,10 +36,6 @@
         "label": "Ethereum Virtual Machine"
       },
       {
-        "id": "urn:ngm:class:ethereum-smart-contract-platform-virtual-machine",
-        "label": "Ethereum Virtual Machine"
-      },
-      {
         "id": "urn:ngm:class:solidity",
         "label": "Solidity"
       },

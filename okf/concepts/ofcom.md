@@ -33,7 +33,6 @@ standardizedBy:
   - urn:ngm:class:compliance-framework
 relatedTo:
   - urn:ngm:class:online-safety-act-2023
-  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:content-moderation
   - urn:ngm:class:telecommunications-infrastructure
   - urn:ngm:class:spectrum-management

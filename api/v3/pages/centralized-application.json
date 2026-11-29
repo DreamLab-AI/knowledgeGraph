@@ -40,10 +40,6 @@
       {
         "id": "urn:ngm:class:decentralised-application",
         "label": "Decentralised Application"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
       }
     ],
     "bridgesTo": [],

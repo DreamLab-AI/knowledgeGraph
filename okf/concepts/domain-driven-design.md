@@ -26,7 +26,6 @@ uses:
   - urn:ngm:class:entity
 supports:
   - urn:ngm:class:microservices
-  - urn:ngm:class:microservices
 partOf:
   - urn:ngm:class:software-architecture
 relatedTo:

@@ -25,7 +25,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:embedding
   - urn:ngm:class:graph-neural-network
-  - urn:ngm:class:embedding
 supports:
   - urn:ngm:class:reasoning
   - urn:ngm:class:relation-extraction

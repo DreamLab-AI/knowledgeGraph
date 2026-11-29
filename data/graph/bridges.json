@@ -4588,7 +4588,6 @@
       ],
       "parents": [
         "Model Evaluation",
-        "Model Evaluation",
         "Safety Evaluation",
         "AI Safety Research",
         "Benchmark Evaluation"
@@ -7435,7 +7434,6 @@
       ],
       "parents": [
         "Parallel Processing",
-        "Distributed Training",
         "Distributed Training"
       ]
     },
@@ -8189,8 +8187,7 @@
       "parents": [
         "Distributed Computing",
         "Distributed Training",
-        "Federated Learning",
-        "Distributed Training"
+        "Federated Learning"
       ]
     },
     {
@@ -10236,7 +10233,6 @@
         5
       ],
       "parents": [
-        "Model Evaluation",
         "Model Evaluation",
         "Benchmarks",
         "Reproducibility"

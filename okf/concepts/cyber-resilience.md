@@ -29,7 +29,6 @@ uses:
   - urn:ngm:class:zero-trust-architecture
   - urn:ngm:class:intrusion-detection
   - urn:ngm:class:defence-in-depth
-  - urn:ngm:class:intrusion-detection
 supports:
   - urn:ngm:class:security-operations
 partOf:

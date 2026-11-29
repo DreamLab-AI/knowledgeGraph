@@ -19,7 +19,6 @@ contrastsWith:
   - urn:ngm:class:venture-capital
 bridgesTo:
   - urn:ngm:class:initial-coin-offering
-  - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:security-token-offering
 uses:
   - urn:ngm:class:token-distribution

@@ -17,7 +17,6 @@ requires:
   - urn:ngm:class:activation-function
 enables:
   - urn:ngm:class:inference
-  - urn:ngm:class:inference
 dependsOn:
   - urn:ngm:class:deep-learning
 contrastsWith:

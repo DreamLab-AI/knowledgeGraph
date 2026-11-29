@@ -28,10 +28,6 @@
     {
       "id": "urn:ngm:class:federated-learning",
       "label": "Federated Learning"
-    },
-    {
-      "id": "urn:ngm:class:distributed-training",
-      "label": "Distributed Training"
     }
   ],
   "entityType": "Class",

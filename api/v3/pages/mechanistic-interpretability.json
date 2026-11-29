@@ -132,10 +132,6 @@
         "label": "Interpretability"
       },
       {
-        "id": "urn:ngm:class:interpretability",
-        "label": "Interpretability"
-      },
-      {
         "id": "urn:ngm:class:interpretable-ai",
         "label": "Interpretable AI"
       },

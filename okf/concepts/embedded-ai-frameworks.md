@@ -82,7 +82,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:io-t-ai-integration
   - urn:ngm:class:edge-computing
-  - urn:ngm:class:edge-computing
   - urn:ngm:class:edge-ai-security
   - urn:ngm:class:digital-twin
   - urn:ngm:class:autonomous-robot
@@ -96,7 +95,6 @@ relatedTo:
   - urn:ngm:class:onnx-standard
   - urn:ngm:class:quantisation
   - urn:ngm:class:post-training-quantisation
-  - urn:ngm:class:quantisation
   - urn:ngm:class:pruning
   - urn:ngm:class:model-pruning-for-edge-deployment
   - urn:ngm:class:hardware-acceleration

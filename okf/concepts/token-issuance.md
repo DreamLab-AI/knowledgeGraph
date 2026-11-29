@@ -28,7 +28,6 @@ supports:
   - urn:ngm:class:treasury-management
 partOf:
   - urn:ngm:class:tokenomics
-  - urn:ngm:class:tokenomics
 relatedTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:on-chain-governance

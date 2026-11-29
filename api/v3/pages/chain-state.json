@@ -99,10 +99,6 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       }

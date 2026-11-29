@@ -138,10 +138,6 @@
       {
         "id": "urn:ngm:class:trajectory-generation",
         "label": "Trajectory Generation"
-      },
-      {
-        "id": "urn:ngm:class:visual-servoing",
-        "label": "Visual Servoing"
       }
     ],
     "dependsOn": [

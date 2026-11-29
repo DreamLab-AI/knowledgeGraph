@@ -3,20 +3,20 @@
     "name": "ontomark-compile",
     "version": "0.10.0"
   },
-  "id": "visionGraph@8ac842ff7d5836e6fb894d35b65c4b4d2b6cda73",
-  "commit": "8ac842ff7d5836e6fb894d35b65c4b4d2b6cda73",
+  "id": "visionGraph@870a4f12e4547b6c2994a12c3b970047a2359777",
+  "commit": "870a4f12e4547b6c2994a12c3b970047a2359777",
   "dirty": false,
-  "content_digest": "353e46fdbaf5ce1b0d43c9feb34213bce40a9a671c849fa0d9b808f3f2425a0b",
-  "ontology_digest": "sha256-12-1f4b072fac19",
-  "generated_at": "2026-11-29T08:31:19.939003+00:00",
+  "content_digest": "78eb75b4980569bb9786a3cb95b018538abd57d76adea24d38a6db97973db1cf",
+  "ontology_digest": "sha256-12-26fa57743e99",
+  "generated_at": "2026-11-29T09:16:21.622178+00:00",
   "class_count": 9276,
   "page_count": 9276,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "ontology.ttl",
-      "sha256": "d535d775d41f30a92b00582ed98362886ac06c07ceb5dc885dd01e84aaba334b",
-      "bytes": 22104978
+      "sha256": "162a84bab981b088c9b93297832ccd0de2c00822bb6675ea697d9022f55580d2",
+      "bytes": 22103911
     },
     {
       "name": "history.ttl",
@@ -25,23 +25,23 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "e946036bc975f5f1b7cc0e207d25f7066d115f2c2c906c2e0458260248aab412",
+      "sha256": "1ea83b36a423dd3c8fd76c9f0faba9ba08adaf44397eb29d7b587fe511476339",
       "bytes": 3875960
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "089d1f4b0b404106064aeb9810ea6e38955df918b5236242b5b01037ead85dd0",
+      "sha256": "545c606d4b91e1c9e5af2cfb54bdff47cb038bc682d2da088e269d75b6372003",
       "bytes": 12581004
     },
     {
       "name": "prose-index.json",
-      "sha256": "6da308ac4471f8b77c79a4fc2dce2d1794834119d538637e4a104907f9c27c3c",
-      "bytes": 4140934
+      "sha256": "78acaf8f6cc39ab907283d5994ab5f98e426f800335c44c47fe7f91a22e755ab",
+      "bytes": 4140997
     },
     {
       "name": "ontology.json",
-      "sha256": "12e988ab56fe6f2f6ee87a12c8066aee3c25c2fc7795af21a5c138fefcd9cafc",
-      "bytes": 48896184
+      "sha256": "97b38a05d195f7c8f2624310319b79278799fe7ee537bd87267abf062bb46157",
+      "bytes": 48874652
     },
     {
       "name": "graph/overview.json",
@@ -100,13 +100,13 @@
     },
     {
       "name": "graph/stats.json",
-      "sha256": "2710194906fa0d7dbd6277b81a7045d01c7ecadadd699bdc6046389eb0ca1dfb",
+      "sha256": "91c7dfa42860c41b49dcebf420bb682364cd0aa7133231dfd133ee1289dab2d5",
       "bytes": 3343
     },
     {
       "name": "graph/bridges.json",
-      "sha256": "11c96e297bd53fb8910bf3583ebd2ac12b50dda63f0baeb0dba4b197b5331a24",
-      "bytes": 452833
+      "sha256": "83d7a87c301567e4b4d3e2ee6e6cfd3b6623220780383adfc822e45c83b6126a",
+      "bytes": 452713
     }
   ]
 }

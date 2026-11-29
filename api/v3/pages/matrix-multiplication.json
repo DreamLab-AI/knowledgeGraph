@@ -79,10 +79,6 @@
         "label": "Tensor Processing Unit"
       },
       {
-        "id": "urn:ngm:class:tensor-processing-unit",
-        "label": "Tensor Processing Unit"
-      },
-      {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
       }

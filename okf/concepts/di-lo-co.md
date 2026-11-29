@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:distributed-training
   - urn:ngm:class:federated-learning
-  - urn:ngm:class:distributed-training
 hasPart:
   - urn:ngm:class:local-sgd
   - urn:ngm:class:pseudo-gradient-aggregation

@@ -66,10 +66,6 @@
         "label": "Approximate Nearest Neighbour Search"
       },
       {
-        "id": "urn:ngm:class:embedding",
-        "label": "Embedding"
-      },
-      {
         "id": "urn:ngm:class:vector-index",
         "label": "Vector Index"
       }

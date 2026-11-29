@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:blockchain-network
 hasPart:
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
-  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
   - urn:ngm:class:solidity
   - urn:ngm:class:gas
   - urn:ngm:class:mempool

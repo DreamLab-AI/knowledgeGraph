@@ -30,7 +30,6 @@ enables:
   - urn:ngm:class:governance-token
   - urn:ngm:class:fungible-token
   - urn:ngm:class:asset-tokenisation
-  - urn:ngm:class:decentralised-exchange
   - urn:ngm:class:token-composability
   - urn:ngm:class:initial-coin-offering
   - urn:ngm:class:transaction
@@ -75,7 +74,6 @@ relatedTo:
   - urn:ngm:class:erc3643-standard
   - urn:ngm:class:stablecoin
   - urn:ngm:class:fungible-token
-  - urn:ngm:class:stablecoin
   - urn:ngm:class:security-token
   - urn:ngm:class:payment-token
   - urn:ngm:class:liquidity-pool

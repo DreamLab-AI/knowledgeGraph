@@ -18,7 +18,6 @@ requires:
 enables:
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:decentralised-identity
-  - urn:ngm:class:self-sovereign-identity
 dependsOn:
   - urn:ngm:class:decentralised-identifier
 implements:

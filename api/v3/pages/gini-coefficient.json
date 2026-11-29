@@ -53,10 +53,6 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
-      },
-      {
         "id": "urn:ngm:class:financial-inclusion",
         "label": "Financial Inclusion"
       }

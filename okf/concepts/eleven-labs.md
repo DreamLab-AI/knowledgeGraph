@@ -63,7 +63,6 @@ implements:
   - urn:ngm:class:automatic-speech-recognition
 contrastsWith:
   - urn:ngm:class:automatic-speech-recognition
-  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:voice-input
   - urn:ngm:class:voice-over-ip
 uses:
@@ -106,7 +105,6 @@ relatedTo:
   - urn:ngm:class:voice-cloning
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:conversational-ai
-  - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:audio-generation
   - urn:ngm:class:deep-learning
   - urn:ngm:class:transformer-architecture

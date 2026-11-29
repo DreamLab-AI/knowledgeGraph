@@ -35,7 +35,6 @@ partOf:
   - urn:ngm:class:multichain-ecosystem
 relatedTo:
   - urn:ngm:class:blockchain-interoperability
-  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:oracle-network
   - urn:ngm:class:governance-token

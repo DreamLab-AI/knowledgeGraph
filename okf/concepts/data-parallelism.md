@@ -10,7 +10,6 @@ quality: 0.9
 is-a:
   - urn:ngm:class:parallel-processing
   - urn:ngm:class:distributed-training
-  - urn:ngm:class:distributed-training
 hasPart:
   - urn:ngm:class:gradient-aggregation
   - urn:ngm:class:all-reduce

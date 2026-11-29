@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.88
 is-a:
   - urn:ngm:class:model-evaluation
-  - urn:ngm:class:model-evaluation
   - urn:ngm:class:benchmarks
   - urn:ngm:class:reproducibility
 hasPart:

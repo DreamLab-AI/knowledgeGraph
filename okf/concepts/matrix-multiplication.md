@@ -24,7 +24,6 @@ implements:
   - urn:ngm:class:self-attention
 uses:
   - urn:ngm:class:tensor-processing-unit
-  - urn:ngm:class:tensor-processing-unit
   - urn:ngm:class:gpu
 supports:
   - urn:ngm:class:machine-learning

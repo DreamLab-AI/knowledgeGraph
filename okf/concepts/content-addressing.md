@@ -25,7 +25,6 @@ enables:
   - urn:ngm:class:immutability
   - urn:ngm:class:permanent-referenceability
   - urn:ngm:class:data-integrity-verification
-  - urn:ngm:class:deduplication
 implements:
   - urn:ngm:class:content-addressed-storage
   - urn:ngm:class:ipfs-content-addressing

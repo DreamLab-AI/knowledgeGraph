@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:distributed-training",
       "label": "Distributed Training"
-    },
-    {
-      "id": "urn:ngm:class:distributed-training",
-      "label": "Distributed Training"
     }
   ],
   "entityType": "Class",

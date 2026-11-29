@@ -9,7 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:layer-1
-  - urn:ngm:class:layer-1
 requires:
   - urn:ngm:class:liquid-proof-of-stake
   - urn:ngm:class:proof-of-stake

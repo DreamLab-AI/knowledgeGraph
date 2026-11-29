@@ -25,7 +25,6 @@ partOf:
   - urn:ngm:class:blockchain
 relatedTo:
   - urn:ngm:class:finality
-  - urn:ngm:class:finality
   - urn:ngm:class:selfish-mining
   - urn:ngm:class:fork-choice-rule
   - urn:ngm:class:blockchain-scalability

@@ -91,10 +91,6 @@
       {
         "id": "urn:ngm:class:siem",
         "label": "SIEM"
-      },
-      {
-        "id": "urn:ngm:class:siem",
-        "label": "SIEM"
       }
     ]
   },

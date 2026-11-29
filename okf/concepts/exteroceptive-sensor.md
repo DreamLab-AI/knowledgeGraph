@@ -37,7 +37,6 @@ enables:
   - urn:ngm:class:obstacle-avoidance
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:social-robotics
-  - urn:ngm:class:visual-servoing
 dependsOn:
   - urn:ngm:class:environmental-properties
   - urn:ngm:class:sensor-noise-characteristics

@@ -80,7 +80,6 @@ relatedTo:
   - urn:ngm:class:data-governance
   - urn:ngm:class:etsi-gr-arf-010
   - urn:ngm:class:etsi-gr-arf-007
-  - urn:ngm:class:etsi-gr-arf-010
   - urn:ngm:class:etsi-gr-arf-012
   - urn:ngm:class:etsi-eni-008
   - urn:ngm:class:etsi-gr-mec-032

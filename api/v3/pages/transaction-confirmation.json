@@ -91,10 +91,6 @@
         "label": "Finality"
       },
       {
-        "id": "urn:ngm:class:finality",
-        "label": "Finality"
-      },
-      {
         "id": "urn:ngm:class:deterministic-finality",
         "label": "Deterministic Finality"
       },

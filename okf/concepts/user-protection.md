@@ -18,7 +18,6 @@ uses:
   - urn:ngm:class:consent-management
 relatedTo:
   - urn:ngm:class:online-safety-act-2023
-  - urn:ngm:class:online-safety-act-2023
   - urn:ngm:class:content-moderation-standards
   - urn:ngm:class:data-protection
   - urn:ngm:class:digital-well-being-index

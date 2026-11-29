@@ -130,10 +130,6 @@
       {
         "id": "urn:ngm:class:social-robotics",
         "label": "Social Robotics"
-      },
-      {
-        "id": "urn:ngm:class:visual-servoing",
-        "label": "Visual Servoing"
       }
     ],
     "dependsOn": [

@@ -42,7 +42,6 @@ standardizedBy:
 relatedTo:
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:avatar-interoperability
-  - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:interoperability-standard
   - urn:ngm:class:digital-twin
   - urn:ngm:class:open-metaverse

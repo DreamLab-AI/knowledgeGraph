@@ -24,7 +24,6 @@ enables:
 dependsOn:
   - urn:ngm:class:ethereum
   - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
-  - urn:ngm:class:ethereum-smart-contract-platform-virtual-machine
 contrastsWith:
   - urn:ngm:class:truffle
   - urn:ngm:class:foundry

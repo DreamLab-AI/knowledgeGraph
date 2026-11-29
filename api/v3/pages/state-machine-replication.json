@@ -93,10 +93,6 @@
       {
         "id": "urn:ngm:class:viewstamped-replication",
         "label": "Viewstamped Replication"
-      },
-      {
-        "id": "urn:ngm:class:pbft",
-        "label": "PBFT"
       }
     ],
     "contrastsWith": [

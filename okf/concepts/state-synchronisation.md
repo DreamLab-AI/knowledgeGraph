@@ -50,7 +50,6 @@ supports:
 partOf:
   - urn:ngm:class:digital-twin-interop-protocol
   - urn:ngm:class:distributed-architecture
-  - urn:ngm:class:distributed-architecture
 relatedTo:
   - urn:ngm:class:real-time-synchronisation
   - urn:ngm:class:distributed-consensus
