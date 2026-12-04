@@ -1,22 +1,22 @@
 {
   "built_by": {
     "name": "ontomark-compile",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
-  "id": "visionGraph@2ff06513b6ab1ff37020634b423c24aabd6d0ba9",
-  "commit": "2ff06513b6ab1ff37020634b423c24aabd6d0ba9",
+  "id": "visionGraph@7d0f2a656ea50378233dc02a2dd78c9021069d4e",
+  "commit": "7d0f2a656ea50378233dc02a2dd78c9021069d4e",
   "dirty": false,
-  "content_digest": "a263fc25bd6b883344989e2511d32faaf0ff12a0feb3e95e0b57a08c4a4390af",
-  "ontology_digest": "sha256-12-ff12e88efb5c",
-  "generated_at": "2026-12-01T14:37:18.815987+00:00",
+  "content_digest": "a6d89da9c47a69392632671397e3373d28a124ee80fafb3e752dcafc058ae9c7",
+  "ontology_digest": "sha256-12-965bbde904e4",
+  "generated_at": "2026-12-04T15:35:56.500092+00:00",
   "class_count": 9804,
   "page_count": 9804,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "ontology.ttl",
-      "sha256": "f1d8ecdb9e921972bcd43880b2260d5eef38d43153bec96f86be1d097d35a3cd",
-      "bytes": 22456823
+      "sha256": "b5bf1ebb927ee0ca8b9de9ef049f7b93461fdffbba9e6627abc4950580e16c1f",
+      "bytes": 22457181
     },
     {
       "name": "history.ttl",
@@ -25,17 +25,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "501fc819ef380b371cf9ef4f10b84cdfb4c24e5f789531430226d4eb57b45fb4",
+      "sha256": "56aa51c4fc7451521c3fdcb657a24490c02a0098c10e670d9143c8c572eb06fd",
       "bytes": 4459862
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "bea79ec20de39003d81fe879d3e6e6ae375273e03de654437cafb2bb004cffad",
+      "sha256": "c4c1267bd102e3cb9a3a5c115661ca5e14a1e5fb568e34f2789a220fda33777a",
       "bytes": 13244071
     },
     {
       "name": "prose-index.json",
-      "sha256": "9eb789d830b22d2c077092d9913b0c39d61222625c24105c50f326a43ed06d18",
+      "sha256": "88f351a9a758cb8ebfbc8e0509b1dc7d998e2a060c65aec825a34239d31e17ec",
       "bytes": 4188940
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "name": "graph/overview.json",
-      "sha256": "64c007d65f02157910c1abf8456fb482b9042fe18b7372eb78acd1774903bb0a",
+      "sha256": "c56a168710a351d059562b3df27fab40332d12c00f45d9b2af3bfb01f025a5c7",
       "bytes": 48947
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "name": "graph/stats.json",
-      "sha256": "994a704d4d105c0b4d262ffb00a06937db7961c1146d9b6d8070f1a004852496",
+      "sha256": "90803682e5f093b8568518484d1833b838cd66d561b715497532d99a810b1632",
       "bytes": 3344
     },
     {

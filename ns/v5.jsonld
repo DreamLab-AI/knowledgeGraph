@@ -303,13 +303,12 @@
         }
       }
     },
-    "temporal": "http://nova.dev/temporal#",
     "validFrom": {
-      "@id": "temporal:validFrom",
+      "@id": "vc:validFrom",
       "@type": "xsd:dateTimeStamp"
     },
     "validUntil": {
-      "@id": "temporal:validUntil",
+      "@id": "vc:validUntil",
       "@type": "xsd:dateTimeStamp"
     },
     "recallable": {

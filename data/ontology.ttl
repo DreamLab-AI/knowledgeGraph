@@ -15,8 +15,6 @@
 <did:nostr:94773a699927da1ef879b90843890b1fe0e671ae898163f4337dcbe5f96992c0> prov:actedOnBehalfOf <did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a> .
 <did:nostr:ddfa0441074f65158c8283902bea0e524e46a1aa246c95c1fca6245c51a01cff> prov:actedOnBehalfOf <did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a> .
 <did:nostr:ea3d03d62a8eb3ce6364c0dd02f239a16fa22956a9f31626619f330361be9c00> prov:actedOnBehalfOf <did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a> .
-<http://nova.dev/temporal#validFrom> a owl:AnnotationProperty .
-<http://nova.dev/temporal#validUntil> a owl:AnnotationProperty .
 dc:creator a owl:AnnotationProperty .
 dc:isReplacedBy a owl:AnnotationProperty .
 dc:source a owl:AnnotationProperty .
@@ -320488,10 +320486,16 @@ vc:uses a owl:ObjectProperty ;
     rdfs:subPropertyOf vc:utilises .
 vc:utilises a owl:ObjectProperty ;
     rdfs:label "utilises"@en .
+vc:validFrom a owl:AnnotationProperty ;
+    rdfs:comment "When the statement the annotated page or axiom makes began to hold in the world. Inclusive. An annotation, not a record: see the estate temporal contract for the assertion-version form." ;
+    rdfs:label "valid from" .
+vc:validUntil a owl:AnnotationProperty ;
+    rdfs:comment "When the statement the annotated page or axiom stopped holding in the world. Exclusive. An annotation, not a record." ;
+    rdfs:label "valid until" .
 <https://narrativegoldmine.com/ontology> dc:creator "Dr John O'Hare" ;
     a owl:Ontology ;
     rdfs:label "NarrativeGoldmine Ontology"@en ;
-    owl:versionIRI <https://narrativegoldmine.com/ontology/sha256-12-ff12e88efb5c> ;
+    owl:versionIRI <https://narrativegoldmine.com/ontology/sha256-12-965bbde904e4> ;
     owl:versionInfo "3.1.0" .
 _:r1 a owl:Axiom ;
     owl:annotatedProperty prov:wasRevisionOf ;
