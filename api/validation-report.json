@@ -1,5 +1,5 @@
 {
-  "total_pages": 9818,
+  "total_pages": 9819,
   "total_journals": 0,
   "skipped": [
     {
@@ -7,7 +7,7 @@
       "reason": "excluded_directory"
     }
   ],
-  "pages_with_ontology": 9818,
+  "pages_with_ontology": 9819,
   "public_pages": 9804,
   "total_issues": 27817,
   "errors": 0,

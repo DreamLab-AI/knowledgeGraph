@@ -3,12 +3,12 @@
     "name": "ontomark-compile",
     "version": "0.15.0"
   },
-  "id": "visionGraph@1bb110ab51cb48f8c500c314dbe431ad17647ba8",
-  "commit": "1bb110ab51cb48f8c500c314dbe431ad17647ba8",
+  "id": "visionGraph@643707381d2e9adbb062a79d375de1571eca7ae2",
+  "commit": "643707381d2e9adbb062a79d375de1571eca7ae2",
   "dirty": false,
-  "content_digest": "a6d89da9c47a69392632671397e3373d28a124ee80fafb3e752dcafc058ae9c7",
+  "content_digest": "5791101380d9ab0ea9b19f606d35d13d423ac18762a1eef630564cc3640d624f",
   "ontology_digest": "sha256-12-965bbde904e4",
-  "generated_at": "2026-12-04T18:05:22.282247+00:00",
+  "generated_at": "2026-12-06T14:46:53.263753+00:00",
   "class_count": 9804,
   "page_count": 9804,
   "vocabulary_version": 3,
@@ -25,17 +25,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "6fddf43bf73bf891918fd2efbc726de50e92ec29cd451cbd3a9acd88ee5832b1",
+      "sha256": "0545dd71c3b27cbfd6843ece1328be8fa13f5e37ad47cb1ba87d4dcd43277454",
       "bytes": 4459862
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "7282c90acb4e60a3e1279b5c04ffe1fc8cdc895ef17831b135cd64f7ce6c4c54",
+      "sha256": "1a3c5a89601c7a05db1f34548f49e65345a9438062f1255cbf1d0b5793d73da7",
       "bytes": 13244071
     },
     {
       "name": "prose-index.json",
-      "sha256": "3e4b8f7c19bad25be44b7ee545bd7de6af8408d62bd4cf5aecb0a78bbe471310",
+      "sha256": "6cf968b2dab4e77c4ddac3eec03971654903bcdee86dd538f68363e43233a873",
       "bytes": 4188940
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "name": "graph/overview.json",
-      "sha256": "c56a168710a351d059562b3df27fab40332d12c00f45d9b2af3bfb01f025a5c7",
+      "sha256": "79b647373323043800417682926ef2f565a8b5de9e015f1cb1b4c7c84d4f913a",
       "bytes": 48947
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "name": "graph/stats.json",
-      "sha256": "90803682e5f093b8568518484d1833b838cd66d561b715497532d99a810b1632",
+      "sha256": "84dd6215b10dfbaa34ae9f764f593838582e77e22b2ec703ce33a2546284c5ab",
       "bytes": 3344
     },
     {
