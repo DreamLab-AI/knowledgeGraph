@@ -431,12 +431,12 @@
         "label": "Domain-Driven Design"
       },
       {
-        "id": "urn:ngm:class:infra-legal-and-regulatory",
-        "label": "Legal and Regulatory"
+        "id": "urn:ngm:class:forward-deployed-engineering",
+        "label": "Forward Deployed Engineering"
       },
       {
-        "id": "urn:ngm:class:test-driven-development",
-        "label": "Test-Driven Development"
+        "id": "urn:ngm:class:infra-legal-and-regulatory",
+        "label": "Legal and Regulatory"
       }
     ]
   },

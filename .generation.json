@@ -3,40 +3,40 @@
     "name": "ontomark-compile",
     "version": "0.15.0"
   },
-  "id": "visionGraph@643707381d2e9adbb062a79d375de1571eca7ae2",
-  "commit": "643707381d2e9adbb062a79d375de1571eca7ae2",
+  "id": "visionGraph@7d912956099a2ad36e4fb8aa33cd44fa7724ef62",
+  "commit": "7d912956099a2ad36e4fb8aa33cd44fa7724ef62",
   "dirty": false,
-  "content_digest": "5791101380d9ab0ea9b19f606d35d13d423ac18762a1eef630564cc3640d624f",
-  "ontology_digest": "sha256-12-965bbde904e4",
-  "generated_at": "2026-12-06T14:46:53.263753+00:00",
-  "class_count": 9804,
-  "page_count": 9804,
+  "content_digest": "b22afbcd07cbc99f2e5b1296aab0022a90b8c887f510ffdc0d62ec4355d59767",
+  "ontology_digest": "sha256-12-fd38f43e2168",
+  "generated_at": "2026-12-06T15:23:27.167542+00:00",
+  "class_count": 9805,
+  "page_count": 9805,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "certificate/asserted.tsv",
-      "sha256": "8bcbec7279045475b27f2fc9b03e4bca8a7f6eace0493cc62f724062c5fdd160",
-      "bytes": 61306661
+      "sha256": "06a361779c1a7a406f3b0d4522bf05a0f8878fc324e8cb33a65933e2ace47254",
+      "bytes": 61313307
     },
     {
       "name": "certificate/derivations.tsv",
-      "sha256": "5a1d3c31140c1a0591e516d9a422bf63922e3d5f604e68ad8b700e2075712126",
-      "bytes": 363781162
+      "sha256": "762cedc605f5c6d9f6d67ddc34ba6e1397502b5b72d8a497ab6d3c2521e962a4",
+      "bytes": 363811012
     },
     {
       "name": "certificate/asserted.sha256",
-      "sha256": "07454ce3389da2717a2c0f5a72fc6384f83e6f2f9bb21c454420cece75162b31",
+      "sha256": "3c88a620e63386c61beff1d237a9d1cfc1667a3924dfa34e111c5c3ec9c69936",
       "bytes": 65
     },
     {
       "name": "certificate/scope.tsv",
-      "sha256": "8f47c5c424964cc90635ae49cd225404c6667c3cc082b35c096ebbb2db8fedcb",
+      "sha256": "dc7b449fe10bc6da4a32f51a82c08c538e353845f779db2efa89c9dce42456c2",
       "bytes": 179
     },
     {
       "name": "data/ontology.ttl",
-      "sha256": "b5bf1ebb927ee0ca8b9de9ef049f7b93461fdffbba9e6627abc4950580e16c1f",
-      "bytes": 22457181
+      "sha256": "7d4012ec6bd99b512faa5280936b7c253ff0bd9274aa68ac48cbd649cc43db8d",
+      "bytes": 22460027
     },
     {
       "name": "data/history.ttl",
@@ -45,23 +45,23 @@
     },
     {
       "name": "data/ontology-inferred.ttl",
-      "sha256": "0545dd71c3b27cbfd6843ece1328be8fa13f5e37ad47cb1ba87d4dcd43277454",
-      "bytes": 4459862
+      "sha256": "edb39e8561873a09dea8d9cbdd3742dafbfa232cc20282f4a6f79014e5b21230",
+      "bytes": 4460201
     },
     {
       "name": "data/scaffold-index.json",
-      "sha256": "1a3c5a89601c7a05db1f34548f49e65345a9438062f1255cbf1d0b5793d73da7",
-      "bytes": 13244071
+      "sha256": "6afe6c6172cff62b8abdf52cd2331219dbbce0b788e03ca24b0a2c9b0e769f53",
+      "bytes": 13245462
     },
     {
       "name": "data/prose-index.json",
-      "sha256": "6cf968b2dab4e77c4ddac3eec03971654903bcdee86dd538f68363e43233a873",
-      "bytes": 4188940
+      "sha256": "01db1c12072f5e2c648661eeea751903ebe54a570a506812cdc181ab98f22030",
+      "bytes": 4189459
     },
     {
       "name": "api/search-index.json",
-      "sha256": "39352c16fb5f9c33bc8219f1b949bfb61c4fd79ffb60dbd0dad22399002073ad",
-      "bytes": 9528599
+      "sha256": "a41347741d8dec1f965eae80d2f02e53e711351d02ad904a2ca9b3b1e4b40089",
+      "bytes": 9529802
     },
     {
       "name": "api/pages/1-hive.json",
@@ -115,13 +115,13 @@
     },
     {
       "name": "api/pages/3-d-content-pipeline.json",
-      "sha256": "760dbbd028f3e058e718af4c2764e46f54a0eefcd7c2a3b6f06c95e6a0301e37",
-      "bytes": 11385
+      "sha256": "93654258e84e8efd4f084033f097704f8351a76f68b782a0b6202cc1c5494130",
+      "bytes": 11395
     },
     {
       "name": "api/pages/3-d-design.json",
-      "sha256": "f3d6cc018b4e6de84fce7a706dd3aed2dbeda220bc0a2eec01f1bbaaf6b32c60",
-      "bytes": 9392
+      "sha256": "3bf5982f034eafb65c0237f99441c4ae8a191d9cc47eaa363338c08eabbd4e7e",
+      "bytes": 9402
     },
     {
       "name": "api/pages/3-d-development.json",
@@ -470,8 +470,8 @@
     },
     {
       "name": "api/pages/ai-benchmark-epistemological-critique.json",
-      "sha256": "94f5ffd751dee25cef5877c152a2f66e1cd3748604af3838f8c01c474edc0b98",
-      "bytes": 9454
+      "sha256": "fd3611d8336c85985fdea89cc7e9ab329eebb05612f4da6a055cbf82a76cb3e1",
+      "bytes": 9464
     },
     {
       "name": "api/pages/ai-benchmarking.json",
@@ -710,8 +710,8 @@
     },
     {
       "name": "api/pages/ai-engineering.json",
-      "sha256": "5e8853ace7eee50f316e170878dcb8682ebd2f1c29aa0355fe2ce59d2fe24957",
-      "bytes": 8792
+      "sha256": "28bda4fc6ae4b9732aa20b6090711b45b7fa514522dd80cc91e37134e020c59e",
+      "bytes": 8802
     },
     {
       "name": "api/pages/ai-ethics-board.json",
@@ -735,8 +735,8 @@
     },
     {
       "name": "api/pages/ai-existential-risk-probability-estimate.json",
-      "sha256": "8381efa883089d8f1fdaf99203e92a7473f5c3c712d3799fd14ac71a54f00e8a",
-      "bytes": 9738
+      "sha256": "c99b332c2a2f2d147f82df0f0755ca0721976c3541e751b029e68e466b13a358",
+      "bytes": 9748
     },
     {
       "name": "api/pages/ai-export-controls.json",
@@ -895,8 +895,8 @@
     },
     {
       "name": "api/pages/ai-lifecycle-management.json",
-      "sha256": "e8087e560bdb5a7f4d1812830530430e32b52977917e07c7e076f500aced185c",
-      "bytes": 10024
+      "sha256": "bb1f42457406fbd9fbde64d5fdc6ac6ef56b519fa44d288bbe9eebc4482379a3",
+      "bytes": 10058
     },
     {
       "name": "api/pages/ai-lifecycle.json",
@@ -905,8 +905,8 @@
     },
     {
       "name": "api/pages/ai-literacy-training-for-designers.json",
-      "sha256": "9d96326e758ad5b092ce277eaf1c3b90064f438c052298339d32cb89d9117394",
-      "bytes": 9751
+      "sha256": "05d5d6c3270df10fbb89aea0f75a1c941191def29cb5c304af63e93104ebfc1f",
+      "bytes": 9761
     },
     {
       "name": "api/pages/ai-mandate.json",
@@ -1020,8 +1020,8 @@
     },
     {
       "name": "api/pages/ai-product-and-risk-framework.json",
-      "sha256": "4c5f44b4363bd75b2eca2438b605a486816353586db723e0e82c84b956de93e6",
-      "bytes": 9434
+      "sha256": "2e5fadb1441c3991005945dfe96cf288cf2756b8b512906413a317491fc14ab7",
+      "bytes": 9444
     },
     {
       "name": "api/pages/ai-productivity-debate.json",
@@ -1285,8 +1285,8 @@
     },
     {
       "name": "api/pages/ai-technology-skills-curriculum.json",
-      "sha256": "d41892b92dfebcecc74f76407b4bfc5f751e81417a0b19aa4e6cef6f0218c1bc",
-      "bytes": 9560
+      "sha256": "46f1b97abc978bb486e2b220e6584a9195a0578efba3730a63f2bed12d5769e6",
+      "bytes": 9570
     },
     {
       "name": "api/pages/ai-traffic-conversion.json",
@@ -1375,28 +1375,28 @@
     },
     {
       "name": "api/pages/ai-assisted-developer-tooling.json",
-      "sha256": "2793deb61db48a40705934ab9b2b1f22b2bc3d581247f04fc67e35583392e262",
-      "bytes": 9946
+      "sha256": "b3d5ed6852546fa740f9e19cfe36d74ea07352776b0051771820bdbef13fb49b",
+      "bytes": 9956
     },
     {
       "name": "api/pages/ai-assisted-development-practice.json",
-      "sha256": "732bfdfc80b9f70991a0c1ddc6a32155bb7710f46b448c14d43ad8649a9e5fc8",
-      "bytes": 9185
+      "sha256": "01300461c362219934c75573c4393cae8640477e0cf7b1b1abe1a7ca6872cd83",
+      "bytes": 9195
     },
     {
       "name": "api/pages/ai-assisted-ontology-elicitation-method.json",
-      "sha256": "5f34b2552318e229bf59d6cb86a3dfe4cb11c2950f72ac996554430cc5f8531d",
-      "bytes": 9454
+      "sha256": "cb32aa52d95c8572e72a517421b7f68453c0063eb86d545f191764dfa5610e95",
+      "bytes": 9464
     },
     {
       "name": "api/pages/ai-augmented-code-review.json",
-      "sha256": "c1179665516053b43ec222464a4ef871e8e938f2296facd597c0fe71ca9b8f3e",
-      "bytes": 9772
+      "sha256": "1572f40ae10828c6165d8935694d3405f8ae8d184c2285f299915106b1a55ef8",
+      "bytes": 9800
     },
     {
       "name": "api/pages/ai-augmented-research-tooling-suite.json",
-      "sha256": "1bbf8a92da191f80d1cecd4dffdc7b8a36893a7eb2966c951ed88ecb813433d5",
-      "bytes": 9366
+      "sha256": "a562af39472ab6b328c430e0a2717082f75416f4f6d72031879a939a350f837f",
+      "bytes": 9376
     },
     {
       "name": "api/pages/ai-augmented-service-ecosystems.json",
@@ -1440,8 +1440,8 @@
     },
     {
       "name": "api/pages/ai-driven-workforce-displacement-registry.json",
-      "sha256": "8f94d4d82ac2ff62115f708a025801d633001ea377e0fbec7d056d706e6bc0be",
-      "bytes": 9107
+      "sha256": "393e8bbefaf8f5b539dfb685f4366a73418b5f5f56165f0722beb4d5f20886b2",
+      "bytes": 9117
     },
     {
       "name": "api/pages/ai-driven-workforce-reduction.json",
@@ -1525,8 +1525,8 @@
     },
     {
       "name": "api/pages/api-integration.json",
-      "sha256": "5091deb0c1f4e1906be65893cfd65b8f0083b606e4e9ab0ab451818db854942c",
-      "bytes": 12283
+      "sha256": "92969485d354df29fd2707c5e59a26028aa33ff780d1cf4803777cadd881ebb3",
+      "bytes": 12287
     },
     {
       "name": "api/pages/api-lifecycle.json",
@@ -1550,8 +1550,8 @@
     },
     {
       "name": "api/pages/api-specification.json",
-      "sha256": "7c17e5b8df6b467713e36592adae9bf33673b311b7f0206b3c34d24e9e6d590f",
-      "bytes": 8756
+      "sha256": "5867fb536d6f031ee213ee5ed195347948faa0344093faf33364a50c43f13b9c",
+      "bytes": 8766
     },
     {
       "name": "api/pages/api-standard.json",
@@ -1565,13 +1565,13 @@
     },
     {
       "name": "api/pages/api.json",
-      "sha256": "185f882a2fef5c19847b8ab9172c5287f088227aacecc3386f2670ada73ad4ca",
-      "bytes": 13154
+      "sha256": "5944b9417f10a7f30faa7805424659cc9fce0789a7d87b6f151514fee56e75f5",
+      "bytes": 13164
     },
     {
       "name": "api/pages/apilayer.json",
-      "sha256": "0df6d38a2df8c94be2a7262ab86930c35e5a4b742ad3208e2288185f79708195",
-      "bytes": 9800
+      "sha256": "32f665558ee21cfd3010ec0db0b67d02c8de4635eeddeacc6c73f4745abc93c0",
+      "bytes": 9810
     },
     {
       "name": "api/pages/ar-frame.json",
@@ -1895,8 +1895,8 @@
     },
     {
       "name": "api/pages/active-r-d-funding-opportunities-register.json",
-      "sha256": "6099335653649858f98b42edac727e78b3818121da17d13a0b36dc31c4171b0f",
-      "bytes": 10666
+      "sha256": "d2daea0f163fb176b10c947a0563070fd65d2eb847b9e49284793cd1505d4a8d",
+      "bytes": 10676
     },
     {
       "name": "api/pages/active-remote-sensing.json",
@@ -2200,8 +2200,8 @@
     },
     {
       "name": "api/pages/agent-decommission-record.json",
-      "sha256": "edb36ba4efc097388d961adb451d17321bdfa256a5fca10724093ca875a6bf3a",
-      "bytes": 9294
+      "sha256": "17975afbf7f8f9a22ecc9e586ffd54863fa17bd09c5547a96546915319b2a187",
+      "bytes": 9328
     },
     {
       "name": "api/pages/agent-delegation.json",
@@ -2220,8 +2220,8 @@
     },
     {
       "name": "api/pages/agent-engineering.json",
-      "sha256": "742d05b8c9d9432ea90c246b921d729bb348b547575c4131e3f705ec3b4a266e",
-      "bytes": 13649
+      "sha256": "7989df6bbf8f9097393182eb5a5cdbc8c9034fdfe9d6f3300b19914e1d475693",
+      "bytes": 13659
     },
     {
       "name": "api/pages/agent-entity.json",
@@ -2250,8 +2250,8 @@
     },
     {
       "name": "api/pages/agent-genesis-record.json",
-      "sha256": "42621ae185874e4ff8ba21c6333883d98a718f06726d61ccf1ff22d74b8adaef",
-      "bytes": 9269
+      "sha256": "c99231865e525fb701f86322b1306116b30c083634a1d4a5fa79e219125c7945",
+      "bytes": 9303
     },
     {
       "name": "api/pages/agent-handoff.json",
@@ -2295,8 +2295,8 @@
     },
     {
       "name": "api/pages/agent-lifecycle-record.json",
-      "sha256": "5a9bd2c45389e2d8c8da3fea03c7bf776debc7da7c192f4b9587193853336eb7",
-      "bytes": 9506
+      "sha256": "46dd0bc8030be27c7f3c45a9aee871f98817b26fd7293f04866f491a99abfdbb",
+      "bytes": 9540
     },
     {
       "name": "api/pages/agent-loop.json",
@@ -2515,8 +2515,8 @@
     },
     {
       "name": "api/pages/agile-software-development.json",
-      "sha256": "0b6d032289ccf86ed8e9ae17bdcf9e63234d3e55dfcd08f1090efe25c835d724",
-      "bytes": 12084
+      "sha256": "b62e6b9439921282ae77a2d307c20029ec2c1e5203eeb2580ec85529b4684fab",
+      "bytes": 12088
     },
     {
       "name": "api/pages/agile-supply-chain.json",
@@ -3055,8 +3055,8 @@
     },
     {
       "name": "api/pages/append-only-log.json",
-      "sha256": "7b4361d21a658d61c2fc7b12517dcd8a8a3cc48374b0110f90504913516255f6",
-      "bytes": 10765
+      "sha256": "3a522533af69419b02376b61868d383d59bb527cfafca8251b881fb99f288aec",
+      "bytes": 10799
     },
     {
       "name": "api/pages/apple-inc-technology-corporation.json",
@@ -3105,8 +3105,8 @@
     },
     {
       "name": "api/pages/applied-ai-research-portfolio.json",
-      "sha256": "83eac3ce7d8fd9c74bda1ec5740389f936d92300756f92b569525054a25ac99a",
-      "bytes": 9656
+      "sha256": "3ca0d4acec9bd3f78789a87b16171273cc6dc6c7098d5fcdbcf9ff57b9adaa53",
+      "bytes": 9666
     },
     {
       "name": "api/pages/applied-artificial-intelligence.json",
@@ -3565,8 +3565,8 @@
     },
     {
       "name": "api/pages/asyncapi.json",
-      "sha256": "9dca4619188d8dd16700a7a8ec20225f983c6c7bdb05faf4742fee7c1804e998",
-      "bytes": 10118
+      "sha256": "e73bebe7169494fe1661dc5d1f9d9c241ae3cb5a5753160dcd3a42b47a8cd91c",
+      "bytes": 10146
     },
     {
       "name": "api/pages/asynchronous-collaboration.json",
@@ -3590,8 +3590,8 @@
     },
     {
       "name": "api/pages/asynchronous-programming.json",
-      "sha256": "780a29bb8475c16cb0dd3582a44ebced69f7175ff5ead035696069694a044f33",
-      "bytes": 10344
+      "sha256": "5b4efc09cdacca7e42b5351362956a491dc09d33bc082b6f687fbd7d512ac10d",
+      "bytes": 10354
     },
     {
       "name": "api/pages/asynchronous-video.json",
@@ -3975,8 +3975,8 @@
     },
     {
       "name": "api/pages/automata-theory.json",
-      "sha256": "3ee956d8fdd78984115a696d36004336f7a4cf5b618bbda0c0dd24f0516b3524",
-      "bytes": 9055
+      "sha256": "0834978e9df2b2102cd49eb345498300b65f24243ca31624cde85031494656e7",
+      "bytes": 9065
     },
     {
       "name": "api/pages/automated-agent.json",
@@ -3985,8 +3985,8 @@
     },
     {
       "name": "api/pages/automated-code-review.json",
-      "sha256": "2e0355105515cc9a729c6d976652195427cc13f6a3c4389f6d25942f5879d31f",
-      "bytes": 11471
+      "sha256": "947df16c7c5949bff5450ba5006acb22cf5d2a0991505b88e800ed647ce1484c",
+      "bytes": 11481
     },
     {
       "name": "api/pages/automated-decision-making.json",
@@ -4085,8 +4085,8 @@
     },
     {
       "name": "api/pages/automation.json",
-      "sha256": "8420715f7eca95628b595a549910170db343977ce80f0c7d65d6ef31890a2d08",
-      "bytes": 13253
+      "sha256": "b7c74c730a5625efe85fdde14829cd6ed6ee848332e6f2b38424e9a0230c2a08",
+      "bytes": 13263
     },
     {
       "name": "api/pages/automerge.json",
@@ -4355,8 +4355,8 @@
     },
     {
       "name": "api/pages/b-tree-index.json",
-      "sha256": "cfbda134237210fbdcf4570e52cab964dafad8938b2e63cfb922759b770ad4c3",
-      "bytes": 9286
+      "sha256": "a6947235fc56cf08aa2ccbf6731701e5f520df1b70213167f0b07d81398c93a9",
+      "bytes": 9320
     },
     {
       "name": "api/pages/b2b-integration.json",
@@ -4640,8 +4640,8 @@
     },
     {
       "name": "api/pages/backward-compatibility.json",
-      "sha256": "9d40f537f256141b4a26cd96adf55cddbbabdbf2eb0764fd2d296ebeffa0c8df",
-      "bytes": 9664
+      "sha256": "3059b52b98366c42501cf9c2aa0703309bfe32430fe43387ae22a832a7d12147",
+      "bytes": 9674
     },
     {
       "name": "api/pages/bagging.json",
@@ -5105,8 +5105,8 @@
     },
     {
       "name": "api/pages/bilingual-rag-hallucination-mitigation-framework.json",
-      "sha256": "bd08773eb9a668eeee78fe38a0d57f9778c0bc088b5cdda6f8cf0ff6cefe5df1",
-      "bytes": 9831
+      "sha256": "040c8356ca9bf2a8b87c4218755ff6385e7e5f2c8d971c5f51ffcc6cfbea67b3",
+      "bytes": 9841
     },
     {
       "name": "api/pages/bill-of-lading.json",
@@ -5285,8 +5285,8 @@
     },
     {
       "name": "api/pages/bit-vm.json",
-      "sha256": "48e2b1080c2ae5801e874f01ef8842564d3adc88b88c9edbcb72ee7ee708d31d",
-      "bytes": 11015
+      "sha256": "81b3cace1eed33a8f7a68311edb6fcb896c740bb7fb68487ebb68887d997fc56",
+      "bytes": 11025
     },
     {
       "name": "api/pages/bitcoin-as-money.json",
@@ -5345,8 +5345,8 @@
     },
     {
       "name": "api/pages/bitcoin-fungible-token-protocols.json",
-      "sha256": "e7b877d5222433fe8a0764d362ad9f25ca030db1cbe384478569ce564b704a7f",
-      "bytes": 9602
+      "sha256": "5f9c881b2b4ae9fb6276cae3d18c2c9d399d4f57fc621aac493709c4a2be4702",
+      "bytes": 9612
     },
     {
       "name": "api/pages/bitcoin-halving.json",
@@ -5395,8 +5395,8 @@
     },
     {
       "name": "api/pages/bitcoin-script.json",
-      "sha256": "9b447915a64b869874dc10e084f10c967777b70ce79ab83e003821b9d06d9c13",
-      "bytes": 12914
+      "sha256": "f19ee3e5a3471fac7a7b9e74b0a632036d8da50cf43bc9de5adbfbeb2e972414",
+      "bytes": 12924
     },
     {
       "name": "api/pages/bitcoin-standard.json",
@@ -5515,8 +5515,8 @@
     },
     {
       "name": "api/pages/blender-3d-creation-suite.json",
-      "sha256": "3d7cc2a8651a3eea2ca182ea74217d37d70e83e71f92513223da99cdc6a47220",
-      "bytes": 10003
+      "sha256": "2be0f38c740974eb15245e06529bb38446896dd2162425a33427e316f1e8e1d4",
+      "bytes": 10013
     },
     {
       "name": "api/pages/bletchley-declaration.json",
@@ -5795,8 +5795,8 @@
     },
     {
       "name": "api/pages/bloom-filter.json",
-      "sha256": "f845a31349beb16ef474956cbe4c8793931abc5d46e8af4e23e5b3b2cca7b2ba",
-      "bytes": 10711
+      "sha256": "f5cbf9465fcaa927fbf638e7c8250f519a76db5a67e2f22c817b325111ad8208",
+      "bytes": 10745
     },
     {
       "name": "api/pages/bluetooth-le.json",
@@ -6040,8 +6040,8 @@
     },
     {
       "name": "api/pages/business-logic-code.json",
-      "sha256": "a729a7590c0e80150c8086297edeae60e794db4a1d94e94c12dc7f2a7c085392",
-      "bytes": 8722
+      "sha256": "cc1b4e2862466e8c112d775262101d847778999973580e449f4153b79b7050c5",
+      "bytes": 8732
     },
     {
       "name": "api/pages/business-logic-layer.json",
@@ -6175,8 +6175,8 @@
     },
     {
       "name": "api/pages/ci-cd.json",
-      "sha256": "ab55c2025f1a7871fc7910443d327f99b5be34f61b5253b0cf724fc8b738a0d3",
-      "bytes": 11959
+      "sha256": "7a8acd01ea005fd05b4267aae4ecf721f5502a9f5ecd1c99348b5027fa0412e5",
+      "bytes": 11993
     },
     {
       "name": "api/pages/cli-multi-agent-systems.json",
@@ -6270,8 +6270,8 @@
     },
     {
       "name": "api/pages/crm.json",
-      "sha256": "49248bd1b985bd23b806eaee7ab22cba3abba3fe19ddd54acc4534d80740d213",
-      "bytes": 11226
+      "sha256": "0601290fb83e8d028d2da9a71a0043980be4c0aad4f7e312b8b7900095893adb",
+      "bytes": 11254
     },
     {
       "name": "api/pages/csrd-compliance.json",
@@ -7125,8 +7125,8 @@
     },
     {
       "name": "api/pages/chinese-seal-art-ai-classification-pipeline.json",
-      "sha256": "7cf8a9b84ab09d87ad2b23a78d79e91c2ced7b5096f5e7ede7f1bb53f91dd987",
-      "bytes": 9270
+      "sha256": "5b9bc6758660c9af6fd9d9a970fbc717f54b8bed746b17dbf71184df6a07298c",
+      "bytes": 9280
     },
     {
       "name": "api/pages/chivo-wallet.json",
@@ -7615,8 +7615,8 @@
     },
     {
       "name": "api/pages/code-review.json",
-      "sha256": "03046ac9164f46d0b30077f73e4e00bb2a29c6df6ef5016838dca1742347d4dc",
-      "bytes": 12188
+      "sha256": "465ad511d41aaa565e0f04076c3d64abc79b74cda29d1ed85a041e8998f6d485",
+      "bytes": 12208
     },
     {
       "name": "api/pages/code-signing.json",
@@ -7855,8 +7855,8 @@
     },
     {
       "name": "api/pages/collective-behaviour.json",
-      "sha256": "cbe73c1e6006b558504304492de48cb492667cf27bbc9215814f994cdf8502c7",
-      "bytes": 9365
+      "sha256": "8e0b2deac6243c0718ccfaf71dfef64b828f3ec2cd9b9c98f33750cec41a0d8a",
+      "bytes": 9399
     },
     {
       "name": "api/pages/collective-communication.json",
@@ -7940,8 +7940,8 @@
     },
     {
       "name": "api/pages/comfy-org-github-organisation.json",
-      "sha256": "b8684180e507ac4799a0484d5918596351e8cdec52283a5e52103957b2f30750",
-      "bytes": 11940
+      "sha256": "84525d404807a65e7bd5a3f8104e86eb706f4bd6d6c676d935f0a882a039108c",
+      "bytes": 11950
     },
     {
       "name": "api/pages/comfy-ui-api-specification.json",
@@ -7990,8 +7990,8 @@
     },
     {
       "name": "api/pages/commit.json",
-      "sha256": "e0a0bae1a10e117befe796d8111835916ca2f443766bf815445b053643ae1e5c",
-      "bytes": 10231
+      "sha256": "24367046d61ca6a351dbb984cc34a13332d74e926b50c4d5b1b3b33c14962808",
+      "bytes": 10265
     },
     {
       "name": "api/pages/commitment-scheme.json",
@@ -8120,8 +8120,8 @@
     },
     {
       "name": "api/pages/commutative-data-structure.json",
-      "sha256": "a6d5cc0bee43b00cce913e056de74f2f488c5574767ec00d366d90ad9f8d19b6",
-      "bytes": 9406
+      "sha256": "c5c3141a8205ff78a69e04926d9f921ea96cd1d465b38adeeaf452a314474b4d",
+      "bytes": 9440
     },
     {
       "name": "api/pages/comparative-planetology.json",
@@ -8185,13 +8185,13 @@
     },
     {
       "name": "api/pages/complex-systems-concept.json",
-      "sha256": "299a9a6f36be6c66142710572dbe3f814d9865c7cf1c774a910e0ebb82465f88",
-      "bytes": 9298
+      "sha256": "6ae0aa2abf15b1296965835d86666b058664f37bd59724da8f319cd7095b7618",
+      "bytes": 9332
     },
     {
       "name": "api/pages/complex-systems.json",
-      "sha256": "8b0d4e1971169bed851edf3f774ee0d0272ec2996fd8a7bc7a007ce8b95c8f81",
-      "bytes": 11653
+      "sha256": "de452043f9cbf8bbf03a18c9ff06b6f7a604b0096b6c4568fc0140923b8e8b6e",
+      "bytes": 11663
     },
     {
       "name": "api/pages/complexity-science.json",
@@ -8595,13 +8595,13 @@
     },
     {
       "name": "api/pages/conceptual-hierarchy.json",
-      "sha256": "526ebf04c7940783c0987750a27bef4020efab81201295d2ef2696bf8b238061",
-      "bytes": 9407
+      "sha256": "b0c321fa3193c0464efee83f0c58cf38271307f061898c9e41fc0a7e9eb6aff5",
+      "bytes": 9417
     },
     {
       "name": "api/pages/conceptual-layer.json",
-      "sha256": "bc47d4d0cc04acb1f4e0528df124904c93d0122f1350ee904f1cc6cd29b537ea",
-      "bytes": 18221
+      "sha256": "bacc475186df608e1089c786c209baf7e2a63c279fc5400be99505b8381daf86",
+      "bytes": 18231
     },
     {
       "name": "api/pages/conceptual-model.json",
@@ -8695,8 +8695,8 @@
     },
     {
       "name": "api/pages/configuration-management.json",
-      "sha256": "b5f67d802a7be30fa2fdc92984c63d6fd43c0b4aff1913d251e393b628c66fa2",
-      "bytes": 20014
+      "sha256": "d6b18e58ef307c347f101d0d293ca1c61b91ac6927e6ed0d949e597a8734644f",
+      "bytes": 20024
     },
     {
       "name": "api/pages/configuration-setting.json",
@@ -8880,8 +8880,8 @@
     },
     {
       "name": "api/pages/conspiratorial-thinking-in-technology-communities.json",
-      "sha256": "9c03b9d963e305d4811880916872b131373ce7f738d16e33fd9511d0ead2292f",
-      "bytes": 9795
+      "sha256": "51e761b9eab94baa633d55ea4e5410c0ce267e5ea0e6e07a623be2f297ae02d7",
+      "bytes": 9805
     },
     {
       "name": "api/pages/constant-product-formula.json",
@@ -9105,8 +9105,8 @@
     },
     {
       "name": "api/pages/content-management-system.json",
-      "sha256": "09c90699d43accf35b66842780266e2421fb0e52081dd76351040571b656bb3d",
-      "bytes": 10535
+      "sha256": "9dc098e7166ea7dc6ac437c774a9ef2db6e192d26ae155b23a57b548dcfb6e04",
+      "bytes": 10569
     },
     {
       "name": "api/pages/content-moderation-standards.json",
@@ -9255,18 +9255,18 @@
     },
     {
       "name": "api/pages/continuous-delivery.json",
-      "sha256": "3eb36d0156eb7cce782d3bebb8c7f4e2e6135c21c85d64f1c5406d1a017ff944",
-      "bytes": 11649
+      "sha256": "d514e63e7e40fb6015c114239d62943b2effa68c06077d1e2000e39671916ab0",
+      "bytes": 11683
     },
     {
       "name": "api/pages/continuous-deployment.json",
-      "sha256": "a4deba6dd38370006a2180c369641b8f3549dd771120eff742846c3070a6f057",
-      "bytes": 11877
+      "sha256": "db5ee35e36fcab2d8a5458c16f5cf40e207daff024ba04db25ce884a80b2d551",
+      "bytes": 11911
     },
     {
       "name": "api/pages/continuous-integration.json",
-      "sha256": "533c4a0917b7a5d8464b1e4a7ada842f8f10e1c7b0189ed0bd417e5cf2a79eeb",
-      "bytes": 12678
+      "sha256": "96e93e0bcfb0603ea393d24caa7ff5969f8c4bd247b860b5cb0684984222eb56",
+      "bytes": 12688
     },
     {
       "name": "api/pages/continuous-monitoring.json",
@@ -9775,8 +9775,8 @@
     },
     {
       "name": "api/pages/covert-ai-tool-adoption-risk.json",
-      "sha256": "c2e8709b61ab5ea8f07872781a508e7a9a4b9f95f3ae6fa71dd393b306209fbb",
-      "bytes": 9205
+      "sha256": "79df2bed933bf7ed328ca7848adb2d946d739cbb0efe36800d68f64afc3b20b3",
+      "bytes": 9215
     },
     {
       "name": "api/pages/cradle-to-cradle-design.json",
@@ -10115,8 +10115,8 @@
     },
     {
       "name": "api/pages/cross-domain-reference-corpus.json",
-      "sha256": "1e50aeac0909c7341f34226dddf99a6f83a21cf716409364ba8e185946b98272",
-      "bytes": 8818
+      "sha256": "e0d00f2a63edefbdd570a527441644209914066c397ccb521a0b346079e7395d",
+      "bytes": 8828
     },
     {
       "name": "api/pages/cross-encoder-reranking.json",
@@ -10190,8 +10190,8 @@
     },
     {
       "name": "api/pages/cross-scale-phenomenon.json",
-      "sha256": "ad75815b6bbda29c9abf8939efca7f0bd936e0da1abcef8e0f0c2df9dea918e8",
-      "bytes": 9240
+      "sha256": "cb232e57d573a9882b8d281f62c8892e1ce0be06f33aa1480d40291aac5c4126",
+      "bytes": 9274
     },
     {
       "name": "api/pages/cross-system-querying.json",
@@ -10480,8 +10480,8 @@
     },
     {
       "name": "api/pages/curated-research-link-repository.json",
-      "sha256": "9b5ae38ee1893f0fd2fb9f85e560798397480aefa88608e06c0a0fa53615c640",
-      "bytes": 8922
+      "sha256": "0db4b27cebca22bda7ea798e3831d826b042e5cd84c7d4faba458950cde90b0e",
+      "bytes": 8932
     },
     {
       "name": "api/pages/current-sensor.json",
@@ -10695,8 +10695,8 @@
     },
     {
       "name": "api/pages/cybernetics.json",
-      "sha256": "b3e11d819170f64c76adca8d2e327bf548767b03d70a3af31c43aa9fb0ee32c7",
-      "bytes": 17135
+      "sha256": "2907c0d178d340348a5ee8e83ae7e08eaca2ad9229614545419ffa93ecc16dab",
+      "bytes": 17145
     },
     {
       "name": "api/pages/cybersecurity-framework.json",
@@ -10895,8 +10895,8 @@
     },
     {
       "name": "api/pages/dagger-ci-pipeline-engine.json",
-      "sha256": "2015bc0cfd23582daa9e89446b569102c71edc30243d2374ba322f1818754934",
-      "bytes": 9373
+      "sha256": "4acdabe1eb703ed6433a12936e890d7571c9f2b2b48f5b4c76b77440bb7a0ef1",
+      "bytes": 9383
     },
     {
       "name": "api/pages/dama-dmbok.json",
@@ -11505,8 +11505,8 @@
     },
     {
       "name": "api/pages/data-structure.json",
-      "sha256": "104ddb896477991a86ab9d74f4485d4e2a10603bbb01a89a17868c37ebb7e54b",
-      "bytes": 11704
+      "sha256": "5910e097e53501f2bbe2d7cbc8be34a6d0621a88aee6ab8688bacd8f84a01e0e",
+      "bytes": 11714
     },
     {
       "name": "api/pages/data-subject-rights.json",
@@ -12155,8 +12155,8 @@
     },
     {
       "name": "api/pages/demonstration-content-curation-tag.json",
-      "sha256": "b14635264e16b682ef4466138cb4e169c58b4c473aca4668df6262e9105f6659",
-      "bytes": 9035
+      "sha256": "8620764e3b3e6e46f73322874a2b25bdfe3cba01b021559b14b64b9f0a6e7ff8",
+      "bytes": 9045
     },
     {
       "name": "api/pages/denavit-hartenberg-parameters.json",
@@ -12205,18 +12205,18 @@
     },
     {
       "name": "api/pages/deployer.json",
-      "sha256": "aff7714090463b693aeedab0b369e4f7ec2bab2705bb70ca240ae2fa3a0af06a",
-      "bytes": 10531
+      "sha256": "1b10a3171d87d78fb05ffed1d64b8f08634211741de71f922f1ce2f0dac301bb",
+      "bytes": 10541
     },
     {
       "name": "api/pages/deployment-artifact.json",
-      "sha256": "89902ac390bb016db33208cc6e1baff52b6c0a282a84000bcdf9bac3a0b6ab58",
-      "bytes": 8665
+      "sha256": "c8ebfb3423c92c6efd5c0a0affb177ed786eaa506a0a622977b8e886f9efb658",
+      "bytes": 8675
     },
     {
       "name": "api/pages/deployment-strategy.json",
-      "sha256": "8b221411b15fa500d221c3dbaae759d31958a2039bb470a0751e01923f592819",
-      "bytes": 10069
+      "sha256": "6f826323acacb1a35916905c4ef3cb612c2348b3a543be7bd959565fa2d8903d",
+      "bytes": 10103
     },
     {
       "name": "api/pages/deposit-return-scheme.json",
@@ -12285,8 +12285,8 @@
     },
     {
       "name": "api/pages/design-pattern.json",
-      "sha256": "ea166541f9cf0ca53730bfcd0e5ec428ef12541af496026ca972e1f5faadc0bc",
-      "bytes": 9581
+      "sha256": "f4303a13e59f66d2aab0f4eda9b15dd8800d791fbfa1a1e510d3e4cf33e76911",
+      "bytes": 9591
     },
     {
       "name": "api/pages/design-principle.json",
@@ -12360,13 +12360,13 @@
     },
     {
       "name": "api/pages/devops.json",
-      "sha256": "afcda226f4d574c435af61433f5a76e05af4ccb42446350307b5c4de72085c7c",
-      "bytes": 12326
+      "sha256": "cfb9fc129e60637061c8e5ee961214a02e496cb335168d52d3de388a041c10af",
+      "bytes": 12336
     },
     {
       "name": "api/pages/dev-sec-ops.json",
-      "sha256": "87e7961ad68d84d90cd67c1e5248b8e456b3c2f6ce3ce3276f7c6b5ab6b03144",
-      "bytes": 21083
+      "sha256": "71f717c8efe3a71e3bb00aa90e2d926145e7b8e6cb979c1c1150fffa1509d246",
+      "bytes": 21093
     },
     {
       "name": "api/pages/development-economics.json",
@@ -12380,8 +12380,8 @@
     },
     {
       "name": "api/pages/device-drivers.json",
-      "sha256": "0a7a23564f238686fa5a02bbb30605688d76e6214d54152100424f6bb25e12e1",
-      "bytes": 8979
+      "sha256": "0104d2d3993ee27dda8a7dae487f6131b4a848dbd717a24f3f489d6587e0302a",
+      "bytes": 8989
     },
     {
       "name": "api/pages/device-identity.json",
@@ -12405,8 +12405,8 @@
     },
     {
       "name": "api/pages/diagrams-as-code.json",
-      "sha256": "1cd40d5c9651600f7158bff8968bd0fd9fc43d592bae625ac13ca26667d7cb89",
-      "bytes": 33668
+      "sha256": "51d3a3855d93c2e70f3a92e3d194139da2c371def6ee36821f97f93dd2222878",
+      "bytes": 33678
     },
     {
       "name": "api/pages/dialogue-management.json",
@@ -13100,8 +13100,8 @@
     },
     {
       "name": "api/pages/digital-society-monetary-theory-node.json",
-      "sha256": "f43a0dc8bc9f3a052a3b1c51e405c37a8d7f950f28b2fe8a93a586af4b77f790",
-      "bytes": 9544
+      "sha256": "a19b1c6ad82acf8e7507ade7ec0a87a43c2e4b005468d6d69d201cf52ffb8fcc",
+      "bytes": 9554
     },
     {
       "name": "api/pages/digital-society-surveillance.json",
@@ -13160,8 +13160,8 @@
     },
     {
       "name": "api/pages/digital-transformation.json",
-      "sha256": "17b2ad2ede726aab00712ce4a245b06a7ee118365b05e26598f9f36fa2bcb20d",
-      "bytes": 12239
+      "sha256": "ad5038bae97020f0d460269ea10f00144e83539ff81af9c58db8f532e486ab48",
+      "bytes": 12273
     },
     {
       "name": "api/pages/digital-trust.json",
@@ -13600,8 +13600,8 @@
     },
     {
       "name": "api/pages/distributed-software-engineering.json",
-      "sha256": "fc6d5bd9ac83781ea80605afdd192a984ada5fce845355ba74cc17db9724138f",
-      "bytes": 8769
+      "sha256": "e871c5ae2be21a217cbfeb960b0cbba79cb66ac4c886e21219d77290e0774500",
+      "bytes": 8779
     },
     {
       "name": "api/pages/distributed-storage.json",
@@ -13665,8 +13665,8 @@
     },
     {
       "name": "api/pages/distributed-work.json",
-      "sha256": "1ba0ccb5f036db77d0463270258fde652c129f0cc11abde7aa088993ede30c23",
-      "bytes": 9609
+      "sha256": "b0af8882eb2019a85bb88c471c8412c4b753d0330b55f845094770db71e5ab34",
+      "bytes": 9619
     },
     {
       "name": "api/pages/distribution-centre.json",
@@ -13800,8 +13800,8 @@
     },
     {
       "name": "api/pages/domain-ontology.json",
-      "sha256": "23528b8bf40d5a1e9af658295753640fb8afd57f68e5bae07de780f92772aaa5",
-      "bytes": 30188
+      "sha256": "e547745ce2d8597cbf28d1f465818372e7959ce0eb90b9f552838761a0514f20",
+      "bytes": 30198
     },
     {
       "name": "api/pages/domain-randomisation.json",
@@ -13860,8 +13860,8 @@
     },
     {
       "name": "api/pages/dr-o-hare-writing-for-log-seq.json",
-      "sha256": "39675e52f25b833d456c467995ea8b41557e81a3d4c02a95d1425a97a044f8cd",
-      "bytes": 9737
+      "sha256": "5943be8bad41266084cc91f490fa63621aeb2e407d6cbbac6ccd2d326ce5e3a3",
+      "bytes": 9747
     },
     {
       "name": "api/pages/drqa.json",
@@ -13875,8 +13875,8 @@
     },
     {
       "name": "api/pages/dreamlab-creative-technology-collective.json",
-      "sha256": "2585bddd1eee1c6791db6275dc3c2000a1e8358167865b42d4c2cf9954d7774f",
-      "bytes": 9345
+      "sha256": "fddcd601634ceb46303d96bbce7343718b16fbdf97f895e5cc4c4b4ff47db3d1",
+      "bytes": 9355
     },
     {
       "name": "api/pages/drift-ice.json",
@@ -15165,8 +15165,8 @@
     },
     {
       "name": "api/pages/elements-project.json",
-      "sha256": "139c4caff2cd3dfc5e191eaaf2d6d0ab1b6fc4056bebc82fc6218937609a64e8",
-      "bytes": 11375
+      "sha256": "7fae3704101f7638a9def9f78e79998f55e385a072044f594670d7ac6dcd6801",
+      "bytes": 11385
     },
     {
       "name": "api/pages/eleven-labs.json",
@@ -15365,8 +15365,8 @@
     },
     {
       "name": "api/pages/empirical-experimental-design.json",
-      "sha256": "ed41230d2b69a8fe2235ced1e8bca49a5bfb989a963f9f99a533f5f1b48b2ced",
-      "bytes": 9468
+      "sha256": "0b1cf56d0c0d4e98b2869ada7affaad521e766925ba03f355c531adda790c0ed",
+      "bytes": 9478
     },
     {
       "name": "api/pages/empirical-risk-minimisation.json",
@@ -15375,8 +15375,8 @@
     },
     {
       "name": "api/pages/employee-experience-system.json",
-      "sha256": "c19a41ac4f08c9e1d59ed090ccd55e71ff3f311646b5019ef2e07c7f4f6d0f21",
-      "bytes": 8882
+      "sha256": "81d573306a76ead815b9123f6455460db9f8bf46a0894b2c3c8d08128581e366",
+      "bytes": 8916
     },
     {
       "name": "api/pages/employee-incentives.json",
@@ -15385,8 +15385,8 @@
     },
     {
       "name": "api/pages/employment-contract-restructuring-analysis.json",
-      "sha256": "91c5ef600596998d53888c53c521b0a7523c97773a2d7bab171af61a5bdea79c",
-      "bytes": 8945
+      "sha256": "b17f70730af22aff214f4ae28de8dd1c04e4330ff37c9768c2f89b2c33113fec",
+      "bytes": 8955
     },
     {
       "name": "api/pages/employment-social-contract-under-automation.json",
@@ -15520,8 +15520,8 @@
     },
     {
       "name": "api/pages/energy-and-power.json",
-      "sha256": "0b3f43bbbef84a3fadb0f5bf433c261e68ba6a9192426a0204eafb508af1d13d",
-      "bytes": 25918
+      "sha256": "46ffcb7833d4daa42b6c601aa5d6f09a4897e0246c35f40683e0a66c0630a553",
+      "bytes": 25928
     },
     {
       "name": "api/pages/energy-based-model.json",
@@ -15570,8 +15570,8 @@
     },
     {
       "name": "api/pages/ensemble-collaborative-intelligence-principle.json",
-      "sha256": "ccbac8740e110108a7ed2983552c2884b656c8aab22fccc13369b07ac725b243",
-      "bytes": 9194
+      "sha256": "843f56d5d46b6b66c7203179593efdd7850269b2f2b1b4ea2c512713e6a95749",
+      "bytes": 9204
     },
     {
       "name": "api/pages/ensemble-methods.json",
@@ -15600,8 +15600,8 @@
     },
     {
       "name": "api/pages/enterprise-ai-strategy.json",
-      "sha256": "a660a0b7bad76c19e9577bf9c435df016c2f05b250adfe2c6d1452bc230deef0",
-      "bytes": 8436
+      "sha256": "484c96ccb83ee7d3b701fbef1ee5f9f4146faf3008563bfd6dcd8c3639174865",
+      "bytes": 8446
     },
     {
       "name": "api/pages/enterprise-ai.json",
@@ -15675,13 +15675,13 @@
     },
     {
       "name": "api/pages/enterprise-software-infrastructure.json",
-      "sha256": "6ff382d04fe4fdb3b3c61a72011289199ce61ab40b8bb24ebfdd128de747db8d",
-      "bytes": 8908
+      "sha256": "20fd928fe3c156461440e68360750ebe1d6981944252efe03d439fe4d373c5ea",
+      "bytes": 8942
     },
     {
       "name": "api/pages/enterprise-software-platform.json",
-      "sha256": "62af8490dc083a949a5215ab2bb35ce6d940b256ac95692b0c4a228c629c6165",
-      "bytes": 8995
+      "sha256": "cebbb06a407038384dc2059383e9a0a09481fe039fe7a6405a8866778ea0d108",
+      "bytes": 9005
     },
     {
       "name": "api/pages/enterprise-token-standards.json",
@@ -16140,8 +16140,8 @@
     },
     {
       "name": "api/pages/event-driven-architecture.json",
-      "sha256": "dac8d78e5d97b328dbdb5747114e18ccd3c39cae5106eee250239f3e9c9e4384",
-      "bytes": 14768
+      "sha256": "674f0cbdab915e3af453165fb9a0a79e8c98bd69d4d899bff549fce451b55e90",
+      "bytes": 14778
     },
     {
       "name": "api/pages/event-emission.json",
@@ -16250,8 +16250,8 @@
     },
     {
       "name": "api/pages/executable-code.json",
-      "sha256": "8c2d4d4dad92819894f7e40a66963686ab19f3845c88b1e1b3f4a6635e048e14",
-      "bytes": 8680
+      "sha256": "17f44f5d97394877fa553cf37ef3a41729c38154f70ee3818327ef067a9d17eb",
+      "bytes": 8690
     },
     {
       "name": "api/pages/execution-budget.json",
@@ -16415,8 +16415,8 @@
     },
     {
       "name": "api/pages/exploratory-concepts-seed-space.json",
-      "sha256": "2cde78c369188c01ad9769f760eb9d913c181b0ebf3d20c3f1e355f35f31d1b6",
-      "bytes": 8891
+      "sha256": "656a7cd5f8256692d976db458176c5e107f1c5de5af0ea259148097219bfa26e",
+      "bytes": 8901
     },
     {
       "name": "api/pages/exploratory-data-analysis.json",
@@ -16765,8 +16765,8 @@
     },
     {
       "name": "api/pages/fan-out.json",
-      "sha256": "a050ce846cd50554c6adcfc8dfe67ea92165855ea33f0bfa05f78516c3281358",
-      "bytes": 9631
+      "sha256": "49e054ab43eb6d162c76f138b1cc8829e7701895bdf3747d90a63eda34602054",
+      "bytes": 9665
     },
     {
       "name": "api/pages/farcaster.json",
@@ -16775,8 +16775,8 @@
     },
     {
       "name": "api/pages/fashion.json",
-      "sha256": "3543cb6cd919d13b5f636df60724fab79341ff2c04be91120544a295bb763138",
-      "bytes": 29659
+      "sha256": "63e1dc751e5600481db5e69bc6ad21dab5ace8011352a4fa903845a87bc30091",
+      "bytes": 29669
     },
     {
       "name": "api/pages/fast-fourier-transform.json",
@@ -16805,8 +16805,8 @@
     },
     {
       "name": "api/pages/fault-tolerance.json",
-      "sha256": "736723c04017736be96d92f945ca69f5f18fc5b31117244fb676b77c03fd0441",
-      "bytes": 34581
+      "sha256": "4afe258b19576b9ef601e9739ef9e689773ee0cb6aad0d3ebc0ad3d7b4bb88b3",
+      "bytes": 34591
     },
     {
       "name": "api/pages/fault-tree-analysis.json",
@@ -16970,8 +16970,8 @@
     },
     {
       "name": "api/pages/feedback-loop.json",
-      "sha256": "7487b73403c10b23e4e3c9b240e0b36c4d66fa4994153bcc983f524d0743f1a3",
-      "bytes": 34302
+      "sha256": "3a6f32a7388bd0c56afbf3463e5d44b1a5dacff4dcd561718106dfa6d5f9b71f",
+      "bytes": 34312
     },
     {
       "name": "api/pages/feedback-mechanism.json",
@@ -17515,8 +17515,8 @@
     },
     {
       "name": "api/pages/forensic-evidence-court-framework.json",
-      "sha256": "05a5c9e1c665caa944d6909c13c7b73d12dfef654351bd9fbe716790c920b614",
-      "bytes": 9049
+      "sha256": "44d3ba2e4d31ca0bcaa3b27c021fa0ff12b4dfeb3aa565029639401c4aef6d75",
+      "bytes": 9059
     },
     {
       "name": "api/pages/forensic-investigation.json",
@@ -17540,8 +17540,8 @@
     },
     {
       "name": "api/pages/formal-language.json",
-      "sha256": "a2f22650b171edfa45edb4d8cc47bcc12bd38b8fa0be89a83ff6591b3304333e",
-      "bytes": 10549
+      "sha256": "e7df647d990269aa0ccd37c4ad26b99ed63df586521be7e99b2999287a64155a",
+      "bytes": 10583
     },
     {
       "name": "api/pages/formal-logic.json",
@@ -17550,23 +17550,23 @@
     },
     {
       "name": "api/pages/formal-methods.json",
-      "sha256": "ced2b6f2cae6af7e4718bd41c358d9b38c94cf0091b8528294c69aee2014b9bf",
-      "bytes": 11089
+      "sha256": "0fc007b6556461cc0f1a22ba888462a8cbf24edc3425337841513877ad29fd1e",
+      "bytes": 11099
     },
     {
       "name": "api/pages/formal-proof.json",
-      "sha256": "10004d4e503ab454f15482d965d08bff90d6acdb40c62001a6f57d902e20c05d",
-      "bytes": 10012
+      "sha256": "4b5bd0fcd7a710e05125b3c33d26e5819213280ef7d827632f12342f0fb8996a",
+      "bytes": 10022
     },
     {
       "name": "api/pages/formal-specification.json",
-      "sha256": "8a34dbcd3977b295851e78d817677c149e6e6594407905415fb6a7f9e5eebd10",
-      "bytes": 8818
+      "sha256": "c8949bc428943b2c55eebb3cdbe96b29d1150beb6e64dd28de7ce844f9643848",
+      "bytes": 8828
     },
     {
       "name": "api/pages/formal-verification.json",
-      "sha256": "f2a8271a34549929bfcc2e90ae85e3241eed1c6bfb283816d65d8c892a667032",
-      "bytes": 13537
+      "sha256": "fc40e161f1198920c08eb05fb4373f187f29e23813566586f1a2b33649e337bb",
+      "bytes": 13547
     },
     {
       "name": "api/pages/format-compliance.json",
@@ -17597,6 +17597,11 @@
       "name": "api/pages/forward-chaining.json",
       "sha256": "e34224703c5825cbfff75f6bead49af00a3851ae8aed526d2cceacbdb3f740ed",
       "bytes": 9884
+    },
+    {
+      "name": "api/pages/forward-deployed-engineering.json",
+      "sha256": "27ebcf716c3a8c4f9f2876ece55d08465eb13c62d638fec401f839445abf8af4",
+      "bytes": 10155
     },
     {
       "name": "api/pages/forward-error-correction.json",
@@ -17735,8 +17740,8 @@
     },
     {
       "name": "api/pages/free-software.json",
-      "sha256": "abd6b017bc698c0d1f70232f910667f44d24735da4d373c81d79422d6600e021",
-      "bytes": 9826
+      "sha256": "d270672ddd54baaeff66e8ee62be6afc8c43441ff23bbccecfc4b2c681128dc8",
+      "bytes": 9836
     },
     {
       "name": "api/pages/free-trade-zone.json",
@@ -18590,8 +18595,8 @@
     },
     {
       "name": "api/pages/generative-ai-near-term-forecasts.json",
-      "sha256": "d73c44368c3aee782d0707bb366e9beb54f803464fb249de2c105901d6aeb5f7",
-      "bytes": 9138
+      "sha256": "0755d644e713b430cc546b65e3952182fe3948ed9458261c246abcc80b9acc02",
+      "bytes": 9148
     },
     {
       "name": "api/pages/generative-ai-pipeline.json",
@@ -18910,8 +18915,8 @@
     },
     {
       "name": "api/pages/git-hub-actions.json",
-      "sha256": "30ca3ef8205217337fff7d0267b96e9cc79e16f0e2317b3c5490f39bb752cb06",
-      "bytes": 9113
+      "sha256": "d2198d7eafa06e12a199970488a9b11fdd25748b00bd54dc423ba6f6a125190b",
+      "bytes": 9123
     },
     {
       "name": "api/pages/git-mark.json",
@@ -19315,8 +19320,8 @@
     },
     {
       "name": "api/pages/gradle.json",
-      "sha256": "34986a0476777ca1bc5254aa233dd37537badaa62e34940d75cb1d648ec164ce",
-      "bytes": 8759
+      "sha256": "3f0610c151d08c992c55a89c3c12f9feb9704cc4d7b51f0d69efb73c2a3afaf1",
+      "bytes": 8769
     },
     {
       "name": "api/pages/grammar-system.json",
@@ -19885,13 +19890,13 @@
     },
     {
       "name": "api/pages/hardware-abstraction-layer.json",
-      "sha256": "f91239399fa0dc080883c5f76cafb58aa6960342ee1148d7dbda8f732436de0e",
-      "bytes": 15351
+      "sha256": "41a0f401c58435241c4ac4606ce973553ed9da3f48cb926afb28c0aaf08fa956",
+      "bytes": 15361
     },
     {
       "name": "api/pages/hardware-abstraction.json",
-      "sha256": "e6e6664859f9fbb4a48aafcbe1ee4b257ba72ad5da24c93613cda81d25e21a64",
-      "bytes": 12100
+      "sha256": "905656e786fb3571c02fa146e1617b03cecf70bcec953d6ce0d565c8570bb0c0",
+      "bytes": 12110
     },
     {
       "name": "api/pages/hardware-acceleration.json",
@@ -20380,8 +20385,8 @@
     },
     {
       "name": "api/pages/hook-system.json",
-      "sha256": "d86674b194c569afb72fd891602846efc8bafecb00f2f139b86211336f7472b9",
-      "bytes": 10862
+      "sha256": "480728e9cc69d5de652db692e001fc6c61f2933e98d1b6adc2f1533d3e6e7c2e",
+      "bytes": 10896
     },
     {
       "name": "api/pages/hookes-law.json",
@@ -22075,8 +22080,8 @@
     },
     {
       "name": "api/pages/in-page-executable-notebook-pattern.json",
-      "sha256": "5a278ad283b720ed6cc4603933b2704592cd95856bbab608867d1e82f6e60c37",
-      "bytes": 8912
+      "sha256": "aa43bb622d2fdaafb47877f611d7bffa515db32979afafc7857b7aeb3ee99573",
+      "bytes": 8922
     },
     {
       "name": "api/pages/in-process-communication.json",
@@ -22185,8 +22190,8 @@
     },
     {
       "name": "api/pages/indexing.json",
-      "sha256": "bb27595c4d843de95790dd29f61ee7ab37886546a24ed5506baa215002e5c0ea",
-      "bytes": 10449
+      "sha256": "1ae459e6dce30ee09c96e171fe5c8b306c6ce27a79a43f77fd4c085328591c70",
+      "bytes": 10483
     },
     {
       "name": "api/pages/indirect-procurement.json",
@@ -22810,13 +22815,13 @@
     },
     {
       "name": "api/pages/integration-layer.json",
-      "sha256": "71d3846ce309b88604f8d67e75567e8f80f445ddc8ae7632aec3ab3939500208",
-      "bytes": 10628
+      "sha256": "fcdc002c76192736b1b38454e3ffddf28c1a0943a5b3e1ffd911e75536922435",
+      "bytes": 10638
     },
     {
       "name": "api/pages/integration-testing.json",
-      "sha256": "cb47418d58e8a805765083d339a0e8607c597527e4e2f07668a90fad11e885f3",
-      "bytes": 8921
+      "sha256": "b30b6c42e85749b9a667f258a75f0b3c9b77db4bb11f37abc0936535106d4b5b",
+      "bytes": 8931
     },
     {
       "name": "api/pages/integrity-council-for-the-voluntary-carbon-market.json",
@@ -23050,8 +23055,8 @@
     },
     {
       "name": "api/pages/interface-layer.json",
-      "sha256": "e711c98c17f4c3e02ae93cdb1bb12eb5e63b8b720b01b232d4e1ebccfd95ec57",
-      "bytes": 9963
+      "sha256": "96ccfa5a605e578e55956bc37fb40a2a58ec2292400c78d2ca6611f9b16838a0",
+      "bytes": 9973
     },
     {
       "name": "api/pages/interface-standards.json",
@@ -23285,8 +23290,8 @@
     },
     {
       "name": "api/pages/intranet-evolution.json",
-      "sha256": "655b87aa7ea120f6bf25a8b81f2caa8d6e4e4290234ffe3c60fb9aad87be72af",
-      "bytes": 8879
+      "sha256": "d1be9e96b77360d9c1eee4861d44b870223d778b1e39d35ec412d588ab377a14",
+      "bytes": 8913
     },
     {
       "name": "api/pages/intrinsic-interpretability.json",
@@ -23595,8 +23600,8 @@
     },
     {
       "name": "api/pages/json-rpc.json",
-      "sha256": "7ef5e8294295799e82696c5f6eafc981a52676186d76db893eb9c9c7814ee8d6",
-      "bytes": 12453
+      "sha256": "80c5b2682c95f7792aef76798534ae20c0477726d5f962f7d1bb24a482c784c5",
+      "bytes": 12463
     },
     {
       "name": "api/pages/json.json",
@@ -23805,8 +23810,8 @@
     },
     {
       "name": "api/pages/kelly-drecourt-edtech-practitioner.json",
-      "sha256": "38b69c47f3df7818ef2c1c882f2bf7f5fec74643b3bffdc7e8eadef60f1d23aa",
-      "bytes": 8769
+      "sha256": "d2ebb5256807f32aa556a47aacc5e699d795ae36b021b0f9fcb436aa14b98f99",
+      "bytes": 8779
     },
     {
       "name": "api/pages/keplerian-orbit.json",
@@ -24025,8 +24030,8 @@
     },
     {
       "name": "api/pages/knowledge-graph-diagnostic-node.json",
-      "sha256": "e9dc9f8fab14bff9f3e17efbb7600ea12e8effb136532b99eaa5ea19260a0a79",
-      "bytes": 9370
+      "sha256": "18974a8d769f7514399bb724276ecd826b876c64d29fc5441032bb598b2df6a8",
+      "bytes": 9380
     },
     {
       "name": "api/pages/knowledge-graph-embedding.json",
@@ -24035,13 +24040,13 @@
     },
     {
       "name": "api/pages/knowledge-graph-kanban-board.json",
-      "sha256": "07ce397052282a680ff72e2f5ed52166d8eb9854e55e2ef28bd829141193ecbf",
-      "bytes": 11318
+      "sha256": "c1afea5f4cb87e1ad01896094a4dad40cdd1ea22e696572630f3885e434c8174",
+      "bytes": 11328
     },
     {
       "name": "api/pages/knowledge-graph-presentation-session-artefact.json",
-      "sha256": "8eebe58373c451ae9be88a391279b59b30c1ee5aca9203f9502a8d53642e3965",
-      "bytes": 9459
+      "sha256": "4af9cdc334a8aeba65758e2d902afcb223cb34d9085ec68f8952561570bf6ec1",
+      "bytes": 9469
     },
     {
       "name": "api/pages/knowledge-graph-publication-classifier.json",
@@ -24050,8 +24055,8 @@
     },
     {
       "name": "api/pages/knowledge-graph-style-guide.json",
-      "sha256": "fd999ee8d3865c446dc0bbb0321cb6db4238c2dedef21ac2b07f828ff784a6bc",
-      "bytes": 9263
+      "sha256": "93fe00b1a428532a76d19a6c9015d6e69e229268dcffb4c91aaf58e1143dea02",
+      "bytes": 9273
     },
     {
       "name": "api/pages/knowledge-graph.json",
@@ -24215,8 +24220,8 @@
     },
     {
       "name": "api/pages/llm-application-engineering.json",
-      "sha256": "f59117cd88d988556ca0f15ac2fe4fe690ee851d22603ca72d24e88652fe83b0",
-      "bytes": 8652
+      "sha256": "2fb279bd8cb872e099c8fd3ab69d85221b3b0ed5e987a4b2ce118d77100599c0",
+      "bytes": 8662
     },
     {
       "name": "api/pages/llm-application-framework.json",
@@ -24270,8 +24275,8 @@
     },
     {
       "name": "api/pages/lsm-tree.json",
-      "sha256": "df1088bd856dacebe977b9b31bafa15b023843d3e5afc64ab11481c9a207b3b7",
-      "bytes": 9355
+      "sha256": "cdaf277b8ec9f3f05358d60c88fc6fb50607c5732f3379254fc15ce511605207",
+      "bytes": 9389
     },
     {
       "name": "api/pages/lstm.json",
@@ -24385,8 +24390,8 @@
     },
     {
       "name": "api/pages/landvaettir-generative-ai-art-research.json",
-      "sha256": "73070495341f5dd52265ff6407769f70e71bf37757b65e901901166f321ba2b5",
-      "bytes": 9121
+      "sha256": "696e9ade72b8fd6d4f8ee08dbf0ceb68712cd251fa474a001fed4e556240143c",
+      "bytes": 9131
     },
     {
       "name": "api/pages/lang-chain.json",
@@ -24640,13 +24645,13 @@
     },
     {
       "name": "api/pages/layout-algorithm.json",
-      "sha256": "f74e8e6fa15827fbdac5bf86f8b71f1b9313ca027dd156d0fd9a82e0d00d9165",
-      "bytes": 8912
+      "sha256": "81a9eeca6f209dfab77204796302d131218062bdc93389049bcd0a045a3531c5",
+      "bytes": 8922
     },
     {
       "name": "api/pages/layout-engine.json",
-      "sha256": "22df3576cd8442b8c5cbf2da5ddf971aa911159edfd0dfebb3242923e7c367fb",
-      "bytes": 8832
+      "sha256": "f9963e977adda0b5ec3d89a1e4c07fa4c06520d4ccc8fbc6a95b89da8767d2cc",
+      "bytes": 8842
     },
     {
       "name": "api/pages/lead-screw-actuator.json",
@@ -24975,13 +24980,13 @@
     },
     {
       "name": "api/pages/lifecycle-hook.json",
-      "sha256": "4bd30c880f21d946939ecfd890380dd99df57485125203022e44a46e1b0a904e",
-      "bytes": 9685
+      "sha256": "950143f91d9d0b6023d4649cb612f8f1d62cf510dab999bcae68af005356c4a6",
+      "bytes": 9719
     },
     {
       "name": "api/pages/lifecycle-management.json",
-      "sha256": "a8d2fe87ccefa676e38087cec44ef2143c103a860e3015c0754a4deb922e35a8",
-      "bytes": 9346
+      "sha256": "9817393e54b5003835307226aa301bb3cd9fb1ea08f125ec0ec434e203ac9581",
+      "bytes": 9356
     },
     {
       "name": "api/pages/light-client-verification.json",
@@ -25450,8 +25455,8 @@
     },
     {
       "name": "api/pages/log-seq-spring-thing.json",
-      "sha256": "0b9fca78831d1d5f7aaa1111f960b021062262031a626f1d125988a44b8e27a1",
-      "bytes": 8984
+      "sha256": "fa5dcdc7240b656b1525c5da5ceadc03895f9b7cb9f75538292363c95fc57c17",
+      "bytes": 8994
     },
     {
       "name": "api/pages/log-probability.json",
@@ -25880,8 +25885,8 @@
     },
     {
       "name": "api/pages/machine-learning-software.json",
-      "sha256": "0a5cc04d004d2c8bd0a1f27929b530cb4847411a8e9fc2d38b874f08b5893609",
-      "bytes": 11785
+      "sha256": "90dac839754ae65aca0d073fd660c6cd27fa5fc018bb71ac20c30628b491a425",
+      "bytes": 11795
     },
     {
       "name": "api/pages/machine-learning-technique.json",
@@ -26150,8 +26155,8 @@
     },
     {
       "name": "api/pages/markdown-diagramming-as-code-tool.json",
-      "sha256": "fd6b494d66de967c0bee7065853f5f2a0193df9d5e75a27a683e73247a631195",
-      "bytes": 9149
+      "sha256": "8c5425153290c20a6df86e7631d9f21bfa37ed6f8c15213b85502454f83ff247",
+      "bytes": 9159
     },
     {
       "name": "api/pages/markdown.json",
@@ -26370,8 +26375,8 @@
     },
     {
       "name": "api/pages/material-science.json",
-      "sha256": "d5884f3c9e488deb69ad548e3d0425dc362dc1d0b59672a1b58c574fea962e9e",
-      "bytes": 12487
+      "sha256": "188265eb9c73b4a228abcd303afe2cc27eeaeae1892fae742d87d0f01fa825e8",
+      "bytes": 12497
     },
     {
       "name": "api/pages/material-system.json",
@@ -26470,8 +26475,8 @@
     },
     {
       "name": "api/pages/matplotlib-inline-visualisation-pattern.json",
-      "sha256": "db5d9a9acc3f4fd67caf524e9cef0324f9fd022a53081685e452df6909ddf39e",
-      "bytes": 9073
+      "sha256": "aaeec4fab16fa7b6b9add3e7f6b3b89406d25a184f21271fe59f78ff7410f7f0",
+      "bytes": 9083
     },
     {
       "name": "api/pages/matrix-factorisation.json",
@@ -26880,8 +26885,8 @@
     },
     {
       "name": "api/pages/mergeable-data-type.json",
-      "sha256": "41673b087e0059fdb2911d065fe710c10c5ed4241676d028a16cfb9321216b87",
-      "bytes": 9404
+      "sha256": "cfd0fcb4b42bdd535b16a3e6673f9ef006d3fed5e5171fabdda75c137451ecc6",
+      "bytes": 9438
     },
     {
       "name": "api/pages/meridian.json",
@@ -27680,8 +27685,8 @@
     },
     {
       "name": "api/pages/model-checking.json",
-      "sha256": "4fe12080dd28e491ac451087c6627ed320b7cee4ac51395f1229a36f33cb0a7d",
-      "bytes": 11414
+      "sha256": "4a02b30146ab7fede5846c281f0d5042ad549f2544020011f3f48e68fb23d868",
+      "bytes": 11424
     },
     {
       "name": "api/pages/model-collapse.json",
@@ -28070,8 +28075,8 @@
     },
     {
       "name": "api/pages/monotone-data-structure.json",
-      "sha256": "8ee701fb73d0ae2b8ffe314d98adbf66bcbd6859677556857f8a9dd1d58c4e4e",
-      "bytes": 9407
+      "sha256": "a06f8e095e628f20ce513a90f061dfbac93bf3e1b34baccbc9d84f8948e1f5da",
+      "bytes": 9441
     },
     {
       "name": "api/pages/monte-carlo-integration.json",
@@ -28415,8 +28420,8 @@
     },
     {
       "name": "api/pages/multi-viewpoint-immersive-research-platform.json",
-      "sha256": "ad63709f414d5935e0c69fd7d4ce6fb29a7f2523696c6c0fba18bd7f78f29b34",
-      "bytes": 9249
+      "sha256": "f4ecd3d385a9ff45ec74d7f23ee1263174567652567c8241d211220774a20284",
+      "bytes": 9259
     },
     {
       "name": "api/pages/multi-constellation-gnss.json",
@@ -29455,8 +29460,8 @@
     },
     {
       "name": "api/pages/node-graph-visual-programming-interface.json",
-      "sha256": "8e6eae37bf443d9926c61e7832d0d49c61a647d06c5a99966f3c09b7f2ebfecd",
-      "bytes": 9284
+      "sha256": "6abf4280f076c38295a19451c9caf02fb8b436e7264a824272321c8a97d98ad1",
+      "bytes": 9294
     },
     {
       "name": "api/pages/node-independent-validation-pbft.json",
@@ -29585,8 +29590,8 @@
     },
     {
       "name": "api/pages/non-functional-requirement.json",
-      "sha256": "a731b50916258f73ff13576c0162c6334d8c231021a0a8877f3ac0c679fa629f",
-      "bytes": 9580
+      "sha256": "d250fe6383ecbb16504c28175d734f9a9a81748859aa76870dcdfb4e08431c35",
+      "bytes": 9590
     },
     {
       "name": "api/pages/non-monotonic-reasoning.json",
@@ -29595,8 +29600,8 @@
     },
     {
       "name": "api/pages/non-reductive-property.json",
-      "sha256": "cff0d8ff3bd65faf3935c6591d346bf1f22613b656c2e9be978847262358382b",
-      "bytes": 9226
+      "sha256": "e4176d96382d19b392cce73a4a10adc373f2a07d44dece8d336674290161ceda",
+      "bytes": 9260
     },
     {
       "name": "api/pages/non-repudiation.json",
@@ -29940,8 +29945,8 @@
     },
     {
       "name": "api/pages/observability.json",
-      "sha256": "7c1bc8aab4127b352741801b85aa05536a480523a2ab333b9225ee60119eb3ff",
-      "bytes": 14848
+      "sha256": "e47aeb5ce930cf5337d1db167866fb7736a05f3a7eb2ba04e734f1d708e14376",
+      "bytes": 14953
     },
     {
       "name": "api/pages/observation-campaign.json",
@@ -30270,8 +30275,8 @@
     },
     {
       "name": "api/pages/ontology-definition.json",
-      "sha256": "3d4500c8c186eec0577e4c1327ef08a877693a6d15c5897bbefcca8b29b4be54",
-      "bytes": 9786
+      "sha256": "6bd70bf13440d9ee0e2016581f8f19ee3fd337fa1791cbf438d91d4eb1e8c2a5",
+      "bytes": 9796
     },
     {
       "name": "api/pages/ontology-engineering.json",
@@ -30285,8 +30290,8 @@
     },
     {
       "name": "api/pages/ontology-property-definitions.json",
-      "sha256": "df63f0643a6fe1ef250b0cb5562633574a770a5820495b18148f3ca90eee077a",
-      "bytes": 10384
+      "sha256": "2f3b8969d2e9f3db5b593c8aad83a801c94455a5df1ffa103d58cd33754cfc92",
+      "bytes": 10394
     },
     {
       "name": "api/pages/ontology-structure.json",
@@ -30420,18 +30425,18 @@
     },
     {
       "name": "api/pages/open-source-development.json",
-      "sha256": "72b127ebfc461e2b37083fb3729d5292a12ec088c0bedacdb490ffa03eda1107",
-      "bytes": 13270
+      "sha256": "4c286063af252f4cb8c46efaacd256bf3bffee0114836b517e50a6c67fe18f93",
+      "bytes": 13280
     },
     {
       "name": "api/pages/open-source-digital-painting-application.json",
-      "sha256": "3c7c0f10d3d298ba2f89e0d32758f669ce92c2a7fbf4ebe7727227f96f465867",
-      "bytes": 9395
+      "sha256": "fd4a324e3731901e9eefe2c70b300b31fe4626c207ae768e9c1954fb7247587f",
+      "bytes": 9405
     },
     {
       "name": "api/pages/open-source-framework.json",
-      "sha256": "3649cc37d7f11b0eb0339f97a5313fd7e305e6414ccccd4da6ac8092af1d6eb6",
-      "bytes": 9334
+      "sha256": "4ab5864cdbf2235b6e6c21a925f2cd68c8aa4b772ded8f5611940b10e6822f0d",
+      "bytes": 9344
     },
     {
       "name": "api/pages/open-source-governance.json",
@@ -30465,13 +30470,13 @@
     },
     {
       "name": "api/pages/open-source-software.json",
-      "sha256": "36b2dfef927e13ddbb49a56e0e5ecadbb694b373b2ee46d981ec9ebb2f22abab",
-      "bytes": 13254
+      "sha256": "c29b4dec2cb5813cd673f0d930f558e6c7645e2b3ae8079ec27026399cd406f0",
+      "bytes": 13264
     },
     {
       "name": "api/pages/open-source-sustainability.json",
-      "sha256": "5acdff49d1caded519b771fc633836edec21a65fa476d08d4961ba5376611a5d",
-      "bytes": 11467
+      "sha256": "f34c24df943f29e93348b28c13014991b411eb92433c1f4eaed235987c0d5a3e",
+      "bytes": 11477
     },
     {
       "name": "api/pages/open-source.json",
@@ -30510,8 +30515,8 @@
     },
     {
       "name": "api/pages/open-source-ai.json",
-      "sha256": "86e4d3537454987822cfe8e1c1fe8e451cb6d2b54bca587427302cce60a9c33c",
-      "bytes": 14820
+      "sha256": "d078bf33bd16c4b845db6b29b8c586bb325083d88ce78c31e19aed5a5b865899",
+      "bytes": 14830
     },
     {
       "name": "api/pages/open-source-intelligence.json",
@@ -31045,8 +31050,8 @@
     },
     {
       "name": "api/pages/organisational-pattern.json",
-      "sha256": "057da2497ea7fd8d890f1e0802a153c33e828ea4d34e7760cb05c78b173055f0",
-      "bytes": 8724
+      "sha256": "127c7341ad0d6ffbc681ad80bafbcddcb4a244d053875a7d2091754b18fe13df",
+      "bytes": 8734
     },
     {
       "name": "api/pages/organisational-resilience.json",
@@ -31055,8 +31060,8 @@
     },
     {
       "name": "api/pages/organisational-software.json",
-      "sha256": "d3ca3879b886d21b37b210ab5e5298e2f48d1d9cc08ec8a44c8740f1f35bff92",
-      "bytes": 8791
+      "sha256": "7e7dcdc7da7b43ac97121f032463e2b22b4962312164194b14260146bbf68515",
+      "bytes": 8801
     },
     {
       "name": "api/pages/organisational-theory.json",
@@ -31065,8 +31070,8 @@
     },
     {
       "name": "api/pages/organizational-change.json",
-      "sha256": "fabbd3c83984c43d19f260d5257b5f10400b2b2bf695cf1d83ec465ca06037ab",
-      "bytes": 9149
+      "sha256": "c3429931636451d585be1636d92403177efec1a17438db5a4ee4faac172bcd1f",
+      "bytes": 9159
     },
     {
       "name": "api/pages/origin-server.json",
@@ -31650,8 +31655,8 @@
     },
     {
       "name": "api/pages/pay-to-public-key-hash.json",
-      "sha256": "c9c61473e39f48766827e7ad71e6373ed714fd67ca5b590e9237ee2104b670b4",
-      "bytes": 11216
+      "sha256": "f273cda6f6679de2039406659fc8cd6a2e137e422be683538b10cce2c7391284",
+      "bytes": 11226
     },
     {
       "name": "api/pages/pay-per-request.json",
@@ -31660,8 +31665,8 @@
     },
     {
       "name": "api/pages/pay-to-script-hash.json",
-      "sha256": "09d72dd05d748e5e44fe5275f663010873e4ec1909c28fcb5ebe9bfb9d0b4eeb",
-      "bytes": 11325
+      "sha256": "963ef88c0697d981ff1dcd22f45af2811f6786a7189a978b5ac6325469f5b74a",
+      "bytes": 11335
     },
     {
       "name": "api/pages/pay-pal.json",
@@ -32135,8 +32140,8 @@
     },
     {
       "name": "api/pages/phase-transition.json",
-      "sha256": "5211ff51aa4148d065fe280fb06fd5219f8e6fa2342f9217880b718dd57bde38",
-      "bytes": 11089
+      "sha256": "1bc75a3d5c35601bbb3d402d6fec0082ddba01c5dc7fa2d84be0ab61d688cebd",
+      "bytes": 11123
     },
     {
       "name": "api/pages/phase-unwrapping.json",
@@ -32485,8 +32490,8 @@
     },
     {
       "name": "api/pages/platform-decay.json",
-      "sha256": "f56776df74206b7a59616df6c1bbe1bec9635231d5a41e48ce0eae742f065f42",
-      "bytes": 9205
+      "sha256": "9a752b632892da72a6c6fc803caea50b0605508df3a0afd80b849fd4454f991e",
+      "bytes": 9215
     },
     {
       "name": "api/pages/platform-economy.json",
@@ -32520,8 +32525,8 @@
     },
     {
       "name": "api/pages/platform-middleware.json",
-      "sha256": "e6df590d61d072abcd79a699dc1fc2f57c9a00c44d419e6ad40bc00a9da69b4f",
-      "bytes": 10229
+      "sha256": "663bcc7357fca7c6dbe8db1983145943fd000cccd4616bd12a857d68e1fe5888",
+      "bytes": 10239
     },
     {
       "name": "api/pages/platform-service.json",
@@ -32560,13 +32565,13 @@
     },
     {
       "name": "api/pages/player-two-platform-implementation.json",
-      "sha256": "6a7ae8a03a9478b800905a84788aedc8634cac02b13c615f6a58aff1a49e20d5",
-      "bytes": 9191
+      "sha256": "12a120349238b69113072339af128d18df249444fc4309120226e4696a30e47e",
+      "bytes": 9201
     },
     {
       "name": "api/pages/player-two.json",
-      "sha256": "cf65e7b9969a8db21144eb6a6d51f5cf6bad63cdac8130225c412cd9fb4e4ac5",
-      "bytes": 11581
+      "sha256": "0f990be49eca0b678badf9430e450b431721a36d4d3d2e2c38827e398b4efc63",
+      "bytes": 11591
     },
     {
       "name": "api/pages/plot.json",
@@ -32830,8 +32835,8 @@
     },
     {
       "name": "api/pages/portable-document-format-standard.json",
-      "sha256": "af0f98edd03dd547655f98937b9f81b11baaa977a2a6be0578c806d24a894b15",
-      "bytes": 9309
+      "sha256": "3ed06c449ded16538b91b1ef66e890033c2b625e6d9ca9e33235492a5ff50aa6",
+      "bytes": 9319
     },
     {
       "name": "api/pages/portable-execution-environment.json",
@@ -33040,13 +33045,13 @@
     },
     {
       "name": "api/pages/practitioner-learning-roadmap-backlog.json",
-      "sha256": "b59716b3d87f0cf283c88322d3ed68321038551acf7d7661317356e49087bf2f",
-      "bytes": 9217
+      "sha256": "64aec4dc397e92344d9e016b1f19bc96abd03dfb349e9ae775b0e8521e451ef2",
+      "bytes": 9227
     },
     {
       "name": "api/pages/practitioner-workflow-optimisation-heuristics.json",
-      "sha256": "5d64c43720ed40270b4f8ae833c628e32ea9a77948f764d2ccb2280c518ce69a",
-      "bytes": 9251
+      "sha256": "83c8d0fb3d59a52b4888d68447bc01f3109db923a9bd7bd03b4459a189854995",
+      "bytes": 9261
     },
     {
       "name": "api/pages/pragmatics.json",
@@ -33220,8 +33225,8 @@
     },
     {
       "name": "api/pages/presentation-concluding-synthesis-slide.json",
-      "sha256": "31a0398f39a7b8b9737f98e8bede07a95658fd0d55a1543ff439841515449d2a",
-      "bytes": 8918
+      "sha256": "78da6f9f08d2d94fc4f7529a01b2268d03b2896bd03937f0f7a8db853db69883",
+      "bytes": 8928
     },
     {
       "name": "api/pages/presentation-exchange.json",
@@ -33230,8 +33235,8 @@
     },
     {
       "name": "api/pages/presentation-layer.json",
-      "sha256": "1ca31c531a32050725902cc1bc6aa272655cf9bd28df792f4148306b7285e4b5",
-      "bytes": 10429
+      "sha256": "8090608b706fbad48208308a5668f162ab6cbe60c03a945f485668a18892ecf1",
+      "bytes": 10439
     },
     {
       "name": "api/pages/preservation-standards.json",
@@ -33310,13 +33315,13 @@
     },
     {
       "name": "api/pages/priority-queue.json",
-      "sha256": "adda593dff4736c047003b8a960a24a062381750aebf03cc166427337cb13a88",
-      "bytes": 10896
+      "sha256": "3509c17cbddf5a3140e573c349357db09e859692b8b5a608372fa328bb872b65",
+      "bytes": 10930
     },
     {
       "name": "api/pages/priority-scheduling.json",
-      "sha256": "521549ed6abdbf76bcd3c1d17b2c984e0903d1ea3b0b1e2a7a998fc678c3ef02",
-      "bytes": 9963
+      "sha256": "27aa7b068d6c415210e82e6af8740d0eee8d9362dec8f6179453630bbc3047e0",
+      "bytes": 9973
     },
     {
       "name": "api/pages/privacy-architecture.json",
@@ -33690,8 +33695,8 @@
     },
     {
       "name": "api/pages/process-layer.json",
-      "sha256": "15af8bb16c83472d70c448ed7fb303f818f417d38fbc6c485bb1711d9b7f43f0",
-      "bytes": 9822
+      "sha256": "a4ff0087d7b7956d108ea72f8acfcf6b31328d31ef46c1fe56c7a0ed6728c746",
+      "bytes": 9832
     },
     {
       "name": "api/pages/process-mining.json",
@@ -33775,8 +33780,8 @@
     },
     {
       "name": "api/pages/product-management.json",
-      "sha256": "e788d405caeac8349185f9d66d45f3ee87f71c64a4c76d7ae9bf87ca460c4736",
-      "bytes": 10464
+      "sha256": "1b39c01ecb8903217c6590fb67742dfcb3d83f055e70b54f692492ab9a69018e",
+      "bytes": 10569
     },
     {
       "name": "api/pages/product-provenance.json",
@@ -33915,8 +33920,8 @@
     },
     {
       "name": "api/pages/programming-language.json",
-      "sha256": "067a787e245396f82afbf40d73a968b631e6ce906df98d9100c89456308fd2b8",
-      "bytes": 11417
+      "sha256": "3455bd4e5934e0b6317cdff5ef62cfd6245a6ba838006da5c3f0b58559ec583b",
+      "bytes": 11427
     },
     {
       "name": "api/pages/programming-paradigm.json",
@@ -34005,8 +34010,8 @@
     },
     {
       "name": "api/pages/prompt-engineering-reference-library.json",
-      "sha256": "2eb2122b1f378bf1d1656efafe2d762514e4d4cd369d6fc980f9fadb7b2b30ed",
-      "bytes": 9160
+      "sha256": "a7822e79c7fb9ff59fc6049747a2e501d1abffb833f150d8e5d64d9acd8873a9",
+      "bytes": 9170
     },
     {
       "name": "api/pages/prompt-engineering.json",
@@ -34130,13 +34135,13 @@
     },
     {
       "name": "api/pages/property-schema.json",
-      "sha256": "f9a04d0b67e0e185aa04996962265cab8b48e1e68d4c216be8ac2b6fcfe1cfee",
-      "bytes": 9235
+      "sha256": "1060e8e2527f58a3e920a24d642e919c254090686c04b198a78c62007c4bb551",
+      "bytes": 9245
     },
     {
       "name": "api/pages/property-system.json",
-      "sha256": "7135740c53fcc825ae77bf1901842f2d73edbcb84533b4c51f0a4282d2ab5cdb",
-      "bytes": 9133
+      "sha256": "3fe4f067549c3b0175d26933b891ec659b59e5a61750c77f97f7242862a254bf",
+      "bytes": 9143
     },
     {
       "name": "api/pages/property.json",
@@ -34420,8 +34425,8 @@
     },
     {
       "name": "api/pages/proxy-pattern.json",
-      "sha256": "cdd1cc023cb0a6b1619bd3d51b35bd61ea8fa9efd24343a5e5419894a70088ab",
-      "bytes": 10116
+      "sha256": "b86a0f23d46cc68e58bf6f2802059e527517a3a47c83cad767a87e7dfe8ba251",
+      "bytes": 10150
     },
     {
       "name": "api/pages/prudential-regulation-authority.json",
@@ -34465,8 +34470,8 @@
     },
     {
       "name": "api/pages/psychological-phenomenon.json",
-      "sha256": "3245a4ee9735a6a2fea1feecae3b7a67bae3ee55de38113a0fec8a06ecbb99c0",
-      "bytes": 9927
+      "sha256": "5ef02c975fc742e72e132a717c202c7e977d352fa9442253e8bc208c72319903",
+      "bytes": 9937
     },
     {
       "name": "api/pages/psychological-research.json",
@@ -34555,13 +34560,13 @@
     },
     {
       "name": "api/pages/publish-subscribe-pattern.json",
-      "sha256": "43225c45844954df2fbc51f8e14a5ecd313137af2979ff1ba482ad5ef3020a48",
-      "bytes": 12076
+      "sha256": "fb842d5d9c33ef3683f7c4fc858603f035ee5ee4eb6352fab292414dd70f0694",
+      "bytes": 12086
     },
     {
       "name": "api/pages/pull-request.json",
-      "sha256": "c60bc6c85ac264b110dc3872f89e367fb151abf2adf9027ad54a543425507e41",
-      "bytes": 11180
+      "sha256": "79929f0c0f6b312a2bd0418f6286735ded603aa03b0de13900ec6d36adc6a0db",
+      "bytes": 11208
     },
     {
       "name": "api/pages/pulsar.json",
@@ -34610,8 +34615,8 @@
     },
     {
       "name": "api/pages/pytorch-ecosystem-project.json",
-      "sha256": "a00f54d317947b2d96ddb356a0043e62b22a1bd2885ebdd35a16e0b091423873",
-      "bytes": 12418
+      "sha256": "b3e24ae90642ef3dc6d4ea5da1367a9d8072925d9b88b3cb7d016e148a244aab",
+      "bytes": 12428
     },
     {
       "name": "api/pages/py-torch.json",
@@ -34620,8 +34625,8 @@
     },
     {
       "name": "api/pages/pyodide-knowledge-graph-node-enumerator.json",
-      "sha256": "19c84be54d4161e6b6dbe494a25fa15dd28ccac870fb5393cd74d9612c8e1447",
-      "bytes": 9220
+      "sha256": "0d6c3488e041d0953b5d6d45097d38d4785a41eb8bd186b10f38a096609e26e8",
+      "bytes": 9230
     },
     {
       "name": "api/pages/pyodide-rag-corpus-builder-script.json",
@@ -34645,13 +34650,13 @@
     },
     {
       "name": "api/pages/python-sample1.json",
-      "sha256": "4d3f174298c231c917f31f84a39a332e2b299dbeb588e7e7c5e9001c60a887ed",
-      "bytes": 9204
+      "sha256": "a0533b64b8b22438dd80d6082fce0b833a8328ef5c852a2a95754fe83d862f56",
+      "bytes": 9214
     },
     {
       "name": "api/pages/python-sample2.json",
-      "sha256": "43cb65e3e957da606295fdf2478f701101e8584461012cfc2c824114570331f8",
-      "bytes": 8881
+      "sha256": "f4286f443af88290b68484141e555d68b2ca0b8ede686b6ef9d55726235ab2ed",
+      "bytes": 8891
     },
     {
       "name": "api/pages/python.json",
@@ -34730,8 +34735,8 @@
     },
     {
       "name": "api/pages/quality-assurance.json",
-      "sha256": "acd5ba63f6e667e2cc3054209a4b1d3c56ebcd17b733dffff348c4f9ad2fad82",
-      "bytes": 13229
+      "sha256": "0d081ae78ee70a1c48f9f95002efbf5def72238d8ddfae89952c2b77f4f1311f",
+      "bytes": 13233
     },
     {
       "name": "api/pages/quality-attribute.json",
@@ -35005,8 +35010,8 @@
     },
     {
       "name": "api/pages/rest-api.json",
-      "sha256": "38cd1ac97da1a663ce0f94665ef6c8e8f3104e8380c6a45955ae494bb3dda71e",
-      "bytes": 13404
+      "sha256": "30da11468d9e52f966843499068afea4338f239c93cac5cf00ddd4fec29bd885",
+      "bytes": 13414
     },
     {
       "name": "api/pages/rest.json",
@@ -35020,8 +35025,8 @@
     },
     {
       "name": "api/pages/rfc-2119-should-normative-keyword.json",
-      "sha256": "c503bf87644397b9cbd93a4dfbf0f27bbb630924180cbe3c5877adf27883ee39",
-      "bytes": 9155
+      "sha256": "cddf74d33e7dacaabc31d93a9c42ff9d637423f0b26a861b3472701d48778886",
+      "bytes": 9165
     },
     {
       "name": "api/pages/rfc-5280.json",
@@ -35375,8 +35380,8 @@
     },
     {
       "name": "api/pages/rapid-prototyping.json",
-      "sha256": "74777d538cfae0116a8cf9314005476ea5d0e1bd7a0584a0f3bec9d0d6d0c595",
-      "bytes": 8869
+      "sha256": "460f98d5526bfea3c5c4eaca03fe0b03253eee142a4fa52204d1f89b2ffe2058",
+      "bytes": 8974
     },
     {
       "name": "api/pages/rapidly-exploring-random-tree.json",
@@ -35480,8 +35485,8 @@
     },
     {
       "name": "api/pages/reactive-systems.json",
-      "sha256": "5f8c3b6342f4c1b3d4eba2af3efaf741ae1c7a4d759e688d16f1b817ec7e2546",
-      "bytes": 12540
+      "sha256": "92b6f88e333e98f56dbb4a5977f0de50a98eeef02eae1b6459d77f44cd15ac84",
+      "bytes": 12550
     },
     {
       "name": "api/pages/read-receipts.json",
@@ -35925,8 +35930,8 @@
     },
     {
       "name": "api/pages/refactoring.json",
-      "sha256": "c23e4cce3646ebb2291da505a5bc07466c3525c226d0ac955eb525e31fa161bc",
-      "bytes": 9999
+      "sha256": "94d755c3cd660c542b62fd04d0bfc167ce1491c3ae6c246f95e0d76fb8b57f3b",
+      "bytes": 10019
     },
     {
       "name": "api/pages/reference-architecture.json",
@@ -36230,8 +36235,8 @@
     },
     {
       "name": "api/pages/release-engineering.json",
-      "sha256": "55315a9aef278c7d81fef2abfa9dcc0f4ccc28572c076f9e5a59dabdb7401876",
-      "bytes": 8691
+      "sha256": "ae645e2727c0ae53c7f35a650b6881451a96297c91b6fe3b730752da1911f07e",
+      "bytes": 8701
     },
     {
       "name": "api/pages/relevance-ranking.json",
@@ -36345,8 +36350,8 @@
     },
     {
       "name": "api/pages/remote-work.json",
-      "sha256": "20ed26accfefa7ef7918a436b22c04c9dfa34c8d003bd197c2df2b750d74ca71",
-      "bytes": 12874
+      "sha256": "0400f99bae98ba8c195b16bd58dea5a20fce99b1c5dabe65e2035bd0f05813a8",
+      "bytes": 12908
     },
     {
       "name": "api/pages/remotely-operated-vehicle-rov.json",
@@ -36540,8 +36545,8 @@
     },
     {
       "name": "api/pages/requirements-engineering.json",
-      "sha256": "d6b8dbca450c7602e1b0f29613af7ddfab87fd95431e7e19278d91307beca26f",
-      "bytes": 10171
+      "sha256": "109167a910b55257a716f6576d10ddbd2499043c0005ff35534b219244fa19f7",
+      "bytes": 10286
     },
     {
       "name": "api/pages/reranking.json",
@@ -36640,8 +36645,8 @@
     },
     {
       "name": "api/pages/resilience.json",
-      "sha256": "73cc341824a7a3926c9646a1e6cb94bf90491dc487e080602ffbad766625c330",
-      "bytes": 12588
+      "sha256": "3741e9390f0a2df00347a07b144fcfda72839e45c1c91140a8403eb40caf74b4",
+      "bytes": 12598
     },
     {
       "name": "api/pages/resistojet.json",
@@ -36785,8 +36790,8 @@
     },
     {
       "name": "api/pages/reusable-content-template-scaffolds.json",
-      "sha256": "ab00d771c7c9782132af7a10dcf59fc64e2736d53511fe83dec3a618c526f015",
-      "bytes": 9075
+      "sha256": "53236685ee4c64ebc073f7796562e24e7d8fa2c62b71afc146dadf6114095593",
+      "bytes": 9085
     },
     {
       "name": "api/pages/revenue-distribution.json",
@@ -36955,8 +36960,8 @@
     },
     {
       "name": "api/pages/risk-assessment-engine.json",
-      "sha256": "8ee05f207fc71ea0df6d100301bda73b3b2aba15b02d22fbe3f17d35d01c675a",
-      "bytes": 8870
+      "sha256": "87195b0f1bf86a14bacba0efe10b14b341d6da9f2ea49c083ecc4dc1c32297f9",
+      "bytes": 8880
     },
     {
       "name": "api/pages/risk-assessment-matrix.json",
@@ -36970,8 +36975,8 @@
     },
     {
       "name": "api/pages/risk-assessment.json",
-      "sha256": "1f2536aeda036d4f59aaba6e3b94b14fabb3a6c2d8ab8efc910c2ebce7055813",
-      "bytes": 28787
+      "sha256": "77878e47a62dc4384be92fe33e0980331bbbb192b9217f0c67d55693958ceb46",
+      "bytes": 28797
     },
     {
       "name": "api/pages/risk-based-regulation.json",
@@ -36985,8 +36990,8 @@
     },
     {
       "name": "api/pages/risk-intensity-heatmap.json",
-      "sha256": "638c52898747a91ab3d8106159af41ea1492580f23513d75db0efa47a4017001",
-      "bytes": 9698
+      "sha256": "58913f51653881aa46bbc068f006499aa1d28975b2c9bba115b2386fec3a5288",
+      "bytes": 9708
     },
     {
       "name": "api/pages/risk-management-framework.json",
@@ -37060,8 +37065,8 @@
     },
     {
       "name": "api/pages/robin-hanson-ai-sceptic-economist.json",
-      "sha256": "989cb86131a4ff10c0d80b9fde5e518de7ce2e65c483f05408a9491366175315",
-      "bytes": 9291
+      "sha256": "83ec716e75e6539679abdc159c1bfbe7323cb2089c1123ec39ed90797b3b6ee5",
+      "bytes": 9301
     },
     {
       "name": "api/pages/roblox.json",
@@ -37420,8 +37425,8 @@
     },
     {
       "name": "api/pages/routing-table.json",
-      "sha256": "9f47d09322b4082c93c15315a84d806a55b7d898d1c3d842aecb31d28ba2677b",
-      "bytes": 10712
+      "sha256": "6eaa318e094139c3928c8a20df787f6d9de46b0f8479bf76966fa4a67feadb1c",
+      "bytes": 10746
     },
     {
       "name": "api/pages/routing.json",
@@ -37680,8 +37685,8 @@
     },
     {
       "name": "api/pages/soap.json",
-      "sha256": "1d25108ea728dff97142cef040cefa95a5f5d6d57edb37c4d722571d5008c002",
-      "bytes": 10113
+      "sha256": "5ef478e16f9b4ef271e3949d8275a7eba51efbce8cb172a550ec56cb8721ab0a",
+      "bytes": 10123
     },
     {
       "name": "api/pages/soar.json",
@@ -38155,8 +38160,8 @@
     },
     {
       "name": "api/pages/scalability-pattern.json",
-      "sha256": "1a572c52cb3dbeb18a2088cf6516f2f50c7808fa1ae4a1376e7ec32cc274f95b",
-      "bytes": 9241
+      "sha256": "157d535faca73807ccee071564723a41e674a0e7d46d53d747dc62003758e984",
+      "bytes": 9251
     },
     {
       "name": "api/pages/scalability-solutions.json",
@@ -38165,8 +38170,8 @@
     },
     {
       "name": "api/pages/scalability.json",
-      "sha256": "ca30cf7dbab6d0c960044160281a7332fd6da44f8f165baa2de46d66d898562e",
-      "bytes": 13989
+      "sha256": "0ac91c76280dcd769865e55947759b78066eaa23908ca238b610dcd2ba735cc0",
+      "bytes": 13999
     },
     {
       "name": "api/pages/scalable-architecture.json",
@@ -38325,8 +38330,8 @@
     },
     {
       "name": "api/pages/scholarly-manuscript-composition-process.json",
-      "sha256": "28bae82fd66e632fca0b5360199eee6348bca251efe819dcf1e302c0c5140ed3",
-      "bytes": 9180
+      "sha256": "871afc8098cead50e87d89487ee65720b0c887230640b1be5cdc872bb0582d37",
+      "bytes": 9190
     },
     {
       "name": "api/pages/science-based-targets.json",
@@ -38460,8 +38465,8 @@
     },
     {
       "name": "api/pages/scripting-language.json",
-      "sha256": "1abfc25b9ba235c4f6eb7f69f5d030d423343af6d8ba6a10fc5c15189f6945dc",
-      "bytes": 9028
+      "sha256": "220e3ca520f4b8a89384406981ec09ca6275b1c66d5db3d8fefa64156c9815f6",
+      "bytes": 9038
     },
     {
       "name": "api/pages/scroll.json",
@@ -38705,8 +38710,8 @@
     },
     {
       "name": "api/pages/security-engineering.json",
-      "sha256": "8ce1bf4a20f3c88cd1f1f7e98369e57dc8dedc9311c43d6a64069a17def353bc",
-      "bytes": 10403
+      "sha256": "3e9c0ab5b8638b1dbf7e1d624de6a944143928c68690afcfdcc55a2bcd30e04d",
+      "bytes": 10413
     },
     {
       "name": "api/pages/security-framework.json",
@@ -38885,8 +38890,8 @@
     },
     {
       "name": "api/pages/self-organisation.json",
-      "sha256": "2d1bc0bb894f4457b3ca8a749ba752602027861eb8e9786474dfbebae11aab9f",
-      "bytes": 10070
+      "sha256": "57efbb20d62d976819026ebd14a3c0a6e960490858a2670588c1c7f3f743099b",
+      "bytes": 10098
     },
     {
       "name": "api/pages/self-organised-criticality.json",
@@ -38895,8 +38900,8 @@
     },
     {
       "name": "api/pages/self-organising-systems.json",
-      "sha256": "e815226849e212c5bca500a7290e1b94cdc67b317c557610a59d2f657f347114",
-      "bytes": 9483
+      "sha256": "b34ba9981bea7922647facc6314a92524ee04d12428b2f2a329d56aa627eeca0",
+      "bytes": 9517
     },
     {
       "name": "api/pages/self-paced-learning.json",
@@ -39170,8 +39175,8 @@
     },
     {
       "name": "api/pages/sentence-transformers.json",
-      "sha256": "72a31498bd58b11808c520df63e1026e73cf563260672a36f4a3ce1c04995ad8",
-      "bytes": 12025
+      "sha256": "b82206f4b558044d6c344a62a77b14c70ec08c9ed82227b8bc1bc6559ca16621",
+      "bytes": 12059
     },
     {
       "name": "api/pages/sentence-piece.json",
@@ -40185,8 +40190,8 @@
     },
     {
       "name": "api/pages/socio-technical-transition.json",
-      "sha256": "4a10a3e95d2c577e57d817d6731b68d77f8ce6de072a261575433a3e53d4cb25",
-      "bytes": 9294
+      "sha256": "13410dc99261b66ddb66caab7403519069ee82719d19038e6c99aed47289394d",
+      "bytes": 9304
     },
     {
       "name": "api/pages/sociotechnical-analysis.json",
@@ -40205,8 +40210,8 @@
     },
     {
       "name": "api/pages/sociotechnical-system.json",
-      "sha256": "1ec7b5717d32478a433ffd3f3aa4dbf7ae7f7dc19ba7726aaabb083c9ba99ce0",
-      "bytes": 10167
+      "sha256": "97cd045bcd3ebd20873addec715a65e3a69520c3c4e52eea18428bbcda507fcc",
+      "bytes": 10201
     },
     {
       "name": "api/pages/soft-body-dynamics.json",
@@ -40255,8 +40260,8 @@
     },
     {
       "name": "api/pages/software-delivery-lifecycle.json",
-      "sha256": "4430f1d8e5cb7030d97fa0e559b45f56ed632fe880221c157a18a991704431b7",
-      "bytes": 10414
+      "sha256": "b98da96d56d2d64745ace728db2f086f0e8fe627abc111f058931f5cb9acc258",
+      "bytes": 10448
     },
     {
       "name": "api/pages/software-development-kit.json",
@@ -40265,8 +40270,8 @@
     },
     {
       "name": "api/pages/software-development.json",
-      "sha256": "18a5bde628c7dc7ceddc6eb5a60923d50a9fa564a560e28e8e19a4d3e73ebfd3",
-      "bytes": 14665
+      "sha256": "5920f027e4c30ccdf5ebfc4a0f3eac027907a9ab15f10ec213a77e23d1f4e704",
+      "bytes": 14685
     },
     {
       "name": "api/pages/software-engineering-agents.json",
@@ -40275,23 +40280,23 @@
     },
     {
       "name": "api/pages/software-engineering-automation.json",
-      "sha256": "910c25f264d403c94a855064b7ab4557f2d1116370979d0511105d73b4675b3f",
-      "bytes": 11209
+      "sha256": "07f731cc10affe1cf7191851930bd32f16a9021ea8c98be4e7ce1da88ffb7a08",
+      "bytes": 11219
     },
     {
       "name": "api/pages/software-engineering.json",
-      "sha256": "b3c9833384be8be5623900ec6a507bc55ba9390d7f839be9e46064929d1b4564",
-      "bytes": 14676
+      "sha256": "c6a110760f59adbf58d3a02308f36ec54b28950230c1146823facf71917ab545",
+      "bytes": 14906
     },
     {
       "name": "api/pages/software-framework.json",
-      "sha256": "9720b549f168590ba0a8e5dfb8150116cc1e15f1d9f187adbd420317826df4af",
-      "bytes": 9580
+      "sha256": "1bef9fdbb985f09ac1b25f76dd7c637494bfd9534e102144e2fcbe66cb33f8ca",
+      "bytes": 9614
     },
     {
       "name": "api/pages/software-infrastructure.json",
-      "sha256": "97b5ea99a5c8bc45d29eef4e4d884fcb64eb07e5fff7380e881ec8760fa9978e",
-      "bytes": 9442
+      "sha256": "e6d47e136626d70a4c9c3da4cc89349c9632b0099d6d729b2cb21e3200cf8d0e",
+      "bytes": 9452
     },
     {
       "name": "api/pages/software-layer.json",
@@ -40300,8 +40305,8 @@
     },
     {
       "name": "api/pages/software-library.json",
-      "sha256": "1bdd4cc03929d5eac590917586cd9300778d461aad207dcfeabf261bd4c16928",
-      "bytes": 9331
+      "sha256": "c89884f1efaa43e9c6420fb9cc165fcb8e40b7fd26e309b2f1cf1d046d8c1f0d",
+      "bytes": 9341
     },
     {
       "name": "api/pages/software-licence.json",
@@ -40320,8 +40325,8 @@
     },
     {
       "name": "api/pages/software-supply-chain.json",
-      "sha256": "522738595fde48b5e1a6d199787bc4d62485726983744f5820407412e720855f",
-      "bytes": 10140
+      "sha256": "edd4aeb1b357704fdb18e05adce426a89c7792b8cb648faa77b3b8bb06de6331",
+      "bytes": 10150
     },
     {
       "name": "api/pages/software-system.json",
@@ -40330,8 +40335,8 @@
     },
     {
       "name": "api/pages/software-testing.json",
-      "sha256": "5f044d20c0a890c22935ad1035411872cdc227c602165d34ee26a38e9a091cbf",
-      "bytes": 13059
+      "sha256": "233c1f8a3b6b928b235fa068324e29cc8444e0e598f6c2824f8ee4af20d190ed",
+      "bytes": 13168
     },
     {
       "name": "api/pages/software-vendor.json",
@@ -40385,8 +40390,8 @@
     },
     {
       "name": "api/pages/solar-pv-installation-engineering-plan.json",
-      "sha256": "da63c4d5651c428e31adcfa7b53f09d9510895720ba741543f4de23aa50ce32d",
-      "bytes": 9731
+      "sha256": "05b6e86e0f368a466a81c25185e3a6a8418cc6587fac2661937d43db800381ef",
+      "bytes": 9741
     },
     {
       "name": "api/pages/solar-physics.json",
@@ -41090,8 +41095,8 @@
     },
     {
       "name": "api/pages/spatial-data-structure.json",
-      "sha256": "5e7f6c8817084b641de6c42f4a8eeb1dbefd31987b0beb192da29f6ff2c98614",
-      "bytes": 12772
+      "sha256": "2ee8841b9d8cadacda497d2c5463cdb193aba87e15e3a59755e4cbf01a5eef96",
+      "bytes": 12806
     },
     {
       "name": "api/pages/spatial-database.json",
@@ -41775,8 +41780,8 @@
     },
     {
       "name": "api/pages/static-analysis.json",
-      "sha256": "4886c2636b877d98e52939850d2697720b9cfb9b2fb658ad998c1db6494331e4",
-      "bytes": 11281
+      "sha256": "3d48e0aebe6f34e55215e705e88dde1a1c030bafaf107c38b8d3af89e5b96348",
+      "bytes": 11291
     },
     {
       "name": "api/pages/static-inference-pipeline.json",
@@ -42240,8 +42245,8 @@
     },
     {
       "name": "api/pages/suggested-reading-order.json",
-      "sha256": "c9c121dfd23136c3972d94ca9184b168a020cddfdff041c93acf36a357e49e0d",
-      "bytes": 12494
+      "sha256": "c6b7c26b7c4613f40abe8dde6461043e21d6bf7fa0a3ac29d3a6d79eaa6ff310",
+      "bytes": 12504
     },
     {
       "name": "api/pages/sun-sensor.json",
@@ -42970,13 +42975,13 @@
     },
     {
       "name": "api/pages/system-integration.json",
-      "sha256": "3df268b8b340bcbad296564a1c58148105f9bbe915725c28a693773373e8306f",
-      "bytes": 13912
+      "sha256": "89d5146194f3fb97f0dd876ef4e9afdc6da2413733ced0d015c95cb584f6ea3b",
+      "bytes": 14017
     },
     {
       "name": "api/pages/system-mechanism.json",
-      "sha256": "aed27dd5eb807c43cd74a01ca09cf04b1db59dd05e9072e70e1dc692b9da83ca",
-      "bytes": 8750
+      "sha256": "3563c29db668896b379acd39444061991fe16f214c2a6ca9720acd57d66a3f84",
+      "bytes": 8760
     },
     {
       "name": "api/pages/system-prompt.json",
@@ -43040,13 +43045,13 @@
     },
     {
       "name": "api/pages/systems-theory.json",
-      "sha256": "8ba7b4228b2c4123fdc11c8c234ae29b90998bf285b398df1719c74e91b6ceb6",
-      "bytes": 8936
+      "sha256": "02afc8c49b5fb517f797f5af688494ecd512e529566ee855da4e4fd2f0acc15b",
+      "bytes": 8946
     },
     {
       "name": "api/pages/systems-thinking.json",
-      "sha256": "8c6911e9bc3a55ce06bd385f47882bf242bf223f813589911979a0d897ff8edd",
-      "bytes": 11149
+      "sha256": "b5737c2649ba178b5cad04eb86d30e69421557fac84d70d1b6ada0bf004dce80",
+      "bytes": 11159
     },
     {
       "name": "api/pages/systolic-array.json",
@@ -43410,8 +43415,8 @@
     },
     {
       "name": "api/pages/technical-debt.json",
-      "sha256": "03b691b34ff4ee8bd1c6d5955eb4f744833265b8f320d525c694bc77f4aa03b8",
-      "bytes": 10007
+      "sha256": "05dca336db7c4a23fedb451c5bfa33e02ca74281e8cd40c56e26ab2f74d2b747",
+      "bytes": 10027
     },
     {
       "name": "api/pages/technical-documentation.json",
@@ -43425,8 +43430,8 @@
     },
     {
       "name": "api/pages/technical-history-extended-cv.json",
-      "sha256": "4405e197d47706e2de17a58806b1acd06cf5c2c8187834f909f87a4422b2c003",
-      "bytes": 10982
+      "sha256": "af3447aa34bcaf78cd87c7b03bf9adc85fe3507f0717379b404c6091b14ff75a",
+      "bytes": 10992
     },
     {
       "name": "api/pages/technical-robustness-and-safety.json",
@@ -43470,8 +43475,8 @@
     },
     {
       "name": "api/pages/technology-disruption-dynamics.json",
-      "sha256": "38ad03f2b838b5953dcf191a2b56a8980c527ec7f1f381044ed1df7930e8f9ff",
-      "bytes": 9574
+      "sha256": "1bc46b709b935ad5b46e2b8465349639db9f193abdf2f5e020b1c0e683145fb7",
+      "bytes": 9584
     },
     {
       "name": "api/pages/technology-ecosystem.json",
@@ -43500,13 +43505,13 @@
     },
     {
       "name": "api/pages/technology-power-structure-visualisation.json",
-      "sha256": "4bbd5d4b74eb6e0ede733f5d2f233e3d9d642f641016a9992d42e337f3a68a29",
-      "bytes": 9784
+      "sha256": "8510ac54abfb1e88e2154c1d0524ca063135591bdd29d4dcbbeb14a934db0d0c",
+      "bytes": 9794
     },
     {
       "name": "api/pages/technology-programme-delivery-planning.json",
-      "sha256": "1ca8a4c6aa187a6f9ff18f6d5d30a2b38919d1c2d9334e2a1d8dc91d6ccc3d56",
-      "bytes": 9443
+      "sha256": "0f89f1db436a8475e90f36434183f6b735bde85c2ea78f6628af8a9958809879",
+      "bytes": 9453
     },
     {
       "name": "api/pages/technology-race.json",
@@ -43725,8 +43730,8 @@
     },
     {
       "name": "api/pages/terminology-playbook.json",
-      "sha256": "d8aa67a9f429cb310212fa205d3587e806abe90b95c367c746b2b497e1da1828",
-      "bytes": 9771
+      "sha256": "13dbea42c6d06cc077984deaf3796e3a23d666102644b88e22bea9e68a415747",
+      "bytes": 9799
     },
     {
       "name": "api/pages/terraform.json",
@@ -43795,8 +43800,8 @@
     },
     {
       "name": "api/pages/testing-infrastructure.json",
-      "sha256": "911cfe8ee8f129ff0299fdad368c1142e0249a9de44cba9845d2eeabddd35e56",
-      "bytes": 10056
+      "sha256": "cc32df049323b8e03924e2d7f81ee2bf7b5122893bd602c46196f24e67862007",
+      "bytes": 10066
     },
     {
       "name": "api/pages/testing-process.json",
@@ -44170,8 +44175,8 @@
     },
     {
       "name": "api/pages/tim-reutermann-decentralised-governance-thinker.json",
-      "sha256": "4c278dfdfe4a745e4293d1ed2c444bd5af005fe7f86c4f557e2512c82f94e3c2",
-      "bytes": 9136
+      "sha256": "e7748f2937281c1cfa4a046c1cbb0dd448519a96f2689673c31f4e4a4b0fd364",
+      "bytes": 9146
     },
     {
       "name": "api/pages/time-dilution-of-precision.json",
@@ -44190,8 +44195,8 @@
     },
     {
       "name": "api/pages/time-series.json",
-      "sha256": "6bbd968f5601cac5a5d75bd02a201f9dcb79ef5231ca8f7bc6d728dc1ffefa21",
-      "bytes": 12034
+      "sha256": "14f2939db6415c1f66995db93978260e4223b73b2853f1a9fc48f722e3e0cae4",
+      "bytes": 12068
     },
     {
       "name": "api/pages/time-synchronisation.json",
@@ -44480,8 +44485,8 @@
     },
     {
       "name": "api/pages/tooling-layer.json",
-      "sha256": "30a4edb15c738966fba3f0b5ddf4a08d57a694ddbb35e66a1f7294af03dbb347",
-      "bytes": 9905
+      "sha256": "9895555252d0a1ba3e6275fa6e64190aa17658ada238905a3b24bb4ba57dca7e",
+      "bytes": 9915
     },
     {
       "name": "api/pages/top-of-atmosphere-reflectance.json",
@@ -44580,8 +44585,8 @@
     },
     {
       "name": "api/pages/toxic-content-counter-narrative-system.json",
-      "sha256": "d4cbba33968f4c815bca434ba2ee73913bf0dd768c179a01ee6867620497a448",
-      "bytes": 9752
+      "sha256": "8ecbc0efc3225f75723f95b2bfa0eb1ee5b8ee4052d155ea29ba02b934fb3a71",
+      "bytes": 9762
     },
     {
       "name": "api/pages/toxicity-detection.json",
@@ -44720,8 +44725,8 @@
     },
     {
       "name": "api/pages/traditional-mass-media-institution.json",
-      "sha256": "f8f3ccd0301e6710ba76d9b2c0dd1684a196adb2f4b52f9ec69f194ba9ca6e45",
-      "bytes": 9129
+      "sha256": "bcf401f185d174eaf514190f2d6b9ec2444b5c435cf1898734dace5c91203a76",
+      "bytes": 9139
     },
     {
       "name": "api/pages/traditional-securities.json",
@@ -45395,8 +45400,8 @@
     },
     {
       "name": "api/pages/turing-machine.json",
-      "sha256": "565aa9115403db23fc217b5494e3e05e7bb01b7297807769539d8bafcbb569c3",
-      "bytes": 10512
+      "sha256": "1dc12c1aef837a8adabbdfae66750403fd18d7a66b7d7bf97b4178743682b896",
+      "bytes": 10540
     },
     {
       "name": "api/pages/turtle.json",
@@ -45520,8 +45525,8 @@
     },
     {
       "name": "api/pages/uk-tech-ecosystem.json",
-      "sha256": "5031026f0292bf0693a1a24233ff27dd28381089ff5cd38cca9a576ffc93f24d",
-      "bytes": 16493
+      "sha256": "e1bdc6f1a0837fe32538c3f558c6ce2b8c941656ce77e682fd10fb10d24e7074",
+      "bytes": 16503
     },
     {
       "name": "api/pages/ulmfi-t.json",
@@ -45835,8 +45840,8 @@
     },
     {
       "name": "api/pages/university-of-sheffield.json",
-      "sha256": "cc188682272e80c113052b22be5629e7b484c289dd0fcaef99d362e306becec8",
-      "bytes": 9138
+      "sha256": "66052a8ec22c0eb46578c9c95d2d3c5b28af31419d9f9654f5f88faf14f53f2e",
+      "bytes": 9148
     },
     {
       "name": "api/pages/unlabeled-data.json",
@@ -45995,8 +46000,8 @@
     },
     {
       "name": "api/pages/user-experience-layer.json",
-      "sha256": "e5445f84fb39d8db43c06e76156e5e891507be33731a501da958a917ab24171f",
-      "bytes": 9709
+      "sha256": "f5af1303100a803d1700cf42b9a841c2c627500af8c7e1e611b0d61ef93eedb1",
+      "bytes": 9719
     },
     {
       "name": "api/pages/user-experience.json",
@@ -46105,8 +46110,8 @@
     },
     {
       "name": "api/pages/user-centred-design.json",
-      "sha256": "cbe90db646dd3207b70782746d5ae19d893748c9f1b0a0145249ef5ff98cee54",
-      "bytes": 7683
+      "sha256": "e1c4bf8f2eaf52a1e9c77a418d646d9714f01ec36c05ae87a0c0b999ac18938d",
+      "bytes": 7788
     },
     {
       "name": "api/pages/user-centric-identity.json",
@@ -46535,8 +46540,8 @@
     },
     {
       "name": "api/pages/version-control.json",
-      "sha256": "0f6a9ef6360733686a2543da3091c18142f98ca73cba05b5a102a4ee3575b477",
-      "bytes": 12777
+      "sha256": "f7318879a0d2e1fd3e84b35c55b3afa0e84d0bd5c5bab5313427b3f0206974c5",
+      "bytes": 12787
     },
     {
       "name": "api/pages/version-history.json",
@@ -46555,8 +46560,8 @@
     },
     {
       "name": "api/pages/vertex-attribute.json",
-      "sha256": "eba3f2df9db16e1de77064c4c9a979fea0734fa76959ec9b997dcd670e85c735",
-      "bytes": 10253
+      "sha256": "a1cf6ac94eac5ffa49342fe34a89d43e1ea7c0d788f76188dc4d60b3539d8048",
+      "bytes": 10287
     },
     {
       "name": "api/pages/vertex-buffer.json",
@@ -47085,8 +47090,8 @@
     },
     {
       "name": "api/pages/virtual-world-building.json",
-      "sha256": "b4ff1bf12d362717e00aa7192109d20925951306b80b30f40a3b59e9ad3c6e2c",
-      "bytes": 11219
+      "sha256": "77ae0261da67063ddbdca52afa8d012318251ffe7a3d10370d0be0fd90805911",
+      "bytes": 11229
     },
     {
       "name": "api/pages/virtual-world-creation.json",
@@ -47745,8 +47750,8 @@
     },
     {
       "name": "api/pages/web-dev-and-consumer-tooling.json",
-      "sha256": "b931107c5b50b2e667ef7b24111a6ef91bccf1dc4a8f3730e54ae6a5bff65114",
-      "bytes": 9396
+      "sha256": "6a88f2c50e5457841e024a9a4ab3df72b0498c00d3a9af6fd3562a2cdb238cc6",
+      "bytes": 9406
     },
     {
       "name": "api/pages/web-scraping.json",
@@ -47755,8 +47760,8 @@
     },
     {
       "name": "api/pages/web-services.json",
-      "sha256": "e3997d06654c975b7bdbafd42013032c4a525ace07cac9bc447cd7c726229b08",
-      "bytes": 9518
+      "sha256": "9e3b3fd5195565a0d9383ccb2be630da055901c77452d4552dc6a3f94828a4a3",
+      "bytes": 9528
     },
     {
       "name": "api/pages/web-standard.json",
@@ -48060,13 +48065,13 @@
     },
     {
       "name": "api/pages/workflow-engine.json",
-      "sha256": "8095b96b45cad18312a30b23c426806fea6cd90858ab55f7fa709a53e342e476",
-      "bytes": 9106
+      "sha256": "e6af7757eff2e78ac538f2164b79480ade8cba611c9250fb864a057a263a367a",
+      "bytes": 9116
     },
     {
       "name": "api/pages/workflow-execution-engine.json",
-      "sha256": "157b927bb8b79c27278962b3c1be21c8c4147d2a6ff641c42d0a1d7fa663d66b",
-      "bytes": 8939
+      "sha256": "04e6219815e4adcd08b32e41e3282cc9f2275bf6286375d4cb66f3cc12097a3e",
+      "bytes": 8973
     },
     {
       "name": "api/pages/workflow-json-format.json",
@@ -48300,8 +48305,8 @@
     },
     {
       "name": "api/pages/xr-testing-infrastructure.json",
-      "sha256": "3de3cd0952cde714c081520a8748e197478b0c251cef6b78e2a576839225b2ca",
-      "bytes": 10360
+      "sha256": "7cd1ae71bf7c6eb04c4c4c6497f88aad97ba4c57a4fad726e9c74d0c0a3611e6",
+      "bytes": 10370
     },
     {
       "name": "api/pages/xapi.json",
@@ -48360,8 +48365,8 @@
     },
     {
       "name": "api/pages/z-wave-js-ui.json",
-      "sha256": "296e00447a25c4f21d76c3f3f08e6a069d62b18f5c98e4a51cabeba39526d015",
-      "bytes": 8680
+      "sha256": "a3706bf9093b251fb8caf4b9e72c0a7b53ce3c5eaf883231f00b17ac54d8d418",
+      "bytes": 8690
     },
     {
       "name": "api/pages/zk-rollup.json",
@@ -48965,8 +48970,8 @@
     },
     {
       "name": "api/pages/remarkable-e-ink-knowledge-tablet.json",
-      "sha256": "e2861d8a7cbd7c01c26117eee2b55796529c8d1eed25a05d5163f44f76acdd97",
-      "bytes": 9294
+      "sha256": "87d298f51179c5055467252ecc30c71ce0444b496bdbbb88077d0177626d24c4",
+      "bytes": 9304
     },
     {
       "name": "api/pages/robo-actuation-and-control.json",
@@ -49050,8 +49055,8 @@
     },
     {
       "name": "api/pages/supports.json",
-      "sha256": "8a7c143bcba36ad87c21531b744cb1526f73ecd6134ca91a1f8fc1e981a8170b",
-      "bytes": 8731
+      "sha256": "c57165fff3a7b817cfaaa48b3916cef8b9e0bdd3a54ba2ab7acee6cbd6b3f210",
+      "bytes": 8741
     },
     {
       "name": "api/pages/tc-0003-telepresence-robot.json",
@@ -49135,13 +49140,13 @@
     },
     {
       "name": "api/v3/pages/3-d-content-pipeline.json",
-      "sha256": "5856c45081e3b02d2107ff63c1eb5ce6d6a8790fd52391ed4ea37f300bc4fdf9",
-      "bytes": 11498
+      "sha256": "3ff67f7f2635f1d9e0205b2c60fde076d5d35026c4ce49f471d7ede756d7b9cd",
+      "bytes": 11508
     },
     {
       "name": "api/v3/pages/3-d-design.json",
-      "sha256": "4920b74fd5f71e306a46ed08b2afd4a6cfbac935cfa94cfa366d7631844c11f8",
-      "bytes": 9505
+      "sha256": "58d08c5610bff5b1f47d013923b92a174f749b37464d18b3dadb9bcde0beee8c",
+      "bytes": 9515
     },
     {
       "name": "api/v3/pages/3-d-development.json",
@@ -49490,8 +49495,8 @@
     },
     {
       "name": "api/v3/pages/ai-benchmark-epistemological-critique.json",
-      "sha256": "0ad02fd64fd7ec7c9b38f2128951d5819cbcc06ca1c98e6d93f7c67ec3c8ae1d",
-      "bytes": 9567
+      "sha256": "28713ff09117bdbd42faee8e7130236404f216a5a93a6d17c25d95f067e65a14",
+      "bytes": 9577
     },
     {
       "name": "api/v3/pages/ai-benchmarking.json",
@@ -49730,8 +49735,8 @@
     },
     {
       "name": "api/v3/pages/ai-engineering.json",
-      "sha256": "f02943d213ccc2718d5e1323b23c552f98dbeda3064a640de6e6019d802dda0b",
-      "bytes": 8905
+      "sha256": "0ee12fa41871ea82649b0d753452c7df4d78ea9e7648abfd38157c4c57cf74b5",
+      "bytes": 8915
     },
     {
       "name": "api/v3/pages/ai-ethics-board.json",
@@ -49755,8 +49760,8 @@
     },
     {
       "name": "api/v3/pages/ai-existential-risk-probability-estimate.json",
-      "sha256": "a0cecf386cb48a003917407d88dae8d529fffa9b849e3395d45387a1b32512fb",
-      "bytes": 9851
+      "sha256": "867f89e4b596c81b038f209a048e3985b44f47eab18d266a5e878d2da04ea18e",
+      "bytes": 9861
     },
     {
       "name": "api/v3/pages/ai-export-controls.json",
@@ -49915,8 +49920,8 @@
     },
     {
       "name": "api/v3/pages/ai-lifecycle-management.json",
-      "sha256": "3acf6a7ae3099f2fc2ae68809fd0c228d067169b0b035e9c43ad15db1d72b329",
-      "bytes": 10133
+      "sha256": "e32148fb4c4139cde3f5dfe6c99dd062eb8b7ee2e1a2cd3935ceb85a62c51da1",
+      "bytes": 10167
     },
     {
       "name": "api/v3/pages/ai-lifecycle.json",
@@ -49925,8 +49930,8 @@
     },
     {
       "name": "api/v3/pages/ai-literacy-training-for-designers.json",
-      "sha256": "e7c0a62c9f78e790e60377fde8ecb59e20137d4603c17578323275a642424285",
-      "bytes": 12491
+      "sha256": "e63f81af92a1ef48403f6312d79f8156c3183282b62487e92f30d43be01ca1bf",
+      "bytes": 12501
     },
     {
       "name": "api/v3/pages/ai-mandate.json",
@@ -50040,8 +50045,8 @@
     },
     {
       "name": "api/v3/pages/ai-product-and-risk-framework.json",
-      "sha256": "880353eafb6c8f0a14ca6285c5c229b2876cfb4f3e0ea55a95a7e76f312a8835",
-      "bytes": 9547
+      "sha256": "6e4cbe38e2602987cae51494b29250da5bd0654af6eb876920b27eef4411e4c3",
+      "bytes": 9557
     },
     {
       "name": "api/v3/pages/ai-productivity-debate.json",
@@ -50305,8 +50310,8 @@
     },
     {
       "name": "api/v3/pages/ai-technology-skills-curriculum.json",
-      "sha256": "e20a41dc5f2753ffb4bdce047ed6df6e2a24ce0b9a9ce1098a3d1d92397be304",
-      "bytes": 9673
+      "sha256": "d4fb40a3b11183cb32241a4b4f2f2e9e7e59f8eba28e3b301e5131b5e8146d98",
+      "bytes": 9683
     },
     {
       "name": "api/v3/pages/ai-traffic-conversion.json",
@@ -50395,28 +50400,28 @@
     },
     {
       "name": "api/v3/pages/ai-assisted-developer-tooling.json",
-      "sha256": "983406ea541c43da1fed03f3651bc9851af3b71f67752ff06ff320052b1699c1",
-      "bytes": 12199
+      "sha256": "9a2a8ef79465970269e873977a5f41353c4d1b8595505287ee56064ae67e85ea",
+      "bytes": 12209
     },
     {
       "name": "api/v3/pages/ai-assisted-development-practice.json",
-      "sha256": "908d5bf9114072c281bbed0d39f71d11977b70c97ff072edef7089a6df2e725b",
-      "bytes": 9298
+      "sha256": "681ff552ab2264e787e7bfc33699f01045f0a351c9ed844c5aae1e8f39dbd7bb",
+      "bytes": 9308
     },
     {
       "name": "api/v3/pages/ai-assisted-ontology-elicitation-method.json",
-      "sha256": "b44885289cacec56603aead9f928b0bad438db97a88dd3f3db115d438790c75b",
-      "bytes": 11814
+      "sha256": "0cbe13750c4ea29230598560958481dea90c4b7eb05b85c596fd3b4dd8d6b13f",
+      "bytes": 11824
     },
     {
       "name": "api/v3/pages/ai-augmented-code-review.json",
-      "sha256": "a6fc47f3c954d86dfc5edf68beb0c75b62655cb6b75b911ca5e524f14e1b1b99",
-      "bytes": 9881
+      "sha256": "5521e4038f1142f7e2f0cc67530e5b4d635c6521c8f81daa24b976a13e5394ec",
+      "bytes": 9909
     },
     {
       "name": "api/v3/pages/ai-augmented-research-tooling-suite.json",
-      "sha256": "69ad584ca96c359de76b6d4322475afa8b1a357a9dedf3469d12d2e2cdad980c",
-      "bytes": 9479
+      "sha256": "8b7c38ce8c4e26f476a80f7bf52aebaa36c5fe9e08c57daec1e9dcbf906cb141",
+      "bytes": 9489
     },
     {
       "name": "api/v3/pages/ai-augmented-service-ecosystems.json",
@@ -50460,8 +50465,8 @@
     },
     {
       "name": "api/v3/pages/ai-driven-workforce-displacement-registry.json",
-      "sha256": "1193212f4fbb9b09bf6df7f3ec986ae30a589de81760e5d621883d20041dbfeb",
-      "bytes": 9220
+      "sha256": "f0bca62d0e9eba38a50a113ebb98705d9e395a5897171ae186ed3029dc70074f",
+      "bytes": 9230
     },
     {
       "name": "api/v3/pages/ai-driven-workforce-reduction.json",
@@ -50545,8 +50550,8 @@
     },
     {
       "name": "api/v3/pages/api-integration.json",
-      "sha256": "9f8f0d184f8ca7c72a48b0ad328b6d1bb9c7a175fc1f90e71df6b9d3d9172c45",
-      "bytes": 14677
+      "sha256": "0ee2952f21aeefc9344db401390e7a8b9183c80fa400b72deb16578e57a74cbb",
+      "bytes": 14681
     },
     {
       "name": "api/v3/pages/api-lifecycle.json",
@@ -50570,8 +50575,8 @@
     },
     {
       "name": "api/v3/pages/api-specification.json",
-      "sha256": "0ee66e239f857b0e7fd735cc6fe87f5163bbfcc695c43daf71b386c86ed416e8",
-      "bytes": 8872
+      "sha256": "bc62ed01f27826ebf01968872579b73557bb228d8bb148a61471fe6782a293d2",
+      "bytes": 8882
     },
     {
       "name": "api/v3/pages/api-standard.json",
@@ -50585,13 +50590,13 @@
     },
     {
       "name": "api/v3/pages/api.json",
-      "sha256": "f899850aff0809e10ed15a35ab53b4a55767aab1c1d92033c4b62aada83c64db",
-      "bytes": 14959
+      "sha256": "fb35dd7bb70b69131093bcd3fdb3e7cb1ac8739a8a52c01c8f5251509aebcb5f",
+      "bytes": 14969
     },
     {
       "name": "api/v3/pages/apilayer.json",
-      "sha256": "c21cb5217981ad39ab8347ef27a5d6ab1a42e9df53035db638ff9a97f1ee3b24",
-      "bytes": 9916
+      "sha256": "4cc2218bb471c4d7a206ce35f5e2cc4b4c9814d4e55275e0f71efa4828433458",
+      "bytes": 9926
     },
     {
       "name": "api/v3/pages/ar-frame.json",
@@ -50915,8 +50920,8 @@
     },
     {
       "name": "api/v3/pages/active-r-d-funding-opportunities-register.json",
-      "sha256": "6fea5a9dffa0ce48418da579dd67953667de475ca12f5dec62e88bb8eae661d3",
-      "bytes": 10779
+      "sha256": "24fed9d73e8e7dc1b68541e3a1aef2d0ffe29ce57426fe80096ac5999760a70b",
+      "bytes": 10789
     },
     {
       "name": "api/v3/pages/active-remote-sensing.json",
@@ -51220,8 +51225,8 @@
     },
     {
       "name": "api/v3/pages/agent-decommission-record.json",
-      "sha256": "98a088f38958d8c9fee8e3786ef76a590ca7160040e21579de443272b4a0125d",
-      "bytes": 9812
+      "sha256": "d599302872c3e0f933c25a482534810739f31095a776ee4c356cba5b1e4780b9",
+      "bytes": 9846
     },
     {
       "name": "api/v3/pages/agent-delegation.json",
@@ -51240,8 +51245,8 @@
     },
     {
       "name": "api/v3/pages/agent-engineering.json",
-      "sha256": "6685cc5b5c5537a637ed3aa470393694c439aa459e001c0cc2e2e0c2e4312bc9",
-      "bytes": 13762
+      "sha256": "801d45280b86d6c80ef06323405cab17c2c6de34c6cb7d5d8e315b26e19b76bd",
+      "bytes": 13772
     },
     {
       "name": "api/v3/pages/agent-entity.json",
@@ -51270,8 +51275,8 @@
     },
     {
       "name": "api/v3/pages/agent-genesis-record.json",
-      "sha256": "2528cb1f2e986c252f3ccdadcb0c23ca321b1164d45b304f115fd1fdacfbdea8",
-      "bytes": 9777
+      "sha256": "f8d874b677beec902150e8cbb6a61f79014a8aaf789908bb51d45d9a1dedeefe",
+      "bytes": 9811
     },
     {
       "name": "api/v3/pages/agent-handoff.json",
@@ -51315,8 +51320,8 @@
     },
     {
       "name": "api/v3/pages/agent-lifecycle-record.json",
-      "sha256": "ecf574225b1e454a4873e5158817d587f81dd55d54adf6ab5199eb7e38982f05",
-      "bytes": 10018
+      "sha256": "c122b6ff72550b2cc3f35d21de5e3fba76f41a7c4805f9f5849b9074ba13b39d",
+      "bytes": 10052
     },
     {
       "name": "api/v3/pages/agent-loop.json",
@@ -51535,8 +51540,8 @@
     },
     {
       "name": "api/v3/pages/agile-software-development.json",
-      "sha256": "4ebb94c771c86439d3631c0a5c54fbf2ce455e10efed8b83494740876d7caedc",
-      "bytes": 12200
+      "sha256": "fd609a9c021c45f383de1d7ed45bd2a46504226c267d8cc1ab84a58729247f01",
+      "bytes": 12204
     },
     {
       "name": "api/v3/pages/agile-supply-chain.json",
@@ -52075,8 +52080,8 @@
     },
     {
       "name": "api/v3/pages/append-only-log.json",
-      "sha256": "9eb88abd787a5ec7a029ea9a673ad8ce1f4acdef0c16ff12c8627766b9f6d7d1",
-      "bytes": 10881
+      "sha256": "54997f74b5f39fdca62e7b1a967099be67d6d699e0e18e32e26fcf0a25f0e8af",
+      "bytes": 10915
     },
     {
       "name": "api/v3/pages/apple-inc-technology-corporation.json",
@@ -52125,8 +52130,8 @@
     },
     {
       "name": "api/v3/pages/applied-ai-research-portfolio.json",
-      "sha256": "d8a102105ea0dd6f53f59e9c158bfb1d21b322ee534ab05f9836f727732a8ccf",
-      "bytes": 9733
+      "sha256": "35a7c40c63487fce4e3cdd8e8bc9d9dd7ebe065957a611d4f6e16885f221f866",
+      "bytes": 9743
     },
     {
       "name": "api/v3/pages/applied-artificial-intelligence.json",
@@ -52585,8 +52590,8 @@
     },
     {
       "name": "api/v3/pages/asyncapi.json",
-      "sha256": "6acc1b7ab277ec334e94c9d4ace729a532f72d6251ac5dc6bea6b29342264dcd",
-      "bytes": 10234
+      "sha256": "23bdc2e22d01ef106e8972ce0fb56484832b24ec5e808742388db09f789676db",
+      "bytes": 10262
     },
     {
       "name": "api/v3/pages/asynchronous-collaboration.json",
@@ -52610,8 +52615,8 @@
     },
     {
       "name": "api/v3/pages/asynchronous-programming.json",
-      "sha256": "ddad43c2fb0a6a55c48f3555855bb2e5b49b5fb1f25dea34edb621e51f4fadb1",
-      "bytes": 10460
+      "sha256": "e8cbbcb96c218d18582d483f3d882d5670323f5042105ce1dd060515e39bc446",
+      "bytes": 10470
     },
     {
       "name": "api/v3/pages/asynchronous-video.json",
@@ -52995,8 +53000,8 @@
     },
     {
       "name": "api/v3/pages/automata-theory.json",
-      "sha256": "77dbce3dc74283a6c9d8f6923ec9899081f9138cb91d304391855e7658528677",
-      "bytes": 9171
+      "sha256": "44fd397f78af911dd3f5f0f3abccd77ea5f87b05e59581b6b019ce623201f8f1",
+      "bytes": 9181
     },
     {
       "name": "api/v3/pages/automated-agent.json",
@@ -53005,8 +53010,8 @@
     },
     {
       "name": "api/v3/pages/automated-code-review.json",
-      "sha256": "ac23a568f1bd1eb83c585874453ca0b1fe73733c232718450aa1e086aa400d5a",
-      "bytes": 11587
+      "sha256": "c2984d9b1a69d8d516963eb93734583af6b75e63b732d62747ba36d2e33fd306",
+      "bytes": 11597
     },
     {
       "name": "api/v3/pages/automated-decision-making.json",
@@ -53105,8 +53110,8 @@
     },
     {
       "name": "api/v3/pages/automation.json",
-      "sha256": "2a6506d902bec54e8d8e62b819458decaf99ace6c8445ec8b5ac23654270ed34",
-      "bytes": 13369
+      "sha256": "4ef887071bec01163f9b07c98f1c992e6736962daf133a85c70db838b6b3ee19",
+      "bytes": 13379
     },
     {
       "name": "api/v3/pages/automerge.json",
@@ -53375,8 +53380,8 @@
     },
     {
       "name": "api/v3/pages/b-tree-index.json",
-      "sha256": "4c662f6d491f040d87e9106cd17827fb9cec3020db2e8643cf25c3fb4055582b",
-      "bytes": 9395
+      "sha256": "348ea961708719a904b0ac0854d02a253383cc0d3a76698e9206645bb847ced9",
+      "bytes": 9429
     },
     {
       "name": "api/v3/pages/b2b-integration.json",
@@ -53660,8 +53665,8 @@
     },
     {
       "name": "api/v3/pages/backward-compatibility.json",
-      "sha256": "91c4103e468f35d5e5b22dced79bd217d3dcb0adf99c1cfe93c124ce6897610e",
-      "bytes": 9780
+      "sha256": "194d19472df950c1731149fc99b17c5b91be20c9064106e2df44d85bcc0803e7",
+      "bytes": 9790
     },
     {
       "name": "api/v3/pages/bagging.json",
@@ -54125,8 +54130,8 @@
     },
     {
       "name": "api/v3/pages/bilingual-rag-hallucination-mitigation-framework.json",
-      "sha256": "05fd0478f088b9326b8573055040bb01ea03dce4c06a1d2eba3eb387e520d802",
-      "bytes": 9944
+      "sha256": "0df942e11cf1fdc5a3f9980dc0fd90a229731d744a6984a98d2ab3afbd6db8c0",
+      "bytes": 9954
     },
     {
       "name": "api/v3/pages/bill-of-lading.json",
@@ -54305,8 +54310,8 @@
     },
     {
       "name": "api/v3/pages/bit-vm.json",
-      "sha256": "f4c31c472a81bea7411a142ee173957e762e410717d8d5b10a45b47a63620a4c",
-      "bytes": 11131
+      "sha256": "04c0e0e3e425ca429dd80326ea01524636aa813ec7b3cd4b440b325a1e7318ba",
+      "bytes": 11141
     },
     {
       "name": "api/v3/pages/bitcoin-as-money.json",
@@ -54365,8 +54370,8 @@
     },
     {
       "name": "api/v3/pages/bitcoin-fungible-token-protocols.json",
-      "sha256": "3fe9b99c9ce290934d38e059ddcf0caa5e4451bab11b9aa359661d06d7b0810d",
-      "bytes": 9679
+      "sha256": "a98e206af3dc6ae1384925959e3f36845ac0acaf5aa8dfea670187ccbe20e067",
+      "bytes": 9689
     },
     {
       "name": "api/v3/pages/bitcoin-halving.json",
@@ -54415,8 +54420,8 @@
     },
     {
       "name": "api/v3/pages/bitcoin-script.json",
-      "sha256": "928b8dc3cb9dc67bd9f8659f34c74d58f3a3eacd73e9b7028c4f121c290ebc6d",
-      "bytes": 14981
+      "sha256": "ba2c6b6614cd57c589f82727b1a79ee7b51ba3fe21afd3cb9a8c7ed69413e888",
+      "bytes": 14991
     },
     {
       "name": "api/v3/pages/bitcoin-standard.json",
@@ -54535,8 +54540,8 @@
     },
     {
       "name": "api/v3/pages/blender-3d-creation-suite.json",
-      "sha256": "c63c567aacb4278269a0b9a1ac5fd6c80625780bd2467e0f0cada1f0bbfd383d",
-      "bytes": 10080
+      "sha256": "f1ea36a6092c7146ac3873024cce5b057236bf0434c2c6a425bb7d8a02da9e2d",
+      "bytes": 10090
     },
     {
       "name": "api/v3/pages/bletchley-declaration.json",
@@ -54815,8 +54820,8 @@
     },
     {
       "name": "api/v3/pages/bloom-filter.json",
-      "sha256": "a9f4c19d7c64e1efb625ee2a2bcdd8c72f48df741a53d9e1c4e46c7c48e41e57",
-      "bytes": 10827
+      "sha256": "fa6f1ed3249d8e6b3c030076233d0594ed8b467d0ec6242af1904eb37c5b9935",
+      "bytes": 10861
     },
     {
       "name": "api/v3/pages/bluetooth-le.json",
@@ -55060,8 +55065,8 @@
     },
     {
       "name": "api/v3/pages/business-logic-code.json",
-      "sha256": "3e08635602b4971cf9295860144f1d690b3efc5efeb4662e95ec61dbee30cbe5",
-      "bytes": 8835
+      "sha256": "f6e3b4eeab048d4e1bb47e785106c98e5d0e36f07234fa79e1e7d2f1028b9c57",
+      "bytes": 8845
     },
     {
       "name": "api/v3/pages/business-logic-layer.json",
@@ -55195,8 +55200,8 @@
     },
     {
       "name": "api/v3/pages/ci-cd.json",
-      "sha256": "9d0efe66862d413dd911869cd317a9841778b9b92e22b2abb102a5d136892915",
-      "bytes": 12068
+      "sha256": "84af27d3b40890d1d7aa83e0248380985dae6d9b3f52e4334ad4137b0962609a",
+      "bytes": 12102
     },
     {
       "name": "api/v3/pages/cli-multi-agent-systems.json",
@@ -55290,8 +55295,8 @@
     },
     {
       "name": "api/v3/pages/crm.json",
-      "sha256": "081270988cbf68a726c857b58b111d23c69590c47a3e7a31ec3b0d184b650157",
-      "bytes": 11342
+      "sha256": "4ff1f88f9ce7b01f6c6d00dcecbe19e6dc3891e2e3fd8cdd65f5eed0076b6af4",
+      "bytes": 11370
     },
     {
       "name": "api/v3/pages/csrd-compliance.json",
@@ -56145,8 +56150,8 @@
     },
     {
       "name": "api/v3/pages/chinese-seal-art-ai-classification-pipeline.json",
-      "sha256": "a4902fd1d676bdf1b8af077e8642c2272ad1f2ef6d91a8464f49e247b9dfb31f",
-      "bytes": 9383
+      "sha256": "55774774b866b38be08d01dc118da9fff89ce07fb2e4d4abd6f0160ba93eb006",
+      "bytes": 9393
     },
     {
       "name": "api/v3/pages/chivo-wallet.json",
@@ -56635,8 +56640,8 @@
     },
     {
       "name": "api/v3/pages/code-review.json",
-      "sha256": "dd2da2f3c9b4a078845c866a47abe3eb106d4ffd78a8e5e11141394f16ee7007",
-      "bytes": 12304
+      "sha256": "75cd513747262740fea33cfd474c4af4d4445d3f065ad7c9d802871425508d79",
+      "bytes": 12324
     },
     {
       "name": "api/v3/pages/code-signing.json",
@@ -56875,8 +56880,8 @@
     },
     {
       "name": "api/v3/pages/collective-behaviour.json",
-      "sha256": "f0a6a8c683c464cff1884ca32769152eb8837b3449a7a60f228f644107c4c0b3",
-      "bytes": 9478
+      "sha256": "ad75f7785977bc10cec0b64c6cc15b7f92e662cf91cb606f4d0c21adf9daa6a8",
+      "bytes": 9512
     },
     {
       "name": "api/v3/pages/collective-communication.json",
@@ -56960,8 +56965,8 @@
     },
     {
       "name": "api/v3/pages/comfy-org-github-organisation.json",
-      "sha256": "59c09cdcd525a73fe825a09c44e90d0949ca5912712e88e2162cb609702d8e78",
-      "bytes": 13147
+      "sha256": "b1a2681210fbdcf6bacb39ee000fcb4fd99fc8b33589cea8370a6391bfa1525e",
+      "bytes": 13157
     },
     {
       "name": "api/v3/pages/comfy-ui-api-specification.json",
@@ -57010,8 +57015,8 @@
     },
     {
       "name": "api/v3/pages/commit.json",
-      "sha256": "bbecd80a1a097b3d4828754eca94efffb5d888d4fe2c054f5aa2130b6d7497a3",
-      "bytes": 10340
+      "sha256": "abc009791a2fe236480b70ad21f739a4ebf76368f587374e66dd14f0afa3d27e",
+      "bytes": 10374
     },
     {
       "name": "api/v3/pages/commitment-scheme.json",
@@ -57140,8 +57145,8 @@
     },
     {
       "name": "api/v3/pages/commutative-data-structure.json",
-      "sha256": "b024ca4e6d8bc24eed7ee352a4287c7ab153d52c4373f794d4ee5d1a975f2e62",
-      "bytes": 9519
+      "sha256": "338752c310306079d293713d26be6a7325eb42826973b2fdbd9ed929a253b637",
+      "bytes": 9553
     },
     {
       "name": "api/v3/pages/comparative-planetology.json",
@@ -57205,13 +57210,13 @@
     },
     {
       "name": "api/v3/pages/complex-systems-concept.json",
-      "sha256": "d9b8c7c041cf98a90fc170b5b60f48b35d62df0557498acf091ea246b5619eae",
-      "bytes": 9411
+      "sha256": "fd79c76f70a7be2afa789c2da79c5aef3bac904d5700553cc8aff26387cccd1b",
+      "bytes": 9445
     },
     {
       "name": "api/v3/pages/complex-systems.json",
-      "sha256": "a15edbfef9b6ddcad40a504710baff3a32a79b815355482941f0beb1d785a46e",
-      "bytes": 11769
+      "sha256": "7a903bfa04dd454efe87befc644e761d0c0e3f7ec3729257eb330b3fa4f486fa",
+      "bytes": 11779
     },
     {
       "name": "api/v3/pages/complexity-science.json",
@@ -57615,13 +57620,13 @@
     },
     {
       "name": "api/v3/pages/conceptual-hierarchy.json",
-      "sha256": "31d9559b6ea11f358b0fa296296c0185d429f8a818cda8d823f27f0066508524",
-      "bytes": 9520
+      "sha256": "0310e1e531118e32c5decf99439c8b2f6af52379a667d6f84b764ba0e0292cb5",
+      "bytes": 9530
     },
     {
       "name": "api/v3/pages/conceptual-layer.json",
-      "sha256": "d42cb768be448f1e49bd8cb1df4c01dd5a502ec2db2dbb4125d0e6a66d90b8a1",
-      "bytes": 18334
+      "sha256": "f46a76d39f81eae81aa860bb0b30113d0b7caefe0c4349410cdd850f0cb2f7c1",
+      "bytes": 18344
     },
     {
       "name": "api/v3/pages/conceptual-model.json",
@@ -57715,8 +57720,8 @@
     },
     {
       "name": "api/v3/pages/configuration-management.json",
-      "sha256": "8153739049af0b7496c1ce904748d72c8cc4b7ab9ee44f122bc7097ffcbc34e6",
-      "bytes": 22369
+      "sha256": "04cb90b2fac3f2ecf67af2d5dfb2c00a735750465f82a93808e7f832a721311e",
+      "bytes": 22379
     },
     {
       "name": "api/v3/pages/configuration-setting.json",
@@ -57900,8 +57905,8 @@
     },
     {
       "name": "api/v3/pages/conspiratorial-thinking-in-technology-communities.json",
-      "sha256": "c7937834b5cdbcadf7131fcf3d804f7943f51084a0d876b9f89cab6186e278b8",
-      "bytes": 12469
+      "sha256": "be4d2ebefed2353da41ef653247317644e31b204e488b60995b43ebc2ee0e655",
+      "bytes": 12479
     },
     {
       "name": "api/v3/pages/constant-product-formula.json",
@@ -58125,8 +58130,8 @@
     },
     {
       "name": "api/v3/pages/content-management-system.json",
-      "sha256": "3a72cf33e6901f7c5d998dc3864d8a4fd0369dbac7bd24c80be5293a20bb8ac1",
-      "bytes": 10651
+      "sha256": "82a025972f69ecbd7cf54e0e96545def32e8a7539cbfad9461e783c876ee95f5",
+      "bytes": 10685
     },
     {
       "name": "api/v3/pages/content-moderation-standards.json",
@@ -58275,18 +58280,18 @@
     },
     {
       "name": "api/v3/pages/continuous-delivery.json",
-      "sha256": "68484173be121b2f24ae807112c9e03a5bffb1741ff9433b21c7a0e81d632e1f",
-      "bytes": 11765
+      "sha256": "38868248179a556443bf3a2c9a2f171d6771307ca212c2687e9dc2a0bd64f0e8",
+      "bytes": 11799
     },
     {
       "name": "api/v3/pages/continuous-deployment.json",
-      "sha256": "028381df7a04116118eec3c11dba463db933a7c20195d12e8c4bcdfa1deb758a",
-      "bytes": 11993
+      "sha256": "e23f1a46da9fe91eab6b65c8f3889cd69b72dee0f9b168176f7da7cd8fb1b3e4",
+      "bytes": 12027
     },
     {
       "name": "api/v3/pages/continuous-integration.json",
-      "sha256": "c5d3d1b57d2c069d6fb04de25c1d137ca8578195cf19531a6515b5cbbda6c922",
-      "bytes": 14435
+      "sha256": "ab01f3c49b9f67c14f52f7f4e56e0fb4cd250fe6100723d1ae2121967eefc99c",
+      "bytes": 14445
     },
     {
       "name": "api/v3/pages/continuous-monitoring.json",
@@ -58795,8 +58800,8 @@
     },
     {
       "name": "api/v3/pages/covert-ai-tool-adoption-risk.json",
-      "sha256": "51b5058eca38f5bdc011c10b3a13b380e6f9d8d919bb06dae41ced651493c6b3",
-      "bytes": 9318
+      "sha256": "00b26ebcb159cf720f153c3ae59bad5dbe347b8e5d58ae64854ec76a4be2aa75",
+      "bytes": 9328
     },
     {
       "name": "api/v3/pages/cradle-to-cradle-design.json",
@@ -59135,8 +59140,8 @@
     },
     {
       "name": "api/v3/pages/cross-domain-reference-corpus.json",
-      "sha256": "5e4f092f08a494935b61e5033515a90d4f1769db06b29e5e3ba870cb97507538",
-      "bytes": 8931
+      "sha256": "c23b9c81c554739c07187149708131453de87959244bfa4a8f7d4c3f6525d1d9",
+      "bytes": 8941
     },
     {
       "name": "api/v3/pages/cross-encoder-reranking.json",
@@ -59210,8 +59215,8 @@
     },
     {
       "name": "api/v3/pages/cross-scale-phenomenon.json",
-      "sha256": "6cfad94f58ab2e9eeb25a782b6b6f53a6c602d88cd5c2ec993f40d66eed215ea",
-      "bytes": 9353
+      "sha256": "da98d7de4abb9ab43ac0ab467dd30a0c052229a96f70a1878ded0ddc34141519",
+      "bytes": 9387
     },
     {
       "name": "api/v3/pages/cross-system-querying.json",
@@ -59500,8 +59505,8 @@
     },
     {
       "name": "api/v3/pages/curated-research-link-repository.json",
-      "sha256": "0488015cf8377b2b598b9aa48eb5643ccdb6cfa2962704588768c19bd0448ad8",
-      "bytes": 9035
+      "sha256": "bd96c6871c9bfc22c1372ef7a0be8663d1cf0658a7ece4214a43d11345a38e68",
+      "bytes": 9045
     },
     {
       "name": "api/v3/pages/current-sensor.json",
@@ -59715,8 +59720,8 @@
     },
     {
       "name": "api/v3/pages/cybernetics.json",
-      "sha256": "49535eb68f195797b88a0d4124e4d616393d14918a42b3d93dbbcda8c7470a84",
-      "bytes": 20045
+      "sha256": "afc94b01a688bd7f125f4ad4d372121114bf00ad5d4de682795aa0f8237d6f6f",
+      "bytes": 20055
     },
     {
       "name": "api/v3/pages/cybersecurity-framework.json",
@@ -59915,8 +59920,8 @@
     },
     {
       "name": "api/v3/pages/dagger-ci-pipeline-engine.json",
-      "sha256": "ee5c4a606278dd09a8f70d9a16738796d52b52f6736e6edd3f2ad34db326d721",
-      "bytes": 9486
+      "sha256": "a098c6602ac7a6b3b2f41cecb61f6593b96a481f9afe790086ac139bdd0088b3",
+      "bytes": 9496
     },
     {
       "name": "api/v3/pages/dama-dmbok.json",
@@ -60525,8 +60530,8 @@
     },
     {
       "name": "api/v3/pages/data-structure.json",
-      "sha256": "a5e30d46a25dfe98d7126cf510a4f2b5519238f5a20e95c7a88f36184b9cc66b",
-      "bytes": 11817
+      "sha256": "1273d942c0b3b6b04b04a9f4b6c6684523f688e6b47eae19ead496b8c991a435",
+      "bytes": 11827
     },
     {
       "name": "api/v3/pages/data-subject-rights.json",
@@ -61175,8 +61180,8 @@
     },
     {
       "name": "api/v3/pages/demonstration-content-curation-tag.json",
-      "sha256": "4ea6a5e593d7f661c6a7f22868dfbbc9d103f983df7598a63e580a2565e0bde7",
-      "bytes": 9112
+      "sha256": "1dad81caba1729f0c9d94eba23ada6c54ff7c99797fb5f757094001060cb46ff",
+      "bytes": 9122
     },
     {
       "name": "api/v3/pages/denavit-hartenberg-parameters.json",
@@ -61225,18 +61230,18 @@
     },
     {
       "name": "api/v3/pages/deployer.json",
-      "sha256": "19864e93b1c99b74be1bf4dbb495ca66cb14998b4ad193e40bf23241bc65b45f",
-      "bytes": 11792
+      "sha256": "3b44e564579825c10d8eac6b39e95624d3f89a29e5ab05a01b71524f435a2729",
+      "bytes": 11802
     },
     {
       "name": "api/v3/pages/deployment-artifact.json",
-      "sha256": "a0310264f112efaf7e1a22a40f1b6b13ada382edec1b719a24ccb022b9f84952",
-      "bytes": 8778
+      "sha256": "995220b60ae3ab28c699678cb0441c1c6685559b4d627fbcc5589874e8a374bc",
+      "bytes": 8788
     },
     {
       "name": "api/v3/pages/deployment-strategy.json",
-      "sha256": "d398608b0926ea412cea4b7a316af2e730fee3bef4a02a425a0a66baa69fd9de",
-      "bytes": 10182
+      "sha256": "47f47bc05d8639d7540b087172dcdfdec19aefba23bc9146444744e05ce9db45",
+      "bytes": 10216
     },
     {
       "name": "api/v3/pages/deposit-return-scheme.json",
@@ -61305,8 +61310,8 @@
     },
     {
       "name": "api/v3/pages/design-pattern.json",
-      "sha256": "29131a45001c43ca0b93c88521ab42ffa889a490d8db984f1cf7bc7e170d5320",
-      "bytes": 9690
+      "sha256": "756b76e72e9aeea13c349fed6f5488d9ed9d6db5c85e5d12c2560735dcc3be7e",
+      "bytes": 9700
     },
     {
       "name": "api/v3/pages/design-principle.json",
@@ -61380,13 +61385,13 @@
     },
     {
       "name": "api/v3/pages/devops.json",
-      "sha256": "7d14bb85e97d30356ef7d94464ab6d675bfa91ca6f0cd791de75cf9ec2d74d23",
-      "bytes": 15586
+      "sha256": "7f1c4079aff776e3e79adfa482bd8cdd9610e29322b4bb82648bc10dc35cc89e",
+      "bytes": 15596
     },
     {
       "name": "api/v3/pages/dev-sec-ops.json",
-      "sha256": "239ab4321a1fdff4a45a03224f9db0202cb9d7918bd58b8b824a6c50c0723322",
-      "bytes": 23669
+      "sha256": "653b88aac7cc349cc0501c80d20bd1164bc14b53b9e07670a9e199ea7213ea5c",
+      "bytes": 23679
     },
     {
       "name": "api/v3/pages/development-economics.json",
@@ -61400,8 +61405,8 @@
     },
     {
       "name": "api/v3/pages/device-drivers.json",
-      "sha256": "41bbda73cdaa080b1be255d604547a873ed6815fac3f2287120e3dba73ddbb00",
-      "bytes": 9095
+      "sha256": "f70b93cddba1da76161afb5cd543cfe75038da57536e8f7fbd8178d695540d26",
+      "bytes": 9105
     },
     {
       "name": "api/v3/pages/device-identity.json",
@@ -61425,8 +61430,8 @@
     },
     {
       "name": "api/v3/pages/diagrams-as-code.json",
-      "sha256": "7bca781f74b092f0682e51c6beb4ec6c4f3b21c9294b6cef759097a9346567d2",
-      "bytes": 37641
+      "sha256": "943509eb63373c2cbe6727bc6424260fc80ebdbe84b9a87b9a28b8d26a386fb4",
+      "bytes": 37651
     },
     {
       "name": "api/v3/pages/dialogue-management.json",
@@ -62120,8 +62125,8 @@
     },
     {
       "name": "api/v3/pages/digital-society-monetary-theory-node.json",
-      "sha256": "6f3821f6df4d72f755910467ab4f28628a9741283aefb3ed2a211a08559dd4d4",
-      "bytes": 13443
+      "sha256": "2be831fc4b459498b983998d9723836fa695bf5669679593d90eda14d7eb8983",
+      "bytes": 13453
     },
     {
       "name": "api/v3/pages/digital-society-surveillance.json",
@@ -62180,8 +62185,8 @@
     },
     {
       "name": "api/v3/pages/digital-transformation.json",
-      "sha256": "5463951f165cb4ca17123ad6588105d4a466e053c1cb1cb3cae9f9a852baf855",
-      "bytes": 12352
+      "sha256": "f56d4f9efd54ef6aed1932ac9e027f5bdb78afb3e94b8afd9f1bf4490eef0a50",
+      "bytes": 12386
     },
     {
       "name": "api/v3/pages/digital-trust.json",
@@ -62620,8 +62625,8 @@
     },
     {
       "name": "api/v3/pages/distributed-software-engineering.json",
-      "sha256": "c5c9300ab451c7f71fd60e01431063bc7cfcd6853420b6fe57d88ad9821642c7",
-      "bytes": 8882
+      "sha256": "5f76e1f3c67619e81cb25eceb1735b0ee9f06d385bc577afd2cffd97b71b204c",
+      "bytes": 8892
     },
     {
       "name": "api/v3/pages/distributed-storage.json",
@@ -62685,8 +62690,8 @@
     },
     {
       "name": "api/v3/pages/distributed-work.json",
-      "sha256": "ed3169f76f0c9fd6cd6abb681dca85c358703de4128dcd80cab7754950533c3d",
-      "bytes": 9722
+      "sha256": "2b27fad5862068a3f0b653bfa8f4cad7e778fdaebb653d299c95af4920d86852",
+      "bytes": 9732
     },
     {
       "name": "api/v3/pages/distribution-centre.json",
@@ -62820,8 +62825,8 @@
     },
     {
       "name": "api/v3/pages/domain-ontology.json",
-      "sha256": "c9485aeb33f9cd21d6f8f8ee83fe28bd2edcdab233b97980bf434cb70812d4e0",
-      "bytes": 33200
+      "sha256": "74b5243375cc2d134619c83746193073b90aca35e3a9fa6a6ebd5e71cf3e58d3",
+      "bytes": 33210
     },
     {
       "name": "api/v3/pages/domain-randomisation.json",
@@ -62880,8 +62885,8 @@
     },
     {
       "name": "api/v3/pages/dr-o-hare-writing-for-log-seq.json",
-      "sha256": "bd7651a84598668a8fa08acf029ba696df9a5850d576b04d2aac2866fa20d983",
-      "bytes": 9850
+      "sha256": "3b6a003a2981474f45618d1a1b9bd64d8371e4cb718b59d6681c2a2858dc8519",
+      "bytes": 9860
     },
     {
       "name": "api/v3/pages/drqa.json",
@@ -62895,8 +62900,8 @@
     },
     {
       "name": "api/v3/pages/dreamlab-creative-technology-collective.json",
-      "sha256": "e64c1103012c30985b79f69f22744ba5dd581afd708fb88a19db5d00e3f4690f",
-      "bytes": 9458
+      "sha256": "71e021284f6456be6296387af6463f25d65a70320dbb4cd44bafa1327f36fc13",
+      "bytes": 9468
     },
     {
       "name": "api/v3/pages/drift-ice.json",
@@ -64185,8 +64190,8 @@
     },
     {
       "name": "api/v3/pages/elements-project.json",
-      "sha256": "4e579cd3c66f6e726eb5fbd0f052c56b68ee0a9d6024391e400f50c1d9073459",
-      "bytes": 11491
+      "sha256": "48574c22966b485a07099a34fbaf4aaca8e4b1ccbb2baeac3132f89795a0b89c",
+      "bytes": 11501
     },
     {
       "name": "api/v3/pages/eleven-labs.json",
@@ -64385,8 +64390,8 @@
     },
     {
       "name": "api/v3/pages/empirical-experimental-design.json",
-      "sha256": "b834982592fe9452f84daf11f2a83c30d55659deae72ac811bea84eae6ea6c09",
-      "bytes": 9545
+      "sha256": "5ff0b57818857ba719aab15006cde13fecaf55fc7497fb7ada81030e39a25f0f",
+      "bytes": 9555
     },
     {
       "name": "api/v3/pages/empirical-risk-minimisation.json",
@@ -64395,8 +64400,8 @@
     },
     {
       "name": "api/v3/pages/employee-experience-system.json",
-      "sha256": "8d7ae7bc88909709e22e7417a4c2cdde3a9e50ca557a83b548d36060f1c7e630",
-      "bytes": 8995
+      "sha256": "25bd71191a6588f7ef89184e20ef69a29500e8c3b457e644f750ad30571b1421",
+      "bytes": 9029
     },
     {
       "name": "api/v3/pages/employee-incentives.json",
@@ -64405,8 +64410,8 @@
     },
     {
       "name": "api/v3/pages/employment-contract-restructuring-analysis.json",
-      "sha256": "f0ebd2817282890bfa1055c0d54b488fa6a4e276ed541033e630e907182ca3ba",
-      "bytes": 9058
+      "sha256": "a0e0dde07097e76c334ab8ee7ef8b9f6294dd8868dccb8c32331f0d854912dc1",
+      "bytes": 9068
     },
     {
       "name": "api/v3/pages/employment-social-contract-under-automation.json",
@@ -64540,8 +64545,8 @@
     },
     {
       "name": "api/v3/pages/energy-and-power.json",
-      "sha256": "f182f2784f0bb050f6d03802e82f9b5a8b5a4b92bef71f944e50f5b795338174",
-      "bytes": 30282
+      "sha256": "7cfb0ae31302671d99a4a7922501101a0bb5e6bf5a0a118a03b82af64a60eea6",
+      "bytes": 30292
     },
     {
       "name": "api/v3/pages/energy-based-model.json",
@@ -64590,8 +64595,8 @@
     },
     {
       "name": "api/v3/pages/ensemble-collaborative-intelligence-principle.json",
-      "sha256": "8c2cbf1ccc729a2dcd75b2da122f3ba00d8f71c71f6a15587540e05244b4aec7",
-      "bytes": 9307
+      "sha256": "5bd5b10865670e37e3740b654486b46670b9fc8034320664dc03f5344a00eb8c",
+      "bytes": 9317
     },
     {
       "name": "api/v3/pages/ensemble-methods.json",
@@ -64620,8 +64625,8 @@
     },
     {
       "name": "api/v3/pages/enterprise-ai-strategy.json",
-      "sha256": "29b8c6bd014d620534bfdf5c10cce81c40a0cf494006ed736db320264b249d93",
-      "bytes": 8545
+      "sha256": "8a9c4c2a6240c114d6f9c01a65182641d8cd9c7ea18ddde286e73a6177db8914",
+      "bytes": 8555
     },
     {
       "name": "api/v3/pages/enterprise-ai.json",
@@ -64695,13 +64700,13 @@
     },
     {
       "name": "api/v3/pages/enterprise-software-infrastructure.json",
-      "sha256": "2ca7acb2672138eb9aaa384dc38a6eef3d3320dd0e1b312914c1bd5db6c649d4",
-      "bytes": 9021
+      "sha256": "69e0b8eb90f71d0c643a4ee2e0fc65bc68221c9ec4911e5b4eecff63f7bb7556",
+      "bytes": 9055
     },
     {
       "name": "api/v3/pages/enterprise-software-platform.json",
-      "sha256": "547eb3fa7e96bcfa95d3a780fca0a848f5ed5f1953aa4b653e1558ec93e3aaa8",
-      "bytes": 9111
+      "sha256": "eb1c8a78e377c682a0de8abc76859a3e4897a52c97c4b4d4e39410f739f57279",
+      "bytes": 9121
     },
     {
       "name": "api/v3/pages/enterprise-token-standards.json",
@@ -65160,8 +65165,8 @@
     },
     {
       "name": "api/v3/pages/event-driven-architecture.json",
-      "sha256": "46b8db65c7d75893c4d5335d2559926b9bcb5ffeb65d1c27910f016724189d80",
-      "bytes": 14881
+      "sha256": "19f06619df1f56f5bf1777a5e133f939b725ee4d70f1f1af4662758687c7d5ee",
+      "bytes": 14891
     },
     {
       "name": "api/v3/pages/event-emission.json",
@@ -65270,8 +65275,8 @@
     },
     {
       "name": "api/v3/pages/executable-code.json",
-      "sha256": "6cd2fcc5850fe78be2a07bede34059b55f48ed7f118d49d8bc7f7d7d94b5b893",
-      "bytes": 8793
+      "sha256": "e239592ee9761c7090393f43773f9ec246bf7410495a7cdceaa006c4e5245cf0",
+      "bytes": 8803
     },
     {
       "name": "api/v3/pages/execution-budget.json",
@@ -65435,8 +65440,8 @@
     },
     {
       "name": "api/v3/pages/exploratory-concepts-seed-space.json",
-      "sha256": "c63757e3e3062eab1039cbc128bdc7644f00bdefc22eb627cfb7a7db2d421bb7",
-      "bytes": 8968
+      "sha256": "125531d25583e97af7928061ef0d60b8b4340f714e7a045f8f44384cd25fef03",
+      "bytes": 8978
     },
     {
       "name": "api/v3/pages/exploratory-data-analysis.json",
@@ -65785,8 +65790,8 @@
     },
     {
       "name": "api/v3/pages/fan-out.json",
-      "sha256": "ddc9f149ab38bbba2b47dd0b17278d844ee4566c9084e59e1fde8e4a09e6a783",
-      "bytes": 9740
+      "sha256": "7baaba7567287ed34fc9bb64ca99aa6cfc52e3102630fa12d464e2e93d192735",
+      "bytes": 9774
     },
     {
       "name": "api/v3/pages/farcaster.json",
@@ -65795,8 +65800,8 @@
     },
     {
       "name": "api/v3/pages/fashion.json",
-      "sha256": "b70deeb1a1e27d6bec3464cf185dfbda9614570a7efd93f237370e1f1a33ee78",
-      "bytes": 34382
+      "sha256": "d53f5978e37dc028d68617b9c90d96efc1cdf4517a642c746eeace4708e23995",
+      "bytes": 34392
     },
     {
       "name": "api/v3/pages/fast-fourier-transform.json",
@@ -65825,8 +65830,8 @@
     },
     {
       "name": "api/v3/pages/fault-tolerance.json",
-      "sha256": "434d05f37f7f2e61662f3ef56e28548537745a808a0ab650f78305ddacf81ac6",
-      "bytes": 39104
+      "sha256": "35aef8204976a5678d7dcc3d5bb5b3e327516bc73164f3be11a7833e79ce6240",
+      "bytes": 39114
     },
     {
       "name": "api/v3/pages/fault-tree-analysis.json",
@@ -65990,8 +65995,8 @@
     },
     {
       "name": "api/v3/pages/feedback-loop.json",
-      "sha256": "49aff42f205dac4c0e0989595e5525aa82829b88b8ad437f0203d331a7a19c83",
-      "bytes": 38101
+      "sha256": "5f0aadd36ab5d2e646360bbdce96d41aa8fe12b76c3ce737ee2ba8239110b7c4",
+      "bytes": 38111
     },
     {
       "name": "api/v3/pages/feedback-mechanism.json",
@@ -66535,8 +66540,8 @@
     },
     {
       "name": "api/v3/pages/forensic-evidence-court-framework.json",
-      "sha256": "6e732a7b040e8eee49b844957414f378ff31a26a84a43b4b1998b3112d488289",
-      "bytes": 9162
+      "sha256": "5e5e5ff6c2a47bbe642c599c418740c15f66a084b74e62160179e8eef11b9403",
+      "bytes": 9172
     },
     {
       "name": "api/v3/pages/forensic-investigation.json",
@@ -66560,8 +66565,8 @@
     },
     {
       "name": "api/v3/pages/formal-language.json",
-      "sha256": "3d07362e1024000fac81a5c5c82062e73a54484531046d8a8f0afb5d29e9a043",
-      "bytes": 10665
+      "sha256": "a99410deca2fc9f77d52cbc4954a2c65ee31422e14a9a63d65788dd2753fe8bb",
+      "bytes": 10699
     },
     {
       "name": "api/v3/pages/formal-logic.json",
@@ -66570,23 +66575,23 @@
     },
     {
       "name": "api/v3/pages/formal-methods.json",
-      "sha256": "29473cf98fa6ceda734bb2a09efd68a599ce9d1f73826a6c1e04c4f5407b3340",
-      "bytes": 11205
+      "sha256": "1d76591d08e87ccfc9b58fae9c90109ce870c42fa7817df5cd6a5c2651a50593",
+      "bytes": 11215
     },
     {
       "name": "api/v3/pages/formal-proof.json",
-      "sha256": "d7f757fbb431cf5213eb3f3c65807b9ffcf5324b2a8b57b675db5e50c07e7ca7",
-      "bytes": 10121
+      "sha256": "280d3686a570dab212a23b852af949530098a5ab85566021a9f0d1ba96701083",
+      "bytes": 10131
     },
     {
       "name": "api/v3/pages/formal-specification.json",
-      "sha256": "b67b5e31ad113db3a3caa19d12c92e82929fe55200f9b190f5c3aef8eed7ed7f",
-      "bytes": 8934
+      "sha256": "61d9faa8b3ef309a7a540d64317ec1a98f6e9ca44342f800a32dc360d95d8a9c",
+      "bytes": 8944
     },
     {
       "name": "api/v3/pages/formal-verification.json",
-      "sha256": "18574ca5697c421f5d16dd7c600fa5d9bf46713b5416d5ad03ec111b2ab86fbb",
-      "bytes": 13653
+      "sha256": "cfe58a70ba9cfe8504a4213177ecb87b2742ed2be2941398adbe74cc0ec33d3b",
+      "bytes": 13663
     },
     {
       "name": "api/v3/pages/format-compliance.json",
@@ -66617,6 +66622,11 @@
       "name": "api/v3/pages/forward-chaining.json",
       "sha256": "fec82addf10d0aee0b3a733bf36716b1d457c3ae223381dfa6229a218121013c",
       "bytes": 9993
+    },
+    {
+      "name": "api/v3/pages/forward-deployed-engineering.json",
+      "sha256": "4474e10e90b2a490e6e286cb3dbe7c02ca1ba650e47320e2f67af54c4f6f2313",
+      "bytes": 11119
     },
     {
       "name": "api/v3/pages/forward-error-correction.json",
@@ -66755,8 +66765,8 @@
     },
     {
       "name": "api/v3/pages/free-software.json",
-      "sha256": "40daa02c194e1114026f5a6b39edea1fd7c48836bd029831feed2b7edfd0bef9",
-      "bytes": 9935
+      "sha256": "b6da7a6fda720806f4b91e881b5286abc0f7f1d2e2ffa85e2a758fde58fda7e1",
+      "bytes": 9945
     },
     {
       "name": "api/v3/pages/free-trade-zone.json",
@@ -67610,8 +67620,8 @@
     },
     {
       "name": "api/v3/pages/generative-ai-near-term-forecasts.json",
-      "sha256": "9150f30329c6b4f2022d3a268ea305bffe9bc267adbb24abc016a9060c071643",
-      "bytes": 9251
+      "sha256": "36af56d05c6118b793a4e3d70a5b3e4fed79b8d3f51d87e7a4129daf4c404835",
+      "bytes": 9261
     },
     {
       "name": "api/v3/pages/generative-ai-pipeline.json",
@@ -67930,8 +67940,8 @@
     },
     {
       "name": "api/v3/pages/git-hub-actions.json",
-      "sha256": "83c6f4c93db26631f60d267d4b1495c447ca4e18e3663dde9312da7a3ca90c5c",
-      "bytes": 11729
+      "sha256": "e7ce887e007a0e85ed07c9f9168eb288a7154bd167bc5330568e343af3c1af87",
+      "bytes": 11739
     },
     {
       "name": "api/v3/pages/git-mark.json",
@@ -68335,8 +68345,8 @@
     },
     {
       "name": "api/v3/pages/gradle.json",
-      "sha256": "76f4c4fab640cc0f39f4b7e679aaa79f58661d1e349b64056919e666c0dbe479",
-      "bytes": 8875
+      "sha256": "30576a401b5cb23457f3f6f15d6e21a634772165c133a7e1491596d5f68e83b5",
+      "bytes": 8885
     },
     {
       "name": "api/v3/pages/grammar-system.json",
@@ -68905,13 +68915,13 @@
     },
     {
       "name": "api/v3/pages/hardware-abstraction-layer.json",
-      "sha256": "5e39e4ab0c9f2d3cd0e5989b7658cab594694b5d99f30bcafe9dc4d560dddeee",
-      "bytes": 15467
+      "sha256": "001dfb5793c23c7612cefdf7a78f5dd977fe6412462c34ba85dba0df8cc72a4c",
+      "bytes": 15477
     },
     {
       "name": "api/v3/pages/hardware-abstraction.json",
-      "sha256": "dfd8d683d89d0bdef0e848b4eb13c2fd43591b35f3223e7648214d389b7cdc01",
-      "bytes": 14452
+      "sha256": "fb8d88cadc0c8afda675c54f7c59a1048da22e1955ec3494485be15f86911e7a",
+      "bytes": 14462
     },
     {
       "name": "api/v3/pages/hardware-acceleration.json",
@@ -69400,8 +69410,8 @@
     },
     {
       "name": "api/v3/pages/hook-system.json",
-      "sha256": "0d750ab1be6e2ce3fc29aeb5255c188add629a95924e0b20555cad733daba0ba",
-      "bytes": 12627
+      "sha256": "7aa4e830ce823d2e2c67339cb18ca59def1d5974187b627eb9e24cdf9a441f8a",
+      "bytes": 12661
     },
     {
       "name": "api/v3/pages/hookes-law.json",
@@ -71095,8 +71105,8 @@
     },
     {
       "name": "api/v3/pages/in-page-executable-notebook-pattern.json",
-      "sha256": "48de5e3bb9b4199719fb3238861fa3d0d30bd42305de6a31c990b065da1566f1",
-      "bytes": 9025
+      "sha256": "057e4f1e619e815ddc276446820c35a6ece2d5fd45c1fe1a8c097c7fd2af086f",
+      "bytes": 9035
     },
     {
       "name": "api/v3/pages/in-process-communication.json",
@@ -71205,8 +71215,8 @@
     },
     {
       "name": "api/v3/pages/indexing.json",
-      "sha256": "baad58df823321a9affe7a0ddf59ca4829377c4f6d0c2b252d6e3a520984ea0e",
-      "bytes": 10565
+      "sha256": "ed02c3b6f9dfde06a0b416e96454b0ce6830f8d443effa5bb22f25c32f9d775e",
+      "bytes": 10599
     },
     {
       "name": "api/v3/pages/indirect-procurement.json",
@@ -71830,13 +71840,13 @@
     },
     {
       "name": "api/v3/pages/integration-layer.json",
-      "sha256": "44d4387d1fb26001802c84432be042b784bff86c0cb8fb6793208e08f8536500",
-      "bytes": 10744
+      "sha256": "7bf576753315b48f4f1de0853ada27d193147639fe21cf647c53712a5364a9e4",
+      "bytes": 10754
     },
     {
       "name": "api/v3/pages/integration-testing.json",
-      "sha256": "1a92636559dfeedadf4ddc1e559ecb578430c0c3de2190641993a9d5d0958b2c",
-      "bytes": 9037
+      "sha256": "6528954c8a313d138d50c7e1d6079b6567ef4702c5cc561310ebc2a35987aa0d",
+      "bytes": 9047
     },
     {
       "name": "api/v3/pages/integrity-council-for-the-voluntary-carbon-market.json",
@@ -72070,8 +72080,8 @@
     },
     {
       "name": "api/v3/pages/interface-layer.json",
-      "sha256": "5f75f91c648978c3b44d8bd0f6a80d52a1afcc848c8bed7d2fc95bbb5fd7fa5c",
-      "bytes": 10079
+      "sha256": "a292c7c5eaff8accca779103b13ee956936e5eec366ab5396967c66270d37846",
+      "bytes": 10089
     },
     {
       "name": "api/v3/pages/interface-standards.json",
@@ -72305,8 +72315,8 @@
     },
     {
       "name": "api/v3/pages/intranet-evolution.json",
-      "sha256": "f7df3b6a288f37e493d4e8355d44dbb6bda52922af707d9c7b2e86491821ebb7",
-      "bytes": 8992
+      "sha256": "dcd9be851de2f30fc1d10d015bd79159f5700df7a2b2011854fd2bf706ca687b",
+      "bytes": 9026
     },
     {
       "name": "api/v3/pages/intrinsic-interpretability.json",
@@ -72615,8 +72625,8 @@
     },
     {
       "name": "api/v3/pages/json-rpc.json",
-      "sha256": "0ea8759db5661162f0756f80643f8024677d5c4cd6faeba75dd170d8b86c851e",
-      "bytes": 14892
+      "sha256": "e078aa72ec018c9b15bbb547ee84c3c410d96a35cfbb6ec2bc19ee9ae24d68c4",
+      "bytes": 14902
     },
     {
       "name": "api/v3/pages/json.json",
@@ -72825,8 +72835,8 @@
     },
     {
       "name": "api/v3/pages/kelly-drecourt-edtech-practitioner.json",
-      "sha256": "e07c6653983957e8c3135f0cf551dab251cf52a6247ccd3c32520eb9d8f85bc9",
-      "bytes": 8846
+      "sha256": "01a990fd1c21e05920588828ecc77ed22c917fecbe1f40ac6d9a5e8d3a8adfec",
+      "bytes": 8856
     },
     {
       "name": "api/v3/pages/keplerian-orbit.json",
@@ -73045,8 +73055,8 @@
     },
     {
       "name": "api/v3/pages/knowledge-graph-diagnostic-node.json",
-      "sha256": "21bf05fbe3754a34ca4e7d3d7cec081c2c6ae03be75cca24227d0397088848db",
-      "bytes": 9483
+      "sha256": "7c42c82ae606eb209d241447f49ca198277aea82e0710451aef498c07abe84ab",
+      "bytes": 9493
     },
     {
       "name": "api/v3/pages/knowledge-graph-embedding.json",
@@ -73055,13 +73065,13 @@
     },
     {
       "name": "api/v3/pages/knowledge-graph-kanban-board.json",
-      "sha256": "aa328cdf8fcb18bbf6ff7978723d7da5388332f52690b449586e56301c4176b3",
-      "bytes": 11395
+      "sha256": "7107f3fe2d03dc7da28373bfb6395427302d1df3f88b756e628d5fa00d238177",
+      "bytes": 11405
     },
     {
       "name": "api/v3/pages/knowledge-graph-presentation-session-artefact.json",
-      "sha256": "b62cbe3cdc8d66d6aab19edc94af2bd65259a787853ad5be1075cd5ec6eb33d5",
-      "bytes": 9572
+      "sha256": "da78584c9f0d48b595545142106186ca7ce178e99c25b034f4fc195500cb3c5c",
+      "bytes": 9582
     },
     {
       "name": "api/v3/pages/knowledge-graph-publication-classifier.json",
@@ -73070,8 +73080,8 @@
     },
     {
       "name": "api/v3/pages/knowledge-graph-style-guide.json",
-      "sha256": "00c283ebc967459b090986921edf7b6fc3c3f34361585f78c73412372e8d01df",
-      "bytes": 9376
+      "sha256": "bef50cdf57286990a0878978208a664f4852cac9175de6fbceca1463c89ff825",
+      "bytes": 9386
     },
     {
       "name": "api/v3/pages/knowledge-graph.json",
@@ -73235,8 +73245,8 @@
     },
     {
       "name": "api/v3/pages/llm-application-engineering.json",
-      "sha256": "181f3c1e1d667f0c2d8e4b1058b54bbf48efd3756d44f5e729f741788b53a775",
-      "bytes": 8765
+      "sha256": "1e8feb04f990e87b5d6e25fea91779dfe79d18bdbe70d478f49bbbb4f07b184c",
+      "bytes": 8775
     },
     {
       "name": "api/v3/pages/llm-application-framework.json",
@@ -73290,8 +73300,8 @@
     },
     {
       "name": "api/v3/pages/lsm-tree.json",
-      "sha256": "61dcea62c81fa13e797fe41adee0dcedc4cce5b03ee01a2a82f1c1cfc972dd0e",
-      "bytes": 9464
+      "sha256": "463b0a1353394a38e6cf8e168b75c96b7e3edfa92ce7004172091782ccd13d50",
+      "bytes": 9498
     },
     {
       "name": "api/v3/pages/lstm.json",
@@ -73405,8 +73415,8 @@
     },
     {
       "name": "api/v3/pages/landvaettir-generative-ai-art-research.json",
-      "sha256": "f5e40363c70d908b00707e44254d392219a6b4bb18fd3864c691fc92d19d19e4",
-      "bytes": 9234
+      "sha256": "9d912285a22e16f54ea5689f557a9c1e19c27dc6fd8ea14b45bc0bc028c3a39f",
+      "bytes": 9244
     },
     {
       "name": "api/v3/pages/lang-chain.json",
@@ -73660,13 +73670,13 @@
     },
     {
       "name": "api/v3/pages/layout-algorithm.json",
-      "sha256": "85599b1ade8d9368de75cd91e292e084efa95996722e19ecc345f33955d03524",
-      "bytes": 9028
+      "sha256": "f01fa723e2c447e4d0e4407c8edccfa7e4928c26f878029e006f9599df8a2ef0",
+      "bytes": 9038
     },
     {
       "name": "api/v3/pages/layout-engine.json",
-      "sha256": "e346dd5d944b5325c8a93f937875a56ee0e1a88ecd01ae0614fefbff120769ca",
-      "bytes": 8948
+      "sha256": "42e93690f40074d8747b9ad41e70f2fdacc3b74b54f2524df38625aee0926620",
+      "bytes": 8958
     },
     {
       "name": "api/v3/pages/lead-screw-actuator.json",
@@ -73995,13 +74005,13 @@
     },
     {
       "name": "api/v3/pages/lifecycle-hook.json",
-      "sha256": "840ea0c6b4e23dafbf3697d44d28689dc8f9d6ad896a2f840cdf5699b2f03f6c",
-      "bytes": 9794
+      "sha256": "5629260b03b65e46f18066fd1751df910b4134c6571ed8e2b5d82babff9690ba",
+      "bytes": 9828
     },
     {
       "name": "api/v3/pages/lifecycle-management.json",
-      "sha256": "e76f628b22936fc6e5f7b0cf1d6849a88c9ed94dae2f3da94ab58751d64a2151",
-      "bytes": 9462
+      "sha256": "4a537a327660919db87759c28aa61f3aab76d9d0e2fc98d75ac7b7c915cecfaf",
+      "bytes": 9472
     },
     {
       "name": "api/v3/pages/light-client-verification.json",
@@ -74470,8 +74480,8 @@
     },
     {
       "name": "api/v3/pages/log-seq-spring-thing.json",
-      "sha256": "d9cf24463e5e7860d966e93147654ef9e561a0be7a764ecf8fda16948aa8cb8b",
-      "bytes": 9097
+      "sha256": "08e602774415c98f1fc82f8d8cb257433fedf035175430c4f50264ee902817f4",
+      "bytes": 9107
     },
     {
       "name": "api/v3/pages/log-probability.json",
@@ -74900,8 +74910,8 @@
     },
     {
       "name": "api/v3/pages/machine-learning-software.json",
-      "sha256": "ce742f03c50eaf9b0e3385c317bd98bfeff14e78b490cba0a3553f8a8ac0f8c6",
-      "bytes": 11894
+      "sha256": "b88a1a03372827925110c3b08dc9711cb4455b373420758caf4b8e6ebcd8365c",
+      "bytes": 11904
     },
     {
       "name": "api/v3/pages/machine-learning-technique.json",
@@ -75170,8 +75180,8 @@
     },
     {
       "name": "api/v3/pages/markdown-diagramming-as-code-tool.json",
-      "sha256": "33c81ba167cfc72732866283be4585dcb7a270a9b0c530f0c9b56b6af0ccbefd",
-      "bytes": 9262
+      "sha256": "57d2ffb323130bcf6cf9bb51714f8c45d7053d53b708a48f6d1c91f166ed0051",
+      "bytes": 9272
     },
     {
       "name": "api/v3/pages/markdown.json",
@@ -75390,8 +75400,8 @@
     },
     {
       "name": "api/v3/pages/material-science.json",
-      "sha256": "a53b09c17224e6f6191d1f6bc67ecf2c7ced15b91cc2e2a52243cc8b2840906b",
-      "bytes": 12603
+      "sha256": "7368417d180700a2d2951ebcc19e3742cf745644098190b594ee79786646cd8b",
+      "bytes": 12613
     },
     {
       "name": "api/v3/pages/material-system.json",
@@ -75490,8 +75500,8 @@
     },
     {
       "name": "api/v3/pages/matplotlib-inline-visualisation-pattern.json",
-      "sha256": "0314b62dd6ee1cb9d171f64d9f1ecdfa93c39d5fe85a8bbdd9e40b911b9ee24f",
-      "bytes": 9186
+      "sha256": "9e4f2cbd2cbb094dbe3fbd72e2a690fb700983608ba2cfb4df004945282c7e91",
+      "bytes": 9196
     },
     {
       "name": "api/v3/pages/matrix-factorisation.json",
@@ -75900,8 +75910,8 @@
     },
     {
       "name": "api/v3/pages/mergeable-data-type.json",
-      "sha256": "5854f3f9a845a2a05b7dd449d42b48c7267db203dd760fb8a314b6e34d230d55",
-      "bytes": 9517
+      "sha256": "42b6f5926f8dd87ed62f0837927997db1a26794550829324f0c1d5eb2853154a",
+      "bytes": 9551
     },
     {
       "name": "api/v3/pages/meridian.json",
@@ -76700,8 +76710,8 @@
     },
     {
       "name": "api/v3/pages/model-checking.json",
-      "sha256": "9a544be6cd2e4fec0e80e339fa46ac6891c3e21532c76c728fcb8575653f3bdb",
-      "bytes": 11530
+      "sha256": "15e6bece5ad1d7f756ffcc2c9c3573450d0c567a83ac7e2f197c592703e61d7c",
+      "bytes": 11540
     },
     {
       "name": "api/v3/pages/model-collapse.json",
@@ -77090,8 +77100,8 @@
     },
     {
       "name": "api/v3/pages/monotone-data-structure.json",
-      "sha256": "d1b8d61ae8be23bc94e6585780cd84e5d7671ff9a993f82b82c56f3677946f2c",
-      "bytes": 9520
+      "sha256": "eed499efeeac2c7ff2ca1e0c3f37dd0b6cb18447a750a5c3e8e52973f36ba0d7",
+      "bytes": 9554
     },
     {
       "name": "api/v3/pages/monte-carlo-integration.json",
@@ -77435,8 +77445,8 @@
     },
     {
       "name": "api/v3/pages/multi-viewpoint-immersive-research-platform.json",
-      "sha256": "4ac14fcef8e308497699405c1c41e19e1b94fa209cdf604c88b1ad45e9a467cf",
-      "bytes": 9362
+      "sha256": "caf9f7bc5eb6addc8a95bbcd994eb6aa89ae6ee69e0d2120ef8cf9f3f1ba7c8d",
+      "bytes": 9372
     },
     {
       "name": "api/v3/pages/multi-constellation-gnss.json",
@@ -78475,8 +78485,8 @@
     },
     {
       "name": "api/v3/pages/node-graph-visual-programming-interface.json",
-      "sha256": "4de7cf6e4a1c47da54c126ee31de83e42e90291a95da19418017f37fbb033114",
-      "bytes": 9397
+      "sha256": "8424d3787a6396b91d5715da75f68d93822c1b85741b4433bb63cf80ce359c92",
+      "bytes": 9407
     },
     {
       "name": "api/v3/pages/node-independent-validation-pbft.json",
@@ -78605,8 +78615,8 @@
     },
     {
       "name": "api/v3/pages/non-functional-requirement.json",
-      "sha256": "8dbb70892cd7464b782ce51811de5ab56e33868118cdde3f5dfa645aa3d15eea",
-      "bytes": 9693
+      "sha256": "9b587975bce9b8ee02227de4a3cd707456f3d325a7bd0afd65a43736b005860e",
+      "bytes": 9703
     },
     {
       "name": "api/v3/pages/non-monotonic-reasoning.json",
@@ -78615,8 +78625,8 @@
     },
     {
       "name": "api/v3/pages/non-reductive-property.json",
-      "sha256": "733ffcce69016cbc3a95d4975b2f515cfbfc7bfc20589919ac2fed27f283fff1",
-      "bytes": 9339
+      "sha256": "fe17eb85b2dbff41f339cac446acd8b7d1f895359197df9a67d04dcca5817cfd",
+      "bytes": 9373
     },
     {
       "name": "api/v3/pages/non-repudiation.json",
@@ -78960,8 +78970,8 @@
     },
     {
       "name": "api/v3/pages/observability.json",
-      "sha256": "18c922302f7afb7a8594bce870125ee8a01fe3e6c6bc6fe6d82594fd4b463087",
-      "bytes": 14964
+      "sha256": "d22aa5e428e811d233f05de6027f36719b261557dd6b7ab780ca123650a70c3e",
+      "bytes": 15069
     },
     {
       "name": "api/v3/pages/observation-campaign.json",
@@ -79290,8 +79300,8 @@
     },
     {
       "name": "api/v3/pages/ontology-definition.json",
-      "sha256": "bb1b0bda5e4ddd305f372256c982c29c1f9c03d8f3640f397811cdb486844eb9",
-      "bytes": 9899
+      "sha256": "8c65e9f80dff070bf31ba5f296072899f9b655f12e966f1c547f8fde26515187",
+      "bytes": 9909
     },
     {
       "name": "api/v3/pages/ontology-engineering.json",
@@ -79305,8 +79315,8 @@
     },
     {
       "name": "api/v3/pages/ontology-property-definitions.json",
-      "sha256": "ab2aedf23b9261cf426420d33422a81eff40684d8c15353859bc16b98a745991",
-      "bytes": 12279
+      "sha256": "1cea9b1a2b74aae34d1609da11e45cdb6108f96808b6f5bbb6dcaa0c01a9b206",
+      "bytes": 12289
     },
     {
       "name": "api/v3/pages/ontology-structure.json",
@@ -79440,18 +79450,18 @@
     },
     {
       "name": "api/v3/pages/open-source-development.json",
-      "sha256": "956dce3dc0a5f545b08132bef5eba08d0fb309ba33d8b909fee7293a9b2e0101",
-      "bytes": 13386
+      "sha256": "422746bf04ff3b04c18909b5d7be276b543ac14d94e3f7960b67dbfad5a65a75",
+      "bytes": 13396
     },
     {
       "name": "api/v3/pages/open-source-digital-painting-application.json",
-      "sha256": "65bcc66c450f2213b36d38088b23c8cdf1d40565ccda00b19496170947ce41a7",
-      "bytes": 9508
+      "sha256": "13365134b1e7fcfeed1d407c72081eaee766261948c60d7535eca276f2f0deec",
+      "bytes": 9518
     },
     {
       "name": "api/v3/pages/open-source-framework.json",
-      "sha256": "8e3e1230f110c5b96be8d3aeb3ace8bed17d49dc109b51e1c6453d8ee6b5aada",
-      "bytes": 9447
+      "sha256": "1ae07f18ca1887718ae35cba5854c9872c6b5fb4b9c2e3e5cbd7e1ec429626de",
+      "bytes": 9457
     },
     {
       "name": "api/v3/pages/open-source-governance.json",
@@ -79485,13 +79495,13 @@
     },
     {
       "name": "api/v3/pages/open-source-software.json",
-      "sha256": "74f89c1af2c503ec2376d170c7d14caa7a4d47ff567d5c1a5d8fcdd4e7b985f3",
-      "bytes": 13370
+      "sha256": "d1fd4ad7a3b00615fac9cdb2d694bcc60e191fa0551e41c5d380fb1bde2bfaab",
+      "bytes": 13380
     },
     {
       "name": "api/v3/pages/open-source-sustainability.json",
-      "sha256": "fd360c29350b5ac16dd4a4e8827c66256b8a3e2d69401b42b6da8f96c1ba618f",
-      "bytes": 11583
+      "sha256": "96455c97f083f115073c7d46256ed2e88159a86bbc3bb88be901e3f876be6af3",
+      "bytes": 11593
     },
     {
       "name": "api/v3/pages/open-source.json",
@@ -79530,8 +79540,8 @@
     },
     {
       "name": "api/v3/pages/open-source-ai.json",
-      "sha256": "c3f715d3ea138c01f3cf968e18b2986f429fa3cc8fd5ac5836a2d89b9d9dc20e",
-      "bytes": 14936
+      "sha256": "3e6680edc8043d49ee0502b0252028597cfc2b4215a0299cd25c8c3fc4a9dda0",
+      "bytes": 14946
     },
     {
       "name": "api/v3/pages/open-source-intelligence.json",
@@ -80065,8 +80075,8 @@
     },
     {
       "name": "api/v3/pages/organisational-pattern.json",
-      "sha256": "6b22f2da0f51086927ccf4b6ea0b36371062c25d21d8114ae6f8f40bd0a99353",
-      "bytes": 8837
+      "sha256": "551c77485a16b869f2cc284a8c91bbc16f2704c25e269efe55ed51e97eb1056e",
+      "bytes": 8847
     },
     {
       "name": "api/v3/pages/organisational-resilience.json",
@@ -80075,8 +80085,8 @@
     },
     {
       "name": "api/v3/pages/organisational-software.json",
-      "sha256": "5dc92d3a1bd6e4df55a589690dc4977601861f59a83979c80eea48498f6eb1a8",
-      "bytes": 8904
+      "sha256": "272b07675f4e50d0098e95ce0fd332add7e2257ffbfa0b21a43d839aa89214b4",
+      "bytes": 8914
     },
     {
       "name": "api/v3/pages/organisational-theory.json",
@@ -80085,8 +80095,8 @@
     },
     {
       "name": "api/v3/pages/organizational-change.json",
-      "sha256": "a062b27b8c686496d13bb6c633bf7bd16a0098aafeec9b5b8bba67b2e4efbf22",
-      "bytes": 9262
+      "sha256": "ab30b585c5cae0b6070dba7669ee1b1614c6627aa47be76136e074f2c003b61a",
+      "bytes": 9272
     },
     {
       "name": "api/v3/pages/origin-server.json",
@@ -80670,8 +80680,8 @@
     },
     {
       "name": "api/v3/pages/pay-to-public-key-hash.json",
-      "sha256": "3ec1ffbe9c0836700aa57b9999c5fc40cb86795b99b86c3f2a701fd009a8f44d",
-      "bytes": 11332
+      "sha256": "5cb073f1397f3546c2049186278cb62e191a5a368a22d229cfd55fcc8e0c7060",
+      "bytes": 11342
     },
     {
       "name": "api/v3/pages/pay-per-request.json",
@@ -80680,8 +80690,8 @@
     },
     {
       "name": "api/v3/pages/pay-to-script-hash.json",
-      "sha256": "23851c09b1c17aa2790e6bda07cafd8bfa6c37d95309b733b55e51c5d1ff9d96",
-      "bytes": 11441
+      "sha256": "9ed2b9c5b794dba2bce5419df8f41c43dc57c0e72877ea452e95bd59da12ad95",
+      "bytes": 11451
     },
     {
       "name": "api/v3/pages/pay-pal.json",
@@ -81155,8 +81165,8 @@
     },
     {
       "name": "api/v3/pages/phase-transition.json",
-      "sha256": "08b7efd223a05696f9ec1f78ea9949456ed4433df4448808c78a4e78a19454d4",
-      "bytes": 11205
+      "sha256": "2b33d6e88665f7a1291b88aae1789aae4e08a20bd03a71d0405bb9f6157ae753",
+      "bytes": 11239
     },
     {
       "name": "api/v3/pages/phase-unwrapping.json",
@@ -81505,8 +81515,8 @@
     },
     {
       "name": "api/v3/pages/platform-decay.json",
-      "sha256": "997d20a585d5991940c6c6984f74f26063ae4c58f7ebf07d6c56b8ad73ef9214",
-      "bytes": 9318
+      "sha256": "9ab33b70835da255c8deae6a848ea750f1ae3184a890818044a90a4855854ca8",
+      "bytes": 9328
     },
     {
       "name": "api/v3/pages/platform-economy.json",
@@ -81540,8 +81550,8 @@
     },
     {
       "name": "api/v3/pages/platform-middleware.json",
-      "sha256": "463f9e96be86cf911f8839472c51058f279a1a6e43ed670030e79ccbe495062d",
-      "bytes": 10342
+      "sha256": "5c23acb0d07dacd549f963afb20a3eac56bede625b535c1271cf29031947bde1",
+      "bytes": 10352
     },
     {
       "name": "api/v3/pages/platform-service.json",
@@ -81580,13 +81590,13 @@
     },
     {
       "name": "api/v3/pages/player-two-platform-implementation.json",
-      "sha256": "db136b9061603d29ef5335ce22bfc7522c971f6a431338f0e76a551edc786be6",
-      "bytes": 9304
+      "sha256": "7c1948498c88e4a20681538660d79f088ed9bf7e8b7e6fca251126fa58ed6037",
+      "bytes": 9314
     },
     {
       "name": "api/v3/pages/player-two.json",
-      "sha256": "759d46a82b2402eb1b0f31e07dfbd63199578c6ab2d0e5f134cc53431c40566e",
-      "bytes": 11694
+      "sha256": "d7cb720c687cef90da5f0180e39710c284e92018a4bbf1f1c90e1a26d5e5ba8b",
+      "bytes": 11704
     },
     {
       "name": "api/v3/pages/plot.json",
@@ -81850,8 +81860,8 @@
     },
     {
       "name": "api/v3/pages/portable-document-format-standard.json",
-      "sha256": "9c476f86ce76947c73ab295467dc59e1bfa2a94145c0ab0ced7d8b9f3877ab00",
-      "bytes": 9422
+      "sha256": "8aabf943d845c7163e444a519865281ea186effe4124e4fbf66934c72cbeaa73",
+      "bytes": 9432
     },
     {
       "name": "api/v3/pages/portable-execution-environment.json",
@@ -82060,13 +82070,13 @@
     },
     {
       "name": "api/v3/pages/practitioner-learning-roadmap-backlog.json",
-      "sha256": "4b24f13fe1c17ad8bf5298f3119d0883ede175061beb99fa8b53e79bbf85314e",
-      "bytes": 9330
+      "sha256": "be3ffb57d520c06f66a8916fa90ea5d2abf6c39468c5587a2e42312d58637bfd",
+      "bytes": 9340
     },
     {
       "name": "api/v3/pages/practitioner-workflow-optimisation-heuristics.json",
-      "sha256": "33b6bf19110516debad0d281d574b605db3cb76a868583deaa9ea470f5852d76",
-      "bytes": 9364
+      "sha256": "d8f316cf7b21c47362ba2c6c3224e54570df6346fd9f94076f21638ec3b5a5a8",
+      "bytes": 9374
     },
     {
       "name": "api/v3/pages/pragmatics.json",
@@ -82240,8 +82250,8 @@
     },
     {
       "name": "api/v3/pages/presentation-concluding-synthesis-slide.json",
-      "sha256": "1095bb6091051ba694b3ad3f2ce21396baae39bcebc2d31716d078956b2b4bc9",
-      "bytes": 8995
+      "sha256": "72f0ab249b885b9dcb7cf205951c7c2eb12c62378b2714d818f43ffa3a2dd50b",
+      "bytes": 9005
     },
     {
       "name": "api/v3/pages/presentation-exchange.json",
@@ -82250,8 +82260,8 @@
     },
     {
       "name": "api/v3/pages/presentation-layer.json",
-      "sha256": "4e33afa1796152dc3a9bd673b3644bfa61a15888a0338ed1ba94bf40087c8bcb",
-      "bytes": 10545
+      "sha256": "e55a346532077a5315d8364e6212188034694fd4b50f4f4eae209fdb7ccc22fe",
+      "bytes": 10555
     },
     {
       "name": "api/v3/pages/preservation-standards.json",
@@ -82330,13 +82340,13 @@
     },
     {
       "name": "api/v3/pages/priority-queue.json",
-      "sha256": "e42cb3e4fc3aa7f590906017f1a73afde0b259e7dc89a834b14bb1d9636d2145",
-      "bytes": 11012
+      "sha256": "88b7144ef4910a2e79c817251506713985264d16f5da1b56cad78bc3bd615c84",
+      "bytes": 11046
     },
     {
       "name": "api/v3/pages/priority-scheduling.json",
-      "sha256": "63c88343c7b607eebcfa4c90278c7676e466abad39c9bf733e8aae736c65ac28",
-      "bytes": 10072
+      "sha256": "8fdd812575459db093b86325d1c4632db36291f1ea3dfc7f7ba7fe4f60c2cc42",
+      "bytes": 10082
     },
     {
       "name": "api/v3/pages/privacy-architecture.json",
@@ -82710,8 +82720,8 @@
     },
     {
       "name": "api/v3/pages/process-layer.json",
-      "sha256": "4e40c118cd26e7ac1a52486ddd05f622e2d85a529bd26717c089748efe20e02d",
-      "bytes": 9938
+      "sha256": "64c1a7844701ae14b0a56017dda997204dc2c216b90b0b6b3c1fa0f4c43a57e3",
+      "bytes": 9948
     },
     {
       "name": "api/v3/pages/process-mining.json",
@@ -82795,8 +82805,8 @@
     },
     {
       "name": "api/v3/pages/product-management.json",
-      "sha256": "ec0e92e80c759434b12243d3cc5559f91ab47e60f4d928c403863a84b472986e",
-      "bytes": 10580
+      "sha256": "d4866167a4933471d3e381b986d479f0a1e6900b7f471d27e479e8617e79000c",
+      "bytes": 10685
     },
     {
       "name": "api/v3/pages/product-provenance.json",
@@ -82935,8 +82945,8 @@
     },
     {
       "name": "api/v3/pages/programming-language.json",
-      "sha256": "5ca2cb886fabb05abb41ef831001a7ea835a813061e35d36e247e4c85264ec3f",
-      "bytes": 11530
+      "sha256": "8083e4e60cc5d7488f6288dbd5ff53ba542cbe4bf8c0bd74a9cdbd4117d2e5cb",
+      "bytes": 11540
     },
     {
       "name": "api/v3/pages/programming-paradigm.json",
@@ -83025,8 +83035,8 @@
     },
     {
       "name": "api/v3/pages/prompt-engineering-reference-library.json",
-      "sha256": "167e10140c3c162f0653aa05b851a1f4336e6ebb45fe1245757876c7956950c9",
-      "bytes": 10961
+      "sha256": "a5b1bb791fdf0740dac07d781061b8e497f47b0f2378ee96d13fea4d2f2a0822",
+      "bytes": 10971
     },
     {
       "name": "api/v3/pages/prompt-engineering.json",
@@ -83150,13 +83160,13 @@
     },
     {
       "name": "api/v3/pages/property-schema.json",
-      "sha256": "5478d9d1c74bf532c98b7d883bb4fa8e092bbf0b877a1458c9e7e6b16f7240ea",
-      "bytes": 9348
+      "sha256": "9ec1c7dcb1d18db14feb084d0579ead4465a98929e4027f89d945dbf12e6f153",
+      "bytes": 9358
     },
     {
       "name": "api/v3/pages/property-system.json",
-      "sha256": "216ac2db3f0db2a97b23cd833aaeecbbab319e7025c745237f20d46f42a9b6b8",
-      "bytes": 9246
+      "sha256": "268cfef30edc3b31006a0afc770d90586e0a500f5e4492920e08c4e8ff1909a4",
+      "bytes": 9256
     },
     {
       "name": "api/v3/pages/property.json",
@@ -83440,8 +83450,8 @@
     },
     {
       "name": "api/v3/pages/proxy-pattern.json",
-      "sha256": "310569a0fb23e60ded42b6dde723778c48d2780b9c35970f8f9ad098656a8719",
-      "bytes": 10232
+      "sha256": "97f6a7179795bb5e04523e5521c925cfa027b7073538c5706bd27c0fb3d1a380",
+      "bytes": 10266
     },
     {
       "name": "api/v3/pages/prudential-regulation-authority.json",
@@ -83485,8 +83495,8 @@
     },
     {
       "name": "api/v3/pages/psychological-phenomenon.json",
-      "sha256": "a80ce8f4915bfa8e49ef071b207bbe0fb2a235382cb283f546718356b244640b",
-      "bytes": 10040
+      "sha256": "c93cf02035e537ab22fcde3faeb37a5175c56411740971fcd2100f0fcc2b662b",
+      "bytes": 10050
     },
     {
       "name": "api/v3/pages/psychological-research.json",
@@ -83575,13 +83585,13 @@
     },
     {
       "name": "api/v3/pages/publish-subscribe-pattern.json",
-      "sha256": "947fab396e44e4032a4f3b7e6d597f94b9beb3697625ded23a1ec913e7224d69",
-      "bytes": 12192
+      "sha256": "4921cbbec9e2b26b21991e4007f404bf07cf23b7ff83eeb2ed3ff2f47b714912",
+      "bytes": 12202
     },
     {
       "name": "api/v3/pages/pull-request.json",
-      "sha256": "c03c486620addf6bfd5ff0cc3c2a8bd7a10be2053ba85f5feefe9ce7e8f42dd5",
-      "bytes": 11296
+      "sha256": "21cd8a022e6805dd36e0f5f705ce5c6c8919d37fa18ca4aead2e782c9e979f01",
+      "bytes": 11324
     },
     {
       "name": "api/v3/pages/pulsar.json",
@@ -83630,8 +83640,8 @@
     },
     {
       "name": "api/v3/pages/pytorch-ecosystem-project.json",
-      "sha256": "37f4ee3a1a3b7521dad0a2d0b831011df12aadaf74fe156a993d7892561f8fc5",
-      "bytes": 12531
+      "sha256": "d5103837bfdcf3b99a9568189cd377767c4fe999c8332afb52004a9c8c4242df",
+      "bytes": 12541
     },
     {
       "name": "api/v3/pages/py-torch.json",
@@ -83640,8 +83650,8 @@
     },
     {
       "name": "api/v3/pages/pyodide-knowledge-graph-node-enumerator.json",
-      "sha256": "6a2951c996b55f53a4139d01d6933882ef5f632f4c4feab8056f74b068e24485",
-      "bytes": 9333
+      "sha256": "d7c9721150174b4a099e7591aa9e8c4534c7fe83dd5a4d65eaff85f43e088a92",
+      "bytes": 9343
     },
     {
       "name": "api/v3/pages/pyodide-rag-corpus-builder-script.json",
@@ -83665,13 +83675,13 @@
     },
     {
       "name": "api/v3/pages/python-sample1.json",
-      "sha256": "5e4958b5b02c36c22664377af83811249b55086cf7d8bdc61dd4acd8418316af",
-      "bytes": 9317
+      "sha256": "0f4cf87cb9137b398976970f6e2612df494904cbe66ac4b70ff0fa96e02e4654",
+      "bytes": 9327
     },
     {
       "name": "api/v3/pages/python-sample2.json",
-      "sha256": "cf5cdab3ea5ef140b5d852ed2b2f2a348de46515fdeab891f807c5f9fb251fd0",
-      "bytes": 8994
+      "sha256": "975b3d6f67b6ef856a15561c56c0a5019d16a70eaaf17c95c98298b97ba791e2",
+      "bytes": 9004
     },
     {
       "name": "api/v3/pages/python.json",
@@ -83750,8 +83760,8 @@
     },
     {
       "name": "api/v3/pages/quality-assurance.json",
-      "sha256": "a909e1d43e36bdad858c7e4ecaeb19b0eabeae52c21d9737adf9b579b5e34bf6",
-      "bytes": 13345
+      "sha256": "308eb893a38221a7391a2c3d3c40e643cb5549e6ba73937e82810ded94c34a85",
+      "bytes": 13349
     },
     {
       "name": "api/v3/pages/quality-attribute.json",
@@ -84025,8 +84035,8 @@
     },
     {
       "name": "api/v3/pages/rest-api.json",
-      "sha256": "ce77ea90bdde406b35e7525d9b5e2eaba6302786d7c374c6d99c7c8b38c9c041",
-      "bytes": 13520
+      "sha256": "e6bb46c51ebe660197addf9954a4d051b2fe07dd5ace8a61a69c8988eb83d7dc",
+      "bytes": 13530
     },
     {
       "name": "api/v3/pages/rest.json",
@@ -84040,8 +84050,8 @@
     },
     {
       "name": "api/v3/pages/rfc-2119-should-normative-keyword.json",
-      "sha256": "5adc4bd189306aaa687f561b7659a3b7f4758d6b90026db5f375f06beecd170b",
-      "bytes": 9232
+      "sha256": "2221b1cb40267469915241dc17a8500ec4327657d2661eff032521fb076a264a",
+      "bytes": 9242
     },
     {
       "name": "api/v3/pages/rfc-5280.json",
@@ -84395,8 +84405,8 @@
     },
     {
       "name": "api/v3/pages/rapid-prototyping.json",
-      "sha256": "096123aee2e1c649c5e2a6beb48500b024e63bb2307a6ea656b1f30255769d93",
-      "bytes": 8985
+      "sha256": "188c8360af71f2e0c110f89ea2ac04d8aa4a0a82a18f937a588d7c2efe91e061",
+      "bytes": 9090
     },
     {
       "name": "api/v3/pages/rapidly-exploring-random-tree.json",
@@ -84500,8 +84510,8 @@
     },
     {
       "name": "api/v3/pages/reactive-systems.json",
-      "sha256": "ab2174b9021446205d9b27b2af7f17f2ea76c082d8e0574ed1f79c41c4a5695d",
-      "bytes": 12649
+      "sha256": "de8d8f5300bb8d3ba9ed092f52ec519fa59ee9f0119862f47601e00a45be094a",
+      "bytes": 12659
     },
     {
       "name": "api/v3/pages/read-receipts.json",
@@ -84945,8 +84955,8 @@
     },
     {
       "name": "api/v3/pages/refactoring.json",
-      "sha256": "7705f1fece7b3506d6ed2802c405b8e4f26fe6c6cff006f633f7af4672d13a20",
-      "bytes": 10115
+      "sha256": "0ec38e78ef204dd4f286e38f9dc6888b0efede379f8f96267fe6587c5b6874cc",
+      "bytes": 10135
     },
     {
       "name": "api/v3/pages/reference-architecture.json",
@@ -85250,8 +85260,8 @@
     },
     {
       "name": "api/v3/pages/release-engineering.json",
-      "sha256": "ea050dd5ff079f10ce04c40960c9f06dcdf0eeb0d7f31f7317c5c8c1d82b3cc6",
-      "bytes": 8804
+      "sha256": "6aa31ff78ac142e17d20a8e645b49ecffe78a58e3d7d0b85d46f674baa0b9283",
+      "bytes": 8814
     },
     {
       "name": "api/v3/pages/relevance-ranking.json",
@@ -85365,8 +85375,8 @@
     },
     {
       "name": "api/v3/pages/remote-work.json",
-      "sha256": "2f5b6a50e1737a03b91af17b5633d8a58719e167ddfe1731b86cd5db5684a1d5",
-      "bytes": 12990
+      "sha256": "1f26e4019511cf699ce0ce4cb61ced46bc50271cb974a300844f392c11435bd3",
+      "bytes": 13024
     },
     {
       "name": "api/v3/pages/remotely-operated-vehicle-rov.json",
@@ -85560,8 +85570,8 @@
     },
     {
       "name": "api/v3/pages/requirements-engineering.json",
-      "sha256": "e84c0ef8cefac1f375cd129f7f56e044ebe3fe882e9ebcd90399f25ddc8d411d",
-      "bytes": 10287
+      "sha256": "58f7aaed65375699119556aec32d367d3b70fa3b5e489819295232effcedef35",
+      "bytes": 10402
     },
     {
       "name": "api/v3/pages/reranking.json",
@@ -85660,8 +85670,8 @@
     },
     {
       "name": "api/v3/pages/resilience.json",
-      "sha256": "8fe732de7a2cf2e15ce365b99d00ac53993d2770bd42ec1e74d8fd0718399bf5",
-      "bytes": 12701
+      "sha256": "ed0817a0acf97757489755d1a971afba907005beb4cae8b8298e70d2006c6324",
+      "bytes": 12711
     },
     {
       "name": "api/v3/pages/resistojet.json",
@@ -85805,8 +85815,8 @@
     },
     {
       "name": "api/v3/pages/reusable-content-template-scaffolds.json",
-      "sha256": "03e3e0f1f2bbda623223284b14c97d5952700b7bbd0c2ddd01aa94fe698ddf38",
-      "bytes": 9188
+      "sha256": "27ce5f903bcddb833966ec2e4316c167d67adeacb9db13f71b6f631053630f58",
+      "bytes": 9198
     },
     {
       "name": "api/v3/pages/revenue-distribution.json",
@@ -85975,8 +85985,8 @@
     },
     {
       "name": "api/v3/pages/risk-assessment-engine.json",
-      "sha256": "d7099bfe621ed49a81a8f6f2ce70cd46a8dae9bc49ab8ae1d7b9382fab01a552",
-      "bytes": 8986
+      "sha256": "6868db8280e4d05e1cf54ce4ff46ddc9aabc67d2f0f319e235754d4a53b7c304",
+      "bytes": 8996
     },
     {
       "name": "api/v3/pages/risk-assessment-matrix.json",
@@ -85990,8 +86000,8 @@
     },
     {
       "name": "api/v3/pages/risk-assessment.json",
-      "sha256": "ff672f65088502d31fd7cc027dc88a38fade3b36b450f71c433d964dea677e81",
-      "bytes": 33239
+      "sha256": "e688531df272db9be10c0f30a1620ac1b07f696a429703dad9ad06afad8ba3b0",
+      "bytes": 33249
     },
     {
       "name": "api/v3/pages/risk-based-regulation.json",
@@ -86005,8 +86015,8 @@
     },
     {
       "name": "api/v3/pages/risk-intensity-heatmap.json",
-      "sha256": "bdda55fe050c0b593a29e1e53d36a17411f4da4c6a6b4c2c72fb9ca47a76502d",
-      "bytes": 9811
+      "sha256": "4a8d6a8cfc27a75b464c1c40cbf1620914feab895717727fd13a1ad3670d54a8",
+      "bytes": 9821
     },
     {
       "name": "api/v3/pages/risk-management-framework.json",
@@ -86080,8 +86090,8 @@
     },
     {
       "name": "api/v3/pages/robin-hanson-ai-sceptic-economist.json",
-      "sha256": "5b7b071e62a75f201cf8cf82e00c9971f74c728cd5078f4719258494d409ca91",
-      "bytes": 9404
+      "sha256": "3da393b964c3a051c8c2cc1f4e0da2c0085dc78e364b34c8adb210f3613ffaa2",
+      "bytes": 9414
     },
     {
       "name": "api/v3/pages/roblox.json",
@@ -86440,8 +86450,8 @@
     },
     {
       "name": "api/v3/pages/routing-table.json",
-      "sha256": "f635f04df2838ddf60bc85918df33e9d9f5e4807f9c7fd1dd053bc546b3f18d7",
-      "bytes": 10828
+      "sha256": "1618f0eb9d4a25bc031381c2a29f089adece1ec49fa5b768e78b75499c876f23",
+      "bytes": 10862
     },
     {
       "name": "api/v3/pages/routing.json",
@@ -86700,8 +86710,8 @@
     },
     {
       "name": "api/v3/pages/soap.json",
-      "sha256": "58fea0a091a2270fa0a088539b789c448829183188d5ae534680869d92c5249c",
-      "bytes": 10229
+      "sha256": "ecd08bc795ec5931d4d1a61da30c696238be9b180c65aca7a002148c1f976c14",
+      "bytes": 10239
     },
     {
       "name": "api/v3/pages/soar.json",
@@ -87175,8 +87185,8 @@
     },
     {
       "name": "api/v3/pages/scalability-pattern.json",
-      "sha256": "7877341b946113091adf40c632742cfa2971b8c0224f04ac25f960ff90623b08",
-      "bytes": 9354
+      "sha256": "6c61d4823278a00da822e004a8aabe32892e3934873d4bb70371d105f9fc85af",
+      "bytes": 9364
     },
     {
       "name": "api/v3/pages/scalability-solutions.json",
@@ -87185,8 +87195,8 @@
     },
     {
       "name": "api/v3/pages/scalability.json",
-      "sha256": "d376380a00060bfac2c03d1d4d55aa180942d49801ffe27954597e1ff202c773",
-      "bytes": 14105
+      "sha256": "f73b4563c1cfec68102293eae5f7a87b8b9456a686cbd686b71bde570db70db8",
+      "bytes": 14115
     },
     {
       "name": "api/v3/pages/scalable-architecture.json",
@@ -87345,8 +87355,8 @@
     },
     {
       "name": "api/v3/pages/scholarly-manuscript-composition-process.json",
-      "sha256": "014303a8c811e52f4616bbdaa06e1f065fe4076b31edca0c4dda47f8a4731246",
-      "bytes": 9293
+      "sha256": "00cc85f25c3b06fe263ae5c1abf99572b54840e708300aee6ed79186c12b0835",
+      "bytes": 9303
     },
     {
       "name": "api/v3/pages/science-based-targets.json",
@@ -87480,8 +87490,8 @@
     },
     {
       "name": "api/v3/pages/scripting-language.json",
-      "sha256": "5a55fa6c2a9215ad3f365e4f0550f022e62f8aed7288f82e136ea9b36b5cafea",
-      "bytes": 9141
+      "sha256": "e1e1c2a954b7771f132338fb18f15b83fe3d28b33c9bbf0b0f24fab1bf8da46f",
+      "bytes": 9151
     },
     {
       "name": "api/v3/pages/scroll.json",
@@ -87725,8 +87735,8 @@
     },
     {
       "name": "api/v3/pages/security-engineering.json",
-      "sha256": "6408d339c7f75548dbc2f9340525a16aafb9b3d7d4b49cf5333e0801c179ce26",
-      "bytes": 10519
+      "sha256": "8708912646348bcf8ada765db92ba309d12efb032ca52e14506862f43a544d62",
+      "bytes": 10529
     },
     {
       "name": "api/v3/pages/security-framework.json",
@@ -87905,8 +87915,8 @@
     },
     {
       "name": "api/v3/pages/self-organisation.json",
-      "sha256": "dde97d4a53042dff383fee5307f30e5a0c7fd8af7a8ddedeecb2dc9268c130a4",
-      "bytes": 10186
+      "sha256": "8f0f9bcafb80ebe674b2bd39165d65fdeca66c6e32aa92a620302420defe8484",
+      "bytes": 10214
     },
     {
       "name": "api/v3/pages/self-organised-criticality.json",
@@ -87915,8 +87925,8 @@
     },
     {
       "name": "api/v3/pages/self-organising-systems.json",
-      "sha256": "bc01408b1fbbc1239351ed060909a898189ce816d1b528438d2655c19ea24cb3",
-      "bytes": 9596
+      "sha256": "d27730eb32bf7b3a1b69d85841db2f8a919f808ce8fb99c68de992a6bb59c537",
+      "bytes": 9630
     },
     {
       "name": "api/v3/pages/self-paced-learning.json",
@@ -88190,8 +88200,8 @@
     },
     {
       "name": "api/v3/pages/sentence-transformers.json",
-      "sha256": "be22b180e5fc70e5ff007fa4aa3c0d9371423aaa9ef1b2f540affa113c4b6237",
-      "bytes": 13753
+      "sha256": "b3732843b1fd0c67962b4a363229727f5a7f8c9ed5a850676540dfffa4b3a420",
+      "bytes": 13787
     },
     {
       "name": "api/v3/pages/sentence-piece.json",
@@ -89205,8 +89215,8 @@
     },
     {
       "name": "api/v3/pages/socio-technical-transition.json",
-      "sha256": "d2a992f9125653593cce5c4e419ea6691ba7d4430fdcaab44bba71c88bd6ec29",
-      "bytes": 9407
+      "sha256": "3f46d041f9a5999b41959ae65df95b349196090cb630bddd727fdb739715af75",
+      "bytes": 9417
     },
     {
       "name": "api/v3/pages/sociotechnical-analysis.json",
@@ -89225,8 +89235,8 @@
     },
     {
       "name": "api/v3/pages/sociotechnical-system.json",
-      "sha256": "50faa0d59232f107ee9dd1f297d468c4180f6cd5d2dfdb2a16ee8d5263f3e80f",
-      "bytes": 10283
+      "sha256": "ce43c6080923a299db9408637aab8f14adb407f195c3752fb9065357dde3bc4e",
+      "bytes": 10317
     },
     {
       "name": "api/v3/pages/soft-body-dynamics.json",
@@ -89275,8 +89285,8 @@
     },
     {
       "name": "api/v3/pages/software-delivery-lifecycle.json",
-      "sha256": "5b3a1a081287d98b71e2f29650d9317ca7f1573661df0647c1e0a0fd40a508fd",
-      "bytes": 10523
+      "sha256": "51d57e05a8bb7daaf05090af468ee33abbab604ab46f397e21f89cd4b92484f3",
+      "bytes": 10557
     },
     {
       "name": "api/v3/pages/software-development-kit.json",
@@ -89285,8 +89295,8 @@
     },
     {
       "name": "api/v3/pages/software-development.json",
-      "sha256": "085e8cd1b1679a8b5bc6351a29a1bf12e3ebe831ed58897aaa90ae69b990817a",
-      "bytes": 14781
+      "sha256": "6348803c3de1aafa2552958ddf0af6cbeb21eca1a636f2f88958a56b3c3ad1ad",
+      "bytes": 14801
     },
     {
       "name": "api/v3/pages/software-engineering-agents.json",
@@ -89295,23 +89305,23 @@
     },
     {
       "name": "api/v3/pages/software-engineering-automation.json",
-      "sha256": "005eebea0b9a03b7a54ad2d279db723a6701f31a473b242079bbb71cc438c463",
-      "bytes": 11318
+      "sha256": "ff9f7ac406b110b369c1c226ca756ab64a9223abe034f34ec04121253e18150a",
+      "bytes": 11328
     },
     {
       "name": "api/v3/pages/software-engineering.json",
-      "sha256": "9e81cb26722ce1f01a47ee45cbc86f44b489c409e7c98440dbbdb72e79d1bad3",
-      "bytes": 14789
+      "sha256": "8040d8a1a7ef715f34bda002ae586cb6031fc52fa070ab57a80c3dc436164c88",
+      "bytes": 15019
     },
     {
       "name": "api/v3/pages/software-framework.json",
-      "sha256": "d9f08666c767937260e0208090afa1db7a21a9e7492519fec8b6af32436af91f",
-      "bytes": 9693
+      "sha256": "d298c1ea7194a722ea2f47e144dab1647a44154f3a1109e4c17d98d04115fbfa",
+      "bytes": 9727
     },
     {
       "name": "api/v3/pages/software-infrastructure.json",
-      "sha256": "41f0f07ecd9b1d6c91b85f45951db88ae24b3b937c0a82ef279c31c36c5664d5",
-      "bytes": 9555
+      "sha256": "41ec65ae0934a340deeadd66e588a504a45f3492f731d8c5068f353b545b0e9d",
+      "bytes": 9565
     },
     {
       "name": "api/v3/pages/software-layer.json",
@@ -89320,8 +89330,8 @@
     },
     {
       "name": "api/v3/pages/software-library.json",
-      "sha256": "c82d3d6f46246455290df4b205b5ff32cce63aa0b96b791e5d356af36894861f",
-      "bytes": 9444
+      "sha256": "4b0c389d341dbb8f94c81f00e5f8d9d33ae50b06a2f3091d4bac560cb1e01ed8",
+      "bytes": 9454
     },
     {
       "name": "api/v3/pages/software-licence.json",
@@ -89340,8 +89350,8 @@
     },
     {
       "name": "api/v3/pages/software-supply-chain.json",
-      "sha256": "32115025e034d9c3ccef9e0b57f8ff8553c9898542981f72e3271795cca7d4c8",
-      "bytes": 10256
+      "sha256": "f2269b12c9e1e98d030f936241c0fdfcfb047376691f0bfbbf7811c9824af0dd",
+      "bytes": 10266
     },
     {
       "name": "api/v3/pages/software-system.json",
@@ -89350,8 +89360,8 @@
     },
     {
       "name": "api/v3/pages/software-testing.json",
-      "sha256": "51413dd76036c6acab99a6cbb5c1d2ea54b4aecf304e6a95cac4cc26ff7018e3",
-      "bytes": 13172
+      "sha256": "de5476078ce5dc1230e71ac6cfe8bd6107632c160b5fc2891bdc2f1bf748a16a",
+      "bytes": 13281
     },
     {
       "name": "api/v3/pages/software-vendor.json",
@@ -89405,8 +89415,8 @@
     },
     {
       "name": "api/v3/pages/solar-pv-installation-engineering-plan.json",
-      "sha256": "370783482f39f6dacb632419f73bceba541d2e6bb0aa1f646ab65c089c1e8fc4",
-      "bytes": 9844
+      "sha256": "0a2233697532ddda01e35897a63c361787e239e58f6576f2351cd37bef59f349",
+      "bytes": 9854
     },
     {
       "name": "api/v3/pages/solar-physics.json",
@@ -90110,8 +90120,8 @@
     },
     {
       "name": "api/v3/pages/spatial-data-structure.json",
-      "sha256": "81e8a1d2c087d9ed104d0afe38eeddda6379154c5a432a73041957a6c42fd639",
-      "bytes": 12885
+      "sha256": "e7d3ac471c374564da0e18baa43cb7a696edeaccb60895324d84516dee074e76",
+      "bytes": 12919
     },
     {
       "name": "api/v3/pages/spatial-database.json",
@@ -90795,8 +90805,8 @@
     },
     {
       "name": "api/v3/pages/static-analysis.json",
-      "sha256": "52301360b5769211ba4509fc81a7bd1026df3f368503b3ecdb2fb69868128590",
-      "bytes": 11397
+      "sha256": "d3a459a188e8db136a6d8bbc4e138d8c7f4d07dfe67236750484f0d8dc6cad05",
+      "bytes": 11407
     },
     {
       "name": "api/v3/pages/static-inference-pipeline.json",
@@ -91260,8 +91270,8 @@
     },
     {
       "name": "api/v3/pages/suggested-reading-order.json",
-      "sha256": "bc8df3b20855663b2d5b159802392979b8f2ef2b5bcce50b1686e8c315dcc5f5",
-      "bytes": 12607
+      "sha256": "5057af21620ffc44d16a4c60b4c4c74a18a99f6268f83d3dc0162f47ee2a9fcd",
+      "bytes": 12617
     },
     {
       "name": "api/v3/pages/sun-sensor.json",
@@ -91990,13 +92000,13 @@
     },
     {
       "name": "api/v3/pages/system-integration.json",
-      "sha256": "40165c1ccd54c9d0cd12c56da4d6bdd2ffeb4d6b758dffc001b121160b163888",
-      "bytes": 14025
+      "sha256": "f178aa1f8ae154454b96b04d125225248428a385e7477bfd2a2298fdb52504a9",
+      "bytes": 14130
     },
     {
       "name": "api/v3/pages/system-mechanism.json",
-      "sha256": "5a914855cdaab4bdcb9f32169a0b777047ec37e88cad309d4ac939b1d73cf711",
-      "bytes": 8863
+      "sha256": "1e988fee5fadf7615de015ea6f196f978b0853379028f250508b367e0ba2ccbf",
+      "bytes": 8873
     },
     {
       "name": "api/v3/pages/system-prompt.json",
@@ -92060,13 +92070,13 @@
     },
     {
       "name": "api/v3/pages/systems-theory.json",
-      "sha256": "d9e01947aa405e2e5c97c76950ae42af81ebd82bf3497e4218a18b89c981fc32",
-      "bytes": 9052
+      "sha256": "c7a7d4ce5335d6f18b9374e7557053401dae94eeb3e27f60678631ac48cd9ec3",
+      "bytes": 9062
     },
     {
       "name": "api/v3/pages/systems-thinking.json",
-      "sha256": "121accb8a265e0fc876da375b80a2fbaa16b36353f4c01cb05c6b029ad26b2d3",
-      "bytes": 12706
+      "sha256": "9b4e3f034dcefa5a00a6d1bffad03b7ef9ecbed5aedfcd3f657b38ff8b1c0132",
+      "bytes": 12716
     },
     {
       "name": "api/v3/pages/systolic-array.json",
@@ -92430,8 +92440,8 @@
     },
     {
       "name": "api/v3/pages/technical-debt.json",
-      "sha256": "293f28b46ea2d6c926d35f47742da33365c7c55cf49875a3388f4b29aa59a20a",
-      "bytes": 10123
+      "sha256": "bcba6e10b86e135eee494f9b6d0021fa546aebb29726f8a6b576f60054842566",
+      "bytes": 10143
     },
     {
       "name": "api/v3/pages/technical-documentation.json",
@@ -92445,8 +92455,8 @@
     },
     {
       "name": "api/v3/pages/technical-history-extended-cv.json",
-      "sha256": "db4cb05855eb8b98d7e03629d13ba3c448c05498c14ad629e96d832d557ce919",
-      "bytes": 13006
+      "sha256": "c2812630cf9ffccc1528df86bce738bab9bf17f78557c46a48f507b690967ea5",
+      "bytes": 13016
     },
     {
       "name": "api/v3/pages/technical-robustness-and-safety.json",
@@ -92490,8 +92500,8 @@
     },
     {
       "name": "api/v3/pages/technology-disruption-dynamics.json",
-      "sha256": "ebe524d053b498d3699d80982bfe76c9e3760e659e2f22c08376fdd904646986",
-      "bytes": 9687
+      "sha256": "b3e0ee62713922f6f8e688418bcaa2060e819e5f79da8af8132796e19b600076",
+      "bytes": 9697
     },
     {
       "name": "api/v3/pages/technology-ecosystem.json",
@@ -92520,13 +92530,13 @@
     },
     {
       "name": "api/v3/pages/technology-power-structure-visualisation.json",
-      "sha256": "196e28210f51f1a7eac031cada55a939075b5d1dbd30b9d3d054c53204243aa9",
-      "bytes": 9897
+      "sha256": "71bfc8e14298a9a7997d25947501ae73ba2b4ce5fc2586dace936ffcec0c096a",
+      "bytes": 9907
     },
     {
       "name": "api/v3/pages/technology-programme-delivery-planning.json",
-      "sha256": "3230cc91ade84725017b8ba8ad67bbee94ecb6137c0ed40b686eeae99e6637c5",
-      "bytes": 9520
+      "sha256": "62740d9df966c110939c822516c8ad6e526d3df634c5f7dead14efbb5405ef1e",
+      "bytes": 9530
     },
     {
       "name": "api/v3/pages/technology-race.json",
@@ -92745,8 +92755,8 @@
     },
     {
       "name": "api/v3/pages/terminology-playbook.json",
-      "sha256": "470ad8f0e6abc385abd4671aa8751935fff293fa2f91f8b3a0e444be0622f34a",
-      "bytes": 9880
+      "sha256": "ea31fe5cb075c263c99cdc0cd421ffe8fbeb092075dfea0c2efdb0bda930c2df",
+      "bytes": 9908
     },
     {
       "name": "api/v3/pages/terraform.json",
@@ -92815,8 +92825,8 @@
     },
     {
       "name": "api/v3/pages/testing-infrastructure.json",
-      "sha256": "70cf853af3a6f70e5820f268d2cc38b7fdcadb456ddf9f5a07bc25d388022ac7",
-      "bytes": 10169
+      "sha256": "ef4aebb23a9c6071636851f60b7a24576e5ed29df5989a9748c667a5a0df860a",
+      "bytes": 10179
     },
     {
       "name": "api/v3/pages/testing-process.json",
@@ -93190,8 +93200,8 @@
     },
     {
       "name": "api/v3/pages/tim-reutermann-decentralised-governance-thinker.json",
-      "sha256": "db0510e9e8ff37f78a1a1056710b6f5a102e8ebe1f5a3a00a6c58f4b74805f6d",
-      "bytes": 9249
+      "sha256": "35a344ba44ba048cf53ea8590e60de143da1eb15d8c4663b851785e665ef2882",
+      "bytes": 9259
     },
     {
       "name": "api/v3/pages/time-dilution-of-precision.json",
@@ -93210,8 +93220,8 @@
     },
     {
       "name": "api/v3/pages/time-series.json",
-      "sha256": "ddcda99b9c28e99dbe336a79f76b2e7515bedac4f4b9c101bc068033ec7d14ca",
-      "bytes": 12143
+      "sha256": "3d61aaa31520bb646c07268dfd0eeec174b172a0f8b0587651c1baecb5794291",
+      "bytes": 12177
     },
     {
       "name": "api/v3/pages/time-synchronisation.json",
@@ -93500,8 +93510,8 @@
     },
     {
       "name": "api/v3/pages/tooling-layer.json",
-      "sha256": "20f319f181ac9874dee673d0c1c01316f602f6f2087817942f3a890b7cd60fd3",
-      "bytes": 10021
+      "sha256": "6cbdc2087f394ec848ca34644989ef4d4795884d22dcfc9e0fefe7687964adc2",
+      "bytes": 10031
     },
     {
       "name": "api/v3/pages/top-of-atmosphere-reflectance.json",
@@ -93600,8 +93610,8 @@
     },
     {
       "name": "api/v3/pages/toxic-content-counter-narrative-system.json",
-      "sha256": "643add345a4ecace7f9fab0b4716419e3f7ff542750705c1bb0fb6c74c6c58ff",
-      "bytes": 9829
+      "sha256": "7505efeefa200090c26cb853e9a1b6ed25d19add994ac86cc1e44cadedd17186",
+      "bytes": 9839
     },
     {
       "name": "api/v3/pages/toxicity-detection.json",
@@ -93740,8 +93750,8 @@
     },
     {
       "name": "api/v3/pages/traditional-mass-media-institution.json",
-      "sha256": "bd9d8b4767e84895e71c98b927d7ed8c8f2ff7853c750d1c96d40510ecd39b60",
-      "bytes": 9242
+      "sha256": "e2753921bd1b5710066323b389ff8eeda30699de6da33a564360e8dc45aa294b",
+      "bytes": 9252
     },
     {
       "name": "api/v3/pages/traditional-securities.json",
@@ -94415,8 +94425,8 @@
     },
     {
       "name": "api/v3/pages/turing-machine.json",
-      "sha256": "0a645860875bab526cc7a51d3da5dd6cc5ce93888b4f5bb8c762ba30d94f0116",
-      "bytes": 10628
+      "sha256": "19d3c76881132f6ab9af950dacba27320c98be749ebd9be72ad4060a55fdb160",
+      "bytes": 10656
     },
     {
       "name": "api/v3/pages/turtle.json",
@@ -94540,8 +94550,8 @@
     },
     {
       "name": "api/v3/pages/uk-tech-ecosystem.json",
-      "sha256": "499c63ac3ab82d6ea8e23d3da418cd48f48915a273958ab011b452aee72b512d",
-      "bytes": 16606
+      "sha256": "5ce0ba9ea26ecebbc4c8736f8b05e9c3dd57fac0867a69395b2778bc5bfe0dde",
+      "bytes": 16616
     },
     {
       "name": "api/v3/pages/ulmfi-t.json",
@@ -94855,8 +94865,8 @@
     },
     {
       "name": "api/v3/pages/university-of-sheffield.json",
-      "sha256": "7602517a551e88513ea5fc53b6f811d7b2e20c51d4fa2309d7625c771907e323",
-      "bytes": 9254
+      "sha256": "c7e17265eb7908e606cb5c5ce720829dd2cbf04e932a75c92d9520451acbcd4c",
+      "bytes": 9264
     },
     {
       "name": "api/v3/pages/unlabeled-data.json",
@@ -95015,8 +95025,8 @@
     },
     {
       "name": "api/v3/pages/user-experience-layer.json",
-      "sha256": "f54f010734592e718c382a43aa06b0374be99041d3b9a6b8977691aa6fc7ff4f",
-      "bytes": 9825
+      "sha256": "466f5600e5285c7080efee2ddc9210da0a90ca40ce831698996feb66dbe2f5a7",
+      "bytes": 9835
     },
     {
       "name": "api/v3/pages/user-experience.json",
@@ -95125,8 +95135,8 @@
     },
     {
       "name": "api/v3/pages/user-centred-design.json",
-      "sha256": "69a43c9f47580054443f814f630dc3b12a227a02f1f9e59949003e5a94e903c9",
-      "bytes": 7792
+      "sha256": "e41b4d73c7baf4c6c5608ddd9a9ecaf96cf4d41546c28a080018776a4c1464cb",
+      "bytes": 7897
     },
     {
       "name": "api/v3/pages/user-centric-identity.json",
@@ -95555,8 +95565,8 @@
     },
     {
       "name": "api/v3/pages/version-control.json",
-      "sha256": "af8be122238f83fbc6b4e4585fe3f833748deda790f127cf8ee0024b130bf223",
-      "bytes": 12893
+      "sha256": "aed0ff1badc6d349344d509169e7c0726aa1b1c62d21db744f430635d4fe0de0",
+      "bytes": 12903
     },
     {
       "name": "api/v3/pages/version-history.json",
@@ -95575,8 +95585,8 @@
     },
     {
       "name": "api/v3/pages/vertex-attribute.json",
-      "sha256": "5df54cd5b3f7efaa0b68a82caa3b3729bf7cbbddf1956529d2d148cf5bdcf708",
-      "bytes": 10362
+      "sha256": "834840c70b81694cab19e51f3318b12d50ace8d2b1f66f8b70d7f4fb0eada500",
+      "bytes": 10396
     },
     {
       "name": "api/v3/pages/vertex-buffer.json",
@@ -96105,8 +96115,8 @@
     },
     {
       "name": "api/v3/pages/virtual-world-building.json",
-      "sha256": "19ad9d899aada0b72e4a9a27bf621169826cf8798d4ee30a2177579477ea7f26",
-      "bytes": 11332
+      "sha256": "a9c30e5449b115b55c0e4a0b40a4a697bd3cd4c93b3559d6b92a9e00ed9ec69c",
+      "bytes": 11342
     },
     {
       "name": "api/v3/pages/virtual-world-creation.json",
@@ -96765,8 +96775,8 @@
     },
     {
       "name": "api/v3/pages/web-dev-and-consumer-tooling.json",
-      "sha256": "2fbc9a51940bc4e66b51c2da5abe12586a21f1fbc6056af91d6470c23e6cee54",
-      "bytes": 9509
+      "sha256": "ca465befab229acf6492375a2734bf42e6b118a0721b358fe992f4c094cb207b",
+      "bytes": 9519
     },
     {
       "name": "api/v3/pages/web-scraping.json",
@@ -96775,8 +96785,8 @@
     },
     {
       "name": "api/v3/pages/web-services.json",
-      "sha256": "d763eb440b676084ffec7ba8df98a51da8101b52ebeac072d9616fbf35fca066",
-      "bytes": 9634
+      "sha256": "36017b7a794e5dc5f8054cd479dbe012516416035db4c7f9a72707faf16e18b2",
+      "bytes": 9644
     },
     {
       "name": "api/v3/pages/web-standard.json",
@@ -97080,13 +97090,13 @@
     },
     {
       "name": "api/v3/pages/workflow-engine.json",
-      "sha256": "b5c1bb9ae0508d9033457086a008fec9dca68aacf6a16365051512b7827ec4a2",
-      "bytes": 9222
+      "sha256": "4af8af139c9a53de15bed39c6926113f68ec509fa0fff4996e25454a0a76bf19",
+      "bytes": 9232
     },
     {
       "name": "api/v3/pages/workflow-execution-engine.json",
-      "sha256": "6bb6b21445c7a3516fa001d734349971ac9111b027a8a277016ac25efc4648df",
-      "bytes": 9052
+      "sha256": "adade486c0447b56d1395084a492ad286c271d994a4ea0ffe17815c689e3713c",
+      "bytes": 9086
     },
     {
       "name": "api/v3/pages/workflow-json-format.json",
@@ -97320,8 +97330,8 @@
     },
     {
       "name": "api/v3/pages/xr-testing-infrastructure.json",
-      "sha256": "09c56a9bb960b6a1e505dd329b4610897a140a2ab5ae664a54e0d15a8ae68c4c",
-      "bytes": 10473
+      "sha256": "647189130efa9b0f0b0cfdfbfccfdbc96e9ecaaa38a0fa999ddd645b9255498d",
+      "bytes": 10483
     },
     {
       "name": "api/v3/pages/xapi.json",
@@ -97380,8 +97390,8 @@
     },
     {
       "name": "api/v3/pages/z-wave-js-ui.json",
-      "sha256": "d1b733b2bd6bbde9b941cd58661d0ed29ae83b1bc7d966fa6f083ae8e430c2e6",
-      "bytes": 8796
+      "sha256": "1fe90f8a1dd6d27e081977004cd2a9ed1e4affef9075558ec76fe28131f5164d",
+      "bytes": 8806
     },
     {
       "name": "api/v3/pages/zk-rollup.json",
@@ -97985,8 +97995,8 @@
     },
     {
       "name": "api/v3/pages/remarkable-e-ink-knowledge-tablet.json",
-      "sha256": "76c30abd27ba254877da8a4a4b6d573f23ff8d2ef81504cb485acb1767d058b4",
-      "bytes": 9407
+      "sha256": "3050a9038a0c83d53b645ba9f77fa983a303ed306fef7e069a31ee08e8153737",
+      "bytes": 9417
     },
     {
       "name": "api/v3/pages/robo-actuation-and-control.json",
@@ -98070,8 +98080,8 @@
     },
     {
       "name": "api/v3/pages/supports.json",
-      "sha256": "abdbb3b880c6a72a962de6ac63434d1fdbdc6a87acf9c26f26aa0c093ae852e6",
-      "bytes": 8847
+      "sha256": "70a6787aa5a29fb6157cc5150a9681888bc865c19fa234c638ed37a52c0513fb",
+      "bytes": 8857
     },
     {
       "name": "api/v3/pages/tc-0003-telepresence-robot.json",
@@ -98105,22 +98115,22 @@
     },
     {
       "name": "api/v3/pages/_domain-index.json",
-      "sha256": "1bb0c42334ae5c30cc612c7b49bab314da9ab2bb171767ba5c500efaf1db80e9",
-      "bytes": 1101938
+      "sha256": "af738208ddeb0276ad4eff3247c3a6f55f825c31935600eb88eac51cfb7e3ed0",
+      "bytes": 1102070
     },
     {
       "name": "api/pages/_domain-index.json",
-      "sha256": "1bb0c42334ae5c30cc612c7b49bab314da9ab2bb171767ba5c500efaf1db80e9",
-      "bytes": 1101938
+      "sha256": "af738208ddeb0276ad4eff3247c3a6f55f825c31935600eb88eac51cfb7e3ed0",
+      "bytes": 1102070
     },
     {
       "name": "api/census.json",
-      "sha256": "228715724e819f39a82efe556a48a14c6ff34f39ba418110eb2227071d128784",
+      "sha256": "7d9cdffaa41ed1d7674ab2c86c8f43ef3c360e4d834483df4d16ce26bf91863e",
       "bytes": 276
     },
     {
       "name": "api/validation-report.json",
-      "sha256": "d0c25e906371136b390f7781b4f55511a99cc1eac115977c528e6b49bac7d2f7",
+      "sha256": "d7771b2f6b9496e1c5817d1c7f505f062bedb3f67c8aa4173e416a6bc680495c",
       "bytes": 412
     },
     {
@@ -98165,67 +98175,67 @@
     },
     {
       "name": "data/ontology.json",
-      "sha256": "a58b886878e4c5165eb9b77a094ad797717549165bab1eff212a1a8d319adb10",
-      "bytes": 49604955
+      "sha256": "6400200cfef156625471819f111762dfdd538921e754c3abf7541d31245dd3c7",
+      "bytes": 49609441
     },
     {
       "name": "data/graph/overview.json",
-      "sha256": "79b647373323043800417682926ef2f565a8b5de9e015f1cb1b4c7c84d4f913a",
+      "sha256": "06546a74ac28dc971fc57111258d89abefe099c5ec6708f0ffb7fa5342819624",
       "bytes": 48947
     },
     {
       "name": "data/graph/full.bin",
-      "sha256": "c54e4fa1978310c7ae7c5a11867ac1cdc3be46beb63d29adeff678f01e3142f9",
-      "bytes": 1635099
+      "sha256": "bafb3a5453b13399055515f9599eebbb7c113c0145b80147470b49db86f20622",
+      "bytes": 1635275
     },
     {
       "name": "data/graph/domain-artificial-intelligence.bin",
-      "sha256": "269f0312fbb25987d544de1f88fcae2999f645ab4b38e99ff74f43d5f3a78932",
+      "sha256": "d636d64c3b64bb3ec5fadd70f8d65551e17617f0dd3d15f076401bf2a1023d2d",
       "bytes": 225143
     },
     {
       "name": "data/graph/domain-blockchain.bin",
-      "sha256": "34ca91e582b678263788c788a6a112b0613836d78f48fab4001fc22e3ad92c8b",
+      "sha256": "5ffcb7ca05454481756848ee212b4faaa9e17b7d6086174aa0a3399cdc6f9059",
       "bytes": 205745
     },
     {
       "name": "data/graph/domain-spatial-computing.bin",
-      "sha256": "94151987588f5068fa3ea58088fb3b507202eabd1854fe99dd059cac7d3c29da",
+      "sha256": "87a2360f9b0b3f883798df7e991f4ba617a2510880206eb2c27b5ece75e0ae9e",
       "bytes": 159937
     },
     {
       "name": "data/graph/domain-robotics.bin",
-      "sha256": "d444f7cebba5a6fe1df3919790dd5c921bfb9ed700ed70795e8c9491e25da970",
+      "sha256": "33d73310a7a57d8e0c838655c2df3c2b3c7ff22ebccce3dcddb37539742298a2",
       "bytes": 84107
     },
     {
       "name": "data/graph/domain-distributed-collaboration.bin",
-      "sha256": "d114e042136ce32d208634cda6fd397d7063012cd406bba86dde1d15bfd01630",
+      "sha256": "9c60ada7a06dbd49472056ab294a67060f445e55321a9577d79b604cd88b5eaa",
       "bytes": 23030
     },
     {
       "name": "data/graph/domain-infrastructure.bin",
-      "sha256": "d1878704f0b2200edc84e8767d207a2eb630dd3e326584eb907f4ab875cd4241",
+      "sha256": "a13bf52325a0dd0a22b6f4eb7d921963b5c01a09c40f372b64f0061030c2bd9c",
       "bytes": 215531
     },
     {
       "name": "data/graph/domain-space-science-and-systems.bin",
-      "sha256": "951c74f4d3ed840eaf149d4b85b377ee50570ad9105a9a17fea367b7e30c1e58",
+      "sha256": "c4bebdaf0dfec01df9f3362616eaa77a5304bb7e1b1928fc13c57e1aa56a7269",
       "bytes": 64102
     },
     {
       "name": "data/graph/domain-earth-observation-and-geospatial-sensing.bin",
-      "sha256": "8fec4e1ec9248d3ae66254fdc350b04872b2d04f148087df35bd7cb95bcd0edc",
+      "sha256": "1434974089d759c40ccf1f6f5a923398e7de496c0abe57cbab3abf9faa36bf2a",
       "bytes": 45384
     },
     {
       "name": "data/graph/domain-supply-chains-and-logistics.bin",
-      "sha256": "f4e14942085e6c755eb087826fb481cb98bd8db32630ab1a3d8794056c28fbed",
+      "sha256": "d3e514318f904fb40d726681028bce6aecdd85bb41b5f723450c0a67c6d5e19b",
       "bytes": 41798
     },
     {
       "name": "data/graph/stats.json",
-      "sha256": "84dd6215b10dfbaa34ae9f764f593838582e77e22b2ec703ce33a2546284c5ab",
+      "sha256": "ee5a1507eb5c3afb7144ca3ab58532d858d50bf9433ad21809052b14d2556fc5",
       "bytes": 3344
     },
     {
@@ -116227,6 +116237,11 @@
       "name": "api/markdown/Forward Chaining.md",
       "sha256": "0cc64d50cd0b2f4703fec6911a06269cf4f5a3b66ea786fc452f17aa663053a1",
       "bytes": 4589
+    },
+    {
+      "name": "api/markdown/Forward Deployed Engineering.md",
+      "sha256": "ff8fa3e450dc4a5ece2c1579a136ae41af600af6dfb3cb45f3a3ef2c7b353e34",
+      "bytes": 5700
     },
     {
       "name": "api/markdown/Forward Error Correction.md",
@@ -148720,8 +148735,8 @@
     },
     {
       "name": "okf/index.md",
-      "sha256": "ad26d4be54abd6a36359b54651effef82721962bec53a6f4dbf6947ab1583717",
-      "bytes": 922790
+      "sha256": "62ce40986180ce676ec03a4bc733667cd8b834206c99d4d8a039c387877161c7",
+      "bytes": 922914
     },
     {
       "name": "okf/concepts/1-hive.md",
@@ -166357,6 +166372,11 @@
       "name": "okf/concepts/forward-chaining.md",
       "sha256": "a3dab8cd2cbcd8633abfc61633ca6a7ac3a273f95f4c2d8e71eb80a64ed8feba",
       "bytes": 1552
+    },
+    {
+      "name": "okf/concepts/forward-deployed-engineering.md",
+      "sha256": "1e6f0c45c9c6fca0da0ee131d8079d3c9d974f05c024ba212adeb12aab4498f2",
+      "bytes": 1645
     },
     {
       "name": "okf/concepts/forward-error-correction.md",
@@ -189440,8 +189460,8 @@
     },
     {
       "name": "okf/concepts/software-engineering.md",
-      "sha256": "65617ee0d72563c7b4670f32f1881bf9ac51fa3f143041f5a01e65e188fee53f",
-      "bytes": 3109
+      "sha256": "357d91f874bf909a1557613a376cb56f382271d519cef4f7a8938e39344ae1ad",
+      "bytes": 3156
     },
     {
       "name": "okf/concepts/software-engineering-agents.md",
@@ -215279,6 +215299,11 @@
       "bytes": 5460
     },
     {
+      "name": "publish/pages/Forward Deployed Engineering.md",
+      "sha256": "2f89e6a9bb70e7f6555488daa8b91562587c1831fc929d9fedadd3861cbd1899",
+      "bytes": 7013
+    },
+    {
       "name": "publish/pages/Forward Error Correction.md",
       "sha256": "5930df8187786a4b2ebf53a59e7e15a029252bf66156f7ec8703467182c42271",
       "bytes": 2931
@@ -237960,8 +237985,8 @@
     },
     {
       "name": "publish/pages/Software Engineering.md",
-      "sha256": "b496be11557ee87e696737dde63b70861bbf7556e410441ca4d5c0211ca2c555",
-      "bytes": 11343
+      "sha256": "b781f6516844e4f6f839d240c40e85af5e1ff37ed2c61c0f6b157bd8ae9ec125",
+      "bytes": 11380
     },
     {
       "name": "publish/pages/Software Framework.md",
@@ -247620,12 +247645,12 @@
     },
     {
       "name": "publish/index.md",
-      "sha256": "7e4474c64afa0b948f769fcce5366261c0bacc1f3e24424e7e8301ca54ac00ba",
+      "sha256": "94b7778f74a9249ed6c84076c263abc50dff443c4a410fad16d5a35a46598fa5",
       "bytes": 398
     },
     {
       "name": "data/.generation.json",
-      "sha256": "40a7afbdd48775e73477eff638d8bf72dc581672a660625113950df317133757",
+      "sha256": "314e29140ca4f0b6032ea2fdeb89755e1d1c4f90312866359d9440d70871c719",
       "bytes": 3601
     }
   ]

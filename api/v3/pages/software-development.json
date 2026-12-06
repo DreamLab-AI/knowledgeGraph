@@ -493,6 +493,10 @@
         "label": "Domain-Driven Design"
       },
       {
+        "id": "urn:ngm:class:forward-deployed-engineering",
+        "label": "Forward Deployed Engineering"
+      },
+      {
         "id": "urn:ngm:class:infra-legal-and-regulatory",
         "label": "Legal and Regulatory"
       },
@@ -507,10 +511,6 @@
       {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ]
   },

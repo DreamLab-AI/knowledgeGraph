@@ -1,14 +1,14 @@
 {
   "policy_version": 1,
-  "public_pages": 9804,
-  "non_public_pages": 15,
+  "public_pages": 9805,
+  "non_public_pages": 14,
   "rejected": 0,
   "excluded": 1,
   "parsed": 9819,
   "counts": {
     "excluded_directory": 1,
-    "included_private": 15,
-    "included_public": 9804,
+    "included_private": 14,
+    "included_public": 9805,
     "input_files": 9820
   },
   "balanced": true

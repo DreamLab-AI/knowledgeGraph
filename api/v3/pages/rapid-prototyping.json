@@ -318,6 +318,10 @@
       "label": "Digital Twin Generation"
     },
     {
+      "slug": "forward-deployed-engineering",
+      "label": "Forward Deployed Engineering"
+    },
+    {
       "slug": "gpt-engineer",
       "label": "GPT Engineer"
     },

@@ -558,6 +558,10 @@
       "label": "External AI Harness"
     },
     {
+      "slug": "forward-deployed-engineering",
+      "label": "Forward Deployed Engineering"
+    },
+    {
       "slug": "internal-ai-harness",
       "label": "Internal AI Harness"
     },

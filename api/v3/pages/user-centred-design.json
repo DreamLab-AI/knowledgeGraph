@@ -293,6 +293,10 @@
     {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"
+    },
+    {
+      "slug": "forward-deployed-engineering",
+      "label": "Forward Deployed Engineering"
     }
   ],
   "reviewBinding": {

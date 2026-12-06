@@ -85136,6 +85136,34 @@
     ]
   },
   {
+    "id": "forward-deployed-engineering",
+    "title": "Forward Deployed Engineering",
+    "domain": "infrastructure",
+    "domain_name": "Infrastructure",
+    "definition": "Forward deployed engineering is a [[Software Engineering]] practice in which engineers work directly with customers to discover operational problems, build and integrate solutions, deploy them into real workflows and validate the outcome with users. It combines hands-on implementation with customer discovery and product judgement. A forward deployed engineer is a practitioner of this approach; the concept here describes the practice rather than a particular job title.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "emerging",
+    "iri": "urn:ngm:class:forward-deployed-engineering",
+    "labels": [
+      "Forward Deployed Engineering",
+      "Forward-Deployed Engineering"
+    ],
+    "is_subclass_of": [
+      "Software Engineering"
+    ],
+    "wikilinks": [
+      "Software Engineering",
+      "Product Management",
+      "Requirements Engineering",
+      "Rapid Prototyping",
+      "User-Centred Design",
+      "System Integration",
+      "Software Testing",
+      "Observability"
+    ]
+  },
+  {
     "id": "forward-error-correction",
     "title": "Forward Error Correction",
     "domain": "infrastructure",

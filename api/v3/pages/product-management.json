@@ -402,6 +402,10 @@
       "label": "AI Diagram Tools"
     },
     {
+      "slug": "forward-deployed-engineering",
+      "label": "Forward Deployed Engineering"
+    },
+    {
       "slug": "product-design",
       "label": "Product Design"
     }

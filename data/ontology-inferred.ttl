@@ -37341,6 +37341,13 @@ ngm:forward-chaining rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
+ngm:forward-deployed-engineering rdfs:subClassOf ngm:ai-research-area ;
+    rdfs:subClassOf ngm:artificial-intelligence ;
+    rdfs:subClassOf ngm:cat-ai-infrastructure ;
+    rdfs:subClassOf ngm:computer-science ;
+    rdfs:subClassOf ngm:infra-software-engineering ;
+    rdfs:subClassOf ngm:infrastructure ;
+    rdfs:subClassOf ngm:thing .
 ngm:forward-error-correction rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -95675,5 +95682,5 @@ ngm:zoom-meetings rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:thing .
 <https://narrativegoldmine.com/ontology/inferred> a owl:Ontology ;
     rdfs:label "NarrativeGoldmine Inferred Axioms"@en ;
-    vc:generatedAt "2026-12-06T14:46:53.263753+00:00"^^xsd:dateTime ;
+    vc:generatedAt "2026-12-06T15:23:27.167542+00:00"^^xsd:dateTime ;
     vc:inferenceMethod "whelk-el++-closure" .

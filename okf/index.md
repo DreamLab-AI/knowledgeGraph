@@ -2,14 +2,14 @@
 okf_version: "0.2"
 type: Index
 title: NarrativeGoldmine Knowledge Bundle
-generation: visionGraph@643707381d2e9adbb062a79d375de1571eca7ae2
+generation: visionGraph@7d912956099a2ad36e4fb8aa33cd44fa7724ef62
 vocabulary_version: 3
-concept_count: 9804
+concept_count: 9805
 ---
 
 # NarrativeGoldmine Knowledge Bundle
 
-9804 concepts, exported from generation `visionGraph@643707381d2e9adbb062a79d375de1571eca7ae2`.
+9805 concepts, exported from generation `visionGraph@7d912956099a2ad36e4fb8aa33cd44fa7724ef62`.
 
 - [1Hive](concepts/1-hive.md) — `urn:ngm:class:1-hive`
 - [1inch](concepts/1-inch.md) — `urn:ngm:class:1-inch`
@@ -3538,6 +3538,7 @@ concept_count: 9804
 - [Formation Flying](concepts/formation-flying.md) — `urn:ngm:class:formation-flying`
 - [Formative Assessment](concepts/formative-assessment.md) — `urn:ngm:class:formative-assessment`
 - [Forward Chaining](concepts/forward-chaining.md) — `urn:ngm:class:forward-chaining`
+- [Forward Deployed Engineering](concepts/forward-deployed-engineering.md) — `urn:ngm:class:forward-deployed-engineering`
 - [Forward Error Correction](concepts/forward-error-correction.md) — `urn:ngm:class:forward-error-correction`
 - [Forward Guidance](concepts/forward-guidance.md) — `urn:ngm:class:forward-guidance`
 - [Forward Kinematics](concepts/forward-kinematics.md) — `urn:ngm:class:forward-kinematics`

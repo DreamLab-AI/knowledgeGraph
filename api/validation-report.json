@@ -8,15 +8,15 @@
     }
   ],
   "pages_with_ontology": 9819,
-  "public_pages": 9804,
-  "total_issues": 27817,
+  "public_pages": 9805,
+  "total_issues": 27818,
   "errors": 0,
-  "warnings": 25673,
+  "warnings": 25674,
   "info": 2144,
   "by_code": {
     "DANGLING_LINK": 17806,
     "MULTI_PARENT": 2144,
-    "UNVERIFIED_STABLE": 7867
+    "UNVERIFIED_STABLE": 7868
   },
   "issues": []
 }

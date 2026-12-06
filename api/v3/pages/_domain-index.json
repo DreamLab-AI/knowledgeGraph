@@ -29078,6 +29078,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "forward-deployed-engineering",
+      "title": "Forward Deployed Engineering",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "forward-error-correction",
       "title": "Forward Error Correction",
       "qualityScore": 0.85
