@@ -3,12 +3,12 @@
     "name": "ontomark-compile",
     "version": "0.15.0"
   },
-  "id": "visionGraph@85e1afdcb7cdc4de23e41bcfb5a771375a4b78b3",
-  "commit": "85e1afdcb7cdc4de23e41bcfb5a771375a4b78b3",
+  "id": "visionGraph@e224046a9ef522e01a6a15154066926d0b71e0cf",
+  "commit": "e224046a9ef522e01a6a15154066926d0b71e0cf",
   "dirty": false,
   "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
   "ontology_digest": "sha256-12-b400f8730808",
-  "generated_at": "2026-12-15T10:55:47.698335+00:00",
+  "generated_at": "2026-12-15T11:23:44.659373+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
@@ -30,7 +30,7 @@
     },
     {
       "name": "certificate/scope.tsv",
-      "sha256": "de7f5cbd5aa6181ba058682d678eefba48dab559d9558efb3af7bbb8442ed1bc",
+      "sha256": "c43d43ee33b34d84d799db561a76c64591e105969f290837d4f5d87961d5ab97",
       "bytes": 179
     },
     {
@@ -45,17 +45,17 @@
     },
     {
       "name": "data/ontology-inferred.ttl",
-      "sha256": "48ac558bf88bd0c623df5b08127b62fa4741602f34eacc8c5c7e74a25364c643",
+      "sha256": "8339234be476937ef4301c0cd1b35ae10fc2dcbf286e5c22d882bea5137c240c",
       "bytes": 4456394
     },
     {
       "name": "data/scaffold-index.json",
-      "sha256": "423deb609fe274f75908789729a18a9062c950af8d8e570eedf6ae9377713a5a",
+      "sha256": "0869654f7e27d54c3bd642999bc274d1e1a692d1191fd268c3ad7dc9b82f6ce7",
       "bytes": 13310967
     },
     {
       "name": "data/prose-index.json",
-      "sha256": "1632af41fa1cdae75bfdbf6c46eef44e9a37f628b2c2f745c997653bd62478a8",
+      "sha256": "e94e110ce2db83d6f40b54e9b26a8ce48fcd3f57794063b878c27c52c306abc0",
       "bytes": 4186389
     },
     {
@@ -150165,7 +150165,7 @@
     },
     {
       "name": "okf/index.md",
-      "sha256": "f5799cc02aaa7a76ceaef8f4f6e68315ae8c11e4f7e0d137f6ec8d3367535e27",
+      "sha256": "e3583dae8f2de03c69c544f30a78d0778f1ebc51b32d63cc2326eeb168629aa9",
       "bytes": 932438
     },
     {
@@ -250030,7 +250030,7 @@
     },
     {
       "name": "data/.generation.json",
-      "sha256": "d00bd51f825200dadfc4955ece643f0218a99b39b96aa113db7178ce47e36fc2",
+      "sha256": "8c776c8acd837bae199a3b7556dfc04b10c5ac7235792cb26547b8c3237fb803",
       "bytes": 3796
     }
   ]
