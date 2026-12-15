@@ -372,11 +372,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robo-robot-type",
       "label": "Robot Type",
       "slug": "robo-robot-type"

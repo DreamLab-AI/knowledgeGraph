@@ -25,6 +25,7 @@ implements:
   - urn:ngm:class:signal-processing
 bridgesTo:
   - urn:ngm:class:embedded-system
+  - urn:ngm:class:pulse-width-control
 uses:
   - urn:ngm:class:duty-cycle
   - urn:ngm:class:microcontroller

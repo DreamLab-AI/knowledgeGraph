@@ -9,6 +9,9 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:software-engineering
+bridgesTo:
+  - urn:ngm:class:sensor-driver-development
+  - urn:ngm:class:memory-mapped-input-and-output
 relatedTo:
   - urn:ngm:class:human-interface-device
   - urn:ngm:class:hardware-abstraction-layer

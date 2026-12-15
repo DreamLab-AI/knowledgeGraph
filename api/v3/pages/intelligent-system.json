@@ -165,6 +165,10 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
       }
     ],
     "uses": [

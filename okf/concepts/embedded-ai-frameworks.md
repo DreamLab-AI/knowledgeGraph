@@ -59,6 +59,8 @@ contrastsWith:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:distributed-inference
   - urn:ngm:class:batch-inference
+bridgesTo:
+  - urn:ngm:class:microcontroller-inference
 uses:
   - urn:ngm:class:hardware-acceleration
   - urn:ngm:class:inference

@@ -726,16 +726,16 @@
         "label": "Data"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph-completion",
         "label": "Knowledge Graph Completion"
       },
       {
         "id": "urn:ngm:class:spatial-index",
         "label": "Spatial Index"
-      },
-      {
-        "id": "urn:ngm:class:vector-database",
-        "label": "Vector Database"
       }
     ],
     "uses": [

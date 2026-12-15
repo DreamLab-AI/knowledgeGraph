@@ -284,6 +284,10 @@
         "label": "WebGPU"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -298,10 +302,6 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [

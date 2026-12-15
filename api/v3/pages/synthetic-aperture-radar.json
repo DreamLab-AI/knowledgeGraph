@@ -272,6 +272,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicle"
       },
@@ -298,10 +302,6 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "uses": [

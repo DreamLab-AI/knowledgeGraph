@@ -1020,12 +1020,12 @@
         "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
       },
       {
-        "id": "urn:ngm:class:neural-network-verification",
-        "label": "Neural Network Verification"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
       }
     ],
     "uses": [

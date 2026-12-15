@@ -65,6 +65,10 @@
       {
         "id": "urn:ngm:class:dynamic-programming",
         "label": "Dynamic Programming"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

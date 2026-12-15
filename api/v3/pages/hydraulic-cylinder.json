@@ -413,6 +413,14 @@
         "label": "Internet of Things"
       },
       {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -423,14 +431,6 @@
       {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agent",
-        "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:ai-agent",
-        "label": "AI Agent"
       }
     ],
     "uses": [

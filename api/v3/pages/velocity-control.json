@@ -267,11 +267,6 @@
       "slug": "mathematical-model"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:systems-engineering",
       "label": "Systems Engineering",
       "slug": "systems-engineering"
@@ -560,20 +555,20 @@
         "label": "Reinforcement Learning"
       },
       {
+        "id": "urn:ngm:class:cnc-machining",
+        "label": "CNC Machining"
+      },
+      {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:pulse-width-control",
+        "label": "Pulse Width Control"
       }
     ],
     "uses": [

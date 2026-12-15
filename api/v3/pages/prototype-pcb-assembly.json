@@ -1,0 +1,187 @@
+{
+  "id": "urn:ngm:class:prototype-pcb-assembly",
+  "title": "Prototype PCB Assembly",
+  "slug": "prototype-pcb-assembly",
+  "public": true,
+  "classIri": "urn:ngm:class:prototype-pcb-assembly",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Printed circuit board assembly places and joins components on a fabricated board. This entry concerns the assembly operation during prototyping. The board is the substrate, and the populated assembly is the result.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:electronic-prototyping",
+      "label": "Electronic Prototyping"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:printed-circuit-board",
+        "label": "Printed Circuit Board"
+      },
+      {
+        "id": "urn:ngm:class:component-footprint",
+        "label": "Component Footprint"
+      }
+    ],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:solder-joint-inspection",
+        "label": "Solder Joint Inspection"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:prototyping",
+      "label": "Prototyping",
+      "slug": "prototyping"
+    },
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "enables": [
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:user-experience-design",
+        "label": "User Experience Design"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:electronic-design-automation",
+        "label": "Electronic Design Automation"
+      },
+      {
+        "id": "urn:ngm:class:microcontroller",
+        "label": "Microcontroller"
+      },
+      {
+        "id": "urn:ngm:class:design-thinking",
+        "label": "Design Thinking"
+      },
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:cnc-machining",
+        "label": "CNC Machining"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:circuit-schematic",
+        "label": "Circuit Schematic"
+      },
+      {
+        "id": "urn:ngm:class:printed-circuit-board",
+        "label": "Printed Circuit Board"
+      },
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-pcb",
+      "rel": "reference",
+      "resource": "https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html"
+    },
+    {
+      "id": "fab-solder",
+      "rel": "reference",
+      "resource": "https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems"
+    }
+  ]
+}

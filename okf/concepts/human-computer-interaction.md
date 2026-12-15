@@ -28,6 +28,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:capacitive-touch-sensing
 uses:
   - urn:ngm:class:natural-language-processing
   - urn:ngm:class:machine-learning

@@ -136,6 +136,10 @@
       {
         "id": "urn:ngm:class:sustainability",
         "label": "Sustainability"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

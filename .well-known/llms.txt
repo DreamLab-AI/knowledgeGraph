@@ -2,12 +2,13 @@
 
 > The readable tier of the DreamLab knowledge mesh: a mostly AI-generated
 > synthetic corpus, built under human direction, mapping the Fourth Industrial
-> Revolution across eight domains: artificial intelligence, blockchain, spatial
+> Revolution across ten domains covering artificial intelligence, blockchain, spatial
 > computing, robotics, distributed collaboration, infrastructure, space science
-> and systems, and Earth observation and geospatial sensing. It exists to
+> and systems, Earth observation and geospatial sensing, supply chains and logistics,
+> and digital fabrication and physical computing. It exists to
 > exercise and demonstrate the VisionFlow pipeline and VisionClaw engine on a
-> medium-scale ontology (about 9.2k classes, 0 individuals, about 100k typed
-> relations: a terminology, not an instance graph). It is a testbed, NOT an
+> medium-scale ontology (classes and typed
+> relations, with zero individuals by design). It is a testbed, NOT an
 > authoritative human-authored encyclopedia. It compiles to an OWL 2 EL ontology,
 > validated and closed at build; Whelk (OWL EL+RL) classifies it downstream in
 > VisionClaw. Pages carry OWL2 semantics in embedded JSON-LD, and every public
@@ -44,7 +45,7 @@ site is hand-typed.
 
 ## Graph tiers (NGG1 binary, so the explorer never loads a monolith)
 
-- [Overview (T0)](/data/graph/overview.json): 6 domain roots + 34 taxonomy
+- [Overview (T0)](/data/graph/overview.json): domain roots and taxonomy
   categories, member counts, pre-baked layout positions.
 - [Domain tier (T1)](/data/graph/domain-artificial-intelligence.bin): one
   domain's classes, full subClassOf backbone, object-property edges capped

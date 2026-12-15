@@ -32,7 +32,16 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:ultrasonic-ranging",
+        "label": "Ultrasonic Ranging"
+      },
+      {
+        "id": "urn:ngm:class:optical-time-of-flight-ranging",
+        "label": "Optical Time of Flight Ranging"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],

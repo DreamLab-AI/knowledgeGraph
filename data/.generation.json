@@ -3,20 +3,20 @@
     "name": "ontomark-compile",
     "version": "0.15.0"
   },
-  "id": "visionGraph@7d912956099a2ad36e4fb8aa33cd44fa7724ef62",
-  "commit": "7d912956099a2ad36e4fb8aa33cd44fa7724ef62",
+  "id": "visionGraph@85e1afdcb7cdc4de23e41bcfb5a771375a4b78b3",
+  "commit": "85e1afdcb7cdc4de23e41bcfb5a771375a4b78b3",
   "dirty": false,
-  "content_digest": "b22afbcd07cbc99f2e5b1296aab0022a90b8c887f510ffdc0d62ec4355d59767",
-  "ontology_digest": "sha256-12-fd38f43e2168",
-  "generated_at": "2026-12-06T15:23:27.167542+00:00",
-  "class_count": 9805,
-  "page_count": 9805,
+  "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
+  "ontology_digest": "sha256-12-b400f8730808",
+  "generated_at": "2026-12-15T10:55:47.698335+00:00",
+  "class_count": 9900,
+  "page_count": 9900,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "ontology.ttl",
-      "sha256": "7d4012ec6bd99b512faa5280936b7c253ff0bd9274aa68ac48cbd649cc43db8d",
-      "bytes": 22460027
+      "sha256": "6639f4efa9982c3abb9c6a5bb34d0e32e705f462c5db39602cf4dec5b93daa21",
+      "bytes": 22556353
     },
     {
       "name": "history.ttl",
@@ -25,88 +25,93 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "edb39e8561873a09dea8d9cbdd3742dafbfa232cc20282f4a6f79014e5b21230",
-      "bytes": 4460201
+      "sha256": "48ac558bf88bd0c623df5b08127b62fa4741602f34eacc8c5c7e74a25364c643",
+      "bytes": 4456394
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "6afe6c6172cff62b8abdf52cd2331219dbbce0b788e03ca24b0a2c9b0e769f53",
-      "bytes": 13245462
+      "sha256": "423deb609fe274f75908789729a18a9062c950af8d8e570eedf6ae9377713a5a",
+      "bytes": 13310967
     },
     {
       "name": "prose-index.json",
-      "sha256": "01db1c12072f5e2c648661eeea751903ebe54a570a506812cdc181ab98f22030",
-      "bytes": 4189459
+      "sha256": "1632af41fa1cdae75bfdbf6c46eef44e9a37f628b2c2f745c997653bd62478a8",
+      "bytes": 4186389
     },
     {
       "name": "ontology.json",
-      "sha256": "6400200cfef156625471819f111762dfdd538921e754c3abf7541d31245dd3c7",
-      "bytes": 49609441
+      "sha256": "d35541d66d3585f3e6b49508fa0ce3833927d4827675d7cf20489fefb2a1a840",
+      "bytes": 49856699
     },
     {
       "name": "graph/overview.json",
-      "sha256": "06546a74ac28dc971fc57111258d89abefe099c5ec6708f0ffb7fa5342819624",
-      "bytes": 48947
+      "sha256": "9c693b4745fec9cba6474b9f19bdf41432b3955828ccf242d19cc0e896165db8",
+      "bytes": 56225
     },
     {
       "name": "graph/full.bin",
-      "sha256": "bafb3a5453b13399055515f9599eebbb7c113c0145b80147470b49db86f20622",
-      "bytes": 1635275
+      "sha256": "8eb4335547c3008efcc723d115d05868fa4763e48e8e2243b5ab008220818529",
+      "bytes": 1648623
     },
     {
       "name": "graph/domain-artificial-intelligence.bin",
-      "sha256": "d636d64c3b64bb3ec5fadd70f8d65551e17617f0dd3d15f076401bf2a1023d2d",
-      "bytes": 225143
+      "sha256": "b3d03d3c23a5dc3ff1ad10d0b313aec8c78365b5045634f0e3255958c9337765",
+      "bytes": 225184
     },
     {
       "name": "graph/domain-blockchain.bin",
-      "sha256": "5ffcb7ca05454481756848ee212b4faaa9e17b7d6086174aa0a3399cdc6f9059",
+      "sha256": "b44f13520d3bf23777167a674db2d79e56ccc7b37d6fbd3a9905b150e9a62e31",
       "bytes": 205745
     },
     {
       "name": "graph/domain-spatial-computing.bin",
-      "sha256": "87a2360f9b0b3f883798df7e991f4ba617a2510880206eb2c27b5ece75e0ae9e",
-      "bytes": 159937
+      "sha256": "f1d653641017f142ceed4754bfc61bd75fb6e50388aa0abf6991355444b7a921",
+      "bytes": 159807
     },
     {
       "name": "graph/domain-robotics.bin",
-      "sha256": "33d73310a7a57d8e0c838655c2df3c2b3c7ff22ebccce3dcddb37539742298a2",
-      "bytes": 84107
+      "sha256": "a929331e4e11efaf053bc284a008742b5a83209dd12a794ad6894eb576806e1e",
+      "bytes": 83973
     },
     {
       "name": "graph/domain-distributed-collaboration.bin",
-      "sha256": "9c60ada7a06dbd49472056ab294a67060f445e55321a9577d79b604cd88b5eaa",
+      "sha256": "7c261743bd1d2375ab88a2bc0f65ab05c6834949a5ce2683fe170a9bfd978541",
       "bytes": 23030
     },
     {
       "name": "graph/domain-infrastructure.bin",
-      "sha256": "a13bf52325a0dd0a22b6f4eb7d921963b5c01a09c40f372b64f0061030c2bd9c",
-      "bytes": 215531
+      "sha256": "977395f7b2ffc8f69414abcd595790e76ef7ee4a11f0fda1271eda58ecddf8a0",
+      "bytes": 215493
     },
     {
       "name": "graph/domain-space-science-and-systems.bin",
-      "sha256": "c4bebdaf0dfec01df9f3362616eaa77a5304bb7e1b1928fc13c57e1aa56a7269",
+      "sha256": "7852cb76d593962133b881c97fc17c416914a88f680a212704fdb6e2be46d1c1",
       "bytes": 64102
     },
     {
       "name": "graph/domain-earth-observation-and-geospatial-sensing.bin",
-      "sha256": "1434974089d759c40ccf1f6f5a923398e7de496c0abe57cbab3abf9faa36bf2a",
+      "sha256": "a4c28bcb24a4fc29882c2a094a37ff289221b9b1cc0a5bec530291f8a46162cb",
       "bytes": 45384
     },
     {
       "name": "graph/domain-supply-chains-and-logistics.bin",
-      "sha256": "d3e514318f904fb40d726681028bce6aecdd85bb41b5f723450c0a67c6d5e19b",
+      "sha256": "186b38da5e2344931f2e3c5956c706d0fc656bccd934f70363e87c64128bd094",
       "bytes": 41798
     },
     {
+      "name": "graph/domain-digital-fabrication-and-physical-computing.bin",
+      "sha256": "f23f37c8c52ad6f7fd2e1798fa2a3878cd0718703031354d9ddf9f9bdc55f6ac",
+      "bytes": 12772
+    },
+    {
       "name": "graph/stats.json",
-      "sha256": "ee5a1507eb5c3afb7144ca3ab58532d858d50bf9433ad21809052b14d2556fc5",
-      "bytes": 3344
+      "sha256": "7c67c2d2ab7c62f75793d08847dec7afc824349e92e4ee718f96df6b3f606f4f",
+      "bytes": 3576
     },
     {
       "name": "graph/bridges.json",
-      "sha256": "7c3f43e55c0633ebeb507833727283187efa917846e1035350900ca8fdca8e4e",
-      "bytes": 477046
+      "sha256": "0fc65a5057691fe6e01ecca1ce727f645d6224c75411eddd2ad826785b3a6d34",
+      "bytes": 477005
     }
   ]
 }

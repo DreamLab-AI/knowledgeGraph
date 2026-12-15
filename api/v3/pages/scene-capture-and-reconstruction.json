@@ -559,6 +559,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
@@ -573,10 +577,6 @@
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "uses": [

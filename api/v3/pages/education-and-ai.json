@@ -663,6 +663,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
@@ -689,10 +693,6 @@
       {
         "id": "urn:ngm:class:virtual-reality",
         "label": "Virtual Reality"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

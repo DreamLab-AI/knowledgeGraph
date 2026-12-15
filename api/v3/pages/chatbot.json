@@ -704,6 +704,10 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -712,12 +716,8 @@
         "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
       }
     ],
     "uses": [

@@ -360,6 +360,10 @@
         "label": "Normalising Flow"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -378,10 +382,6 @@
       {
         "id": "urn:ngm:class:decision-theory",
         "label": "Decision Theory"
-      },
-      {
-        "id": "urn:ngm:class:information-theory",
-        "label": "Information Theory"
       }
     ],
     "uses": [

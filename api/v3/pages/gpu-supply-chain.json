@@ -111,6 +111,10 @@
       {
         "id": "urn:ngm:class:global-trade",
         "label": "Global Trade"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "uses": [

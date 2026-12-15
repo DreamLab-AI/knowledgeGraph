@@ -92,6 +92,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
       }
     ],
     "uses": [

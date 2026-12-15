@@ -36,6 +36,10 @@
       {
         "id": "urn:ngm:class:environmental-monitoring",
         "label": "Environmental Monitoring"
+      },
+      {
+        "id": "urn:ngm:class:optical-particle-sensing",
+        "label": "Optical Particle Sensing"
       }
     ],
     "uses": [],

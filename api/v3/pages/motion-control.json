@@ -214,6 +214,14 @@
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
+      },
+      {
+        "id": "urn:ngm:class:cnc-machining",
+        "label": "CNC Machining"
+      },
+      {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
       }
     ],
     "uses": [
@@ -382,11 +390,6 @@
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
     },
     {
       "id": "urn:ngm:class:systems-engineering",
@@ -709,8 +712,8 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
       }
     ],
     "uses": [

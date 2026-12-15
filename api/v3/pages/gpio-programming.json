@@ -1,0 +1,152 @@
+{
+  "id": "urn:ngm:class:gpio-programming",
+  "title": "GPIO Programming",
+  "slug": "gpio-programming",
+  "public": true,
+  "classIri": "urn:ngm:class:gpio-programming",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "GPIO programming configures general-purpose input and output pins and handles their logic levels. Direction, pull configuration and the meaning of an active level affect how code interprets a pin.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:microcontroller-programming",
+      "label": "Microcontroller Programming"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:digital-input-handling",
+        "label": "Digital Input Handling"
+      },
+      {
+        "id": "urn:ngm:class:digital-output-control",
+        "label": "Digital Output Control"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:firmware-engineering",
+      "label": "Firmware Engineering",
+      "slug": "firmware-engineering"
+    },
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:microcontroller",
+        "label": "Microcontroller"
+      },
+      {
+        "id": "urn:ngm:class:processor",
+        "label": "Processor"
+      },
+      {
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:firmware-flashing",
+        "label": "Firmware Flashing"
+      },
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      },
+      {
+        "id": "urn:ngm:class:firmware-testing",
+        "label": "Firmware Testing"
+      },
+      {
+        "id": "urn:ngm:class:sensor-driver-development",
+        "label": "Sensor Driver Development"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-gpio",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/hardware/peripherals/gpio.html"
+    },
+    {
+      "id": "fab-micro",
+      "rel": "reference",
+      "resource": "https://itp.nyu.edu/physcomp/lessons/microcontrollers-the-basics/"
+    }
+  ]
+}

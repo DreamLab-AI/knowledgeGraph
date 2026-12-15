@@ -59,6 +59,22 @@
       {
         "id": "urn:ngm:class:advanced-manufacturing",
         "label": "Advanced Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:rapid-prototyping",
+        "label": "Rapid Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-planning",
+        "label": "Fabrication Planning"
+      },
+      {
+        "id": "urn:ngm:class:computer-aided-manufacturing",
+        "label": "Computer Aided Manufacturing"
       }
     ],
     "uses": [
@@ -277,6 +293,10 @@
         "label": "IoT Sensors"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -287,10 +307,6 @@
       {
         "id": "urn:ngm:class:agent",
         "label": "Intelligent Agents"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -433,5 +449,17 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fab-fab",
+      "rel": "reference",
+      "resource": "https://fabacademy.org/2024/schedule.html"
+    },
+    {
+      "id": "fab-print",
+      "rel": "reference",
+      "resource": "https://help.prusa3d.com/article/first-print-with-prusaslicer_1753"
+    }
+  ]
 }

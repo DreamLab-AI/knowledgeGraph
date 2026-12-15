@@ -100,6 +100,10 @@
       {
         "id": "urn:ngm:class:supply-chain-visibility",
         "label": "Supply Chain Visibility"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "uses": [

@@ -270,6 +270,10 @@
         "label": "AI Orchestration"
       },
       {
+        "id": "urn:ngm:class:prototype-integration",
+        "label": "Prototype Integration"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -292,10 +296,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [

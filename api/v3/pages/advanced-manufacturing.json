@@ -63,7 +63,20 @@
       }
     ],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:laser-powder-bed-fusion-of-metals",
+        "label": "Laser Powder Bed Fusion of Metals"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:industrial-automation",
@@ -132,11 +145,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -152,11 +160,6 @@
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -165,16 +168,6 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -190,11 +183,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -326,12 +314,12 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Programmable Logic Controllers"
       }
     ],
     "implements": [
@@ -378,12 +366,12 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
-      },
-      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -484,8 +472,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       }
     ],
     "standardizedBy": [

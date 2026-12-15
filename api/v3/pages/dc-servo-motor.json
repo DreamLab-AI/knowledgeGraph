@@ -396,6 +396,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:servo-prototyping",
+        "label": "Servo Prototyping"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -422,10 +426,6 @@
       {
         "id": "urn:ngm:class:gpu-compute",
         "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chip",
-        "label": "Neuromorphic Chip"
       }
     ],
     "uses": [

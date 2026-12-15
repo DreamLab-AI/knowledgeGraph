@@ -337,12 +337,24 @@
         "label": "Design Thinking"
       },
       {
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
+      },
+      {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:rapid-prototyping",
+        "label": "Rapid Prototyping"
+      },
+      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -351,18 +363,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:database-schema",
-        "label": "Database Schema"
-      },
-      {
-        "id": "urn:ngm:class:linked-data",
-        "label": "Linked Data"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
       }
     ],
     "uses": [

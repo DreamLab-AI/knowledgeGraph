@@ -101,6 +101,10 @@
       {
         "id": "urn:ngm:class:building-information-modelling",
         "label": "Building Information Modeling"
+      },
+      {
+        "id": "urn:ngm:class:computer-aided-manufacturing",
+        "label": "Computer Aided Manufacturing"
       }
     ],
     "uses": [

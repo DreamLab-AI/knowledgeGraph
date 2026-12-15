@@ -126,6 +126,10 @@
       {
         "id": "urn:ngm:class:ai-orchestration",
         "label": "AI Orchestration"
+      },
+      {
+        "id": "urn:ngm:class:prototype-integration",
+        "label": "Prototype Integration"
       }
     ],
     "uses": [

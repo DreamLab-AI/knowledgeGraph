@@ -60,6 +60,10 @@
       {
         "id": "urn:ngm:class:satellite-communication",
         "label": "Satellite Communication"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

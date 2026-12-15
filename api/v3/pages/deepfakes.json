@@ -623,6 +623,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -649,10 +653,6 @@
       {
         "id": "urn:ngm:class:decentralised-storage",
         "label": "Decentralised Storage"
-      },
-      {
-        "id": "urn:ngm:class:lightning-network",
-        "label": "Lightning Network"
       }
     ],
     "uses": [

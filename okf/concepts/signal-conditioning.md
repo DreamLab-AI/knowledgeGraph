@@ -28,6 +28,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:edge-inference
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:voltage-divider
+  - urn:ngm:class:strain-gauge-weighing
 uses:
   - urn:ngm:class:inertial-measurement-unit
   - urn:ngm:class:digital-signal-processing

@@ -1,0 +1,152 @@
+{
+  "id": "urn:ngm:class:firmware-testing",
+  "title": "Firmware Testing",
+  "slug": "firmware-testing",
+  "public": true,
+  "classIri": "urn:ngm:class:firmware-testing",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Firmware testing exercises an image against expected behaviour on a target or a simulated platform. Test selection depends on which facilities the platform and setup provide.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:prototype-testing",
+      "label": "Prototype Testing"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:hardware-in-the-loop-testing",
+        "label": "Hardware-in-the-Loop Testing"
+      }
+    ],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:test-fixture",
+        "label": "Test Fixture"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      },
+      {
+        "id": "urn:ngm:class:industry-4-0",
+        "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:prototype",
+        "label": "Prototype"
+      },
+      {
+        "id": "urn:ngm:class:repeatability-testing",
+        "label": "Repeatability Testing"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      },
+      {
+        "id": "urn:ngm:class:engineering-artefact",
+        "label": "Engineering Artefact"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-twist",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/develop/twister/index.html"
+    },
+    {
+      "id": "fab-fw",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/develop/getting_started/index.html"
+    }
+  ]
+}

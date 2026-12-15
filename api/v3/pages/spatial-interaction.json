@@ -189,6 +189,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -211,10 +215,6 @@
       {
         "id": "urn:ngm:class:extended-reality-xr",
         "label": "Extended Reality (XR)"
-      },
-      {
-        "id": "urn:ngm:class:geodesy",
-        "label": "Geodesy"
       }
     ],
     "uses": [

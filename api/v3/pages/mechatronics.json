@@ -32,7 +32,12 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
@@ -230,16 +235,16 @@
         "label": "Intelligent Agents"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
       {
         "id": "urn:ngm:class:security-engineering",
         "label": "Security Engineering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

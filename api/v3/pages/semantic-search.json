@@ -475,6 +475,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -501,10 +505,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [

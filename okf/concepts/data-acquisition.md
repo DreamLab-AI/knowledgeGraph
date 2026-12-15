@@ -17,6 +17,9 @@ enables:
   - urn:ngm:class:computer-vision
 bridgesTo:
   - urn:ngm:class:teleoperation
+  - urn:ngm:class:analogue-input-sampling
+  - urn:ngm:class:sensing-and-instrumentation
+  - urn:ngm:class:laser-powder-bed-fusion-of-metals
 uses:
   - urn:ngm:class:sensor
   - urn:ngm:class:lidar

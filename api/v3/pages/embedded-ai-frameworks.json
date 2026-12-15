@@ -214,7 +214,12 @@
         "label": "Batch Inference"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:microcontroller-inference",
+        "label": "Microcontroller Inference"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:hardware-acceleration",

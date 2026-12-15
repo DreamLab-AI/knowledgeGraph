@@ -688,11 +688,6 @@
       "slug": "programmable-logic-controller"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robo-navigation-and-planning",
       "label": "Navigation and Planning",
       "slug": "robo-navigation-and-planning"
@@ -1032,6 +1027,14 @@
         "label": "Internet of Things"
       },
       {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
+      },
+      {
         "id": "urn:ngm:class:biomedical-engineering",
         "label": "Biomedical Engineering"
       },
@@ -1042,14 +1045,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
       }
     ],
     "uses": [

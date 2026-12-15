@@ -360,6 +360,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:agentic-internet",
         "label": "Agentic Internet"
       },
@@ -386,10 +390,6 @@
       {
         "id": "urn:ngm:class:computer-use",
         "label": "Computer Use"
-      },
-      {
-        "id": "urn:ngm:class:cryptocurrency",
-        "label": "Cryptocurrency"
       }
     ],
     "uses": [

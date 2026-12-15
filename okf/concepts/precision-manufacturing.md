@@ -23,6 +23,7 @@ enables:
 bridgesTo:
   - urn:ngm:class:robotics
   - urn:ngm:class:artificial-intelligence
+  - urn:ngm:class:cnc-machining
 uses:
   - urn:ngm:class:industrial-inspection
   - urn:ngm:class:smart-manufacturing

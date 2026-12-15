@@ -1,0 +1,179 @@
+{
+  "id": "urn:ngm:class:physical-prototyping",
+  "title": "Physical Prototyping",
+  "slug": "physical-prototyping",
+  "public": true,
+  "classIri": "urn:ngm:class:physical-prototyping",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Physical prototyping makes a tangible representation for inspection or trial. The process depends on the uncertainty, from access for fingers to the fit of a machined joint.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:prototyping",
+      "label": "Prototyping"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:cnc-machining",
+        "label": "CNC Machining"
+      }
+    ],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:form-and-fit-prototype",
+        "label": "Form and Fit Prototype"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "enables": [
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:user-experience-design",
+        "label": "User Experience Design"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:design-thinking",
+        "label": "Design Thinking"
+      },
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      },
+      {
+        "id": "urn:ngm:class:industry-4-0",
+        "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:product-design",
+        "label": "Product Design"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      },
+      {
+        "id": "urn:ngm:class:engineering-artefact",
+        "label": "Engineering Artefact"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-fab",
+      "rel": "reference",
+      "resource": "https://fabacademy.org/2024/schedule.html"
+    },
+    {
+      "id": "fab-mill",
+      "rel": "reference",
+      "resource": "https://www.protolabs.com/services/cnc-machining/"
+    },
+    {
+      "id": "fab-print",
+      "rel": "reference",
+      "resource": "https://help.prusa3d.com/article/first-print-with-prusaslicer_1753"
+    }
+  ]
+}

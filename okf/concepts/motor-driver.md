@@ -30,6 +30,8 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:can-bus
   - urn:ngm:class:ether-cat
+  - urn:ngm:class:motion-prototyping
+  - urn:ngm:class:stepper-motor-prototyping
 uses:
   - urn:ngm:class:real-time-control
   - urn:ngm:class:dc-servo-motor

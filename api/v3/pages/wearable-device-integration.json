@@ -315,6 +315,10 @@
         "label": "AI Orchestration"
       },
       {
+        "id": "urn:ngm:class:prototype-integration",
+        "label": "Prototype Integration"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -337,10 +341,6 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [

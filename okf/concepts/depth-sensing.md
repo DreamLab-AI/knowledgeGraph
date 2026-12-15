@@ -25,6 +25,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:neural-radiance-field
+  - urn:ngm:class:time-of-flight-ranging
 uses:
   - urn:ngm:class:lidar
   - urn:ngm:class:stereo-camera

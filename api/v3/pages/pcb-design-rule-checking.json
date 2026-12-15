@@ -1,0 +1,143 @@
+{
+  "id": "urn:ngm:class:pcb-design-rule-checking",
+  "title": "PCB Design Rule Checking",
+  "slug": "pcb-design-rule-checking",
+  "public": true,
+  "classIri": "urn:ngm:class:pcb-design-rule-checking",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "PCB design rule checking evaluates board geometry and connectivity against configured constraints. Examples include minimum clearances and incomplete connections.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:circuit-verification",
+      "label": "Circuit Verification"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:pcb-layout",
+        "label": "PCB Layout"
+      }
+    ],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:electrical-rules-checking",
+        "label": "Electrical Rules Checking"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      },
+      {
+        "id": "urn:ngm:class:industry-4-0",
+        "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:space-science-and-systems",
+        "label": "Space Science and Systems"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:circuit-schematic",
+        "label": "Circuit Schematic"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:pcb-layout",
+        "label": "PCB Layout"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      },
+      {
+        "id": "urn:ngm:class:engineering-artefact",
+        "label": "Engineering Artefact"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-pcb",
+      "rel": "reference",
+      "resource": "https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html"
+    }
+  ]
+}

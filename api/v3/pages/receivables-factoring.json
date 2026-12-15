@@ -90,6 +90,10 @@
       {
         "id": "urn:ngm:class:trade-finance-automation",
         "label": "Trade Finance Automation"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "uses": [

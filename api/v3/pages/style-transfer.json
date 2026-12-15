@@ -298,8 +298,8 @@
         "label": "Location Based Service"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
       }
     ],
     "uses": [

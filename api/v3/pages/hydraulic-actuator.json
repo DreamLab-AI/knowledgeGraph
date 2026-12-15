@@ -624,6 +624,14 @@
         "label": "Internet of Things"
       },
       {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
+      },
+      {
         "id": "urn:ngm:class:ai-agent",
         "label": "AI Agent"
       },
@@ -634,14 +642,6 @@
       {
         "id": "urn:ngm:class:ai-accelerator",
         "label": "AI Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:gpu-compute",
-        "label": "GPU Compute"
-      },
-      {
-        "id": "urn:ngm:class:neuromorphic-chip",
-        "label": "Neuromorphic Chip"
       }
     ],
     "uses": [

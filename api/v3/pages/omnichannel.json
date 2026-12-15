@@ -326,6 +326,10 @@
         "label": "Augmented Reality"
       },
       {
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -334,12 +338,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
       }
     ],
     "uses": [

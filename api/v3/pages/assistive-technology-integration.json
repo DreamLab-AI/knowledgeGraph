@@ -629,12 +629,12 @@
         "label": "Natural Language Interface"
       },
       {
-        "id": "urn:ngm:class:interaction-design",
-        "label": "Interaction Design"
+        "id": "urn:ngm:class:prototyping",
+        "label": "Prototyping"
       },
       {
-        "id": "urn:ngm:class:systems-engineering",
-        "label": "Systems Engineering"
+        "id": "urn:ngm:class:rapid-prototyping",
+        "label": "Rapid Prototyping"
       }
     ],
     "uses": [

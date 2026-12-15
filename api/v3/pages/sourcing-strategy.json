@@ -60,6 +60,10 @@
       {
         "id": "urn:ngm:class:total-cost-of-ownership",
         "label": "Total Cost of Ownership"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

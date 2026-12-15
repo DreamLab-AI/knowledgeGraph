@@ -622,8 +622,8 @@
         "label": "Human Oversight"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
       }
     ],
     "uses": [

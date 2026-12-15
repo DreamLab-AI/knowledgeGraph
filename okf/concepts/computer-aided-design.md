@@ -19,6 +19,10 @@ implements:
   - urn:ngm:class:specification
 bridgesTo:
   - urn:ngm:class:advanced-manufacturing
+  - urn:ngm:class:rapid-prototyping
+  - urn:ngm:class:digital-fabrication
+  - urn:ngm:class:fabrication-planning
+  - urn:ngm:class:computer-aided-manufacturing
 uses:
   - urn:ngm:class:3d-modelling
 supports:

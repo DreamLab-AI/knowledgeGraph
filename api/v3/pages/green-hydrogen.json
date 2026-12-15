@@ -349,6 +349,10 @@
         "label": "Governance"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -359,10 +363,6 @@
       {
         "id": "urn:ngm:class:deforestation-monitoring",
         "label": "Deforestation Monitoring"
-      },
-      {
-        "id": "urn:ngm:class:federated-learning",
-        "label": "Federated Learning"
       }
     ],
     "uses": [

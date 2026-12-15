@@ -72,6 +72,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:design-thinking
+  - urn:ngm:class:prototyping
 uses:
   - urn:ngm:class:adobe-creative-cloud
   - urn:ngm:class:fig-jam

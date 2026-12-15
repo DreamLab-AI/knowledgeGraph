@@ -86,6 +86,10 @@
       {
         "id": "urn:ngm:class:gs1",
         "label": "GS1"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

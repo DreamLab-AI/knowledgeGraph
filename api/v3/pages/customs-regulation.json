@@ -59,6 +59,10 @@
       {
         "id": "urn:ngm:class:world-trade-organization",
         "label": "World Trade Organization"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

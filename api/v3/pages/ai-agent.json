@@ -816,6 +816,10 @@
         "label": "Reinforcement Learning"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:cognitive-architecture",
         "label": "Cognitive Architecture"
       },
@@ -834,10 +838,6 @@
       {
         "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
         "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [

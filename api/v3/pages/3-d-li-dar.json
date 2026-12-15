@@ -330,6 +330,10 @@
         "label": "Geospatial Data"
       },
       {
+        "id": "urn:ngm:class:optical-ranging",
+        "label": "Optical Ranging"
+      },
+      {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
@@ -348,10 +352,6 @@
       {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "uses": [

@@ -36,6 +36,7 @@ bridgesTo:
   - urn:ngm:class:iot-sensor
   - urn:ngm:class:change-detection
   - urn:ngm:class:optical-spacecraft-navigation
+  - urn:ngm:class:event-based-vision
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

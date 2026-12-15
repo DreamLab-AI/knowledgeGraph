@@ -375,11 +375,6 @@
       "slug": "programmable-logic-controller"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robo-robot-type",
       "label": "Robot Type",
       "slug": "robo-robot-type"
@@ -729,24 +724,24 @@
         "label": "Simulation Environment"
       },
       {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
       },
       {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
+        "id": "urn:ngm:class:embedded-debugging",
+        "label": "Embedded Debugging"
       },
       {
-        "id": "urn:ngm:class:manufacturing-automation",
-        "label": "Manufacturing Automation"
-      },
-      {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
       }
     ],
     "uses": [

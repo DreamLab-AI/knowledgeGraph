@@ -30,6 +30,8 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:edge-computing
+  - urn:ngm:class:event-based-vision
+  - urn:ngm:class:inertial-orientation-estimation
 uses:
   - urn:ngm:class:deep-learning
   - urn:ngm:class:object-detection

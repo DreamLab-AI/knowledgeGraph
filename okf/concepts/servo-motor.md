@@ -17,6 +17,8 @@ hasPart:
 enables:
   - urn:ngm:class:robot-joint
   - urn:ngm:class:manipulator-arm
+bridgesTo:
+  - urn:ngm:class:servo-prototyping
 uses:
   - urn:ngm:class:encoder
   - urn:ngm:class:actuator

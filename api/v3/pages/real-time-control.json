@@ -88,6 +88,10 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:embedded-timing",
+        "label": "Embedded Timing"
       }
     ],
     "uses": [

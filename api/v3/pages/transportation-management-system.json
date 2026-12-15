@@ -69,6 +69,10 @@
       {
         "id": "urn:ngm:class:enterprise-resource-planning",
         "label": "Enterprise Resource Planning"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

@@ -232,6 +232,14 @@
         "label": "Edge Computing"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
+      },
+      {
         "id": "urn:ngm:class:internet-of-things",
         "label": "Internet of Things"
       },
@@ -250,14 +258,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:agent",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [

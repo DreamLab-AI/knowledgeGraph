@@ -89,6 +89,10 @@
       {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:optical-ranging",
+        "label": "Optical Ranging"
       }
     ],
     "uses": [
@@ -438,6 +442,10 @@
         "label": "Environmental Sensor"
       },
       {
+        "id": "urn:ngm:class:optical-particle-sensing",
+        "label": "Optical Particle Sensing"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -460,10 +468,6 @@
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
-      },
-      {
-        "id": "urn:ngm:class:radar",
-        "label": "Radar"
       }
     ],
     "uses": [

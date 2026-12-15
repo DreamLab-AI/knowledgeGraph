@@ -663,6 +663,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -689,10 +693,6 @@
       {
         "id": "urn:ngm:class:copyright",
         "label": "Copyright"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
       }
     ],
     "uses": [

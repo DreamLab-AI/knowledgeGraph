@@ -288,6 +288,10 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
       },
@@ -302,10 +306,6 @@
       {
         "id": "urn:ngm:class:geospatial-feature-extraction",
         "label": "Geospatial Feature Extraction"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ],
     "uses": [

@@ -100,6 +100,14 @@
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
       }
     ],
     "uses": [
@@ -352,16 +360,16 @@
         "label": "Intelligent Agents"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
       {
         "id": "urn:ngm:class:security-engineering",
         "label": "Security Engineering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

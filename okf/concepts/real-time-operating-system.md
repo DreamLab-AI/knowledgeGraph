@@ -33,6 +33,8 @@ bridgesTo:
   - urn:ngm:class:edge-ai
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:flight-software
+  - urn:ngm:class:firmware-engineering
+  - urn:ngm:class:embedded-timing
 uses:
   - urn:ngm:class:latency
   - urn:ngm:class:embedded-ai-frameworks

@@ -69,7 +69,12 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:machine-learning",

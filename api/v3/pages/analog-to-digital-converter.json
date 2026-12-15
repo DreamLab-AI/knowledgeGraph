@@ -70,6 +70,14 @@
       {
         "id": "urn:ngm:class:sensor-input",
         "label": "Sensor Input"
+      },
+      {
+        "id": "urn:ngm:class:voltage-divider",
+        "label": "Voltage Divider"
+      },
+      {
+        "id": "urn:ngm:class:analogue-input-sampling",
+        "label": "Analogue Input Sampling"
       }
     ],
     "uses": [],

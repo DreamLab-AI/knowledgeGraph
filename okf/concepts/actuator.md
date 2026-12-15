@@ -44,6 +44,8 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:extended-reality
+  - urn:ngm:class:physical-computing
+  - urn:ngm:class:motion-prototyping
 uses:
   - urn:ngm:class:ether-cat
   - urn:ngm:class:robot-operating-system

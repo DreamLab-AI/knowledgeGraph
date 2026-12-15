@@ -41,6 +41,8 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:lidar
   - urn:ngm:class:radar
+  - urn:ngm:class:physical-computing
+  - urn:ngm:class:sensing-and-instrumentation
 uses:
   - urn:ngm:class:kalman-filter
   - urn:ngm:class:real-time-operating-system

@@ -9,6 +9,9 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:hardware
+bridgesTo:
+  - urn:ngm:class:ultrasonic-ranging
+  - urn:ngm:class:optical-time-of-flight-ranging
 relatedTo:
   - urn:ngm:class:exteroceptive-sensor
   - urn:ngm:class:mechanical-component

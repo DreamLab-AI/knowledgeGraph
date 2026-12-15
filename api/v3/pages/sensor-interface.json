@@ -32,7 +32,20 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:sensor-driver-development",
+        "label": "Sensor Driver Development"
+      },
+      {
+        "id": "urn:ngm:class:sensor-channel",
+        "label": "Sensor Channel"
+      },
+      {
+        "id": "urn:ngm:class:sensor-interface-description",
+        "label": "Sensor Interface Description"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],

@@ -54,6 +54,18 @@
       {
         "id": "urn:ngm:class:teleoperation",
         "label": "Teleoperation"
+      },
+      {
+        "id": "urn:ngm:class:analogue-input-sampling",
+        "label": "Analogue Input Sampling"
+      },
+      {
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
+      },
+      {
+        "id": "urn:ngm:class:laser-powder-bed-fusion-of-metals",
+        "label": "Laser Powder Bed Fusion of Metals"
       }
     ],
     "uses": [

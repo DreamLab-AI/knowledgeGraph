@@ -158,6 +158,10 @@
       {
         "id": "urn:ngm:class:robot-proprioception",
         "label": "Robot Proprioception"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
       }
     ],
     "uses": [
@@ -524,8 +528,8 @@
         "label": "Intelligent Agents"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
       }
     ],
     "uses": [

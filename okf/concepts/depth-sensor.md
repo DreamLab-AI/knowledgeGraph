@@ -28,6 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:augmented-reality
+  - urn:ngm:class:optical-ranging
 uses:
   - urn:ngm:class:lidar
   - urn:ngm:class:camera

@@ -3,21 +3,18 @@ okf_version: "0.2"
 type: Class
 title: Prototyping
 resource: urn:ngm:class:prototyping
-domain: spatial-computing
-description: Prototyping is the practice of building early, often incomplete representations of a product, system, or experience to explore ideas, test assumptions, and gather feedback before committing to full development. Prototypes range from low-fidelity sketches and wireframes to high-fidelity interactive or physical models, and they shorten the cycle between concept and validated learning. In spatial com
+domain: digital-fabrication-and-physical-computing
+description: Prototyping is the practice of making a tentative representation to learn about a design. A sketch, an executable interaction and a machined part can each answer a different question about the same product.
 maturity: established
 quality: 0.62
 is-a:
-  - urn:ngm:class:design-thinking
-hasPart:
-  - urn:ngm:class:interaction-design
-requires:
-  - urn:ngm:class:design-thinking
-  - urn:ngm:class:user-experience
+  - urn:ngm:class:digital-fabrication-and-physical-computing
 enables:
-  - urn:ngm:class:rapid-prototyping
   - urn:ngm:class:product-design
   - urn:ngm:class:user-experience-design
+bridgesTo:
+  - urn:ngm:class:design-thinking
+  - urn:ngm:class:product-design
 uses:
   - urn:ngm:class:simulation
   - urn:ngm:class:cnc-machining
@@ -31,4 +28,4 @@ generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e810
 
 # Prototyping
 
-Prototyping is the practice of building early, often incomplete representations of a product, system, or experience to explore ideas, test assumptions, and gather feedback before committing to full development. Prototypes range from low-fidelity sketches and wireframes to high-fidelity interactive or physical models, and they shorten the cycle between concept and validated learning. In spatial computing and product design it is central to iterative, user-centred development.
+Prototyping is the practice of making a tentative representation to learn about a design. A sketch, an executable interaction and a machined part can each answer a different question about the same product.

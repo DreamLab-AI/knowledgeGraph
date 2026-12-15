@@ -426,11 +426,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotic-system",
       "label": "Robotic System",
       "slug": "robotic-system"
@@ -560,10 +555,6 @@
         "label": "Timing Synchronisation"
       },
       {
-        "id": "urn:ngm:class:real-time-scheduling",
-        "label": "Real-Time Scheduling"
-      },
-      {
         "id": "urn:ngm:class:compute-infrastructure",
         "label": "Compute Infrastructure"
       },
@@ -578,6 +569,10 @@
       {
         "id": "urn:ngm:class:physics-engine",
         "label": "Physics Engine"
+      },
+      {
+        "id": "urn:ngm:class:rendering-engine",
+        "label": "Rendering Engine"
       }
     ],
     "enables": [
@@ -632,10 +627,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:data-format",
         "label": "Data Format"
       },
@@ -646,6 +637,10 @@
       {
         "id": "urn:ngm:class:open-source-software",
         "label": "Open Source Software"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "implements": [
@@ -688,16 +683,16 @@
         "label": "Simulation Modelling"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
-      },
-      {
         "id": "urn:ngm:class:virtual-agent",
         "label": "Virtual Agent"
       },
       {
         "id": "urn:ngm:class:emulation",
         "label": "Emulation"
+      },
+      {
+        "id": "urn:ngm:class:physical-prototype",
+        "label": "Physical Prototype"
       }
     ],
     "bridgesTo": [
@@ -710,6 +705,10 @@
         "label": "Robotic System"
       },
       {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
@@ -718,20 +717,16 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
       },
       {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
+        "id": "urn:ngm:class:embedded-debugging",
+        "label": "Embedded Debugging"
       },
       {
-        "id": "urn:ngm:class:robot-operating-system",
-        "label": "Robot Operating System"
-      },
-      {
-        "id": "urn:ngm:class:ros-2",
-        "label": "ROS 2"
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
       }
     ],
     "uses": [
@@ -752,6 +747,10 @@
         "label": "Digital Signal Processor"
       },
       {
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
+      },
+      {
         "id": "urn:ngm:class:interrupt-controller",
         "label": "Interrupt Controller"
       },
@@ -760,12 +759,8 @@
         "label": "Microcontroller"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
-      },
-      {
-        "id": "urn:ngm:class:message-passing",
-        "label": "Message Passing"
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
       }
     ],
     "supports": [
@@ -776,6 +771,10 @@
       {
         "id": "urn:ngm:class:power-management",
         "label": "Power Management"
+      },
+      {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       },
       {
         "id": "urn:ngm:class:data-integration",
@@ -796,10 +795,6 @@
       {
         "id": "urn:ngm:class:simulation-engine",
         "label": "Simulation Engine"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
       }
     ],
     "standardizedBy": [

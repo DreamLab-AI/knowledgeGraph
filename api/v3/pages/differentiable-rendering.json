@@ -554,6 +554,10 @@
         "label": "Change Detection"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
@@ -572,10 +576,6 @@
       {
         "id": "urn:ngm:class:neural-rendering",
         "label": "Neural Rendering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-validation",
-        "label": "Blockchain Validation"
       }
     ],
     "uses": [

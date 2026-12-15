@@ -29,6 +29,8 @@ bridgesTo:
   - urn:ngm:class:sensor
   - urn:ngm:class:machine-learning
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:time-of-flight-ranging
+  - urn:ngm:class:ultrasonic-ranging
 uses:
   - urn:ngm:class:robotics
   - urn:ngm:class:echolocation

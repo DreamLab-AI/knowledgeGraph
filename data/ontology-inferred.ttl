@@ -1264,10 +1264,7 @@ ngm:additionality rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sc-governance-and-safety ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
-ngm:additive-manufacturing rdfs:subClassOf ngm:ai-application ;
-    rdfs:subClassOf ngm:ai-research-area ;
-    rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:thing .
+ngm:additive-manufacturing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:address rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:append-only-log ;
@@ -1420,7 +1417,6 @@ ngm:admittance-control rdfs:subClassOf ngm:ai-governance-and-ethics ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
     rdfs:subClassOf ngm:organisational-framework ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:regulatory-compliance ;
     rdfs:subClassOf ngm:risk-management ;
     rdfs:subClassOf ngm:robo-robot-type ;
@@ -1492,16 +1488,11 @@ ngm:advanced-manufacturing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -1510,17 +1501,12 @@ ngm:advanced-metering-infrastructure rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:energy-management ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:power-management ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -4884,6 +4870,8 @@ ngm:analog-to-digital-converter rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:analogue-input-sampling rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering .
 ngm:analogue-to-digital-conversion rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -7925,17 +7913,12 @@ ngm:autonomous-manufacturing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -8721,6 +8704,7 @@ ngm:barcode rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:spatial-web ;
     rdfs:subClassOf ngm:thing .
+ngm:bare-metal-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:bart rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
@@ -8912,14 +8896,9 @@ ngm:battery-management-system rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -9605,6 +9584,8 @@ ngm:binaural-rendering rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sc-display-and-rendering ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:binder-jetting rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:binding-corporate-rules rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -12667,6 +12648,7 @@ ngm:boosting rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence-core ;
     rdfs:subClassOf ngm:machine-learning ;
     rdfs:subClassOf ngm:thing .
+ngm:bootloader rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:bootstrap-node rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:append-only-log ;
@@ -12815,6 +12797,8 @@ ngm:brand-identity rdfs:subClassOf ngm:ai-research-area ;
 ngm:brc-20 rdfs:subClassOf ngm:bc-token-and-asset ;
     rdfs:subClassOf ngm:blockchain ;
     rdfs:subClassOf ngm:thing .
+ngm:breadboard-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:prototyping .
 ngm:breadth-first-search rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -13183,16 +13167,11 @@ ngm:building-automation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -14038,6 +14017,7 @@ ngm:capability-provenance rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-data-management ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:capacitive-touch-sensing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:capacity-planning rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -15736,6 +15716,7 @@ ngm:circuit-breaker rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:systems-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:circuit-schematic rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:circular-causality rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -16599,26 +16580,11 @@ ngm:cma-cgm rdfs:subClassOf ngm:freight-carrier ;
     rdfs:subClassOf ngm:logistics-service-provider ;
     rdfs:subClassOf ngm:supply-chain-organisations ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
-ngm:cnc-machining rdfs:subClassOf ngm:ai-research-area ;
-    rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:automation ;
-    rdfs:subClassOf ngm:cat-ai-infrastructure ;
-    rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
-    rdfs:subClassOf ngm:cyber-physical-systems ;
-    rdfs:subClassOf ngm:embedded-system ;
-    rdfs:subClassOf ngm:industrial-automation ;
-    rdfs:subClassOf ngm:infra-computing-and-cloud ;
-    rdfs:subClassOf ngm:infra-software-engineering ;
-    rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:manufacturing-automation ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
-    rdfs:subClassOf ngm:robotics ;
-    rdfs:subClassOf ngm:software-engineering ;
-    rdfs:subClassOf ngm:thing .
+ngm:cnc-machining rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:cnc-milling rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:subtractive-manufacturing .
+ngm:cnc-turning rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:subtractive-manufacturing .
 ngm:co-ap rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -16651,7 +16617,6 @@ ngm:cobot-deployment rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -16665,10 +16630,8 @@ ngm:cobot-deployment rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-application ;
     rdfs:subClassOf ngm:robotics-systems ;
@@ -17143,7 +17106,6 @@ ngm:collaborative-systems-modality-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -17155,10 +17117,8 @@ ngm:collaborative-systems-modality-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics-application ;
     rdfs:subClassOf ngm:robotics-systems ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
@@ -17170,7 +17130,6 @@ ngm:collaborative-systems-modality-robotics rdfs:subClassOf ngm:ai-research-area
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -17184,10 +17143,8 @@ ngm:collaborative-systems-modality-robotics rdfs:subClassOf ngm:ai-research-area
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-application ;
     rdfs:subClassOf ngm:robotics-systems ;
@@ -18217,7 +18174,6 @@ ngm:compliant-mechanism rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
@@ -18254,7 +18210,6 @@ ngm:compliant-motion rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:interaction-control ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-control ;
@@ -18268,6 +18223,7 @@ ngm:component rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:component-footprint rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:component-shortage rdfs:subClassOf ngm:supply-chain-risk-and-resilience ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
 ngm:composability rdfs:subClassOf ngm:ai-model-architecture ;
@@ -18569,6 +18525,7 @@ ngm:computer-aided-drug-design rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:scientific-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:computer-aided-manufacturing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:computer-graphics rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -20109,6 +20066,7 @@ ngm:contractum-language rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:contrast-event rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:contrastive-learning rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -23393,15 +23351,10 @@ ngm:cyber-physical-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -23410,14 +23363,9 @@ ngm:cyber-physical-systems rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -23546,7 +23494,6 @@ ngm:cylindrical-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -23559,9 +23506,7 @@ ngm:cylindrical-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:manipulator ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robot ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-systems ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
@@ -26012,7 +25957,6 @@ ngm:delta-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -26025,10 +25969,8 @@ ngm:delta-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:manipulator-robot ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robot ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-systems ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
@@ -26046,16 +25988,11 @@ ngm:demand-response rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -26241,7 +26178,6 @@ ngm:depth-buffer rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -27645,9 +27581,6 @@ ngm:digital-experience rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:human-computer-interaction ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
-ngm:digital-fabrication rdfs:subClassOf ngm:ai-research-area ;
-    rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:thing .
 ngm:digital-fingerprint rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:bc-cryptographic-primitive ;
@@ -27866,6 +27799,9 @@ ngm:digital-infrastructure rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:digital-input-handling rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering ;
+    rdfs:subClassOf ngm:microcontroller-programming .
 ngm:digital-jurisdiction rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -27981,6 +27917,9 @@ ngm:digital-ontology-repository rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:digital-output-control rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering ;
+    rdfs:subClassOf ngm:microcontroller-programming .
 ngm:digital-ownership rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -28568,6 +28507,8 @@ ngm:directed-acyclic-graph-execution rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:directed-energy-deposition rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:directly-responsible-individual rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -31264,6 +31205,7 @@ ngm:electrical-power rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:electrical-rules-checking rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:electricity-consumption rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -31322,6 +31264,7 @@ ngm:electronic-money-regulation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-legal-and-regulatory ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:electronic-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:electronic-signature rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -31548,19 +31491,17 @@ ngm:embedded-ai-frameworks rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:system-architecture ;
     rdfs:subClassOf ngm:systems-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:embedded-debugging rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:embedded-system rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:embedded-timing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:embedding rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -32053,7 +31994,6 @@ ngm:end-effector rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -32213,15 +32153,10 @@ ngm:energy-management rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -34511,6 +34446,8 @@ ngm:event rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:knowledge-representation ;
     rdfs:subClassOf ngm:thing .
+ngm:event-based-vision rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:event-camera rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:event-driven-architecture rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -36785,21 +36722,13 @@ ngm:firewall rdfs:subClassOf ngm:ai-governance-and-ethics ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
 ngm:firmware rdfs:subClassOf ngm:ai-research-area ;
+    rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:automation ;
-    rdfs:subClassOf ngm:cat-ai-infrastructure ;
-    rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
-    rdfs:subClassOf ngm:infra-computing-and-cloud ;
-    rdfs:subClassOf ngm:infra-software-engineering ;
-    rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
-    rdfs:subClassOf ngm:robotics ;
-    rdfs:subClassOf ngm:software-engineering ;
+    rdfs:subClassOf ngm:system ;
     rdfs:subClassOf ngm:thing .
+ngm:firmware-build-configuration rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:firmware-flashing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:firmware-testing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:first-order-logic rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:knowledge-representation ;
@@ -36939,16 +36868,11 @@ ngm:flexible-manufacturing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -37113,7 +37037,6 @@ ngm:force-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -37160,7 +37083,6 @@ ngm:force-torque-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:interaction-control ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-control ;
@@ -37257,6 +37179,8 @@ ngm:fork-choice-rule rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:state-machine-replication ;
     rdfs:subClassOf ngm:systems-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:form-and-fit-prototype rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:engineering-artefact .
 ngm:form-based-interface rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -37501,7 +37425,6 @@ ngm:framebuffer rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -37826,6 +37749,8 @@ ngm:function-schemas rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:thing .
 ngm:functional-analysis rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
+ngm:functional-prototype rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:engineering-artefact .
 ngm:functional-safety rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -37891,6 +37816,9 @@ ngm:fungible-token rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:systems-engineering ;
     rdfs:subClassOf ngm:thing ;
     rdfs:subClassOf ngm:transferable-right .
+ngm:fused-filament-fabrication rdfs:subClassOf ngm:additive-manufacturing ;
+    rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:futarchy rdfs:subClassOf ngm:bc-governance-and-regulation ;
     rdfs:subClassOf ngm:blockchain ;
     rdfs:subClassOf ngm:thing .
@@ -37915,6 +37843,7 @@ ngm:futures-studies rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:thing .
 ngm:fuzzy-logic rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:thing .
+ngm:g-code-program rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:g-rpc rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -39848,6 +39777,8 @@ ngm:government-digital-identity rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-security-and-identity ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:gpio-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering .
 ngm:gps rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -40716,16 +40647,12 @@ ngm:ground-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:machine-learning ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robot ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -40850,15 +40777,10 @@ ngm:h-bridge rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -41084,7 +41006,6 @@ ngm:hardware-and-edge rdfs:subClassOf ngm:ai-hardware ;
     rdfs:subClassOf ngm:computer-science ;
     rdfs:subClassOf ngm:computing-infrastructure ;
     rdfs:subClassOf ngm:concurrent-computing ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:coordination-systems ;
     rdfs:subClassOf ngm:decentralised-architecture ;
     rdfs:subClassOf ngm:digital-infrastructure ;
@@ -41102,10 +41023,6 @@ ngm:hardware-and-edge rdfs:subClassOf ngm:ai-hardware ;
     rdfs:subClassOf ngm:networked-systems ;
     rdfs:subClassOf ngm:networking ;
     rdfs:subClassOf ngm:neural-network-architecture ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:sc-display-and-rendering ;
     rdfs:subClassOf ngm:software-architecture ;
@@ -41119,6 +41036,7 @@ ngm:hardware-component rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:hardware-description rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:hardware-description-language rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -43296,6 +43214,8 @@ ngm:i-proov rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-security-and-identity ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:i2c-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering .
 ngm:iata-temperature-control-regulations rdfs:subClassOf ngm:freight-transportation ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
 ngm:ibm rdfs:subClassOf ngm:ai-research-area ;
@@ -44922,15 +44842,10 @@ ngm:industrial-automation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -45014,7 +44929,6 @@ ngm:industrial-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:hardware ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -45022,8 +44936,6 @@ ngm:industrial-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
     rdfs:subClassOf ngm:software-engineering ;
@@ -45102,16 +45014,11 @@ ngm:industry-4-0 rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -45171,6 +45078,7 @@ ngm:inertial-measurement-unit rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:inertial-orientation-estimation rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:inference rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
@@ -46756,6 +46664,8 @@ ngm:interpretable-model rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence-core ;
     rdfs:subClassOf ngm:machine-learning ;
     rdfs:subClassOf ngm:thing .
+ngm:interrupt-controller rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:interrupt-handling rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:intersectional-fairness rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
@@ -46917,7 +46827,6 @@ ngm:io-t-sensor-network rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
     rdfs:subClassOf ngm:concurrent-computing ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:coordination-systems ;
     rdfs:subClassOf ngm:distributed-computing ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -46926,10 +46835,6 @@ ngm:io-t-sensor-network rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:networked-systems ;
     rdfs:subClassOf ngm:networking ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:systems-engineering ;
@@ -49799,6 +49704,9 @@ ngm:laser-altimetry rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sensor ;
     rdfs:subClassOf ngm:thing .
 ngm:laser-communication-terminal rdfs:subClassOf ngm:space-science-and-systems .
+ngm:laser-powder-bed-fusion-of-metals rdfs:subClassOf ngm:additive-manufacturing ;
+    rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:laser-scanner rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -49985,6 +49893,7 @@ ngm:layer-3 rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:network-architecture ;
     rdfs:subClassOf ngm:thing .
+ngm:layer-height-selection rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:layer-normalisation rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -53103,16 +53012,11 @@ ngm:manufacturing-automation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -53123,16 +53027,11 @@ ngm:manufacturing-process rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -53667,8 +53566,12 @@ ngm:material-definition rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sc-display-and-rendering ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:material-extrusion rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:material-flow-analysis rdfs:subClassOf ngm:supply-chains-and-logistics ;
     rdfs:subClassOf ngm:sustainable-supply-chains .
+ngm:material-jetting rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:material-requirements-planning rdfs:subClassOf ngm:supply-chain-planning ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
 ngm:material-science rdfs:subClassOf ngm:ai-research-area ;
@@ -53983,7 +53886,6 @@ ngm:mechanical-component rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mobile-robot-platform ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -54462,6 +54364,7 @@ ngm:memory-management rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:memory-mapped-input-and-output rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:memory-store rdfs:subClassOf ngm:agent ;
     rdfs:subClassOf ngm:agent-entity ;
     rdfs:subClassOf ngm:ai-application ;
@@ -55443,6 +55346,8 @@ ngm:microcontroller rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:microcontroller-inference rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:microcontroller-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:microdisplay rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:hardware ;
@@ -56353,16 +56258,12 @@ ngm:mobile-robot-platform rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:machine-learning ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robot ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -57155,7 +57056,6 @@ ngm:motion-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mathematical-model ;
     rdfs:subClassOf ngm:mathematical-science ;
     rdfs:subClassOf ngm:model ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:software-engineering ;
@@ -57218,6 +57118,7 @@ ngm:motion-planning rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:motion-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:motion-solver-software rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -57255,15 +57156,10 @@ ngm:motor-driver rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -57963,6 +57859,7 @@ ngm:multibase rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:network-architecture ;
     rdfs:subClassOf ngm:network-component ;
     rdfs:subClassOf ngm:thing .
+ngm:multichannel-spectral-sensing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:multicodec rdfs:subClassOf ngm:ai-model-architecture ;
     rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -62293,6 +62190,8 @@ ngm:optical-instrument rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:sensor ;
     rdfs:subClassOf ngm:thing .
+ngm:optical-particle-sensing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:optical-ranging rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:optical-remote-sensing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -62353,6 +62252,8 @@ ngm:optical-systems rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:human-computer-interaction ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:optical-time-of-flight-ranging rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:sensing-and-instrumentation .
 ngm:optical-tracking rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -62982,19 +62883,8 @@ ngm:over-collateralisation rdfs:subClassOf ngm:bc-defi-and-economics ;
     rdfs:subClassOf ngm:thing .
 ngm:over-the-air-update rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
-    rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
-    rdfs:subClassOf ngm:embedded-system ;
-    rdfs:subClassOf ngm:infra-computing-and-cloud ;
-    rdfs:subClassOf ngm:infra-software-engineering ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
-    rdfs:subClassOf ngm:robotics ;
-    rdfs:subClassOf ngm:software-engineering ;
+    rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
 ngm:overall-equipment-effectiveness rdfs:subClassOf ngm:supply-chain-performance-and-finance ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
@@ -63981,6 +63871,8 @@ ngm:pbft rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:state-machine-replication ;
     rdfs:subClassOf ngm:systems-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:pcb-design-rule-checking rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:pcb-layout rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:pci-dss rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -64084,16 +63976,11 @@ ngm:peer-to-peer-energy-trading rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -64842,6 +64729,7 @@ ngm:photogrammetry rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:human-computer-interaction ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:photopolymer-resin rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:photorealism rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -64894,6 +64782,7 @@ ngm:physical-network-hardware rdfs:subClassOf ngm:ai-research-area ;
 ngm:physical-presence rdfs:subClassOf ngm:dc-telepresence ;
     rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:thing .
+ngm:physical-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:physical-security rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -65529,7 +65418,6 @@ ngm:pneumatic-actuator rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -65594,7 +65482,6 @@ ngm:pneumatic-cylinder rdfs:subClassOf ngm:actuator ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -65661,7 +65548,6 @@ ngm:pneumatic-motor rdfs:subClassOf ngm:actuator ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -65747,7 +65633,6 @@ ngm:polar-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -65759,9 +65644,7 @@ ngm:polar-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-systems ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
@@ -66407,7 +66290,6 @@ ngm:position-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
     rdfs:subClassOf ngm:optimal-control ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -66535,6 +66417,9 @@ ngm:poverty-reduction rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sc-governance-and-safety ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:powder-bed-fusion rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:powder-feedstock rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:power-conditioning-and-distribution rdfs:subClassOf ngm:space-science-and-systems .
 ngm:power-distribution-unit rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -66550,14 +66435,9 @@ ngm:power-electronics rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -66581,14 +66461,9 @@ ngm:power-management rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -66691,17 +66566,12 @@ ngm:precision-manufacturing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -67095,6 +66965,10 @@ ngm:principal-component-analysis rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:machine-learning ;
     rdfs:subClassOf ngm:thing ;
     rdfs:subClassOf ngm:unsupervised-learning .
+ngm:print-slicing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:print-support-structure rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:printed-circuit-board rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:printer-filament rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:prior-distribution rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -68007,7 +67881,6 @@ ngm:procedural-texture rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -68105,6 +67978,7 @@ ngm:processor rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:processor-startup rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:procure-to-pay rdfs:subClassOf ngm:sourcing-and-procurement ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
 ngm:procurement rdfs:subClassOf ngm:supply-chains-and-logistics .
@@ -68263,16 +68137,11 @@ ngm:profinet rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -68335,16 +68204,11 @@ ngm:programmable-logic-controller rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -69482,10 +69346,10 @@ ngm:protocol-upgrade rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:thing .
 ngm:protostar rdfs:subClassOf ngm:space-science ;
     rdfs:subClassOf ngm:space-science-and-systems .
-ngm:prototyping rdfs:subClassOf ngm:ai-research-area ;
-    rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:knowledge-representation ;
-    rdfs:subClassOf ngm:thing .
+ngm:prototype rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:prototype-integration rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:prototype-pcb-assembly rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:prototyping .
 ngm:provenance rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -69923,6 +69787,8 @@ ngm:pulse-code-modulation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:digital-signal-processing ;
     rdfs:subClassOf ngm:signal-processing ;
     rdfs:subClassOf ngm:thing .
+ngm:pulse-width-control rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering .
 ngm:pulse-width-modulation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -71110,10 +70976,7 @@ ngm:rapid-ai-deployment rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
-ngm:rapid-prototyping rdfs:subClassOf ngm:ai-research-area ;
-    rdfs:subClassOf ngm:artificial-intelligence ;
-    rdfs:subClassOf ngm:knowledge-representation ;
-    rdfs:subClassOf ngm:thing .
+ngm:rapid-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:rapidly-exploring-random-tree rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -71496,7 +71359,6 @@ ngm:rb-0054-position-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mathematical-science ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -71528,7 +71390,6 @@ ngm:rb-0055-velocity-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mathematical-science ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -72008,7 +71869,6 @@ ngm:real-time rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:computer-science ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -72306,7 +72166,6 @@ ngm:real-time-rendering-pipeline rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -72827,7 +72686,6 @@ ngm:reflection-probe rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -73452,7 +73310,6 @@ ngm:render-target rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -73504,7 +73361,6 @@ ngm:rendering-pipeline rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:metaverse ;
     rdfs:subClassOf ngm:multiverse ;
     rdfs:subClassOf ngm:operating-system ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -73597,6 +73453,7 @@ ngm:reparameterisation-trick rdfs:subClassOf ngm:ai-application ;
     rdfs:subClassOf ngm:machine-learning ;
     rdfs:subClassOf ngm:thing .
 ngm:repeat-ground-track rdfs:subClassOf ngm:space-science-and-systems .
+ngm:repeatability-testing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:replicated-data-structure rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -75035,7 +74892,6 @@ ngm:robot-hardware rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:middleware ;
     rdfs:subClassOf ngm:mobile-robot ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -75118,7 +74974,6 @@ ngm:robot-link rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:physical-system ;
     rdfs:subClassOf ngm:product-design ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-navigation-and-planning ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
@@ -75482,7 +75337,6 @@ ngm:robotics-platform rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -76929,16 +76783,11 @@ ngm:scada rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -76996,7 +76845,6 @@ ngm:scara-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:electromechanical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
@@ -77008,9 +76856,7 @@ ngm:scara-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
     rdfs:subClassOf ngm:programmable-logic-controller ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:robotics-systems ;
     rdfs:subClassOf ngm:sc-platform-and-environment ;
@@ -77094,7 +76940,6 @@ ngm:scene-optimization rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -78235,6 +78080,9 @@ ngm:selective-disclosure rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:thing .
 ngm:selective-forwarding-unit rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:thing .
+ngm:selective-laser-sintering rdfs:subClassOf ngm:additive-manufacturing ;
+    rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:self-attention rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -78649,6 +78497,7 @@ ngm:sensor rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:sensor-attribute rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:sensor-calibration rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -78660,6 +78509,7 @@ ngm:sensor-calibration rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:sensor-channel rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:sensor-data rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -78670,6 +78520,7 @@ ngm:sensor-data rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:sensor-driver-development rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:sensor-feedback rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -78814,6 +78665,7 @@ ngm:sensor-technology rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:sensor-trigger-handling rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:sensory-feedback rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -78989,6 +78841,7 @@ ngm:sequential-decision-making rdfs:subClassOf ngm:ai-research-area ;
 ngm:sequential-monte-carlo rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
+ngm:serial-interface-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:serial-shipping-container-code rdfs:subClassOf ngm:supply-chain-identifier ;
     rdfs:subClassOf ngm:supply-chains-and-logistics ;
     rdfs:subClassOf ngm:traceability-and-product-identification .
@@ -79187,6 +79040,8 @@ ngm:servo-motor rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:servo-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:physical-computing .
 ngm:servo-valve rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -80291,17 +80146,12 @@ ngm:smart-building rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -80620,15 +80470,10 @@ ngm:smart-grid rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -80651,17 +80496,12 @@ ngm:smart-manufacturing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -80670,16 +80510,11 @@ ngm:smart-metering rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:power-management ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -81380,6 +81215,8 @@ ngm:solar-radiation-pressure rdfs:subClassOf ngm:space-science ;
 ngm:solar-sail rdfs:subClassOf ngm:space-science-and-systems .
 ngm:solar-wind rdfs:subClassOf ngm:space-science ;
     rdfs:subClassOf ngm:space-science-and-systems .
+ngm:solder-joint-inspection rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
+ngm:solderless-breadboard rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:sole-sourcing rdfs:subClassOf ngm:sourcing-and-procurement ;
     rdfs:subClassOf ngm:strategic-sourcing ;
     rdfs:subClassOf ngm:supply-chains-and-logistics .
@@ -82225,6 +82062,8 @@ ngm:spherical-harmonics rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:sc-display-and-rendering ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:spi-programming rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:firmware-engineering .
 ngm:spin-stabilisation rdfs:subClassOf ngm:space-science-and-systems ;
     rdfs:subClassOf ngm:spacecraft-guidance-navigation-and-control .
 ngm:spir-v rdfs:subClassOf ngm:ai-research-area ;
@@ -83631,6 +83470,8 @@ ngm:stepper-motor rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:stepper-motor-prototyping rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:physical-computing .
 ngm:stereo-camera rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -83651,6 +83492,9 @@ ngm:stereo-rectification rdfs:subClassOf ngm:ai-research-area ;
 ngm:stereo-vision rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:thing .
+ngm:stereolithography rdfs:subClassOf ngm:additive-manufacturing ;
+    rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:stewart-platform rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -83819,6 +83663,7 @@ ngm:storytelling rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:human-computer-interaction ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing .
+ngm:strain-gauge-weighing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:stranded-energy rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -86562,6 +86407,7 @@ ngm:test-driven-development rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:test-fixture rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:testing-infrastructure rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -86852,6 +86698,7 @@ ngm:therapeutic-vr rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:spatial-computing ;
     rdfs:subClassOf ngm:thing ;
     rdfs:subClassOf ngm:virtual-reality .
+ngm:thermal-array-sensing rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:thermal-balance rdfs:subClassOf ngm:space-science-and-systems .
 ngm:thermal-infrared-remote-sensing rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -86870,15 +86717,10 @@ ngm:thermal-management rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -87254,6 +87096,7 @@ ngm:time-of-flight rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:robo-perception ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
+ngm:time-of-flight-ranging rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:time-sensitive-networking rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
@@ -87992,6 +87835,7 @@ ngm:tooling-layer rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:thing .
+ngm:toolpath rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:top-of-atmosphere-reflectance rdfs:subClassOf ngm:earth-observation-and-geospatial-sensing .
 ngm:topographic-correction rdfs:subClassOf ngm:earth-observation-and-geospatial-sensing .
 ngm:topological-map rdfs:subClassOf ngm:ai-infrastructure ;
@@ -88077,7 +87921,6 @@ ngm:torque-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mathematical-science ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -88220,7 +88063,6 @@ ngm:tracked-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:autonomous-system ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:embodied-ai ;
@@ -88229,11 +88071,8 @@ ngm:tracked-robot rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:machine-learning ;
     rdfs:subClassOf ngm:mobile-robot ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robot ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -88522,7 +88361,6 @@ ngm:trajectory-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mathematical-science ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -88587,7 +88425,6 @@ ngm:trajectory-tracking rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
     rdfs:subClassOf ngm:motion-control ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -90373,6 +90210,8 @@ ngm:ultra-wideband rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:network-infrastructure ;
     rdfs:subClassOf ngm:telecommunications ;
     rdfs:subClassOf ngm:thing .
+ngm:ultrasonic-ranging rdfs:subClassOf ngm:digital-fabrication-and-physical-computing ;
+    rdfs:subClassOf ngm:sensing-and-instrumentation .
 ngm:ultrasonic-sensor rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:automation ;
@@ -91601,6 +91440,8 @@ ngm:variational-inference rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:statistical-inference ;
     rdfs:subClassOf ngm:statistics ;
     rdfs:subClassOf ngm:thing .
+ngm:vat-photopolymerisation rdfs:subClassOf ngm:digital-fabrication ;
+    rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:vc-dimension rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:ai-technique ;
     rdfs:subClassOf ngm:artificial-intelligence ;
@@ -91662,16 +91503,11 @@ ngm:vehicle-to-grid rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -91712,7 +91548,6 @@ ngm:velocity-control rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:mechatronics ;
     rdfs:subClassOf ngm:model ;
     rdfs:subClassOf ngm:optimal-control ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
@@ -92050,7 +91885,6 @@ ngm:vertex-buffer rdfs:subClassOf ngm:ai-infrastructure ;
     rdfs:subClassOf ngm:parallel-computing ;
     rdfs:subClassOf ngm:rasterization ;
     rdfs:subClassOf ngm:real-time ;
-    rdfs:subClassOf ngm:real-time-control ;
     rdfs:subClassOf ngm:robo-actuation-and-control ;
     rdfs:subClassOf ngm:robo-robot-type ;
     rdfs:subClassOf ngm:robotic-system ;
@@ -92126,7 +91960,6 @@ ngm:vibration-isolation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:industrial-automation ;
@@ -92134,10 +91967,6 @@ ngm:vibration-isolation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
     rdfs:subClassOf ngm:manufacturing-automation ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -93094,6 +92923,7 @@ ngm:voice-user-interface rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
     rdfs:subClassOf ngm:thing .
+ngm:voltage-divider rdfs:subClassOf ngm:digital-fabrication-and-physical-computing .
 ngm:volume-rendering rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:artificial-intelligence ;
     rdfs:subClassOf ngm:human-computer-interaction ;
@@ -93676,16 +93506,11 @@ ngm:warehouse-automation rdfs:subClassOf ngm:ai-research-area ;
     rdfs:subClassOf ngm:automation ;
     rdfs:subClassOf ngm:cat-ai-infrastructure ;
     rdfs:subClassOf ngm:computer-science ;
-    rdfs:subClassOf ngm:control-system ;
     rdfs:subClassOf ngm:cyber-physical-systems ;
     rdfs:subClassOf ngm:embedded-system ;
     rdfs:subClassOf ngm:infra-computing-and-cloud ;
     rdfs:subClassOf ngm:infra-software-engineering ;
     rdfs:subClassOf ngm:infrastructure ;
-    rdfs:subClassOf ngm:real-time-control ;
-    rdfs:subClassOf ngm:robo-actuation-and-control ;
-    rdfs:subClassOf ngm:robo-robot-type ;
-    rdfs:subClassOf ngm:robotic-system ;
     rdfs:subClassOf ngm:robotics ;
     rdfs:subClassOf ngm:software-engineering ;
     rdfs:subClassOf ngm:thing .
@@ -95682,5 +95507,5 @@ ngm:zoom-meetings rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:thing .
 <https://narrativegoldmine.com/ontology/inferred> a owl:Ontology ;
     rdfs:label "NarrativeGoldmine Inferred Axioms"@en ;
-    vc:generatedAt "2026-12-06T15:23:27.167542+00:00"^^xsd:dateTime ;
+    vc:generatedAt "2026-12-15T10:55:47.698335+00:00"^^xsd:dateTime ;
     vc:inferenceMethod "whelk-el++-closure" .

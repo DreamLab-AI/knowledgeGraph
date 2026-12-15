@@ -166,19 +166,9 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -199,16 +189,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
     }
   ],
   "inheritedRelations": {

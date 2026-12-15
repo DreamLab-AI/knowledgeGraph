@@ -277,8 +277,20 @@
         "label": "Neural Radiance Field"
       },
       {
+        "id": "urn:ngm:class:time-of-flight-ranging",
+        "label": "Time of Flight Ranging"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
       },
       {
         "id": "urn:ngm:class:internet-of-things",
@@ -287,18 +299,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
-      },
-      {
-        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
-        "label": "Earth Observation and Geospatial Sensing"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ],
     "uses": [

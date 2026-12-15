@@ -31,6 +31,7 @@ bridgesTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:robotics
   - urn:ngm:class:building-information-modelling
+  - urn:ngm:class:computer-aided-manufacturing
 uses:
   - urn:ngm:class:mesh-data
   - urn:ngm:class:3-d-file-format

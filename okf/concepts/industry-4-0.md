@@ -26,6 +26,8 @@ dependsOn:
 bridgesTo:
   - urn:ngm:class:supply-chain-management
   - urn:ngm:class:industrial-metaverse
+  - urn:ngm:class:digital-fabrication-and-physical-computing
+  - urn:ngm:class:additive-manufacturing
 uses:
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:industrial-io-t

@@ -9,6 +9,8 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:sensor
+bridgesTo:
+  - urn:ngm:class:multichannel-spectral-sensing
 relatedTo:
   - urn:ngm:class:digital-performance-capture
   - urn:ngm:class:human-capture-and-recognition

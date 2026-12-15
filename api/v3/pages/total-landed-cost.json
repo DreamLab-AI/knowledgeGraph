@@ -71,6 +71,10 @@
       {
         "id": "urn:ngm:class:process-mining",
         "label": "Process Mining"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

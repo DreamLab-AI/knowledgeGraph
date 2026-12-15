@@ -31,6 +31,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:3d-mapping
   - urn:ngm:class:geospatial-data
+  - urn:ngm:class:optical-ranging
 uses:
   - urn:ngm:class:infrared-light-source
   - urn:ngm:class:avalanche-photodiode

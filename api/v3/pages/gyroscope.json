@@ -70,6 +70,10 @@
       {
         "id": "urn:ngm:class:ai-agent",
         "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
       }
     ],
     "uses": [

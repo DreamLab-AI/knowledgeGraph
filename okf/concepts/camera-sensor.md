@@ -20,6 +20,7 @@ contrastsWith:
   - urn:ngm:class:lidar
 bridgesTo:
   - urn:ngm:class:sensor-fusion
+  - urn:ngm:class:event-camera
 uses:
   - urn:ngm:class:image-processing
 supports:

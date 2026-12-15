@@ -260,6 +260,10 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:genomics",
         "label": "Genomics"
       },
@@ -270,10 +274,6 @@
       {
         "id": "urn:ngm:class:robotic-surgery",
         "label": "Robotic Surgery"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

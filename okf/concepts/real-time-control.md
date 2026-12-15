@@ -27,6 +27,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:digital-twin
+  - urn:ngm:class:embedded-timing
 uses:
   - urn:ngm:class:pid-controller
   - urn:ngm:class:actuator

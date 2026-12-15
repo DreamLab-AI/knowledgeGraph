@@ -755,16 +755,16 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:microcontroller-inference",
+        "label": "Microcontroller Inference"
+      },
+      {
         "id": "urn:ngm:class:smart-city",
         "label": "Smart City"
       },
       {
         "id": "urn:ngm:class:smart-manufacturing",
         "label": "Smart Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
       }
     ],
     "uses": [

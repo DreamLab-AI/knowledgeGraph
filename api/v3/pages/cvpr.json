@@ -603,6 +603,10 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
       },
@@ -617,10 +621,6 @@
       {
         "id": "urn:ngm:class:ai-assisted-collaboration",
         "label": "AI-Assisted Collaboration"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
       }
     ],
     "uses": [

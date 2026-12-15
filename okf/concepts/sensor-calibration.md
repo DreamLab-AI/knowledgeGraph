@@ -29,6 +29,9 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:machine-learning
+  - urn:ngm:class:sensing-and-instrumentation
+  - urn:ngm:class:repeatability-testing
+  - urn:ngm:class:strain-gauge-weighing
 uses:
   - urn:ngm:class:calibration-target
   - urn:ngm:class:coordinate-transformation

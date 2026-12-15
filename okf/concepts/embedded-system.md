@@ -9,15 +9,9 @@ maturity: mature
 quality: 0.62
 is-a:
   - urn:ngm:class:robotics
-  - urn:ngm:class:real-time-control
   - urn:ngm:class:infra-computing-and-cloud
 hasPart:
-  - urn:ngm:class:microcontroller
-  - urn:ngm:class:fpga
-  - urn:ngm:class:real-time-operating-system
   - urn:ngm:class:firmware
-requires:
-  - urn:ngm:class:real-time-scheduling
 enables:
   - urn:ngm:class:automation
   - urn:ngm:class:robot-control
@@ -28,7 +22,6 @@ enables:
   - urn:ngm:class:industrial-automation
 dependsOn:
   - urn:ngm:class:firmware
-  - urn:ngm:class:rtos
 implements:
   - urn:ngm:class:control-loop
   - urn:ngm:class:communication-protocol
@@ -40,15 +33,24 @@ bridgesTo:
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:machine-learning
   - urn:ngm:class:onboard-computer
+  - urn:ngm:class:firmware
+  - urn:ngm:class:physical-computing
+  - urn:ngm:class:embedded-computing
+  - urn:ngm:class:embedded-debugging
+  - urn:ngm:class:bare-metal-programming
+  - urn:ngm:class:interrupt-controller
 uses:
   - urn:ngm:class:sensor
   - urn:ngm:class:actuator
   - urn:ngm:class:microcontroller
   - urn:ngm:class:digital-signal-processor
   - urn:ngm:class:interrupt-controller
+  - urn:ngm:class:fpga
+  - urn:ngm:class:real-time-operating-system
 supports:
   - urn:ngm:class:edge-computing
   - urn:ngm:class:power-management
+  - urn:ngm:class:real-time-control
 partOf:
   - urn:ngm:class:internet-of-things
   - urn:ngm:class:control-system

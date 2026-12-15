@@ -92,7 +92,12 @@
     ],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:rapid-prototyping",
+        "label": "Rapid Prototyping"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],
@@ -192,6 +197,10 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"

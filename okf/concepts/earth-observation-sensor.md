@@ -9,6 +9,8 @@ maturity: draft
 quality: 0
 is-a:
   - urn:ngm:class:sensor
+bridgesTo:
+  - urn:ngm:class:sensing-and-instrumentation
 relatedTo:
   - urn:ngm:class:earth-observation
   - urn:ngm:class:environmental-sensing

@@ -28,6 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:model-evaluation
   - urn:ngm:class:explainability
+  - urn:ngm:class:prototype-testing
 uses:
   - urn:ngm:class:adversarial-testing
   - urn:ngm:class:regression-testing

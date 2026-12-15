@@ -278,6 +278,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },

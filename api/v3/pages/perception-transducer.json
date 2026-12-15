@@ -237,16 +237,16 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:physical-computing",
+        "label": "Physical Computing"
+      },
+      {
         "id": "urn:ngm:class:radar",
         "label": "Radar"
       },
       {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:ai-accelerator",
-        "label": "AI Accelerator"
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
       }
     ],
     "uses": [

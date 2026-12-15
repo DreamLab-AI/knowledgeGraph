@@ -943,6 +943,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:organizational-change",
         "label": "Organizational Change"
       },
@@ -969,10 +973,6 @@
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "uses": [

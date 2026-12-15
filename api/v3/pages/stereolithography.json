@@ -1,0 +1,196 @@
+{
+  "id": "urn:ngm:class:stereolithography",
+  "title": "Stereolithography",
+  "slug": "stereolithography",
+  "public": true,
+  "classIri": "urn:ngm:class:stereolithography",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Stereolithography builds a part by selectively exposing successive regions of liquid photopolymer. In a laser-based system the beam traces each cross-section in the vat.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:vat-photopolymerisation",
+      "label": "Vat Photopolymerisation"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [],
+    "uses": [
+      {
+        "id": "urn:ngm:class:photopolymer-resin",
+        "label": "Photopolymer Resin"
+      }
+    ],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:print-support-structure",
+        "label": "Print Support Structure"
+      },
+      {
+        "id": "urn:ngm:class:form-and-fit-prototype",
+        "label": "Form and Fit Prototype"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:additive-manufacturing",
+      "label": "Additive Manufacturing",
+      "slug": "additive-manufacturing"
+    },
+    {
+      "id": "urn:ngm:class:digital-fabrication",
+      "label": "Digital Fabrication",
+      "slug": "digital-fabrication"
+    },
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "enables": [
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      }
+    ],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:advanced-manufacturing",
+        "label": "Advanced Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:industry-4-0",
+        "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:ai-application",
+        "label": "AI Application"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-robot",
+        "label": "Autonomous Robot"
+      },
+      {
+        "id": "urn:ngm:class:computer-aided-design",
+        "label": "Computer Aided Design"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      }
+    ],
+    "uses": [
+      {
+        "id": "urn:ngm:class:cad-software",
+        "label": "CAD Software"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      }
+    ],
+    "supports": [
+      {
+        "id": "urn:ngm:class:digital-asset-management",
+        "label": "Digital Asset Management"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:photopolymer-resin",
+        "label": "Photopolymer Resin"
+      },
+      {
+        "id": "urn:ngm:class:powder-bed-fusion",
+        "label": "Powder Bed Fusion"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision-system",
+        "label": "Computer Vision System"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-creation",
+        "label": "Digital Twin Creation"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
+      },
+      {
+        "id": "urn:ngm:class:subtractive-manufacturing",
+        "label": "Subtractive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:toolpath",
+        "label": "Toolpath"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-sla",
+      "rel": "reference",
+      "resource": "https://formlabs.com/blog/ultimate-guide-to-stereolithography-sla-3d-printing/"
+    },
+    {
+      "id": "fab-nist",
+      "rel": "reference",
+      "resource": "https://www.nist.gov/additive-manufacturing/research-areas/technologies"
+    }
+  ]
+}

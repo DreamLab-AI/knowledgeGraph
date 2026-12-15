@@ -9,6 +9,8 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:sensor
+bridgesTo:
+  - urn:ngm:class:strain-gauge-weighing
 relatedTo:
   - urn:ngm:class:hydraulic-actuator
   - urn:ngm:class:admittance-control

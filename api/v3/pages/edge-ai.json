@@ -326,6 +326,10 @@
       {
         "id": "urn:ngm:class:5-g",
         "label": "5G"
+      },
+      {
+        "id": "urn:ngm:class:microcontroller-inference",
+        "label": "Microcontroller Inference"
       }
     ],
     "uses": [

@@ -21,6 +21,7 @@ enables:
 bridgesTo:
   - urn:ngm:class:sensor
   - urn:ngm:class:ai-agent
+  - urn:ngm:class:inertial-orientation-estimation
 uses:
   - urn:ngm:class:robotics
 partOf:

@@ -274,6 +274,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
@@ -288,10 +292,6 @@
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "relatedTo": [

@@ -22,6 +22,14 @@ dependsOn:
   - urn:ngm:class:hardware
 contrastsWith:
   - urn:ngm:class:system-on-chip
+bridgesTo:
+  - urn:ngm:class:electronic-prototyping
+  - urn:ngm:class:physical-computing
+  - urn:ngm:class:embedded-computing
+  - urn:ngm:class:firmware-engineering
+  - urn:ngm:class:microcontroller-programming
+  - urn:ngm:class:microcontroller-inference
+  - urn:ngm:class:bare-metal-programming
 uses:
   - urn:ngm:class:real-time-operating-system
 supports:

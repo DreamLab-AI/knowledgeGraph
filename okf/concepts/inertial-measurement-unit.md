@@ -46,6 +46,7 @@ bridgesTo:
   - urn:ngm:class:autonomous-vehicle
   - urn:ngm:class:motion-capture
   - urn:ngm:class:robot-proprioception
+  - urn:ngm:class:inertial-orientation-estimation
 uses:
   - urn:ngm:class:mems
   - urn:ngm:class:extended-kalman-filter

@@ -38,6 +38,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:machine-learning-engineering
   - urn:ngm:class:security-engineering
+  - urn:ngm:class:firmware-engineering
 uses:
   - urn:ngm:class:containerisation
   - urn:ngm:class:infrastructure-as-code

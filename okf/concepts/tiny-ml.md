@@ -17,6 +17,7 @@ enables:
   - urn:ngm:class:wearable-ai
 bridgesTo:
   - urn:ngm:class:automatic-speech-recognition
+  - urn:ngm:class:microcontroller-inference
 uses:
   - urn:ngm:class:quantisation
   - urn:ngm:class:model-pruning-for-edge-deployment

@@ -93,6 +93,18 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
+      },
+      {
+        "id": "urn:ngm:class:repeatability-testing",
+        "label": "Repeatability Testing"
+      },
+      {
+        "id": "urn:ngm:class:strain-gauge-weighing",
+        "label": "Strain Gauge Weighing"
       }
     ],
     "uses": [
@@ -539,5 +551,17 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fab-vim",
+      "rel": "reference",
+      "resource": "https://jcgm.bipm.org/vim/en/2.39.html"
+    },
+    {
+      "id": "fab-met",
+      "rel": "reference",
+      "resource": "https://jcgm.bipm.org/vim/en/2.21.html"
+    }
+  ]
 }

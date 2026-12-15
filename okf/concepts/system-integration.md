@@ -38,6 +38,7 @@ bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:supply-chain-visibility
   - urn:ngm:class:ai-orchestration
+  - urn:ngm:class:prototype-integration
 uses:
   - urn:ngm:class:rest-api
   - urn:ngm:class:graph-ql

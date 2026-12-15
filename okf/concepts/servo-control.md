@@ -14,6 +14,9 @@ requires:
   - urn:ngm:class:actuator
 enables:
   - urn:ngm:class:motion-control
+bridgesTo:
+  - urn:ngm:class:pulse-width-control
+  - urn:ngm:class:servo-prototyping
 uses:
   - urn:ngm:class:feedback-control
   - urn:ngm:class:pid-controller

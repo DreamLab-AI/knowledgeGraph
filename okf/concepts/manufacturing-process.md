@@ -12,6 +12,8 @@ is-a:
 enables:
   - urn:ngm:class:supply-chain
   - urn:ngm:class:logistics-automation
+bridgesTo:
+  - urn:ngm:class:subtractive-manufacturing
 uses:
   - urn:ngm:class:industrial-robot
   - urn:ngm:class:sensor

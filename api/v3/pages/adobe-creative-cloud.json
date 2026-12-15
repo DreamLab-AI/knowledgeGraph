@@ -319,6 +319,10 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:copyright",
         "label": "Copyright"
       },
@@ -333,10 +337,6 @@
       {
         "id": "urn:ngm:class:nft",
         "label": "NFT"
-      },
-      {
-        "id": "urn:ngm:class:smart-contract",
-        "label": "Smart Contract"
       }
     ],
     "uses": [

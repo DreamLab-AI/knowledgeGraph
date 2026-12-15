@@ -19,6 +19,8 @@ hasPart:
   - urn:ngm:class:fraud-detection
   - urn:ngm:class:multimodal-ai-architecture-ai
   - urn:ngm:class:autonomous-driving
+bridgesTo:
+  - urn:ngm:class:digital-fabrication
 uses:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:deep-learning

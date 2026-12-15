@@ -19,6 +19,10 @@ dependsOn:
   - urn:ngm:class:supply-chain
 implements:
   - urn:ngm:class:industry-4-0
+bridgesTo:
+  - urn:ngm:class:digital-fabrication
+  - urn:ngm:class:additive-manufacturing
+  - urn:ngm:class:laser-powder-bed-fusion-of-metals
 uses:
   - urn:ngm:class:industrial-automation
   - urn:ngm:class:automation

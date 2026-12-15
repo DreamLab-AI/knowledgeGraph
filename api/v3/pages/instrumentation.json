@@ -63,7 +63,12 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:standards",

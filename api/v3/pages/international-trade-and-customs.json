@@ -54,6 +54,12 @@
   },
   "inferredSuperClasses": [],
   "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:logistics",

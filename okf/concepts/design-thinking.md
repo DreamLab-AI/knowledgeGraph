@@ -13,6 +13,9 @@ enables:
   - urn:ngm:class:product-design
   - urn:ngm:class:user-experience
   - urn:ngm:class:generative-design-tool
+bridgesTo:
+  - urn:ngm:class:prototyping
+  - urn:ngm:class:rapid-prototyping
 uses:
   - urn:ngm:class:user-research
   - urn:ngm:class:collaborative-systems-modality-design

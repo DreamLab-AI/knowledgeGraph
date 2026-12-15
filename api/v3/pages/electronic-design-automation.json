@@ -37,7 +37,20 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:printed-circuit-board",
+        "label": "Printed Circuit Board"
+      },
+      {
+        "id": "urn:ngm:class:circuit-schematic",
+        "label": "Circuit Schematic"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:sat-solving",
@@ -234,6 +247,10 @@
         "label": "Building Information Modeling"
       },
       {
+        "id": "urn:ngm:class:computer-aided-manufacturing",
+        "label": "Computer Aided Manufacturing"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -256,10 +273,6 @@
       {
         "id": "urn:ngm:class:extended-reality",
         "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality-xr",
-        "label": "Extended Reality (XR)"
       }
     ],
     "uses": [
@@ -417,5 +430,12 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fab-pcb",
+      "rel": "reference",
+      "resource": "https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html"
+    }
+  ]
 }

@@ -82,6 +82,10 @@
       {
         "id": "urn:ngm:class:esg",
         "label": "ESG"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

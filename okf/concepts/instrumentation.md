@@ -19,6 +19,8 @@ enables:
   - urn:ngm:class:telemetry
   - urn:ngm:class:real-time-monitoring
   - urn:ngm:class:anomaly-detection
+bridgesTo:
+  - urn:ngm:class:sensing-and-instrumentation
 uses:
   - urn:ngm:class:standards
 supports:

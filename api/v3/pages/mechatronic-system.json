@@ -32,7 +32,12 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      }
+    ],
     "uses": [],
     "supports": [],
     "standardizedBy": [],

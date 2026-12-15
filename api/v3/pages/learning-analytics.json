@@ -304,8 +304,8 @@
         "label": "Virtual Reality"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
       }
     ],
     "uses": [

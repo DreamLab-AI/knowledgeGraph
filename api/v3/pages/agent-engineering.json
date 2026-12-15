@@ -332,6 +332,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -358,10 +362,6 @@
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin-trading-bot",
-        "label": "Bitcoin Trading Bot"
       }
     ],
     "uses": [

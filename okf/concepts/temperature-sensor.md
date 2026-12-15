@@ -9,6 +9,8 @@ maturity: emerging
 quality: 0
 is-a:
   - urn:ngm:class:robo-perception
+bridgesTo:
+  - urn:ngm:class:thermal-array-sensing
 uses:
   - urn:ngm:class:sensor-technology
 partOf:

@@ -624,6 +624,10 @@
         "label": "Organisational Learning"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
@@ -638,10 +642,6 @@
       {
         "id": "urn:ngm:class:gnss-spoofing",
         "label": "GNSS Spoofing"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

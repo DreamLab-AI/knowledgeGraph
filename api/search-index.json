@@ -9790,15 +9790,17 @@
   {
     "id": "additive-manufacturing",
     "title": "Additive Manufacturing",
-    "domain": "infrastructure",
-    "domain_name": "Infrastructure",
-    "definition": "Additive manufacturing (AM) is a family of processes that construct three-dimensional objects by depositing, sintering, or photopolymerising material layer by layer from a digital design file, in contrast to subtractive methods that remove material from a solid block. Processes include fused deposition modelling, selective laser sintering, stereolithography, binder jetting, and directed energy deposition, each suited to particular materials and resolution requirements. AM enables on-demand production of complex geometries, personalised products, and distributed manufacturing without the tooling investment of conventional production.",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Additive manufacturing, often called 3D printing, builds geometry by adding material. The feedstock and the way it becomes solid distinguish processes that look similar in a design application.",
     "entityType": "Class",
     "qualityScore": 0.8,
     "maturity": "established",
     "iri": "urn:ngm:class:additive-manufacturing",
     "labels": [
-      "Additive Manufacturing"
+      "Additive Manufacturing",
+      "3D Printing",
+      "3-D Printing"
     ],
     "is_subclass_of": [
       "Digital Fabrication"
@@ -13806,6 +13808,24 @@
       "Signal Processing Hardware",
       "metaverse"
     ]
+  },
+  {
+    "id": "analogue-input-sampling",
+    "title": "Analogue Input Sampling",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Analogue input sampling converts successive input levels into numeric readings. The selected reference, gain and resolution determine how the digital result relates to voltage.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:analogue-input-sampling",
+    "labels": [
+      "Analogue Input Sampling"
+    ],
+    "is_subclass_of": [
+      "Microcontroller Programming"
+    ],
+    "wikilinks": []
   },
   {
     "id": "analogue-to-digital-conversion",
@@ -23093,6 +23113,25 @@
     "wikilinks": []
   },
   {
+    "id": "bare-metal-programming",
+    "title": "Bare Metal Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Bare metal programming runs application code directly on a target without relying on a host operating system. Startup code prepares the processor and runtime before the main application takes control.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:bare-metal-programming",
+    "labels": [
+      "Bare Metal Programming",
+      "Bare-Metal Programming"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "barter-system",
     "title": "Barter System",
     "domain": "artificial-intelligence",
@@ -25310,6 +25349,24 @@
     ],
     "is_subclass_of": [
       "Spatial Audio"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "binder-jetting",
+    "title": "Binder Jetting",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Binder jetting deposits a binding liquid selectively into a powder layer. The printed pattern determines where particles join into a shape.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:binder-jetting",
+    "labels": [
+      "Binder Jetting"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
     ],
     "wikilinks": []
   },
@@ -28684,6 +28741,25 @@
     ]
   },
   {
+    "id": "bootloader",
+    "title": "Bootloader",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A bootloader is software that selects or prepares an executable image and transfers control to it. In an updatable embedded device the bootloader may choose between installed images.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:bootloader",
+    "labels": [
+      "Bootloader",
+      "Boot Loader"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "bootstrap-node",
     "title": "Bootstrap Node",
     "domain": "blockchain",
@@ -28949,6 +29025,24 @@
     ],
     "is_subclass_of": [
       "Digital Marketing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "breadboard-prototyping",
+    "title": "Breadboard Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Breadboard prototyping uses interconnected sockets to create a circuit that can be changed without soldering. The contacts hidden under the surface determine which leads share a node.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:breadboard-prototyping",
+    "labels": [
+      "Breadboard Prototyping"
+    ],
+    "is_subclass_of": [
+      "Electronic Prototyping"
     ],
     "wikilinks": []
   },
@@ -30262,9 +30356,9 @@
   {
     "id": "cnc-machining",
     "title": "CNC Machining",
-    "domain": "robotics",
-    "domain_name": "Robotics",
-    "definition": "CNC (computer numerical control) machining is a subtractive manufacturing process in which programmed instructions drive automated cutting tools to remove material from a workpiece and produce precise parts. Toolpaths derived from a digital model control multi-axis motion of mills, lathes and routers to achieve tight tolerances and repeatable results. It is a cornerstone of precision manufacturing across metals, plastics and composites.",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Computer numerical control directs machining operations using programmed movement and machine functions. Here the term covers material removal, including [[CNC Milling]] and [[CNC Turning]].",
     "entityType": "Class",
     "qualityScore": 0.62,
     "maturity": "mature",
@@ -30273,7 +30367,43 @@
       "CNC Machining"
     ],
     "is_subclass_of": [
-      "Precision Manufacturing"
+      "Subtractive Manufacturing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "cnc-milling",
+    "title": "CNC Milling",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "CNC milling uses a rotating cutter to remove stock along a controlled path. The cutter must be able to reach the surface in the chosen setup.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:cnc-milling",
+    "labels": [
+      "CNC Milling"
+    ],
+    "is_subclass_of": [
+      "CNC Machining"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "cnc-turning",
+    "title": "CNC Turning",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "CNC turning shapes a rotating workpiece on a lathe. Shafts and concentric steps suit a description in terms of diameter and distance along the axis.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:cnc-turning",
+    "labels": [
+      "CNC Turning"
+    ],
+    "is_subclass_of": [
+      "CNC Machining"
     ],
     "wikilinks": []
   },
@@ -31568,6 +31698,24 @@
     "wikilinks": [
       "Agent Capability"
     ]
+  },
+  {
+    "id": "capacitive-touch-sensing",
+    "title": "Capacitive Touch Sensing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Capacitive touch sensing detects interaction through changes in capacitance at an electrode. A dedicated controller can monitor several electrodes and report their states over a digital bus.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:capacitive-touch-sensing",
+    "labels": [
+      "Capacitive Touch Sensing"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
   },
   {
     "id": "capacity-planning",
@@ -34652,6 +34800,44 @@
     ],
     "is_subclass_of": [
       "Fault Tolerance"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "circuit-schematic",
+    "title": "Circuit Schematic",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A circuit schematic describes components and their electrical connections using symbols and nets. Lines express connectivity without specifying the final route of a copper track.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:circuit-schematic",
+    "labels": [
+      "Circuit Schematic"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": [
+      "Component Footprint"
+    ]
+  },
+  {
+    "id": "circuit-verification",
+    "title": "Circuit Verification",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Circuit verification checks a design against stated electrical and layout constraints. The schematic and the routed board expose different kinds of error.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:circuit-verification",
+    "labels": [
+      "Circuit Verification"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
     ],
     "wikilinks": []
   },
@@ -40428,6 +40614,24 @@
     "wikilinks": []
   },
   {
+    "id": "component-footprint",
+    "title": "Component Footprint",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A component footprint describes the pads, holes and other placement geometry for a component on a board. Pad numbers connect that geometry to the pins in a schematic symbol.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:component-footprint",
+    "labels": [
+      "Component Footprint"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "component-shortage",
     "title": "Component Shortage",
     "domain": "supply-chains-and-logistics",
@@ -41395,6 +41599,25 @@
     "is_subclass_of": [
       "Robotics",
       "Software Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "computer-aided-manufacturing",
+    "title": "Computer Aided Manufacturing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Computer aided manufacturing uses software to plan machine operations from a design. In a milling workflow, CAM converts the intended surfaces and machining choices into tool motion and machine instructions.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:computer-aided-manufacturing",
+    "labels": [
+      "Computer Aided Manufacturing",
+      "Computer-Aided Manufacturing"
+    ],
+    "is_subclass_of": [
+      "Fabrication Planning"
     ],
     "wikilinks": []
   },
@@ -45452,6 +45675,24 @@
     ],
     "is_subclass_of": [
       "Programming Language"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "contrast-event",
+    "title": "Contrast Event",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A contrast event records a local brightness change crossing a threshold at one pixel. Its polarity distinguishes a positive change from a negative one.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:contrast-event",
+    "labels": [
+      "Contrast Event"
+    ],
+    "is_subclass_of": [
+      "Sensor Event"
     ],
     "wikilinks": []
   },
@@ -62586,11 +62827,46 @@
     ]
   },
   {
+    "id": "digital-fabrication-and-physical-computing",
+    "title": "Digital Fabrication and Physical Computing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Digital Fabrication and Physical Computing covers making physical parts from digital designs and connecting software to sensors and actuators. Rapid prototyping brings these activities together in short cycles of building and testing.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:digital-fabrication-and-physical-computing",
+    "labels": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "is_subclass_of": [],
+    "wikilinks": [
+      "Rapid Prototyping",
+      "Digital Fabrication",
+      "Electronic Prototyping",
+      "Firmware Engineering",
+      "Prototype Testing",
+      "Prototyping",
+      "Additive Manufacturing",
+      "Subtractive Manufacturing",
+      "Fabrication Material",
+      "Physical Computing",
+      "Sensing and Instrumentation",
+      "Motion Prototyping",
+      "Engineering Artefact",
+      "Embedded Computing",
+      "Fabrication Planning",
+      "Circuit Verification",
+      "Sensor Interface Description",
+      "Sensor Event"
+    ]
+  },
+  {
     "id": "digital-fabrication",
     "title": "Digital Fabrication",
-    "domain": "artificial-intelligence",
-    "domain_name": "Artificial Intelligence",
-    "definition": "Digital Fabrication, in the AI context, integrates artificial intelligence with additive manufacturing, CNC machining, and robotic production technologies to optimise fabrication processes. AI enables generative design for novel geometries, predictive maintenance via sensor analytics, real-time quality control through computer vision, and adaptive toolpath planning using reinforcement learning. Machine learning models predict material behaviour, detect defects, and enable mass customisation through digital twin simulation before physical production.",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Digital fabrication translates design data into machine operations that shape material. A machining centre removes stock along a toolpath. A printer builds geometry through successive additions.",
     "entityType": "Class",
     "qualityScore": 0.0,
     "maturity": "emerging",
@@ -62599,7 +62875,7 @@
       "Digital Fabrication"
     ],
     "is_subclass_of": [
-      "AI Application"
+      "Digital Fabrication and Physical Computing"
     ],
     "wikilinks": [
       "Generative Design",
@@ -63166,6 +63442,24 @@
     ]
   },
   {
+    "id": "digital-input-handling",
+    "title": "Digital Input Handling",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Digital input handling reads discrete states or responds to transitions at an input. A poll asks for the level now. An edge interrupt reports that a transition occurred.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:digital-input-handling",
+    "labels": [
+      "Digital Input Handling"
+    ],
+    "is_subclass_of": [
+      "GPIO Programming"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "digital-jurisdiction",
     "title": "Digital Jurisdiction",
     "domain": "spatial-computing",
@@ -63456,6 +63750,24 @@
       "Knowledge Sharing",
       "Metadata Registry"
     ]
+  },
+  {
+    "id": "digital-output-control",
+    "title": "Digital Output Control",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Digital output control sets a pin to one of its supported logic states. The board circuit determines which state activates the connected device.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:digital-output-control",
+    "labels": [
+      "Digital Output Control"
+    ],
+    "is_subclass_of": [
+      "GPIO Programming"
+    ],
+    "wikilinks": []
   },
   {
     "id": "digital-ownership",
@@ -65477,6 +65789,26 @@
       "Graph Theory"
     ],
     "wikilinks": []
+  },
+  {
+    "id": "directed-energy-deposition",
+    "title": "Directed Energy Deposition",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Directed energy deposition delivers feedstock to a region where concentrated energy melts it. The source of material travels with the active deposition region.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:directed-energy-deposition",
+    "labels": [
+      "Directed Energy Deposition"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
+    ],
+    "wikilinks": [
+      "Powder Bed Fusion"
+    ]
   },
   {
     "id": "directly-responsible-individual",
@@ -73864,6 +74196,24 @@
     "wikilinks": []
   },
   {
+    "id": "electrical-rules-checking",
+    "title": "Electrical Rules Checking",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Electrical rules checking inspects schematic connections using information such as pin types. It can bring an undriven input or competing outputs to the designer\u2019s attention.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:electrical-rules-checking",
+    "labels": [
+      "Electrical Rules Checking"
+    ],
+    "is_subclass_of": [
+      "Circuit Verification"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "electricity-consumption",
     "title": "Electricity Consumption",
     "domain": "blockchain",
@@ -74065,6 +74415,27 @@
     ],
     "wikilinks": [
       "Stablecoin Regulation"
+    ]
+  },
+  {
+    "id": "electronic-prototyping",
+    "title": "Electronic Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Electronic prototyping tests a circuit before committing to a production layout. A temporary connection lets a designer substitute a sensor or change a resistor without ordering another board.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:electronic-prototyping",
+    "labels": [
+      "Electronic Prototyping"
+    ],
+    "is_subclass_of": [
+      "Prototyping"
+    ],
+    "wikilinks": [
+      "Voltage Divider",
+      "Circuit Schematic"
     ]
   },
   {
@@ -74353,6 +74724,42 @@
     ]
   },
   {
+    "id": "embedded-computing",
+    "title": "Embedded Computing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Embedded computing puts computation inside a device with a defined task. A controller can read a switch, time a response and operate an output without a general-purpose user interface.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:embedded-computing",
+    "labels": [
+      "Embedded Computing"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "embedded-debugging",
+    "title": "Embedded Debugging",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Embedded debugging examines software in the context of its hardware target. A debug probe and host tools can provide access to the running program independently of its ordinary application interface.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:embedded-debugging",
+    "labels": [
+      "Embedded Debugging"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "embedded-system",
     "title": "Embedded System",
     "domain": "robotics",
@@ -74369,8 +74776,25 @@
     ],
     "is_subclass_of": [
       "Robotics",
-      "Real-Time Control",
       "Computing and Cloud"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "embedded-timing",
+    "title": "Embedded Timing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Embedded timing concerns when a program observes, processes and responds to events. A timer can set an initial delay and a period between later expiries. The work prompted by an expiry can run later.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:embedded-timing",
+    "labels": [
+      "Embedded Timing"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
     ],
     "wikilinks": []
   },
@@ -75908,6 +76332,24 @@
       "Make-to-Order",
       "Job Shop Production"
     ]
+  },
+  {
+    "id": "engineering-artefact",
+    "title": "Engineering Artefact",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "An engineering artefact is a physical or digital item used to express, realise or evaluate a design. A schematic expresses connectivity. A board realises it. A fixture makes a particular test repeatable.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:engineering-artefact",
+    "labels": [
+      "Engineering Artefact"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
   },
   {
     "id": "engineering-design",
@@ -78457,6 +78899,25 @@
     "wikilinks": []
   },
   {
+    "id": "event-camera",
+    "title": "Event Camera",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "An event camera reports changes detected at individual pixels asynchronously. A pixel can signal a sufficient increase or decrease in light independently of its neighbours.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:event-camera",
+    "labels": [
+      "Event Camera",
+      "Event-Based Camera"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "event-driven-architecture",
     "title": "Event Driven Architecture",
     "domain": "distributed-systems",
@@ -78590,6 +79051,24 @@
     ],
     "is_subclass_of": [
       "Data Management"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "event-based-vision",
+    "title": "Event-Based Vision",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Event-based vision represents local changes in light as a stream of events. Each event carries a position, time and polarity. A stationary scene under steady illumination may yield little output.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:event-based-vision",
+    "labels": [
+      "Event-Based Vision"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
     ],
     "wikilinks": []
   },
@@ -80784,6 +81263,44 @@
     "wikilinks": [
       "Coinbase",
       "owl:Thing"
+    ]
+  },
+  {
+    "id": "fabrication-material",
+    "title": "Fabrication Material",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A fabrication material is stock or feedstock considered in the role it plays in making an artefact. Composition alone leaves the supply form unspecified.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:fabrication-material",
+    "labels": [
+      "Fabrication Material"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "fabrication-planning",
+    "title": "Fabrication Planning",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Fabrication planning translates a design into choices of process, material, setup and sequence. It connects the geometry a designer specifies with the operations available in the workshop.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:fabrication-planning",
+    "labels": [
+      "Fabrication Planning"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": [
+      "Toolpath"
     ]
   },
   {
@@ -83837,6 +84354,80 @@
     "wikilinks": []
   },
   {
+    "id": "firmware-build-configuration",
+    "title": "Firmware Build Configuration",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Firmware build configuration selects features and target settings before compilation. In Zephyr, Kconfig selects software options while a devicetree describes hardware and connections.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:firmware-build-configuration",
+    "labels": [
+      "Firmware Build Configuration"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "firmware-engineering",
+    "title": "Firmware Engineering",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Firmware engineering develops and tests software that operates device hardware. A build combines application logic, board information and configuration into an image for a particular target.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:firmware-engineering",
+    "labels": [
+      "Firmware Engineering",
+      "Firmware Development",
+      "Embedded Firmware Development"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "firmware-flashing",
+    "title": "Firmware Flashing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Firmware flashing transfers a built image into programmable memory on a target device. The target board and the chosen programming interface determine how the transfer takes place.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:firmware-flashing",
+    "labels": [
+      "Firmware Flashing"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "firmware-testing",
+    "title": "Firmware Testing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Firmware testing exercises an image against expected behaviour on a target or a simulated platform. Test selection depends on which facilities the platform and setup provide.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:firmware-testing",
+    "labels": [
+      "Firmware Testing"
+    ],
+    "is_subclass_of": [
+      "Prototype Testing"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "firmware",
     "title": "Firmware",
     "domain": "infrastructure",
@@ -83850,7 +84441,7 @@
       "Firmware"
     ],
     "is_subclass_of": [
-      "Embedded System"
+      "Software System"
     ],
     "wikilinks": []
   },
@@ -84863,6 +85454,26 @@
       "Protocol and Consensus"
     ],
     "wikilinks": []
+  },
+  {
+    "id": "form-and-fit-prototype",
+    "title": "Form and Fit Prototype",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A form and fit prototype represents the geometry needed to assess shape, clearance and assembly. A designer can use it to check whether a connector remains accessible with a cover in place.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:form-and-fit-prototype",
+    "labels": [
+      "Form and Fit Prototype"
+    ],
+    "is_subclass_of": [
+      "Prototype"
+    ],
+    "wikilinks": [
+      "Printed Circuit Board"
+    ]
   },
   {
     "id": "form-based-interface",
@@ -86615,6 +87226,24 @@
     ]
   },
   {
+    "id": "functional-prototype",
+    "title": "Functional Prototype",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A functional prototype implements selected behaviour of a proposed system. A sensor, development board and indicator can demonstrate a response before the enclosure exists.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:functional-prototype",
+    "labels": [
+      "Functional Prototype"
+    ],
+    "is_subclass_of": [
+      "Prototype"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "functional-safety",
     "title": "Functional Safety",
     "domain": "robotics",
@@ -86726,6 +87355,28 @@
     ]
   },
   {
+    "id": "fused-filament-fabrication",
+    "title": "Fused Filament Fabrication",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Fused filament fabrication feeds thermoplastic filament through a heated nozzle and lays down successive beads. Fused deposition modelling is another widely used name for this process.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:fused-filament-fabrication",
+    "labels": [
+      "Fused Filament Fabrication",
+      "Fused Deposition Modelling",
+      "Fused Deposition Modeling",
+      "FFF",
+      "FDM"
+    ],
+    "is_subclass_of": [
+      "Material Extrusion"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "futarchy",
     "title": "Futarchy",
     "domain": "governance",
@@ -86823,6 +87474,24 @@
       "Control Systems",
       "Artificial Intelligence"
     ]
+  },
+  {
+    "id": "g-code-program",
+    "title": "G-code Program",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A G-code program is a sequence of instructions interpreted by a machine controller. Motion commands, coordinate settings and other commands together describe a job.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:g-code-program",
+    "labels": [
+      "G-code Program"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
   },
   {
     "id": "g20",
@@ -87689,6 +88358,25 @@
     ],
     "is_subclass_of": [
       "Digital Identity"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "gpio-programming",
+    "title": "GPIO Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "GPIO programming configures general-purpose input and output pins and handles their logic levels. Direction, pull configuration and the meaning of an active level affect how code interprets a pin.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:gpio-programming",
+    "labels": [
+      "GPIO Programming",
+      "General Purpose Input Output Programming"
+    ],
+    "is_subclass_of": [
+      "Microcontroller Programming"
     ],
     "wikilinks": []
   },
@@ -95198,6 +95886,24 @@
     "wikilinks": []
   },
   {
+    "id": "hardware-description",
+    "title": "Hardware Description",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A hardware description records devices and their connections in a form the build can interpret. In the devicetree model nodes identify devices and properties describe their configuration.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:hardware-description",
+    "labels": [
+      "Hardware Description"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "hardware-design",
     "title": "Hardware Design",
     "domain": "infrastructure",
@@ -99398,6 +100104,25 @@
     ],
     "is_subclass_of": [
       "Statistical Inference"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "i2c-programming",
+    "title": "I2C Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "I\u00b2C programming organises exchanges on shared clock and data lines. An address selects the intended peripheral before application data are transferred.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:i2c-programming",
+    "labels": [
+      "I2C Programming",
+      "I\u00b2C Programming"
+    ],
+    "is_subclass_of": [
+      "Serial Interface Programming"
     ],
     "wikilinks": []
   },
@@ -105891,6 +106616,24 @@
     ]
   },
   {
+    "id": "inertial-orientation-estimation",
+    "title": "Inertial Orientation Estimation",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Inertial orientation estimation combines motion measurements to estimate the attitude of a device. A module may fuse accelerometer and gyroscope readings with a magnetic reference before reporting the result.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:inertial-orientation-estimation",
+    "labels": [
+      "Inertial Orientation Estimation"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "inference-algorithm",
     "title": "Inference Algorithm",
     "domain": "artificial-intelligence",
@@ -110051,6 +110794,42 @@
     "wikilinks": [
       "Decision Tree"
     ]
+  },
+  {
+    "id": "interrupt-controller",
+    "title": "Interrupt Controller",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "An interrupt controller manages requests for processor attention. The nested vectored interrupt controller on Cortex-M devices provides operations for enabling requests, setting priorities and inspecting pending state.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:interrupt-controller",
+    "labels": [
+      "Interrupt Controller"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "interrupt-handling",
+    "title": "Interrupt Handling",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Interrupt handling transfers control to a routine in response to an interrupt request. A controller can signal that a sample is available while the main application is busy with other work.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:interrupt-handling",
+    "labels": [
+      "Interrupt Handling"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
   },
   {
     "id": "intersectional-fairness",
@@ -115458,6 +116237,24 @@
     "wikilinks": []
   },
   {
+    "id": "laser-powder-bed-fusion-of-metals",
+    "title": "Laser Powder Bed Fusion of Metals",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Laser powder bed fusion of metals scans a laser over metal powder to melt selected regions. A new layer of powder covers the previous cross-section before the next scan.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:laser-powder-bed-fusion-of-metals",
+    "labels": [
+      "Laser Powder Bed Fusion of Metals"
+    ],
+    "is_subclass_of": [
+      "Powder Bed Fusion"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "laser-scanner",
     "title": "Laser Scanner",
     "domain": "robotics",
@@ -116157,6 +116954,24 @@
       "Blockchain",
       "State Channel"
     ]
+  },
+  {
+    "id": "layer-height-selection",
+    "title": "Layer Height Selection",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Layer height selection sets the vertical separation between successive slices of a printed build. Smaller intervals can approximate a curved profile with finer steps while increasing the number of layers.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:layer-height-selection",
+    "labels": [
+      "Layer Height Selection"
+    ],
+    "is_subclass_of": [
+      "Fabrication Planning"
+    ],
+    "wikilinks": []
   },
   {
     "id": "layer-normalisation",
@@ -123838,6 +124653,24 @@
     "wikilinks": []
   },
   {
+    "id": "material-extrusion",
+    "title": "Material Extrusion",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Material extrusion builds a part by dispensing material through an opening along a controlled path. A filament printer feeds solid stock into a heated zone and deposits a bead.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:material-extrusion",
+    "labels": [
+      "Material Extrusion"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "material-flow-analysis",
     "title": "Material Flow Analysis",
     "domain": "supply-chains-and-logistics",
@@ -123854,6 +124687,26 @@
       "Supply Chain Environmental Accounting"
     ],
     "wikilinks": []
+  },
+  {
+    "id": "material-jetting",
+    "title": "Material Jetting",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Material jetting deposits discrete droplets of build material to form a part. In a photopolymer system, light cures deposited material to stabilise the geometry.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:material-jetting",
+    "labels": [
+      "Material Jetting"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
+    ],
+    "wikilinks": [
+      "Binder Jetting"
+    ]
   },
   {
     "id": "material-requirements-planning",
@@ -126015,6 +126868,25 @@
     "wikilinks": []
   },
   {
+    "id": "memory-mapped-input-and-output",
+    "title": "Memory-Mapped Input and Output",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Memory-mapped input and output exposes peripheral registers at addresses the processor can access with memory operations. Reading a register can report device state. Writing a register can change a peripheral setting.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:memory-mapped-input-and-output",
+    "labels": [
+      "Memory-Mapped Input and Output",
+      "MMIO"
+    ],
+    "is_subclass_of": [
+      "Embedded Computing"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "memory",
     "title": "Memory",
     "domain": "infrastructure",
@@ -128001,6 +128873,43 @@
     ],
     "is_subclass_of": [
       "Enterprise Blockchain"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "microcontroller-inference",
+    "title": "Microcontroller Inference",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Microcontroller inference evaluates a trained model on a constrained controller. The application prepares an input tensor, runs supported operations and interprets the resulting output on the device.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:microcontroller-inference",
+    "labels": [
+      "Microcontroller Inference"
+    ],
+    "is_subclass_of": [
+      "Embedded Computing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "microcontroller-programming",
+    "title": "Microcontroller Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Microcontroller programming expresses a device\u2019s behaviour in code that runs on its controller. The program configures peripherals and decides when to read inputs or change outputs.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:microcontroller-programming",
+    "labels": [
+      "Microcontroller Programming",
+      "Embedded Programming"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
     ],
     "wikilinks": []
   },
@@ -132089,6 +132998,24 @@
     ]
   },
   {
+    "id": "motion-prototyping",
+    "title": "Motion Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Motion prototyping tests how a control signal becomes physical movement. The controller, driver, motor and load each affect the result.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:motion-prototyping",
+    "labels": [
+      "Motion Prototyping"
+    ],
+    "is_subclass_of": [
+      "Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "motion-solver-software",
     "title": "Motion Solver Software",
     "domain": "spatial-computing",
@@ -133367,6 +134294,24 @@
     ],
     "is_subclass_of": [
       "Multiformats"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "multichannel-spectral-sensing",
+    "title": "Multichannel Spectral Sensing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Multichannel spectral sensing measures light in several wavelength bands. A device can distinguish changes in the distribution of light that a single broadband reading would combine.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:multichannel-spectral-sensing",
+    "labels": [
+      "Multichannel Spectral Sensing"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
     ],
     "wikilinks": []
   },
@@ -143533,6 +144478,42 @@
     "wikilinks": []
   },
   {
+    "id": "optical-particle-sensing",
+    "title": "Optical Particle Sensing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Optical particle sensing uses light scattered by suspended particles to estimate properties of the aerosol passing through a sensing volume. A module may report estimates for several particle size ranges.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:optical-particle-sensing",
+    "labels": [
+      "Optical Particle Sensing"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "optical-ranging",
+    "title": "Optical Ranging",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Optical ranging estimates distance using light. Depending on the device, the evidence can be travel time, reflected intensity or the direction of the return.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:optical-ranging",
+    "labels": [
+      "Optical Ranging"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "optical-remote-sensing",
     "title": "Optical Remote Sensing",
     "domain": "earth-observation-and-geospatial-sensing",
@@ -143725,6 +144706,24 @@
     ],
     "is_subclass_of": [
       "Display and Rendering"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "optical-time-of-flight-ranging",
+    "title": "Optical Time of Flight Ranging",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Optical time of flight ranging estimates distance from the travel time of light. An integrated module can supply a distance value directly to a controller.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:optical-time-of-flight-ranging",
+    "labels": [
+      "Optical Time of Flight Ranging"
+    ],
+    "is_subclass_of": [
+      "Time of Flight Ranging"
     ],
     "wikilinks": []
   },
@@ -145105,8 +146104,7 @@
       "Over-the-Air Update"
     ],
     "is_subclass_of": [
-      "Infrastructure",
-      "Firmware"
+      "Software Engineering (category)"
     ],
     "wikilinks": []
   },
@@ -145333,6 +146331,44 @@
     "wikilinks": [
       "Blockchain",
       "Byzantine Fault Tolerance"
+    ]
+  },
+  {
+    "id": "pcb-design-rule-checking",
+    "title": "PCB Design Rule Checking",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "PCB design rule checking evaluates board geometry and connectivity against configured constraints. Examples include minimum clearances and incomplete connections.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:pcb-design-rule-checking",
+    "labels": [
+      "PCB Design Rule Checking"
+    ],
+    "is_subclass_of": [
+      "Circuit Verification"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "pcb-layout",
+    "title": "PCB Layout",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A PCB layout specifies board boundaries, component placement and conductive geometry. It gives a spatial implementation of the connections in a [[Circuit Schematic]].",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:pcb-layout",
+    "labels": [
+      "PCB Layout"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": [
+      "Circuit Schematic"
     ]
   },
   {
@@ -149509,6 +150545,24 @@
     ]
   },
   {
+    "id": "photopolymer-resin",
+    "title": "Photopolymer Resin",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Photopolymer resin is a light-reactive liquid formulation that hardens during exposure. Fabrication systems control where exposure occurs or where the liquid is deposited.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:photopolymer-resin",
+    "labels": [
+      "Photopolymer Resin"
+    ],
+    "is_subclass_of": [
+      "Fabrication Material"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "photorealism",
     "title": "Photorealism",
     "domain": "spatial-computing",
@@ -149595,6 +150649,24 @@
     ],
     "is_subclass_of": [
       "Stellar Atmosphere"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "physical-computing",
+    "title": "Physical Computing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Physical computing connects a program to its surroundings through inputs and outputs. A sensor provides evidence of a change, a program interprets the reading and an output makes the response observable.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:physical-computing",
+    "labels": [
+      "Physical Computing"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
     ],
     "wikilinks": []
   },
@@ -149706,6 +150778,24 @@
     ],
     "is_subclass_of": [
       "Telepresence"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "physical-prototyping",
+    "title": "Physical Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Physical prototyping makes a tangible representation for inspection or trial. The process depends on the uncertainty, from access for fingers to the fit of a machined joint.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:physical-prototyping",
+    "labels": [
+      "Physical Prototyping"
+    ],
+    "is_subclass_of": [
+      "Prototyping"
     ],
     "wikilinks": []
   },
@@ -153012,6 +154102,44 @@
     "wikilinks": []
   },
   {
+    "id": "powder-bed-fusion",
+    "title": "Powder Bed Fusion",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Powder bed fusion applies energy selectively to a layer of powder so that particles join and bond to the preceding layer. Fresh powder provides material for the next cross-section.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:powder-bed-fusion",
+    "labels": [
+      "Powder Bed Fusion"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
+    ],
+    "wikilinks": [
+      "Binder Jetting"
+    ]
+  },
+  {
+    "id": "powder-feedstock",
+    "title": "Powder Feedstock",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Powder feedstock supplies discrete particles to a fabrication process. A powder bed holds a spread layer, while a deposition head may deliver powder directly to the active region.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:powder-feedstock",
+    "labels": [
+      "Powder Feedstock"
+    ],
+    "is_subclass_of": [
+      "Fabrication Material"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "power-conditioning-and-distribution",
     "title": "Power Conditioning and Distribution",
     "domain": "space-science-and-systems",
@@ -154406,6 +155534,81 @@
     ],
     "is_subclass_of": [
       "Corporate Governance"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "print-slicing",
+    "title": "Print Slicing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Print slicing prepares a digital model for layerwise fabrication by computing cross-sections and the paths used to realise them. This class covers the preparation stage of digital fabrication.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:print-slicing",
+    "labels": [
+      "Print Slicing"
+    ],
+    "is_subclass_of": [
+      "Fabrication Planning"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "print-support-structure",
+    "title": "Print Support Structure",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A print support structure carries regions of a build that would otherwise lack support during fabrication. It can be temporary even when it appears in the same machine file as the finished part.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:print-support-structure",
+    "labels": [
+      "Print Support Structure"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "printed-circuit-board",
+    "title": "Printed Circuit Board",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A printed circuit board supports components and connects their terminals through patterned conductors. The board layout fixes physical relationships that a schematic can leave open.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:printed-circuit-board",
+    "labels": [
+      "Printed Circuit Board",
+      "PCB"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": [
+      "Form and Fit Prototype"
+    ]
+  },
+  {
+    "id": "printer-filament",
+    "title": "Printer Filament",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Printer filament is continuous feedstock for extrusion printers. Material profiles connect the chosen filament with the printing conditions used by the slicer.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:printer-filament",
+    "labels": [
+      "Printer Filament"
+    ],
+    "is_subclass_of": [
+      "Fabrication Material"
     ],
     "wikilinks": []
   },
@@ -156482,6 +157685,24 @@
     ],
     "is_subclass_of": [
       "Earth Observation Data Quality"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "processor-startup",
+    "title": "Processor Startup",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Processor startup covers the transition from reset to the application entry point. In the Cortex-M CMSIS example a reset handler calls system initialisation and transfers execution to the language runtime.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:processor-startup",
+    "labels": [
+      "Processor Startup"
+    ],
+    "is_subclass_of": [
+      "Embedded Computing"
     ],
     "wikilinks": []
   },
@@ -159331,11 +160552,85 @@
     "wikilinks": []
   },
   {
+    "id": "prototype-integration",
+    "title": "Prototype Integration",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Prototype integration brings mechanical parts, circuits and software together so their interfaces can be evaluated as a system. The first full assembly often exposes assumptions that were invisible on the bench.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:prototype-integration",
+    "labels": [
+      "Prototype Integration"
+    ],
+    "is_subclass_of": [
+      "Prototyping"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "prototype-pcb-assembly",
+    "title": "Prototype PCB Assembly",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Printed circuit board assembly places and joins components on a fabricated board. This entry concerns the assembly operation during prototyping. The board is the substrate, and the populated assembly is the result.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:prototype-pcb-assembly",
+    "labels": [
+      "Prototype PCB Assembly"
+    ],
+    "is_subclass_of": [
+      "Electronic Prototyping"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "prototype-testing",
+    "title": "Prototype Testing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Prototype testing compares observed behaviour with a design question or acceptance criterion. An exploratory trial may reveal what to change. A repeated check can then determine whether a revision preserves the change.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:prototype-testing",
+    "labels": [
+      "Prototype Testing"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "prototype",
+    "title": "Prototype",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A prototype is a provisional representation built to explore a design decision. Its intended use determines which features must be faithful. A full-size shell can give good evidence about grip while containing no electronics.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:prototype",
+    "labels": [
+      "Prototype"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": [
+      "Prototyping"
+    ]
+  },
+  {
     "id": "prototyping",
     "title": "Prototyping",
-    "domain": "spatial-computing",
-    "domain_name": "Spatial Computing",
-    "definition": "Prototyping is the practice of building early, often incomplete representations of a product, system, or experience to explore ideas, test assumptions, and gather feedback before committing to full development. Prototypes range from low-fidelity sketches and wireframes to high-fidelity interactive or physical models, and they shorten the cycle between concept and validated learning. In spatial computing and product design it is central to iterative, user-centred development.",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Prototyping is the practice of making a tentative representation to learn about a design. A sketch, an executable interaction and a machined part can each answer a different question about the same product.",
     "entityType": "Class",
     "qualityScore": 0.62,
     "maturity": "established",
@@ -159344,7 +160639,7 @@
       "Prototyping"
     ],
     "is_subclass_of": [
-      "Design Thinking"
+      "Digital Fabrication and Physical Computing"
     ],
     "wikilinks": []
   },
@@ -160284,6 +161579,24 @@
     ],
     "is_subclass_of": [
       "Neutron Star"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "pulse-width-control",
+    "title": "Pulse Width Control",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Pulse width control sets how long an output remains active during a cycle. Period and active duration together determine the duty fraction.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:pulse-width-control",
+    "labels": [
+      "Pulse Width Control"
+    ],
+    "is_subclass_of": [
+      "Microcontroller Programming"
     ],
     "wikilinks": []
   },
@@ -163703,9 +165016,9 @@
   {
     "id": "rapid-prototyping",
     "title": "Rapid Prototyping",
-    "domain": "artificial-intelligence",
-    "domain_name": "Artificial Intelligence",
-    "definition": "Rapid Prototyping is an iterative product development approach that emphasises the construction of quick, low-fidelity or medium-fidelity artefacts\u2014physical mock-ups, interactive wireframes, or functional code spikes\u2014to test hypotheses with users and stakeholders before committing to full implementation. The methodology aims to compress the feedback loop between ideation and validated learning, reducing the risk of building features that do not meet user needs. It draws on lean startup principles, agile sprint structures, and design thinking frameworks, integrating user testing results directly into successive prototype iterations. Modern generative AI tools further accelerate rapid prototyping by auto-generating code scaffolds, UI components, and content variants.",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Rapid prototyping shortens the cycle between proposing a design and obtaining evidence about it. The cheapest useful experiment may be a paper control panel, a small software change or a single printed feature.",
     "entityType": "Class",
     "qualityScore": 0.8,
     "maturity": "established",
@@ -163716,7 +165029,7 @@
       "Rapid Model Development"
     ],
     "is_subclass_of": [
-      "Design Thinking"
+      "Prototyping"
     ],
     "wikilinks": []
   },
@@ -168289,6 +169602,24 @@
     ],
     "is_subclass_of": [
       "Orbital Dynamics"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "repeatability-testing",
+    "title": "Repeatability Testing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Repeatability testing examines the variation among repeated measurements under specified repeatability conditions. These include the same procedure, measuring system and location over a short interval.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:repeatability-testing",
+    "labels": [
+      "Repeatability Testing"
+    ],
+    "is_subclass_of": [
+      "Prototype Testing"
     ],
     "wikilinks": []
   },
@@ -173916,6 +175247,24 @@
     ]
   },
   {
+    "id": "spi-programming",
+    "title": "SPI Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "SPI programming coordinates clocked transfers between a controller and selected peripherals. A separate selection signal commonly determines which peripheral participates.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:spi-programming",
+    "labels": [
+      "SPI Programming"
+    ],
+    "is_subclass_of": [
+      "Serial Interface Programming"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "spir-v",
     "title": "SPIR-V",
     "domain": "infrastructure",
@@ -178664,6 +180013,25 @@
     "wikilinks": []
   },
   {
+    "id": "selective-laser-sintering",
+    "title": "Selective Laser Sintering",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Selective laser sintering uses a laser to join particles in successive powder layers. In polymer printing, surrounding loose powder supports the developing part.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:selective-laser-sintering",
+    "labels": [
+      "Selective Laser Sintering",
+      "SLS 3D Printing"
+    ],
+    "is_subclass_of": [
+      "Powder Bed Fusion"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "self-attention",
     "title": "Self Attention",
     "domain": "machine-learning",
@@ -179738,6 +181106,31 @@
     "wikilinks": []
   },
   {
+    "id": "sensing-and-instrumentation",
+    "title": "Sensing and Instrumentation",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Sensing and instrumentation connects a physical property to a reported result through a device and a measurement procedure. This domain follows the chain from a transducer through acquisition, calibration and interpretation.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensing-and-instrumentation",
+    "labels": [
+      "Sensing and Instrumentation"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": [
+      "Event-Based Vision",
+      "Inertial Orientation Estimation",
+      "Multichannel Spectral Sensing",
+      "Thermal Array Sensing",
+      "Capacitive Touch Sensing",
+      "Optical Time of Flight Ranging"
+    ]
+  },
+  {
     "id": "sensitivity-analysis",
     "title": "Sensitivity Analysis",
     "domain": "data",
@@ -179778,6 +181171,24 @@
     ]
   },
   {
+    "id": "sensor-attribute",
+    "title": "Sensor Attribute",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A sensor attribute is a configurable characteristic of a device or channel. Examples in Zephyr include sampling frequency, scale and offset.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-attribute",
+    "labels": [
+      "Sensor Attribute"
+    ],
+    "is_subclass_of": [
+      "Sensor Interface Description"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "sensor-calibration",
     "title": "Sensor Calibration",
     "domain": "robotics",
@@ -179792,6 +181203,24 @@
     ],
     "is_subclass_of": [
       "Calibration"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "sensor-channel",
+    "title": "Sensor Channel",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A sensor channel identifies one quantity or component available through a device interface. A single package can expose temperature, humidity and pressure as independent channels.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-channel",
+    "labels": [
+      "Sensor Channel"
+    ],
+    "is_subclass_of": [
+      "Sensor Interface Description"
     ],
     "wikilinks": []
   },
@@ -179812,6 +181241,42 @@
     ],
     "is_subclass_of": [
       "Perception and Sensing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "sensor-driver-development",
+    "title": "Sensor Driver Development",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Sensor driver development translates device-specific operations into an interface for acquiring and configuring readings. Zephyr separates the quantities available, their settings and the events a driver can report.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-driver-development",
+    "labels": [
+      "Sensor Driver Development"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "sensor-event",
+    "title": "Sensor Event",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A sensor event records an occurrence reported by a sensing device. A data-ready event tells software that a reading is available. A contrast event reports a local change at a pixel.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-event",
+    "labels": [
+      "Sensor Event"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
     ],
     "wikilinks": []
   },
@@ -179968,6 +181433,24 @@
     "wikilinks": []
   },
   {
+    "id": "sensor-interface-description",
+    "title": "Sensor Interface Description",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A sensor interface description specifies the readings available to software and how a device can be configured. The separation between channels and attributes follows the Zephyr driver model.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-interface-description",
+    "labels": [
+      "Sensor Interface Description"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "sensor-interface",
     "title": "Sensor Interface",
     "domain": "robotics",
@@ -180118,6 +181601,24 @@
     ],
     "is_subclass_of": [
       "Perception and Sensing"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "sensor-trigger-handling",
+    "title": "Sensor Trigger Handling",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Sensor trigger handling arranges for code to respond to an event reported by a sensing device. The event can indicate fresh data or a physical occurrence such as a tap.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:sensor-trigger-handling",
+    "labels": [
+      "Sensor Trigger Handling"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
     ],
     "wikilinks": []
   },
@@ -180567,6 +182068,24 @@
       "Importance Sampling",
       "Numerical Methods"
     ]
+  },
+  {
+    "id": "serial-interface-programming",
+    "title": "Serial Interface Programming",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Serial interface programming establishes how a controller exchanges a sequence of bits with another device. The clock arrangement, framing and interpretation of the bytes all matter.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:serial-interface-programming",
+    "labels": [
+      "Serial Interface Programming"
+    ],
+    "is_subclass_of": [
+      "Firmware Engineering"
+    ],
+    "wikilinks": []
   },
   {
     "id": "serial-shipping-container-code",
@@ -181091,6 +182610,24 @@
       "Electric Motor",
       "Robotics"
     ]
+  },
+  {
+    "id": "servo-prototyping",
+    "title": "Servo Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Servo prototyping explores how a position command maps to movement at a linkage. In a hobby servo the controller sends timed pulses and the servo handles its local position response.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:servo-prototyping",
+    "labels": [
+      "Servo Prototyping"
+    ],
+    "is_subclass_of": [
+      "Motion Prototyping"
+    ],
+    "wikilinks": []
   },
   {
     "id": "servo-valve",
@@ -185666,6 +187203,43 @@
     ],
     "is_subclass_of": [
       "Heliophysics"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "solder-joint-inspection",
+    "title": "Solder Joint Inspection",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Solder joint inspection examines how a component terminal joins its pad. A bridge between neighbouring terminals, poor wetting and a lifted pad are distinct defects that can produce similar circuit symptoms.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:solder-joint-inspection",
+    "labels": [
+      "Solder Joint Inspection"
+    ],
+    "is_subclass_of": [
+      "Circuit Verification"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "solderless-breadboard",
+    "title": "Solderless Breadboard",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A solderless breadboard is a reusable carrier for temporary electrical connections. Groups of spring contacts join inserted leads beneath the visible grid.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:solderless-breadboard",
+    "labels": [
+      "Solderless Breadboard",
+      "Breadboard"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
     ],
     "wikilinks": []
   },
@@ -192059,6 +193633,24 @@
     ]
   },
   {
+    "id": "stepper-motor-prototyping",
+    "title": "Stepper Motor Prototyping",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Stepper motor prototyping evaluates a sequence of commanded steps against the movement produced by a mechanism. The motor and drive mode determine the nominal travel per step.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:stepper-motor-prototyping",
+    "labels": [
+      "Stepper Motor Prototyping"
+    ],
+    "is_subclass_of": [
+      "Motion Prototyping"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "stepper-motor",
     "title": "Stepper Motor",
     "domain": "robotics",
@@ -192137,6 +193729,25 @@
     ],
     "is_subclass_of": [
       "Computer Vision"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "stereolithography",
+    "title": "Stereolithography",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Stereolithography builds a part by selectively exposing successive regions of liquid photopolymer. In a laser-based system the beam traces each cross-section in the vat.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:stereolithography",
+    "labels": [
+      "Stereolithography",
+      "SLA 3D Printing"
+    ],
+    "is_subclass_of": [
+      "Vat Photopolymerisation"
     ],
     "wikilinks": []
   },
@@ -192593,6 +194204,24 @@
     "wikilinks": [
       "owl:Thing"
     ]
+  },
+  {
+    "id": "strain-gauge-weighing",
+    "title": "Strain Gauge Weighing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Strain gauge weighing uses deformation of a loaded element to change electrical resistance. A bridge circuit converts small resistance changes into a differential signal for amplification and conversion.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:strain-gauge-weighing",
+    "labels": [
+      "Strain Gauge Weighing"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
   },
   {
     "id": "stranded-energy-monetisation",
@@ -193354,6 +194983,27 @@
       "Global Illumination"
     ],
     "wikilinks": []
+  },
+  {
+    "id": "subtractive-manufacturing",
+    "title": "Subtractive Manufacturing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Subtractive manufacturing creates geometry by removing material from stock. An external face and a deep pocket can demand quite different access to the workpiece.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:subtractive-manufacturing",
+    "labels": [
+      "Subtractive Manufacturing"
+    ],
+    "is_subclass_of": [
+      "Digital Fabrication and Physical Computing"
+    ],
+    "wikilinks": [
+      "CNC Machining",
+      "Digital Fabrication"
+    ]
   },
   {
     "id": "subword-tokenisation",
@@ -200289,6 +201939,24 @@
     "wikilinks": []
   },
   {
+    "id": "test-fixture",
+    "title": "Test Fixture",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A test fixture supplies the arrangement a test needs in order to run. A board with an attached sensor and a board with looped-back interface pins can satisfy different tests.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:test-fixture",
+    "labels": [
+      "Test Fixture"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "test-driven-development",
     "title": "Test-Driven Development",
     "domain": "infrastructure",
@@ -201092,6 +202760,24 @@
       "metaverse",
       "Virtual Reality Applications"
     ]
+  },
+  {
+    "id": "thermal-array-sensing",
+    "title": "Thermal Array Sensing",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Thermal array sensing reports infrared measurements from a grid of detector elements. A controller can read the grid and preserve the location associated with each value.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:thermal-array-sensing",
+    "labels": [
+      "Thermal Array Sensing"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
+    ],
+    "wikilinks": []
   },
   {
     "id": "thermal-balance",
@@ -202046,6 +203732,24 @@
     "is_subclass_of": [
       "Network Protocol",
       "Network Synchronization"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "time-of-flight-ranging",
+    "title": "Time of Flight Ranging",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Time of flight ranging estimates distance from signal travel time. In a reflected measurement the delay covers the outward and return paths. The propagation speed depends on the signal and medium.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:time-of-flight-ranging",
+    "labels": [
+      "Time of Flight Ranging"
+    ],
+    "is_subclass_of": [
+      "Sensing and Instrumentation"
     ],
     "wikilinks": []
   },
@@ -203323,6 +205027,24 @@
       "Observability",
       "owl:Thing"
     ]
+  },
+  {
+    "id": "toolpath",
+    "title": "Toolpath",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A toolpath is the intended trajectory of a tool relative to a workpiece or build surface. Paths describe both productive moves and travel between features.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:toolpath",
+    "labels": [
+      "Toolpath"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
+    ],
+    "wikilinks": []
   },
   {
     "id": "top-of-atmosphere-reflectance",
@@ -208577,6 +210299,24 @@
     "wikilinks": []
   },
   {
+    "id": "ultrasonic-ranging",
+    "title": "Ultrasonic Ranging",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Ultrasonic ranging uses a pulse of sound and the delay before its echo returns to estimate separation. A transducer can receive reflections from objects across a region of space.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:ultrasonic-ranging",
+    "labels": [
+      "Ultrasonic Ranging"
+    ],
+    "is_subclass_of": [
+      "Time of Flight Ranging"
+    ],
+    "wikilinks": []
+  },
+  {
     "id": "ultrasonic-sensor",
     "title": "Ultrasonic Sensor",
     "domain": "robotics",
@@ -211692,6 +213432,25 @@
     ],
     "is_subclass_of": [
       "Bayesian Inference"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "vat-photopolymerisation",
+    "title": "Vat Photopolymerisation",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "Vat photopolymerisation selectively hardens regions of liquid resin using light. Successive exposures build a solid shape within the vat.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:vat-photopolymerisation",
+    "labels": [
+      "Vat Photopolymerisation",
+      "Vat Photopolymerization"
+    ],
+    "is_subclass_of": [
+      "Additive Manufacturing"
     ],
     "wikilinks": []
   },
@@ -215998,6 +217757,24 @@
     ],
     "is_subclass_of": [
       "Customer Experience"
+    ],
+    "wikilinks": []
+  },
+  {
+    "id": "voltage-divider",
+    "title": "Voltage Divider",
+    "domain": "digital-fabrication-and-physical-computing",
+    "domain_name": "Digital Fabrication And Physical Computing",
+    "definition": "A voltage divider uses impedances in series to obtain a fraction of the applied voltage at their junction. In a resistive sensor circuit one resistance changes with the quantity of interest.",
+    "entityType": "Class",
+    "qualityScore": 0.0,
+    "maturity": "draft",
+    "iri": "urn:ngm:class:voltage-divider",
+    "labels": [
+      "Voltage Divider"
+    ],
+    "is_subclass_of": [
+      "Engineering Artefact"
     ],
     "wikilinks": []
   },

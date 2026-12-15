@@ -23,6 +23,7 @@ contrastsWith:
   - urn:ngm:class:structured-light
 bridgesTo:
   - urn:ngm:class:spatial-computing
+  - urn:ngm:class:time-of-flight-ranging
 uses:
   - urn:ngm:class:infrared-sensing
   - urn:ngm:class:lidar

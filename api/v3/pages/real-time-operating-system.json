@@ -109,6 +109,14 @@
       {
         "id": "urn:ngm:class:flight-software",
         "label": "Flight Software"
+      },
+      {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:embedded-timing",
+        "label": "Embedded Timing"
       }
     ],
     "uses": [

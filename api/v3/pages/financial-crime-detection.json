@@ -318,6 +318,10 @@
         "label": "Federated Learning"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
       },
@@ -336,10 +340,6 @@
       {
         "id": "urn:ngm:class:time-domain-astronomy",
         "label": "Time-domain Astronomy"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

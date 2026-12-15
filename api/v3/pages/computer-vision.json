@@ -124,6 +124,10 @@
       {
         "id": "urn:ngm:class:optical-spacecraft-navigation",
         "label": "Optical Spacecraft Navigation"
+      },
+      {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
       }
     ],
     "uses": [],

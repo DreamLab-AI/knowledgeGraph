@@ -17,6 +17,7 @@ enables:
   - urn:ngm:class:motion-detection
 bridgesTo:
   - urn:ngm:class:sensor
+  - urn:ngm:class:inertial-orientation-estimation
 uses:
   - urn:ngm:class:robotics
 partOf:

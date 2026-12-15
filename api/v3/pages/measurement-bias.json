@@ -36,6 +36,10 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
+      },
+      {
+        "id": "urn:ngm:class:repeatability-testing",
+        "label": "Repeatability Testing"
       }
     ],
     "uses": [],

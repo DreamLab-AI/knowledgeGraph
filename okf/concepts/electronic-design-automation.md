@@ -11,6 +11,10 @@ is-a:
   - urn:ngm:class:cad-software
 enables:
   - urn:ngm:class:asic
+bridgesTo:
+  - urn:ngm:class:electronic-prototyping
+  - urn:ngm:class:printed-circuit-board
+  - urn:ngm:class:circuit-schematic
 uses:
   - urn:ngm:class:sat-solving
 partOf:

@@ -481,6 +481,10 @@
         "label": "Telecollaboration"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:distributed-collaboration",
         "label": "Distributed Collaboration"
       },
@@ -491,10 +495,6 @@
       {
         "id": "urn:ngm:class:large-language-model",
         "label": "Large Language Model"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "uses": [

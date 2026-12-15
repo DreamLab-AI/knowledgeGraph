@@ -11,6 +11,8 @@ is-a:
   - urn:ngm:class:control-system
 bridgesTo:
   - urn:ngm:class:spacecraft-guidance-navigation-and-control
+  - urn:ngm:class:prototype-testing
+  - urn:ngm:class:firmware-testing
 relatedTo:
   - urn:ngm:class:control-algorithm
   - urn:ngm:class:gazebo-simulator

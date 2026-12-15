@@ -66,11 +66,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -84,11 +79,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -106,16 +96,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
@@ -129,11 +109,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -201,8 +176,8 @@
         "label": "Wireless Communication"
       },
       {
-        "id": "urn:ngm:class:real-time-scheduling",
-        "label": "Real-Time Scheduling"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       }
     ],
     "enables": [
@@ -265,12 +240,12 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Programmable Logic Controllers"
       }
     ],
     "implements": [
@@ -309,10 +284,6 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
-      },
-      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
@@ -321,8 +292,8 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:virtual-agent",
-        "label": "Virtual Agent"
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -347,16 +318,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
       {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "uses": [
@@ -423,8 +394,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       }
     ],
     "standardizedBy": [

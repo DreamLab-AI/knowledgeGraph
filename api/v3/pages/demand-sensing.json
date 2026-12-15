@@ -120,6 +120,10 @@
       {
         "id": "urn:ngm:class:time-series-forecasting",
         "label": "Time Series Forecasting"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "uses": [

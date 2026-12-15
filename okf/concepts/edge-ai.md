@@ -88,6 +88,7 @@ bridgesTo:
   - urn:ngm:class:federated-learning
   - urn:ngm:class:cyber-physical-systems
   - urn:ngm:class:5-g
+  - urn:ngm:class:microcontroller-inference
 uses:
   - urn:ngm:class:inference-engine
   - urn:ngm:class:knowledge-distillation

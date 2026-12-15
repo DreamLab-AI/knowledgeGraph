@@ -46,7 +46,16 @@
     "dependsOn": [],
     "implements": [],
     "contrastsWith": [],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:pulse-width-control",
+        "label": "Pulse Width Control"
+      },
+      {
+        "id": "urn:ngm:class:servo-prototyping",
+        "label": "Servo Prototyping"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:feedback-control",
@@ -267,16 +276,16 @@
         "label": "Intelligent Agents"
       },
       {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
       },
       {
         "id": "urn:ngm:class:security-engineering",
         "label": "Security Engineering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [

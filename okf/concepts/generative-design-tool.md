@@ -27,6 +27,8 @@ dependsOn:
   - urn:ngm:class:ai-engine
   - urn:ngm:class:optimisation-algorithm
   - urn:ngm:class:graphics-api
+bridgesTo:
+  - urn:ngm:class:rapid-prototyping
 partOf:
   - urn:ngm:class:content-creation-tool
   - urn:ngm:class:authoring-tool

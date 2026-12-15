@@ -9,6 +9,8 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:robo-perception
+bridgesTo:
+  - urn:ngm:class:sensor-channel
 relatedTo:
   - urn:ngm:class:bayes-filter
   - urn:ngm:class:monte-carlo-localization

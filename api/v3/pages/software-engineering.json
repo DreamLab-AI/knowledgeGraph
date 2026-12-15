@@ -132,6 +132,10 @@
       {
         "id": "urn:ngm:class:security-engineering",
         "label": "Security Engineering"
+      },
+      {
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
       }
     ],
     "uses": [

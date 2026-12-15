@@ -44,6 +44,10 @@
       {
         "id": "urn:ngm:class:industry-4-0",
         "label": "Industry 4.0"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-planning",
+        "label": "Fabrication Planning"
       }
     ],
     "uses": [],
@@ -54,6 +58,12 @@
   },
   "inferredSuperClasses": [],
   "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
+      }
+    ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:logistics",

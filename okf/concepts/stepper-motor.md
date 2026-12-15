@@ -23,6 +23,8 @@ enables:
 contrastsWith:
   - urn:ngm:class:servo-motor
   - urn:ngm:class:dc-servo-motor
+bridgesTo:
+  - urn:ngm:class:stepper-motor-prototyping
 uses:
   - urn:ngm:class:actuator
   - urn:ngm:class:electric-actuator

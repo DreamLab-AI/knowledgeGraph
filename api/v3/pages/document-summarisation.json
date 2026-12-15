@@ -561,6 +561,10 @@
         "label": "Knowledge Graphing"
       },
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:augmented-reality",
         "label": "Augmented Reality"
       },
@@ -571,10 +575,6 @@
       {
         "id": "urn:ngm:class:metaverse",
         "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:copyright",
-        "label": "Copyright"
       }
     ],
     "uses": [

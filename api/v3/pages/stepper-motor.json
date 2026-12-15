@@ -76,7 +76,12 @@
         "label": "DC Servo Motor"
       }
     ],
-    "bridgesTo": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:stepper-motor-prototyping",
+        "label": "Stepper Motor Prototyping"
+      }
+    ],
     "uses": [
       {
         "id": "urn:ngm:class:actuator",

@@ -9045,11 +9045,6 @@
       "qualityScore": 0.72
     },
     {
-      "slug": "cnc-machining",
-      "title": "CNC Machining",
-      "qualityScore": 0.62
-    },
-    {
       "slug": "complete-hri-terms-reference",
       "title": "COMPLETE_HRI_TERMS_REFERENCE",
       "qualityScore": 0.4
@@ -15312,11 +15307,6 @@
       "qualityScore": 0.0
     },
     {
-      "slug": "prototyping",
-      "title": "Prototyping",
-      "qualityScore": 0.62
-    },
-    {
       "slug": "provenance-ontology-prov-o",
       "title": "Provenance Ontology (PROV-O)",
       "qualityScore": 0.35
@@ -20706,11 +20696,6 @@
       "qualityScore": 0.5
     },
     {
-      "slug": "digital-fabrication",
-      "title": "Digital Fabrication",
-      "qualityScore": 0.0
-    },
-    {
       "slug": "digital-health",
       "title": "Digital Health",
       "qualityScore": 0.62
@@ -24851,11 +24836,6 @@
       "qualityScore": 0.0
     },
     {
-      "slug": "rapid-prototyping",
-      "title": "Rapid Prototyping",
-      "qualityScore": 0.8
-    },
-    {
       "slug": "rational-agent-model",
       "title": "Rational Agent Model",
       "qualityScore": 0.0
@@ -27225,11 +27205,6 @@
     {
       "slug": "adaptive-interfaces",
       "title": "Adaptive Interfaces",
-      "qualityScore": 0.8
-    },
-    {
-      "slug": "additive-manufacturing",
-      "title": "Additive Manufacturing",
       "qualityScore": 0.8
     },
     {
@@ -49007,6 +48982,508 @@
     {
       "slug": "x-ray-astronomy",
       "title": "X-ray Astronomy",
+      "qualityScore": 0.0
+    }
+  ],
+  "digital-fabrication-and-physical-computing": [
+    {
+      "slug": "additive-manufacturing",
+      "title": "Additive Manufacturing",
+      "qualityScore": 0.8
+    },
+    {
+      "slug": "analogue-input-sampling",
+      "title": "Analogue Input Sampling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "bare-metal-programming",
+      "title": "Bare Metal Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "binder-jetting",
+      "title": "Binder Jetting",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "bootloader",
+      "title": "Bootloader",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "breadboard-prototyping",
+      "title": "Breadboard Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "cnc-machining",
+      "title": "CNC Machining",
+      "qualityScore": 0.62
+    },
+    {
+      "slug": "cnc-milling",
+      "title": "CNC Milling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "cnc-turning",
+      "title": "CNC Turning",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "capacitive-touch-sensing",
+      "title": "Capacitive Touch Sensing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "circuit-schematic",
+      "title": "Circuit Schematic",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "circuit-verification",
+      "title": "Circuit Verification",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "component-footprint",
+      "title": "Component Footprint",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "computer-aided-manufacturing",
+      "title": "Computer Aided Manufacturing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "contrast-event",
+      "title": "Contrast Event",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-fabrication-and-physical-computing",
+      "title": "Digital Fabrication and Physical Computing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-fabrication",
+      "title": "Digital Fabrication",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-input-handling",
+      "title": "Digital Input Handling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-output-control",
+      "title": "Digital Output Control",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "directed-energy-deposition",
+      "title": "Directed Energy Deposition",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "electrical-rules-checking",
+      "title": "Electrical Rules Checking",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "electronic-prototyping",
+      "title": "Electronic Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "embedded-computing",
+      "title": "Embedded Computing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "embedded-debugging",
+      "title": "Embedded Debugging",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "embedded-timing",
+      "title": "Embedded Timing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "engineering-artefact",
+      "title": "Engineering Artefact",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "event-camera",
+      "title": "Event Camera",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "event-based-vision",
+      "title": "Event-Based Vision",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "fabrication-material",
+      "title": "Fabrication Material",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "fabrication-planning",
+      "title": "Fabrication Planning",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "firmware-build-configuration",
+      "title": "Firmware Build Configuration",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "firmware-engineering",
+      "title": "Firmware Engineering",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "firmware-flashing",
+      "title": "Firmware Flashing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "firmware-testing",
+      "title": "Firmware Testing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "form-and-fit-prototype",
+      "title": "Form and Fit Prototype",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "functional-prototype",
+      "title": "Functional Prototype",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "fused-filament-fabrication",
+      "title": "Fused Filament Fabrication",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "g-code-program",
+      "title": "G-code Program",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "gpio-programming",
+      "title": "GPIO Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "hardware-description",
+      "title": "Hardware Description",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "i2c-programming",
+      "title": "I2C Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "inertial-orientation-estimation",
+      "title": "Inertial Orientation Estimation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "interrupt-controller",
+      "title": "Interrupt Controller",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "interrupt-handling",
+      "title": "Interrupt Handling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "laser-powder-bed-fusion-of-metals",
+      "title": "Laser Powder Bed Fusion of Metals",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "layer-height-selection",
+      "title": "Layer Height Selection",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "material-extrusion",
+      "title": "Material Extrusion",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "material-jetting",
+      "title": "Material Jetting",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "memory-mapped-input-and-output",
+      "title": "Memory-Mapped Input and Output",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "microcontroller-inference",
+      "title": "Microcontroller Inference",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "microcontroller-programming",
+      "title": "Microcontroller Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "motion-prototyping",
+      "title": "Motion Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "multichannel-spectral-sensing",
+      "title": "Multichannel Spectral Sensing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "optical-particle-sensing",
+      "title": "Optical Particle Sensing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "optical-ranging",
+      "title": "Optical Ranging",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "optical-time-of-flight-ranging",
+      "title": "Optical Time of Flight Ranging",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "pcb-design-rule-checking",
+      "title": "PCB Design Rule Checking",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "pcb-layout",
+      "title": "PCB Layout",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "photopolymer-resin",
+      "title": "Photopolymer Resin",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "physical-computing",
+      "title": "Physical Computing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "physical-prototyping",
+      "title": "Physical Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "powder-bed-fusion",
+      "title": "Powder Bed Fusion",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "powder-feedstock",
+      "title": "Powder Feedstock",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "print-slicing",
+      "title": "Print Slicing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "print-support-structure",
+      "title": "Print Support Structure",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "printed-circuit-board",
+      "title": "Printed Circuit Board",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "printer-filament",
+      "title": "Printer Filament",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "processor-startup",
+      "title": "Processor Startup",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "prototype-integration",
+      "title": "Prototype Integration",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "prototype-pcb-assembly",
+      "title": "Prototype PCB Assembly",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "prototype-testing",
+      "title": "Prototype Testing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "prototype",
+      "title": "Prototype",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "prototyping",
+      "title": "Prototyping",
+      "qualityScore": 0.62
+    },
+    {
+      "slug": "pulse-width-control",
+      "title": "Pulse Width Control",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "rapid-prototyping",
+      "title": "Rapid Prototyping",
+      "qualityScore": 0.8
+    },
+    {
+      "slug": "repeatability-testing",
+      "title": "Repeatability Testing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "spi-programming",
+      "title": "SPI Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "selective-laser-sintering",
+      "title": "Selective Laser Sintering",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensing-and-instrumentation",
+      "title": "Sensing and Instrumentation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-attribute",
+      "title": "Sensor Attribute",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-channel",
+      "title": "Sensor Channel",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-driver-development",
+      "title": "Sensor Driver Development",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-event",
+      "title": "Sensor Event",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-interface-description",
+      "title": "Sensor Interface Description",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "sensor-trigger-handling",
+      "title": "Sensor Trigger Handling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "serial-interface-programming",
+      "title": "Serial Interface Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "servo-prototyping",
+      "title": "Servo Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "solder-joint-inspection",
+      "title": "Solder Joint Inspection",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "solderless-breadboard",
+      "title": "Solderless Breadboard",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "stepper-motor-prototyping",
+      "title": "Stepper Motor Prototyping",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "stereolithography",
+      "title": "Stereolithography",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "strain-gauge-weighing",
+      "title": "Strain Gauge Weighing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "subtractive-manufacturing",
+      "title": "Subtractive Manufacturing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "test-fixture",
+      "title": "Test Fixture",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "thermal-array-sensing",
+      "title": "Thermal Array Sensing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "time-of-flight-ranging",
+      "title": "Time of Flight Ranging",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "toolpath",
+      "title": "Toolpath",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "ultrasonic-ranging",
+      "title": "Ultrasonic Ranging",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "vat-photopolymerisation",
+      "title": "Vat Photopolymerisation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "voltage-divider",
+      "title": "Voltage Divider",
       "qualityScore": 0.0
     }
   ],

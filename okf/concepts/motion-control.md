@@ -60,6 +60,8 @@ contrastsWith:
   - urn:ngm:class:hydraulic-actuation
 bridgesTo:
   - urn:ngm:class:industrial-automation
+  - urn:ngm:class:cnc-machining
+  - urn:ngm:class:motion-prototyping
 uses:
   - urn:ngm:class:ether-cat
   - urn:ngm:class:iec-61131-3

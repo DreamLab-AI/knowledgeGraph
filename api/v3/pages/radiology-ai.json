@@ -246,6 +246,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -272,10 +276,6 @@
       {
         "id": "urn:ngm:class:healthcare-technology",
         "label": "Healthcare Technology"
-      },
-      {
-        "id": "urn:ngm:class:robotic-surgery",
-        "label": "Robotic Surgery"
       }
     ],
     "uses": [

@@ -605,6 +605,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -617,6 +621,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
@@ -627,14 +635,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:copyright",
-        "label": "Copyright"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-storage",
-        "label": "Decentralised Storage"
       }
     ],
     "uses": [

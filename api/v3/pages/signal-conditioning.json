@@ -92,6 +92,14 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:voltage-divider",
+        "label": "Voltage Divider"
+      },
+      {
+        "id": "urn:ngm:class:strain-gauge-weighing",
+        "label": "Strain Gauge Weighing"
       }
     ],
     "uses": [

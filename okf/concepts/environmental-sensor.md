@@ -9,6 +9,8 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:sensor
+bridgesTo:
+  - urn:ngm:class:optical-particle-sensing
 relatedTo:
   - urn:ngm:class:exteroceptive-sensor
   - urn:ngm:class:augmented-reality

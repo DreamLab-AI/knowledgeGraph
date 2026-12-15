@@ -277,6 +277,10 @@
         "label": "Radar"
       },
       {
+        "id": "urn:ngm:class:sensing-and-instrumentation",
+        "label": "Sensing and Instrumentation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-vehicle",
         "label": "Autonomous Vehicle"
       },
@@ -299,10 +303,6 @@
       {
         "id": "urn:ngm:class:lidar",
         "label": "Lidar"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "uses": [

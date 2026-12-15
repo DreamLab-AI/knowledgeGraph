@@ -56,6 +56,10 @@
       {
         "id": "urn:ngm:class:standards-body",
         "label": "Standards Body"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [

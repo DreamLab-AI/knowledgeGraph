@@ -1,0 +1,151 @@
+{
+  "id": "urn:ngm:class:strain-gauge-weighing",
+  "title": "Strain Gauge Weighing",
+  "slug": "strain-gauge-weighing",
+  "public": true,
+  "classIri": "urn:ngm:class:strain-gauge-weighing",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Strain gauge weighing uses deformation of a loaded element to change electrical resistance. A bridge circuit converts small resistance changes into a differential signal for amplification and conversion.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:sensing-and-instrumentation",
+      "label": "Sensing and Instrumentation"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:force-sensor",
+        "label": "Force Sensor"
+      },
+      {
+        "id": "urn:ngm:class:signal-conditioning",
+        "label": "Signal Conditioning"
+      },
+      {
+        "id": "urn:ngm:class:sensor-calibration",
+        "label": "Sensor Calibration"
+      }
+    ],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:repeatability-testing",
+        "label": "Repeatability Testing"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:data-acquisition",
+        "label": "Data Acquisition"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-sensor",
+        "label": "Earth Observation Sensor"
+      },
+      {
+        "id": "urn:ngm:class:instrumentation",
+        "label": "Instrumentation"
+      },
+      {
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:capacitive-touch-sensing",
+        "label": "Capacitive Touch Sensing"
+      },
+      {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
+        "id": "urn:ngm:class:inertial-orientation-estimation",
+        "label": "Inertial Orientation Estimation"
+      },
+      {
+        "id": "urn:ngm:class:multichannel-spectral-sensing",
+        "label": "Multichannel Spectral Sensing"
+      },
+      {
+        "id": "urn:ngm:class:optical-time-of-flight-ranging",
+        "label": "Optical Time of Flight Ranging"
+      },
+      {
+        "id": "urn:ngm:class:sensor-channel",
+        "label": "Sensor Channel"
+      },
+      {
+        "id": "urn:ngm:class:thermal-array-sensing",
+        "label": "Thermal Array Sensing"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-load",
+      "rel": "reference",
+      "resource": "https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all"
+    }
+  ]
+}

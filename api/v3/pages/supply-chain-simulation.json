@@ -119,6 +119,10 @@
       {
         "id": "urn:ngm:class:stochastic-optimisation",
         "label": "Stochastic Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "uses": [

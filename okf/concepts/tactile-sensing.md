@@ -28,6 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:neuromorphic-computing
   - urn:ngm:class:machine-learning
+  - urn:ngm:class:capacitive-touch-sensing
 uses:
   - urn:ngm:class:force-torque-sensor
   - urn:ngm:class:pressure-sensor

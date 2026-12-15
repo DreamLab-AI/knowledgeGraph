@@ -468,6 +468,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:ai-infrastructure",
         "label": "AI Infrastructure"
       },
@@ -494,10 +498,6 @@
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin-trading-bot",
-        "label": "Bitcoin Trading Bot"
       }
     ],
     "uses": [

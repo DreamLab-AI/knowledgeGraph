@@ -531,6 +531,10 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
@@ -545,10 +549,6 @@
       {
         "id": "urn:ngm:class:autonomous-driving-perception",
         "label": "Autonomous Driving Perception"
-      },
-      {
-        "id": "urn:ngm:class:embodied-ai",
-        "label": "Embodied AI"
       }
     ],
     "uses": [

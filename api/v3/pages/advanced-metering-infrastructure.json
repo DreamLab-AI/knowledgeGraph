@@ -71,11 +71,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -89,11 +84,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -111,16 +101,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
@@ -134,11 +114,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -164,16 +139,16 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:fpga",
-        "label": "FPGA"
+        "id": "urn:ngm:class:cloud-infrastructure",
+        "label": "Cloud Infrastructure"
       },
       {
-        "id": "urn:ngm:class:microcontroller",
-        "label": "Microcontroller"
+        "id": "urn:ngm:class:cloud-native-applications",
+        "label": "Cloud-Native Applications"
       },
       {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
       }
     ],
     "requires": [
@@ -202,12 +177,12 @@
         "label": "Real-Time Operating System"
       },
       {
-        "id": "urn:ngm:class:real-time-scheduling",
-        "label": "Real-Time Scheduling"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:deterministic-networking",
-        "label": "Deterministic Networking"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       }
     ],
     "enables": [
@@ -262,20 +237,12 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
       },
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
-      },
-      {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
       }
     ],
     "implements": [
@@ -302,20 +269,12 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
-      },
-      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
-      },
-      {
-        "id": "urn:ngm:class:virtual-agent",
-        "label": "Virtual Agent"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
@@ -340,6 +299,10 @@
         "label": "Neural Network Inference"
       },
       {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
@@ -348,12 +311,8 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
       }
     ],
     "uses": [
@@ -420,8 +379,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:business-process-management",
-        "label": "Business Process Management"
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       }
     ],
     "standardizedBy": [

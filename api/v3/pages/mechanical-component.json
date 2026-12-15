@@ -542,11 +542,6 @@
       "slug": "programmable-logic-controller"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robo-navigation-and-planning",
       "label": "Navigation and Planning",
       "slug": "robo-navigation-and-planning"
@@ -752,8 +747,8 @@
         "label": "ROS 2"
       },
       {
-        "id": "urn:ngm:class:real-time-scheduling",
-        "label": "Real-Time Scheduling"
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
       }
     ],
     "enables": [
@@ -808,10 +803,6 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Manufacturing"
       },
@@ -822,6 +813,10 @@
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "implements": [
@@ -894,6 +889,14 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
@@ -902,28 +905,20 @@
         "label": "Edge Computing"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
       },
       {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
+        "id": "urn:ngm:class:embedded-debugging",
+        "label": "Embedded Debugging"
       },
       {
-        "id": "urn:ngm:class:neural-processing-unit",
-        "label": "Neural Processing Unit"
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:trusted-execution-environment",
-        "label": "Trusted Execution Environment"
-      },
-      {
-        "id": "urn:ngm:class:manufacturing-automation",
-        "label": "Manufacturing Automation"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:interrupt-controller",
+        "label": "Interrupt Controller"
       }
     ],
     "uses": [
@@ -990,8 +985,8 @@
         "label": "Power Management"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
       }
     ],
     "standardizedBy": [

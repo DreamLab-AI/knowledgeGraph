@@ -328,16 +328,16 @@
         "label": "Change Detection"
       },
       {
+        "id": "urn:ngm:class:event-based-vision",
+        "label": "Event-Based Vision"
+      },
+      {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
       },
       {
         "id": "urn:ngm:class:optical-spacecraft-navigation",
         "label": "Optical Spacecraft Navigation"
-      },
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction"
       }
     ],
     "uses": [

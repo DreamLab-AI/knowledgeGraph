@@ -608,6 +608,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:copyright",
         "label": "Copyright"
       },
@@ -634,10 +638,6 @@
       {
         "id": "urn:ngm:class:c2-pa",
         "label": "C2PA"
-      },
-      {
-        "id": "urn:ngm:class:intellectual-property-rights",
-        "label": "Intellectual Property"
       }
     ],
     "uses": [

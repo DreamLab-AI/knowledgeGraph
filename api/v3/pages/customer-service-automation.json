@@ -601,6 +601,10 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
@@ -627,10 +631,6 @@
       {
         "id": "urn:ngm:class:bitcoin-proof-of-work-protocol",
         "label": "Bitcoin Proof-of-Work Protocol"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin-trading-bot",
-        "label": "Bitcoin Trading Bot"
       }
     ],
     "uses": [

@@ -10426,7 +10426,6 @@
       "label": "Embedded System",
       "categories": [
         33,
-        19,
         28
       ],
       "domains": [
@@ -10435,7 +10434,6 @@
       ],
       "parents": [
         "Robotics",
-        "Real-Time Control",
         "Computing and Cloud"
       ]
     },

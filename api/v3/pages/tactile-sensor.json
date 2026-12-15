@@ -358,6 +358,10 @@
         "label": "Environmental Sensor"
       },
       {
+        "id": "urn:ngm:class:optical-particle-sensing",
+        "label": "Optical Particle Sensing"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
       },
@@ -380,10 +384,6 @@
       {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "uses": [

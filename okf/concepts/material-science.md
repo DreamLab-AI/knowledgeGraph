@@ -33,6 +33,7 @@ bridgesTo:
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:supply-chain
+  - urn:ngm:class:fabrication-material
 uses:
   - urn:ngm:class:simulation
   - urn:ngm:class:machine-learning

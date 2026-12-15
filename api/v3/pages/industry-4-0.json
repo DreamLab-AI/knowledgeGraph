@@ -84,6 +84,14 @@
       {
         "id": "urn:ngm:class:industrial-metaverse",
         "label": "Industrial Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+        "label": "Digital Fabrication and Physical Computing"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
       }
     ],
     "uses": [
@@ -148,11 +156,6 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -166,11 +169,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -188,16 +186,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
@@ -211,11 +199,6 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     }
   ],
   "inheritedRelations": {
@@ -271,20 +254,20 @@
         "label": "Wireless Communication"
       },
       {
-        "id": "urn:ngm:class:real-time-scheduling",
-        "label": "Real-Time Scheduling"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:deterministic-networking",
-        "label": "Deterministic Networking"
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
       },
       {
-        "id": "urn:ngm:class:priority-scheduling",
-        "label": "Priority Scheduling"
+        "id": "urn:ngm:class:kinematics",
+        "label": "Kinematics"
       },
       {
-        "id": "urn:ngm:class:task-scheduling",
-        "label": "Task Scheduling"
+        "id": "urn:ngm:class:sensor",
+        "label": "Sensor"
       }
     ],
     "enables": [
@@ -347,12 +330,12 @@
         "label": "Firmware"
       },
       {
-        "id": "urn:ngm:class:rtos",
-        "label": "RTOS"
-      },
-      {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
+      },
+      {
+        "id": "urn:ngm:class:logic",
+        "label": "Programmable Logic Controllers"
       }
     ],
     "implements": [
@@ -395,16 +378,16 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:batch-processing",
-        "label": "Batch Processing"
-      },
-      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -429,16 +412,16 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
+      },
+      {
         "id": "urn:ngm:class:cyber-physical-systems",
         "label": "Cyber Physical Systems"
       },
       {
-        "id": "urn:ngm:class:onboard-computer",
-        "label": "Onboard Computer"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
       }
     ],
     "uses": [
@@ -471,8 +454,8 @@
         "label": "Digital Signal Processor"
       },
       {
-        "id": "urn:ngm:class:interrupt-controller",
-        "label": "Interrupt Controller"
+        "id": "urn:ngm:class:fpga",
+        "label": "FPGA"
       }
     ],
     "supports": [
@@ -493,6 +476,10 @@
         "label": "Power Management"
       },
       {
+        "id": "urn:ngm:class:real-time-control",
+        "label": "Real-Time Control"
+      },
+      {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
       },
@@ -503,10 +490,6 @@
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -607,5 +590,17 @@
     "current": 0,
     "stale": 0,
     "unbound": 0
-  }
+  },
+  "sources": [
+    {
+      "id": "fab-fab",
+      "rel": "reference",
+      "resource": "https://fabacademy.org/2024/schedule.html"
+    },
+    {
+      "id": "fab-mill",
+      "rel": "reference",
+      "resource": "https://www.protolabs.com/services/cnc-machining/"
+    }
+  ]
 }

@@ -279,11 +279,6 @@
       "slug": "programmable-logic-controller"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robo-navigation-and-planning",
       "label": "Navigation and Planning",
       "slug": "robo-navigation-and-planning"
@@ -635,6 +630,10 @@
         "label": "Software Engineering"
       },
       {
+        "id": "urn:ngm:class:motion-prototyping",
+        "label": "Motion Prototyping"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -655,12 +654,8 @@
         "label": "Intelligent Agents"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
       }
     ],
     "uses": [

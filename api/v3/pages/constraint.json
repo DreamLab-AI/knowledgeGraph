@@ -510,8 +510,8 @@
         "label": "Neural Network Verification"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
+        "id": "urn:ngm:class:firmware-engineering",
+        "label": "Firmware Engineering"
       }
     ],
     "uses": [

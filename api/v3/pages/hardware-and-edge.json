@@ -420,11 +420,6 @@
       "slug": "networked-systems"
     },
     {
-      "id": "urn:ngm:class:real-time-control",
-      "label": "Real-Time Control",
-      "slug": "real-time-control"
-    },
-    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -463,11 +458,6 @@
       "id": "urn:ngm:class:computing-infrastructure",
       "label": "Computing Infrastructure",
       "slug": "computing-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:control-system",
-      "label": "Control System",
-      "slug": "control-system"
     },
     {
       "id": "urn:ngm:class:distributed-system",
@@ -515,16 +505,6 @@
       "slug": "neural-network-architecture"
     },
     {
-      "id": "urn:ngm:class:robo-actuation-and-control",
-      "label": "Actuation and Control",
-      "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:robotic-system",
-      "label": "Robotic System",
-      "slug": "robotic-system"
-    },
-    {
       "id": "urn:ngm:class:sc-display-and-rendering",
       "label": "Display and Rendering",
       "slug": "sc-display-and-rendering"
@@ -543,11 +523,6 @@
       "id": "urn:ngm:class:model-architecture",
       "label": "Model Architecture",
       "slug": "model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:robo-robot-type",
-      "label": "Robot Type",
-      "slug": "robo-robot-type"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -801,12 +776,12 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:cyber-physical-systems",
-        "label": "Cyber Physical Systems"
+        "id": "urn:ngm:class:bare-metal-programming",
+        "label": "Bare Metal Programming"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber Physical Systems"
       }
     ],
     "uses": [

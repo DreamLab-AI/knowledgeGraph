@@ -1,0 +1,170 @@
+{
+  "id": "urn:ngm:class:sensor-driver-development",
+  "title": "Sensor Driver Development",
+  "slug": "sensor-driver-development",
+  "public": true,
+  "classIri": "urn:ngm:class:sensor-driver-development",
+  "domain": "digital-fabrication-and-physical-computing",
+  "provenance": {
+    "wasAttributedTo": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "label": "jjohare",
+    "actor": "did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a",
+    "via": "agent:codex/6"
+  },
+  "certification": {
+    "state": "pending",
+    "keys": []
+  },
+  "definition": "Sensor driver development translates device-specific operations into an interface for acquiring and configuring readings. Zephyr separates the quantities available, their settings and the events a driver can report.",
+  "subClassOf": [
+    {
+      "id": "urn:ngm:class:firmware-engineering",
+      "label": "Firmware Engineering"
+    }
+  ],
+  "entityType": "Class",
+  "qualityScore": 0.0,
+  "maturity": "draft",
+  "relationships": {
+    "hasPart": [],
+    "requires": [],
+    "enables": [],
+    "dependsOn": [],
+    "implements": [],
+    "contrastsWith": [],
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Drivers"
+      },
+      {
+        "id": "urn:ngm:class:sensor-interface",
+        "label": "Sensor Interface"
+      }
+    ],
+    "uses": [],
+    "supports": [],
+    "standardizedBy": [],
+    "partOf": [],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:sensor-channel",
+        "label": "Sensor Channel"
+      },
+      {
+        "id": "urn:ngm:class:sensor-attribute",
+        "label": "Sensor Attribute"
+      },
+      {
+        "id": "urn:ngm:class:sensor-trigger-handling",
+        "label": "Sensor Trigger Handling"
+      }
+    ]
+  },
+  "inferredSuperClasses": [
+    {
+      "id": "urn:ngm:class:digital-fabrication-and-physical-computing",
+      "label": "Digital Fabrication and Physical Computing",
+      "slug": "digital-fabrication-and-physical-computing"
+    }
+  ],
+  "inheritedRelations": {
+    "bridgesTo": [
+      {
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
+      },
+      {
+        "id": "urn:ngm:class:microcontroller",
+        "label": "Microcontroller"
+      },
+      {
+        "id": "urn:ngm:class:real-time-operating-system",
+        "label": "Real-Time Operating System"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:earth-observation-and-geospatial-sensing",
+        "label": "Earth Observation and Geospatial Sensing"
+      },
+      {
+        "id": "urn:ngm:class:fourth-industrial-revolution",
+        "label": "Fourth Industrial Revolution"
+      }
+    ],
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:embedded-computing",
+        "label": "Embedded Computing"
+      },
+      {
+        "id": "urn:ngm:class:firmware-testing",
+        "label": "Firmware Testing"
+      },
+      {
+        "id": "urn:ngm:class:additive-manufacturing",
+        "label": "Additive Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:circuit-verification",
+        "label": "Circuit Verification"
+      },
+      {
+        "id": "urn:ngm:class:digital-fabrication",
+        "label": "Digital Fabrication"
+      },
+      {
+        "id": "urn:ngm:class:electronic-prototyping",
+        "label": "Electronic Prototyping"
+      },
+      {
+        "id": "urn:ngm:class:engineering-artefact",
+        "label": "Engineering Artefact"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
+      }
+    ]
+  },
+  "wikilinks": [],
+  "backlinks": [],
+  "reviewBinding": {
+    "current": 0,
+    "stale": 0,
+    "unbound": 0
+  },
+  "sources": [
+    {
+      "id": "fab-zeph",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/hardware/peripherals/sensor/index.html"
+    },
+    {
+      "id": "fab-chan",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/hardware/peripherals/sensor/channels.html"
+    },
+    {
+      "id": "fab-attr",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/hardware/peripherals/sensor/attributes.html"
+    },
+    {
+      "id": "fab-trig",
+      "rel": "reference",
+      "resource": "https://docs.zephyrproject.org/latest/hardware/peripherals/sensor/triggers.html"
+    }
+  ]
+}

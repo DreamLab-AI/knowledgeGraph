@@ -69,6 +69,10 @@
       {
         "id": "urn:ngm:class:warehouse-robotics",
         "label": "Warehouse Robotics"
+      },
+      {
+        "id": "urn:ngm:class:fabrication-material",
+        "label": "Fabrication Material"
       }
     ],
     "relatedTo": [
