@@ -1,14 +1,14 @@
 {
   "built_by": {
     "name": "ontomark-compile",
-    "version": "0.15.0"
+    "version": "0.16.0"
   },
-  "id": "visionGraph@e224046a9ef522e01a6a15154066926d0b71e0cf",
-  "commit": "e224046a9ef522e01a6a15154066926d0b71e0cf",
+  "id": "visionGraph@29d6a86dcda466977aeeb3d4faefaeba5f387c0a",
+  "commit": "29d6a86dcda466977aeeb3d4faefaeba5f387c0a",
   "dirty": false,
   "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
   "ontology_digest": "sha256-12-b400f8730808",
-  "generated_at": "2026-12-15T11:23:44.659373+00:00",
+  "generated_at": "2026-12-18T12:30:47.986828+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
@@ -25,17 +25,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "8339234be476937ef4301c0cd1b35ae10fc2dcbf286e5c22d882bea5137c240c",
+      "sha256": "d273190057a6f284410f91bf0e1fd2b185ff5ed22829ebbd0dbebbf453504b3c",
       "bytes": 4456394
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "0869654f7e27d54c3bd642999bc274d1e1a692d1191fd268c3ad7dc9b82f6ce7",
-      "bytes": 13310967
+      "sha256": "98767b3dbd64ff6ccf4cb88bc22309f8300ec717229c5ad559a08585f3e7f34f",
+      "bytes": 13435389
     },
     {
       "name": "prose-index.json",
-      "sha256": "e94e110ce2db83d6f40b54e9b26a8ce48fcd3f57794063b878c27c52c306abc0",
+      "sha256": "243f78524c676b6c3d42c0b952d847ec352bd8409f7021bf89031be2a5f02585",
       "bytes": 4186389
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "name": "graph/overview.json",
-      "sha256": "9c693b4745fec9cba6474b9f19bdf41432b3955828ccf242d19cc0e896165db8",
+      "sha256": "c49b30cc155574c3f05273594fdaefa58d6babc8d4dc395d2b01f988d74cd067",
       "bytes": 56225
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "name": "graph/stats.json",
-      "sha256": "7c67c2d2ab7c62f75793d08847dec7afc824349e92e4ee718f96df6b3f606f4f",
+      "sha256": "fe8c79be53d1cbb64a726e457e13cf7f0bc74a6ac7b0e32b661e099ec0f515fc",
       "bytes": 3576
     },
     {

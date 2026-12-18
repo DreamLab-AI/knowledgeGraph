@@ -95507,5 +95507,5 @@ ngm:zoom-meetings rdfs:subClassOf ngm:distributed-collaboration ;
     rdfs:subClassOf ngm:thing .
 <https://narrativegoldmine.com/ontology/inferred> a owl:Ontology ;
     rdfs:label "NarrativeGoldmine Inferred Axioms"@en ;
-    vc:generatedAt "2026-12-15T11:23:44.659373+00:00"^^xsd:dateTime ;
+    vc:generatedAt "2026-12-18T12:30:47.986828+00:00"^^xsd:dateTime ;
     vc:inferenceMethod "whelk-el++-closure" .
