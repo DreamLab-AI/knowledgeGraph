@@ -171,6 +171,8 @@ VisionClaw; cite VisionClaw's own `LICENSE` and `NOTICE` instead.
 *NIX based agent container.* The agent runtime this pipeline was built inside.
 Third-generation fork: `agentbox` ← `VisionClaw` ← `origin-logseq-AR`. No code or
 data dependency in either direction; it is tooling provenance, not a consumer.
+The repository became private on 19 December 2026; its public successor is
+[Stratum](https://github.com/DreamLab-AI/stratum).
 
 ### DreamLab-AI/Metaverse-Ontology: no licence file, branch `main`
 

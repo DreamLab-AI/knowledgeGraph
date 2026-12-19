@@ -109,7 +109,7 @@ Historical worker-transport and performance findings are bounded by their source
 | [Ontomark for Obsidian](https://github.com/DreamLab-AI/ontomark-obsidian) | Local authoring and reviewed frontmatter edits; independently pinned engine |
 | [Loom](https://github.com/DreamLab-AI/loom) | Serves corpus-derived retrieval and model context; research results retain their evaluation scope |
 | [VisionClaw](https://github.com/DreamLab-AI/VisionClaw) | Knowledge graph and spatial application; independent runtime state and acceptance |
-| [Agentbox](https://github.com/DreamLab-AI/agentbox) | Agent runtime and configured corpus tools |
+| Agentbox (now a private repository; its public successor is [Stratum](https://github.com/DreamLab-AI/stratum)) | Agent runtime and configured corpus tools |
 
 Sibling products own their runtime claims. This repository distributes data; it does not certify every model answer, governance decision or downstream deployment.
 
