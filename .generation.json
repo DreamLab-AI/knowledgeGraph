@@ -3,12 +3,12 @@
     "name": "ontomark-compile",
     "version": "0.16.0"
   },
-  "id": "visionGraph@29d6a86dcda466977aeeb3d4faefaeba5f387c0a",
-  "commit": "29d6a86dcda466977aeeb3d4faefaeba5f387c0a",
+  "id": "visionGraph@ce76377d87880a1d140b263aa25080f88f2f3e73",
+  "commit": "ce76377d87880a1d140b263aa25080f88f2f3e73",
   "dirty": false,
   "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
   "ontology_digest": "sha256-12-b400f8730808",
-  "generated_at": "2026-12-18T12:30:47.986828+00:00",
+  "generated_at": "2026-12-25T16:55:52.844343+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
@@ -30,7 +30,7 @@
     },
     {
       "name": "certificate/scope.tsv",
-      "sha256": "6031a4338861c3d76998ca3a276b307ee01ecb3da3a60f9a11910b824e7876ad",
+      "sha256": "746686b7dde462252c0eff5b7a2a8ca473932182884c37a72e7882b797fdbf22",
       "bytes": 179
     },
     {
@@ -45,17 +45,17 @@
     },
     {
       "name": "data/ontology-inferred.ttl",
-      "sha256": "d273190057a6f284410f91bf0e1fd2b185ff5ed22829ebbd0dbebbf453504b3c",
+      "sha256": "75fb54ff83c6050866a216c677291b1bb4060c63d634c5f1879de210dbcf8158",
       "bytes": 4456394
     },
     {
       "name": "data/scaffold-index.json",
-      "sha256": "98767b3dbd64ff6ccf4cb88bc22309f8300ec717229c5ad559a08585f3e7f34f",
+      "sha256": "dacd8163f95186454a08c1a1dd283dd0b60e9f3e7163a75d5bd2ee04ed8b57ab",
       "bytes": 13435389
     },
     {
       "name": "data/prose-index.json",
-      "sha256": "243f78524c676b6c3d42c0b952d847ec352bd8409f7021bf89031be2a5f02585",
+      "sha256": "ed028082e9e3100bee61d8855ea1370a5c8ef9cb8567b91145086911d71541d9",
       "bytes": 4186389
     },
     {
@@ -99130,7 +99130,7 @@
     },
     {
       "name": "data/graph/overview.json",
-      "sha256": "c49b30cc155574c3f05273594fdaefa58d6babc8d4dc395d2b01f988d74cd067",
+      "sha256": "1d47038fbd18950cb7dc93cd62fd34601ed5cfe79bfef043c7320dc2cf1d2fed",
       "bytes": 56225
     },
     {
@@ -99190,7 +99190,7 @@
     },
     {
       "name": "data/graph/stats.json",
-      "sha256": "fe8c79be53d1cbb64a726e457e13cf7f0bc74a6ac7b0e32b661e099ec0f515fc",
+      "sha256": "06e6ea6ee9920ecae3ac2714cf1ca3820254121f3f181289acf49e918f55a103",
       "bytes": 3576
     },
     {
@@ -150165,7 +150165,7 @@
     },
     {
       "name": "okf/index.md",
-      "sha256": "5f26d971d427432ddccb1ed0b819bc8cc4fc1be2dd1565de56ba35ab8065329e",
+      "sha256": "0a28f38db30999928fd61990e2fb6845e39d7dd5d8c6b55ce73ecbc26f47c591",
       "bytes": 932438
     },
     {
@@ -250030,7 +250030,7 @@
     },
     {
       "name": "data/.generation.json",
-      "sha256": "55286b0b3de73a9b544e0498f980a98234f1717ba84f70042ae28c6072997f89",
+      "sha256": "a3ed716e864d42d748929906a3ed13d9bfa0c0c5125f8bf26345052391ea552e",
       "bytes": 3796
     }
   ]
