@@ -69,7 +69,7 @@ site is hand-typed.
   each is ontology/attribution.yaml in the corpus repository.
   The did attests who directed the generation and when. It is not a claim of
   human authorship.
-- Source corpus is private (jjohare/logseq); the published projection is open.
+- Source corpus is private (DreamLab-AI/visionGraph); the published projection is open.
 - Domains (fixed order 0..5): artificial-intelligence, blockchain,
   spatial-computing, robotics, distributed-collaboration, infrastructure.
 
