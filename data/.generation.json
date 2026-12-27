@@ -3,12 +3,12 @@
     "name": "ontomark-compile",
     "version": "0.16.0"
   },
-  "id": "visionGraph@b699eae391fc55f0c7a97f4dec6491c363c349ed",
-  "commit": "b699eae391fc55f0c7a97f4dec6491c363c349ed",
+  "id": "visionGraph@9d2ea1096c9452118d3512a679ef73d8517ee23d",
+  "commit": "9d2ea1096c9452118d3512a679ef73d8517ee23d",
   "dirty": false,
   "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
   "ontology_digest": "sha256-12-b400f8730808",
-  "generated_at": "2026-12-27T12:10:33.282811+00:00",
+  "generated_at": "2026-12-27T13:17:33.639043+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
@@ -25,17 +25,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "f8b58adc0d3fe99b66b373104149af203289269ca0e3ac6bcc14b4a9ce5ca3f8",
+      "sha256": "c8547df67686f447652894e87865520327cd4539826d4e54e25ea7183d6920c5",
       "bytes": 4456394
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "929ed9c30cd6c3302cf1129c847359e5f8b7d8e7c6fe23cd091fe039625c8b2a",
+      "sha256": "753e07b91a7221c12ae6e5c20c5790029279bf5c3353a06cf10d3c15e134ae56",
       "bytes": 13435389
     },
     {
       "name": "prose-index.json",
-      "sha256": "5a5f05d35c6027987665fa71521ff8f4ddd13f15ace28d2287046b0116acb6da",
+      "sha256": "4fe5cfd7e843533382600a9c478e849d26eacd2d940e86bdb30f49f23394c574",
       "bytes": 4186389
     },
     {
