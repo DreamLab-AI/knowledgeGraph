@@ -39,6 +39,12 @@ These values were fetched on **21 October 2026** from [the public statistics end
 
 The observed export describes a class-based ontology with no individuals. Runtime systems can populate their own graphs with instances and activity; those runtime datasets are separate from this public export.
 
+## Report a claim someone else can reproduce
+
+Copy the public page URL, the label you searched for and the relationship you expected. Include the download time and the generation identifier when available. If two labels lead to one class, use its identifier to compare the results.
+
+Check whether the disagreement is in the note, the exported graph or a downstream answer. Follow a parent link in the explorer, compare it with the downloaded data and repeat the lookup in [Loom](https://github.com/DreamLab-AI/loom) on the same generation. Send corrections to the authoring workflow. Editing the archived Python pipeline here leaves the published note unchanged.
+
 ## How publication works
 
 ```mermaid
@@ -109,7 +115,7 @@ Historical worker-transport and performance findings are bounded by their source
 | [Ontomark for Obsidian](https://github.com/DreamLab-AI/ontomark-obsidian) | Local authoring and reviewed frontmatter edits; independently pinned engine |
 | [Loom](https://github.com/DreamLab-AI/loom) | Serves corpus-derived retrieval and model context; research results retain their evaluation scope |
 | [VisionClaw](https://github.com/DreamLab-AI/VisionClaw) | Knowledge graph and spatial application; independent runtime state and acceptance |
-| Agentbox (now a private repository; its public successor is [Stratum](https://github.com/DreamLab-AI/stratum)) | Agent runtime and configured corpus tools |
+| [Stratum](https://github.com/DreamLab-AI/stratum) | Can host a workspace with tools configured to read a published generation |
 
 Sibling products own their runtime claims. This repository distributes data; it does not certify every model answer, governance decision or downstream deployment.
 
