@@ -3,20 +3,20 @@
     "name": "ontomark-compile",
     "version": "0.16.0"
   },
-  "id": "visionGraph@9d2ea1096c9452118d3512a679ef73d8517ee23d",
-  "commit": "9d2ea1096c9452118d3512a679ef73d8517ee23d",
+  "id": "visionGraph@11601c0a7ba9036966cf1abdc594678bec9e5d6b",
+  "commit": "11601c0a7ba9036966cf1abdc594678bec9e5d6b",
   "dirty": false,
   "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
-  "ontology_digest": "sha256-12-b400f8730808",
-  "generated_at": "2026-12-27T13:17:33.639043+00:00",
+  "ontology_digest": "sha256-12-d847be7aff21",
+  "generated_at": "2026-12-27T15:07:53.670717+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "ontology.ttl",
-      "sha256": "6639f4efa9982c3abb9c6a5bb34d0e32e705f462c5db39602cf4dec5b93daa21",
-      "bytes": 22556353
+      "sha256": "65a543745c67d534dc3b16936ecca3d3505d110022f85fa7c312a42e1de19dca",
+      "bytes": 22557355
     },
     {
       "name": "history.ttl",
@@ -25,17 +25,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "c8547df67686f447652894e87865520327cd4539826d4e54e25ea7183d6920c5",
+      "sha256": "a6354d42db4c6eecaade4bb3358d47a8008c8734256d0cdc9bc79c1b4aba88ea",
       "bytes": 4456394
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "753e07b91a7221c12ae6e5c20c5790029279bf5c3353a06cf10d3c15e134ae56",
+      "sha256": "4fe25af319fc2a2a1ee955facd5630df7b0c9b1f057443d953cbea48e1092dc4",
       "bytes": 13435389
     },
     {
       "name": "prose-index.json",
-      "sha256": "4fe5cfd7e843533382600a9c478e849d26eacd2d940e86bdb30f49f23394c574",
+      "sha256": "daca7f9f3ac3200a42b90a56383673f2d040def8925340a52ab0b80ad33bf61e",
       "bytes": 4186389
     },
     {
