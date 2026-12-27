@@ -1079,7 +1079,7 @@
       "label": "BARA"
     },
     {
-      "slug": "bsi",
+      "slug": "bsi-germany",
       "label": "BSI"
     },
     {
@@ -1091,7 +1091,7 @@
       "label": "Cobot Deployment"
     },
     {
-      "slug": "collaborative-robots",
+      "slug": "collaborative-robot",
       "label": "Collaborative Robots"
     },
     {
@@ -1147,7 +1147,7 @@
       "label": "Exoskeletons"
     },
     {
-      "slug": "force-torque-sensing",
+      "slug": "force-torque-sensor",
       "label": "Force Torque Sensing"
     },
     {
@@ -1327,24 +1327,16 @@
       "label": "Open Source Middleware"
     },
     {
-      "slug": "owl-2-dl",
+      "slug": "owl-2-web-ontology-language",
       "label": "OWL 2 DL"
-    },
-    {
-      "slug": "owl-ontology",
-      "label": "OWL Ontology"
     },
     {
       "slug": "performance-criterion",
       "label": "Performance Criterion"
     },
     {
-      "slug": "performance-level",
+      "slug": "rb-0101-performance-level",
       "label": "Performance Level"
-    },
-    {
-      "slug": "performance-level-method",
-      "label": "Performance Level Method"
     },
     {
       "slug": "personal-care-robots",
@@ -1359,7 +1351,7 @@
       "label": "Product Regulation"
     },
     {
-      "slug": "protective-measure",
+      "slug": "safety-measure",
       "label": "Protective Measure"
     },
     {
@@ -1391,7 +1383,7 @@
       "label": "ROS Industrial"
     },
     {
-      "slug": "safe-human-robot-collaboration",
+      "slug": "human-robot-collaboration",
       "label": "Safe Human-Robot Collaboration"
     },
     {
@@ -1419,7 +1411,7 @@
       "label": "SLAM Navigation"
     },
     {
-      "slug": "speed-and-separation-monitoring",
+      "slug": "rb-0105-speed-and-separation-monitoring",
       "label": "Speed and Separation Monitoring"
     },
     {

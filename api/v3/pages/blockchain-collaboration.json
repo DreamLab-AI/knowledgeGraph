@@ -409,11 +409,11 @@
       "label": "DecentralisedAutonomousOrganisation"
     },
     {
-      "slug": "tele-002-telecollaboration",
+      "slug": "telecollaboration",
       "label": "TELE-002-telecollaboration"
     },
     {
-      "slug": "tele-251-smart-contract-coordination",
+      "slug": "smart-contract-coordination",
       "label": "TELE-251-smart-contract-coordination"
     },
     {
@@ -421,7 +421,7 @@
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
-      "slug": "tele-253-cryptocurrency-remuneration",
+      "slug": "cryptocurrency-remuneration",
       "label": "TELE-253-cryptocurrency-remuneration"
     },
     {
@@ -429,7 +429,7 @@
       "label": "ConsensusProtocol"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "SmartContracts"
     },
     {

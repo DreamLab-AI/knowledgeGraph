@@ -746,7 +746,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -762,7 +762,7 @@
       "label": "Pattern Recognition"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -776,10 +776,6 @@
     {
       "slug": "computational-creativity",
       "label": "Computational Creativity"
-    },
-    {
-      "slug": "machine-learning-discipline",
-      "label": "Machine Learning Discipline"
     },
     {
       "slug": "training-data",
@@ -798,7 +794,7 @@
       "label": "Transformer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

@@ -1025,7 +1025,7 @@
       "label": "CUDA"
     },
     {
-      "slug": "diffusers-library",
+      "slug": "hugging-face-diffusers",
       "label": "Diffusers Library"
     },
     {
@@ -1049,7 +1049,7 @@
       "label": "Draw Things"
     },
     {
-      "slug": "esrgan-upscaling",
+      "slug": "real-esrgan",
       "label": "ESRGAN Upscaling"
     },
     {
@@ -1093,7 +1093,7 @@
       "label": "Hugging Face Model Hub"
     },
     {
-      "slug": "image-to-image-generation",
+      "slug": "image-to-image",
       "label": "Image-to-Image Generation"
     },
     {
@@ -1161,7 +1161,7 @@
       "label": "Mou et al. 2023 T2I-Adapter"
     },
     {
-      "slug": "node-based-visual-programming",
+      "slug": "node-graph-visual-programming-interface",
       "label": "Node-Based Visual Programming"
     },
     {
@@ -1353,7 +1353,7 @@
       "label": "Latent Space"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

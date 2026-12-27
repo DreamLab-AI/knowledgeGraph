@@ -344,11 +344,11 @@
       "label": "3D Capture"
     },
     {
-      "slug": "ai-training",
+      "slug": "model-training",
       "label": "AI Training"
     },
     {
-      "slug": "mass-digitization",
+      "slug": "asset-digitization",
       "label": "Mass Digitization"
     },
     {

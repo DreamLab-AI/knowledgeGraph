@@ -782,7 +782,7 @@
       "label": "Core Technology"
     },
     {
-      "slug": "permission-management",
+      "slug": "identity-and-access-management",
       "label": "Permission Management"
     },
     {
@@ -934,7 +934,7 @@
       "label": "Clark-Wilson Model"
     },
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitives"
     },
     {
@@ -1002,7 +1002,7 @@
       "label": "IAM Access Analyzer"
     },
     {
-      "slug": "identity-store",
+      "slug": "identity-system",
       "label": "Identity Store"
     },
     {
@@ -1250,7 +1250,7 @@
       "label": "Topaz"
     },
     {
-      "slug": "trusted-time-source",
+      "slug": "trusted-timestamping",
       "label": "Trusted Time Source"
     },
     {

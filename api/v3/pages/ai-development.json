@@ -661,7 +661,7 @@
       "label": "Fairness"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -685,7 +685,7 @@
       "label": "Model Performance"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
@@ -761,7 +761,7 @@
       "label": "AI Model Architecture"
     },
     {
-      "slug": "ai-model-card",
+      "slug": "model-card",
       "label": "AI Model Card"
     },
     {

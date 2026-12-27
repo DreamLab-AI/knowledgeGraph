@@ -1102,15 +1102,11 @@
       "label": "Collective Intelligence"
     },
     {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
       "slug": "symbolic-ai",
       "label": "Symbolic AI"
     },
     {
-      "slug": "neurosymbolic-ai",
+      "slug": "neuro-symbolic-ai",
       "label": "Neurosymbolic AI"
     },
     {
@@ -1146,7 +1142,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "evaluation-benchmarks",
+      "slug": "benchmark-evaluation",
       "label": "Evaluation Benchmarks"
     },
     {
@@ -1160,10 +1156,6 @@
     {
       "slug": "naive-physics",
       "label": "Naive Physics"
-    },
-    {
-      "slug": "foundation-models",
-      "label": "Foundation Models"
     },
     {
       "slug": "gpt-4",

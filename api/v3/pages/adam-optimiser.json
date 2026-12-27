@@ -568,7 +568,7 @@
       "label": "Adagrad"
     },
     {
-      "slug": "adamw",
+      "slug": "adam-optimiser",
       "label": "AdamW"
     },
     {

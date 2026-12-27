@@ -960,10 +960,6 @@
       "label": "Probabilistic Motion Model"
     },
     {
-      "slug": "probabilistic-observation-model",
-      "label": "Probabilistic Observation Model"
-    },
-    {
       "slug": "probabilistic-robotics",
       "label": "Probabilistic Robotics"
     },
@@ -1012,10 +1008,6 @@
       "label": "Sensor Measurements"
     },
     {
-      "slug": "sequential-bayesian-updating",
-      "label": "Sequential Bayesian Updating"
-    },
-    {
       "slug": "sequential-monte-carlo",
       "label": "Sequential Monte Carlo"
     },
@@ -1032,7 +1024,7 @@
       "label": "Smoothing And Mapping"
     },
     {
-      "slug": "stochastic-processes",
+      "slug": "stochastic-process",
       "label": "Stochastic Processes"
     },
     {

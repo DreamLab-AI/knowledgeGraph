@@ -680,11 +680,11 @@
       "label": "Flux.1"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

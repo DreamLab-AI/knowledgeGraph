@@ -383,7 +383,7 @@
       "label": "ETSI GR ARF 010"
     },
     {
-      "slug": "metadata-store",
+      "slug": "metadata-repository",
       "label": "Metadata Store"
     },
     {
@@ -391,7 +391,7 @@
       "label": "OMA3 Media WG"
     },
     {
-      "slug": "ownership-records",
+      "slug": "ownership-record",
       "label": "Ownership Records"
     },
     {
@@ -399,7 +399,7 @@
       "label": "Ownership Transfer"
     },
     {
-      "slug": "provenance-tracker",
+      "slug": "provenance-tracking",
       "label": "Provenance Tracker"
     },
     {

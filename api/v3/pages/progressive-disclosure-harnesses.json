@@ -951,7 +951,7 @@
       "label": "Function Calling"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1047,7 +1047,7 @@
       "label": "Agent Evaluation Benchmarks"
     },
     {
-      "slug": "compression",
+      "slug": "data-compression",
       "label": "Compression"
     },
     {
@@ -1063,7 +1063,7 @@
       "label": "Human-in-the-Loop"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {

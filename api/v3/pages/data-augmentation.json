@@ -654,7 +654,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -698,7 +698,7 @@
       "label": "Few-Shot Learning"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {

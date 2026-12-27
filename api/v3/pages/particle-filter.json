@@ -804,10 +804,6 @@
       "label": "Importance Sampling"
     },
     {
-      "slug": "importance-weight",
-      "label": "Importance Weight"
-    },
-    {
       "slug": "inertial-measurement-unit",
       "label": "IMU"
     },
@@ -840,7 +836,7 @@
       "label": "Monte Carlo Integration"
     },
     {
-      "slug": "monte-carlo-method",
+      "slug": "monte-carlo-methods",
       "label": "Monte Carlo Method"
     },
     {
@@ -1004,7 +1000,7 @@
       "label": "Lidar"
     },
     {
-      "slug": "localization",
+      "slug": "localisation",
       "label": "Localization"
     },
     {

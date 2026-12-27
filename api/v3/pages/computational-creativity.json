@@ -629,7 +629,7 @@
       "label": "Generative Adversarial Network"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -661,7 +661,7 @@
       "label": "Cognitive AI"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -745,7 +745,7 @@
       "label": "Rule-Based Systems"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {

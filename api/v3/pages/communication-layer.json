@@ -290,7 +290,7 @@
       "label": "Integration Layer"
     },
     {
-      "slug": "publish-subscribe",
+      "slug": "publish-subscribe-pattern",
       "label": "Publish-Subscribe"
     },
     {

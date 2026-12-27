@@ -945,7 +945,7 @@
       "label": "ADR Schemes"
     },
     {
-      "slug": "ai-act",
+      "slug": "eu-ai-act",
       "label": "AI Act"
     },
     {
@@ -961,7 +961,7 @@
       "label": "AIGovernanceDomain"
     },
     {
-      "slug": "algorithmic-accountability-rules",
+      "slug": "algorithmic-accountability",
       "label": "Algorithmic Accountability Rules"
     },
     {
@@ -1021,11 +1021,11 @@
       "label": "Complaint Infrastructure"
     },
     {
-      "slug": "consumer-duty-fca",
+      "slug": "fca-consumer-duty",
       "label": "Consumer Duty FCA"
     },
     {
-      "slug": "consumer-redress",
+      "slug": "redress-mechanism",
       "label": "Consumer Redress"
     },
     {
@@ -1077,7 +1077,7 @@
       "label": "EnforcementLayer"
     },
     {
-      "slug": "enforcement-powers",
+      "slug": "enforcement-mechanism",
       "label": "Enforcement Powers"
     },
     {
@@ -1177,7 +1177,7 @@
       "label": "Ofcom"
     },
     {
-      "slug": "online-safety-act",
+      "slug": "online-safety-act-2023",
       "label": "Online Safety Act"
     },
     {
@@ -1201,12 +1201,8 @@
       "label": "Product Liability Law"
     },
     {
-      "slug": "product-safety-standards",
+      "slug": "safety-standard",
       "label": "Product Safety Standards"
-    },
-    {
-      "slug": "redress-mechanisms",
-      "label": "Redress Mechanisms"
     },
     {
       "slug": "regulation",
@@ -1269,7 +1265,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1307,10 +1303,6 @@
     {
       "slug": "digital-services-act",
       "label": "Digital Services Act"
-    },
-    {
-      "slug": "eu-ai-act",
-      "label": "EU AI Act"
     },
     {
       "slug": "platform-governance",

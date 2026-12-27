@@ -860,7 +860,7 @@
       "label": "Descriptor Set"
     },
     {
-      "slug": "device-driver",
+      "slug": "device-drivers",
       "label": "Device Driver"
     },
     {
@@ -920,7 +920,7 @@
       "label": "GPU for the Web Working Group"
     },
     {
-      "slug": "gpu-hardware",
+      "slug": "gpu",
       "label": "GPU Hardware"
     },
     {
@@ -1064,7 +1064,7 @@
       "label": "Resource Binding Model"
     },
     {
-      "slug": "resource-manager",
+      "slug": "resource-management",
       "label": "Resource Manager"
     },
     {
@@ -1128,7 +1128,7 @@
       "label": "Tewari et al. 2022 Advances in Neural Rendering Eurographics STAR"
     },
     {
-      "slug": "vendor-driver",
+      "slug": "driver-software",
       "label": "Vendor Driver"
     },
     {

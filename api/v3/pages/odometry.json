@@ -471,11 +471,11 @@
       "label": "Mobile Robotics"
     },
     {
-      "slug": "motion-sensors",
+      "slug": "sensor",
       "label": "Motion Sensors"
     },
     {
-      "slug": "rb-1015-kalman-filter",
+      "slug": "kalman-filter",
       "label": "RB-1015-kalman-filter"
     },
     {
@@ -485,10 +485,6 @@
     {
       "slug": "robot-pose",
       "label": "Robot Pose"
-    },
-    {
-      "slug": "visual-sensors",
-      "label": "Visual Sensors"
     },
     {
       "slug": "wheel-slip",
@@ -507,7 +503,7 @@
       "label": "Navigation"
     },
     {
-      "slug": "rb-1013-localization",
+      "slug": "localisation",
       "label": "RB-1013-localization"
     },
     {

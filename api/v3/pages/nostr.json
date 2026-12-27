@@ -505,7 +505,7 @@
   },
   "wikilinks": [
     {
-      "slug": "agent-to-agent-communication",
+      "slug": "inter-agent-communication",
       "label": "Agent-to-Agent Communication"
     },
     {
@@ -521,7 +521,7 @@
       "label": "BIP-340 Schnorr Keypair"
     },
     {
-      "slug": "bitcoin-ecosystem",
+      "slug": "bitcoin-proof-of-work-protocol",
       "label": "Bitcoin Ecosystem"
     },
     {
@@ -569,10 +569,6 @@
       "label": "Large Language Model"
     },
     {
-      "slug": "lightning-zap-payments",
-      "label": "Lightning Zap Payments"
-    },
-    {
       "slug": "nip-01-core-protocol",
       "label": "NIP-01 Core Protocol"
     },
@@ -609,7 +605,7 @@
       "label": "Nostr Relay"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {

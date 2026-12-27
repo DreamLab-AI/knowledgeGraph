@@ -934,7 +934,7 @@
       "label": "Transmission Network"
     },
     {
-      "slug": "water-cooling",
+      "slug": "liquid-cooling",
       "label": "Water Cooling"
     },
     {
@@ -950,7 +950,7 @@
       "label": "AI Adoption"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {

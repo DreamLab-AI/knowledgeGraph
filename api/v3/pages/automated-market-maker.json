@@ -524,7 +524,7 @@
   },
   "wikilinks": [
     {
-      "slug": "liquidity-pools",
+      "slug": "liquidity-pool",
       "label": "Liquidity Pools"
     },
     {
@@ -544,7 +544,7 @@
       "label": "Blockchain"
     },
     {
-      "slug": "de-fi-protocol",
+      "slug": "defi-protocol",
       "label": "DeFi Protocol"
     },
     {
@@ -556,7 +556,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

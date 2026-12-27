@@ -961,7 +961,7 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -981,7 +981,7 @@
       "label": "Firecracker"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
@@ -1001,7 +1001,7 @@
       "label": "CodeAct"
     },
     {
-      "slug": "react",
+      "slug": "re-act",
       "label": "ReAct"
     },
     {

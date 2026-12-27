@@ -771,7 +771,7 @@
       "label": "Activation Patching"
     },
     {
-      "slug": "adversarial-red-teaming",
+      "slug": "red-teaming",
       "label": "Adversarial Red Teaming"
     },
     {
@@ -827,7 +827,7 @@
       "label": "EthicsAndGovernanceDomain"
     },
     {
-      "slug": "evaluation-benchmarks",
+      "slug": "benchmark-evaluation",
       "label": "Evaluation Benchmarks"
     },
     {
@@ -839,7 +839,7 @@
       "label": "Existential Risk Research"
     },
     {
-      "slug": "governance-frameworks",
+      "slug": "governance-framework",
       "label": "Governance Frameworks"
     },
     {
@@ -855,15 +855,11 @@
       "label": "MachineLearningDomain"
     },
     {
-      "slug": "mechanistic-circuits-analysis",
+      "slug": "mechanistic-interpretability",
       "label": "Mechanistic Circuits Analysis"
     },
     {
-      "slug": "mechanistic-interpretability",
-      "label": "Mechanistic Interpretability"
-    },
-    {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -943,7 +939,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -987,7 +983,7 @@
       "label": "Human Oversight"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -997,10 +993,6 @@
     {
       "slug": "natural-language-processing",
       "label": "Natural Language Processing"
-    },
-    {
-      "slug": "red-teaming",
-      "label": "Red Teaming"
     },
     {
       "slug": "reinforcement-learning",

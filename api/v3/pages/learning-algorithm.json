@@ -784,11 +784,11 @@
       "label": "Automatic Differentiation"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -804,15 +804,11 @@
       "label": "Computational Intelligence"
     },
     {
-      "slug": "continual-learner",
+      "slug": "continual-learning",
       "label": "Continual Learner"
     },
     {
-      "slug": "continual-learning",
-      "label": "Continual Learning"
-    },
-    {
-      "slug": "contrastive-loss",
+      "slug": "loss-function",
       "label": "Contrastive Loss"
     },
     {
@@ -840,7 +836,7 @@
       "label": "Evaluation Metric"
     },
     {
-      "slug": "evolutionary-algorithms",
+      "slug": "evolutionary-algorithm",
       "label": "Evolutionary Algorithms"
     },
     {
@@ -888,16 +884,12 @@
       "label": "MAML"
     },
     {
-      "slug": "markov-decision-processes",
+      "slug": "markov-decision-process",
       "label": "Markov Decision Processes"
     },
     {
-      "slug": "meta-learner",
-      "label": "Meta-Learner"
-    },
-    {
       "slug": "meta-learning",
-      "label": "Meta-Learning"
+      "label": "Meta-Learner"
     },
     {
       "slug": "monte-carlo-methods",
@@ -912,7 +904,7 @@
       "label": "NeurIPS"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -928,7 +920,7 @@
       "label": "OptimisationLayer"
     },
     {
-      "slug": "policy-gradient",
+      "slug": "policy-gradient-methods",
       "label": "Policy Gradient"
     },
     {
@@ -1028,16 +1020,12 @@
       "label": "Federated Learning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
       "slug": "gradient-descent",
       "label": "Gradient Descent"
-    },
-    {
-      "slug": "loss-function",
-      "label": "Loss Function"
     },
     {
       "slug": "machine-learning",

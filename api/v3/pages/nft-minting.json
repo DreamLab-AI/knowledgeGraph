@@ -857,10 +857,6 @@
       "label": "EIP-2981"
     },
     {
-      "slug": "eip-2981-royalty-standard",
-      "label": "EIP-2981 Royalty Standard"
-    },
-    {
       "slug": "eip-5192",
       "label": "EIP-5192"
     },
@@ -873,19 +869,11 @@
       "label": "EIP-712"
     },
     {
-      "slug": "eip-712-signatures",
-      "label": "EIP-712 Signatures"
-    },
-    {
-      "slug": "eip-712-typed-signing",
-      "label": "EIP-712 Typed Signing"
-    },
-    {
       "slug": "erc-1155",
       "label": "ERC-1155"
     },
     {
-      "slug": "erc-1155-standard",
+      "slug": "erc1155-standard",
       "label": "ERC-1155 Standard"
     },
     {
@@ -897,20 +885,8 @@
       "label": "ERC-721"
     },
     {
-      "slug": "erc-721-standard",
-      "label": "ERC-721 Standard"
-    },
-    {
-      "slug": "gaming-asset-ownership",
+      "slug": "blockchain-gaming",
       "label": "Gaming Asset Ownership"
-    },
-    {
-      "slug": "gaming-assets",
-      "label": "Gaming Assets"
-    },
-    {
-      "slug": "gaming-nfts",
-      "label": "Gaming NFTs"
     },
     {
       "slug": "gas-fee",
@@ -977,7 +953,7 @@
       "label": "Solidity"
     },
     {
-      "slug": "soulbound-token",
+      "slug": "soulbound-tokens",
       "label": "Soulbound Token"
     },
     {
@@ -1069,10 +1045,6 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
       "slug": "storage-layer",
       "label": "StorageLayer"
     },
@@ -1081,7 +1053,7 @@
       "label": "Token Standard"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     }
   ],

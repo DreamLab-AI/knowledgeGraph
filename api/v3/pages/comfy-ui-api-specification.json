@@ -982,7 +982,7 @@
       "label": "Text-to-Image Generation"
     },
     {
-      "slug": "image-to-image-generation",
+      "slug": "image-to-image",
       "label": "Image-to-Image Generation"
     },
     {
@@ -994,7 +994,7 @@
       "label": "ControlNet"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {
@@ -1094,7 +1094,7 @@
       "label": "Batch Image Processing"
     },
     {
-      "slug": "node-based-visual-programming",
+      "slug": "node-graph-visual-programming-interface",
       "label": "Node-Based Visual Programming"
     },
     {

@@ -954,7 +954,7 @@
       "label": "Compute Resources"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -962,7 +962,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -990,7 +990,7 @@
       "label": "AISI Frontier AI Safety Framework"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -1034,7 +1034,7 @@
       "label": "Existential Risk"
     },
     {
-      "slug": "emergent-behaviour",
+      "slug": "emergent-behavior",
       "label": "Emergent Behaviour"
     },
     {

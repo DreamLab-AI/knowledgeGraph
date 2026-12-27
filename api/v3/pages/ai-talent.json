@@ -835,7 +835,7 @@
       "label": "Neural Network"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -867,7 +867,7 @@
       "label": "Google DeepMind"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI Research Organisation"
     },
     {
@@ -875,7 +875,7 @@
       "label": "Meta AI"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     }
   ],

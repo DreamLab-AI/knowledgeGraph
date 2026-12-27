@@ -758,7 +758,7 @@
       "label": "Autonomous Driving"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -782,7 +782,7 @@
       "label": "COCO Dataset"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -798,7 +798,7 @@
       "label": "Dice Coefficient"
     },
     {
-      "slug": "evaluation-metrics",
+      "slug": "evaluation-metric",
       "label": "Evaluation Metrics"
     },
     {
@@ -826,7 +826,7 @@
       "label": "Keypoint Detection"
     },
     {
-      "slug": "labelled-training-data",
+      "slug": "annotated-dataset",
       "label": "Labelled Training Data"
     },
     {
@@ -834,7 +834,7 @@
       "label": "Loss Functions"
     },
     {
-      "slug": "mask-head",
+      "slug": "task-specific-head",
       "label": "Mask Head"
     },
     {
@@ -858,7 +858,7 @@
       "label": "Optical Flow"
     },
     {
-      "slug": "panoptic-quality",
+      "slug": "panoptic-segmentation",
       "label": "Panoptic Quality"
     },
     {
@@ -878,7 +878,7 @@
       "label": "Satellite Imagery Analysis"
     },
     {
-      "slug": "skip-connection",
+      "slug": "residual-connection",
       "label": "Skip Connection"
     },
     {
@@ -902,7 +902,7 @@
       "label": "Video Object Segmentation"
     },
     {
-      "slug": "vision-transformers",
+      "slug": "vision-transformer",
       "label": "Vision Transformers"
     },
     {
@@ -942,11 +942,11 @@
       "label": "Depth Estimation"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -964,10 +964,6 @@
     {
       "slug": "object-detection",
       "label": "Object Detection"
-    },
-    {
-      "slug": "panoptic-segmentation",
-      "label": "Panoptic Segmentation"
     },
     {
       "slug": "robotics",

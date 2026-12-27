@@ -405,7 +405,7 @@
       "label": "Activity Model"
     },
     {
-      "slug": "agent-model",
+      "slug": "agent-based-modelling",
       "label": "Agent Model"
     },
     {
@@ -429,7 +429,7 @@
       "label": "Derivation Chains"
     },
     {
-      "slug": "entity-model",
+      "slug": "entity",
       "label": "Entity Model"
     },
     {
@@ -445,7 +445,7 @@
       "label": "Linked Data Platform"
     },
     {
-      "slug": "ontology-reasoner",
+      "slug": "ontology-engineering",
       "label": "Ontology Reasoner"
     },
     {
@@ -457,7 +457,7 @@
       "label": "Triple Store"
     },
     {
-      "slug": "scientific-reproducibility",
+      "slug": "reproducibility",
       "label": "Scientific Reproducibility"
     },
     {

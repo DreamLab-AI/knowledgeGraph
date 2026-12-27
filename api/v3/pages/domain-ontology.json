@@ -814,7 +814,7 @@
       "label": "Caufield et al 2024 OntoGPT SPIRES"
     },
     {
-      "slug": "class-hierarchy",
+      "slug": "owl-class-hierarchy",
       "label": "Class Hierarchy"
     },
     {
@@ -1010,12 +1010,8 @@
       "label": "Open-World Assumption"
     },
     {
-      "slug": "owl-2",
+      "slug": "owl",
       "label": "OWL 2"
-    },
-    {
-      "slug": "owl-2-semantics",
-      "label": "OWL 2 Semantics"
     },
     {
       "slug": "property-graph",
@@ -1078,7 +1074,7 @@
       "label": "SHACL"
     },
     {
-      "slug": "skos-concept-scheme",
+      "slug": "skos-vocabulary",
       "label": "SKOS Concept Scheme"
     },
     {
@@ -1120,10 +1116,6 @@
     {
       "slug": "upper-ontology",
       "label": "Upper Ontology"
-    },
-    {
-      "slug": "owl",
-      "label": "OWL"
     },
     {
       "slug": "w3-c-owl-2-recommendation-2012",

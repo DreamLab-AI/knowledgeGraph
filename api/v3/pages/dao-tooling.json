@@ -1669,16 +1669,12 @@
       "label": "Compound"
     },
     {
-      "slug": "compound-bravo",
+      "slug": "compound-governor-bravo",
       "label": "Compound Bravo"
     },
     {
       "slug": "compound-dao",
       "label": "Compound DAO"
-    },
-    {
-      "slug": "compound-governor-bravo",
-      "label": "Compound Governor Bravo"
     },
     {
       "slug": "compound-governor-bravo-specification",
@@ -1701,7 +1697,7 @@
       "label": "Continuous Funding"
     },
     {
-      "slug": "contributor-compensation",
+      "slug": "creator-compensation",
       "label": "Contributor Compensation"
     },
     {
@@ -2269,10 +2265,6 @@
       "label": "Governatooorr"
     },
     {
-      "slug": "governor-bravo",
-      "label": "Governor Bravo"
-    },
-    {
       "slug": "grant-distribution",
       "label": "Grant Distribution"
     },
@@ -2449,7 +2441,7 @@
       "label": "Law of Chains"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -2509,7 +2501,7 @@
       "label": "Liquidity Bootstrapping Pool"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -2661,7 +2653,7 @@
       "label": "MoonDAO"
     },
     {
-      "slug": "multi-signature-approval",
+      "slug": "multisignature",
       "label": "Multi-Signature Approval"
     },
     {
@@ -2675,10 +2667,6 @@
     {
       "slug": "multis",
       "label": "Multis"
-    },
-    {
-      "slug": "multisignature",
-      "label": "Multisig"
     },
     {
       "slug": "network-state",
@@ -2781,12 +2769,8 @@
       "label": "Optimism Attestation Station"
     },
     {
-      "slug": "optimism-citizens-house",
-      "label": "Optimism Citizens' House"
-    },
-    {
       "slug": "optimism-collective",
-      "label": "Optimism Collective"
+      "label": "Optimism Citizens' House"
     },
     {
       "slug": "optimism-foundation",
@@ -3091,10 +3075,6 @@
     {
       "slug": "safe-dao",
       "label": "SafeDAO"
-    },
-    {
-      "slug": "safe-multi-sig",
-      "label": "Safe Multi-Sig"
     },
     {
       "slug": "safe-snap",
@@ -3417,12 +3397,8 @@
       "label": "Token House"
     },
     {
-      "slug": "token-voting",
-      "label": "Token Voting"
-    },
-    {
       "slug": "token-weighted-voting",
-      "label": "Token-Weighted Voting"
+      "label": "Token Voting"
     },
     {
       "slug": "tokenised-rwa",
@@ -3709,7 +3685,7 @@
       "label": "Conviction Voting"
     },
     {
-      "slug": "cypherpunk",
+      "slug": "cryptographic-privacy-activist",
       "label": "cypherpunk"
     },
     {
@@ -3717,7 +3693,7 @@
       "label": "Ethereum"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -3729,7 +3705,7 @@
       "label": "Quadratic Voting"
     },
     {
-      "slug": "robin-hanson",
+      "slug": "robin-hanson-ai-sceptic-economist",
       "label": "Robin Hanson"
     },
     {

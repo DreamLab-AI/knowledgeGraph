@@ -382,7 +382,7 @@
       "label": "Data Synchronization"
     },
     {
-      "slug": "database-systems",
+      "slug": "database",
       "label": "Database Systems"
     },
     {
@@ -390,7 +390,7 @@
       "label": "ETSI GR MEC 032"
     },
     {
-      "slug": "replication-mechanisms",
+      "slug": "replication",
       "label": "Replication Mechanisms"
     },
     {
@@ -418,7 +418,7 @@
       "label": "Data Storage"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

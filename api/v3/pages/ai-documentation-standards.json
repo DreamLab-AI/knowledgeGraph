@@ -866,7 +866,7 @@
       "label": "ISO/IEC 42001"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -906,7 +906,7 @@
       "label": "Model Context Protocol"
     },
     {
-      "slug": "ai-auditing",
+      "slug": "algorithmic-auditing",
       "label": "AI Auditing"
     },
     {
@@ -926,7 +926,7 @@
       "label": "AI Impact Assessment"
     },
     {
-      "slug": "ai-model-card",
+      "slug": "model-card",
       "label": "AI Model Card"
     },
     {
@@ -934,7 +934,7 @@
       "label": "Explainable AI"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

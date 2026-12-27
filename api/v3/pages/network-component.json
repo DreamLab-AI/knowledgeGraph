@@ -551,7 +551,7 @@
       "label": "OSIModel"
     },
     {
-      "slug": "router",
+      "slug": "squid-router",
       "label": "Router"
     },
     {
@@ -571,7 +571,7 @@
       "label": "VLAN"
     },
     {
-      "slug": "wireless-access-point",
+      "slug": "wireless-connectivity",
       "label": "WirelessAccessPoint"
     },
     {

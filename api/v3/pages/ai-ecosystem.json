@@ -629,7 +629,7 @@
   },
   "wikilinks": [
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -657,7 +657,7 @@
       "label": "Inference"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -721,7 +721,7 @@
       "label": "Cloud Computing"
     },
     {
-      "slug": "data-centres",
+      "slug": "data-centre",
       "label": "Data Centres"
     },
     {
@@ -785,7 +785,7 @@
       "label": "ISO/IEC 42001"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     }
   ],

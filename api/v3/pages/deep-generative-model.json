@@ -730,7 +730,7 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder-Decoder Architecture"
     },
     {
@@ -782,7 +782,7 @@
       "label": "Consistency Distillation"
     },
     {
-      "slug": "latent-diffusion-model",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Model"
     },
     {
@@ -822,7 +822,7 @@
       "label": "Evidence Lower Bound"
     },
     {
-      "slug": "mode-collapse",
+      "slug": "model-collapse",
       "label": "Mode Collapse"
     },
     {

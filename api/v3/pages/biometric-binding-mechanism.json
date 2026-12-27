@@ -424,7 +424,7 @@
       "label": "Multi-Factor Authentication"
     },
     {
-      "slug": "secure-element-chip",
+      "slug": "secure-enclave",
       "label": "Secure Element Chip"
     },
     {
@@ -432,7 +432,7 @@
       "label": "Template Matching Processor"
     },
     {
-      "slug": "zero-trust-security-framework",
+      "slug": "zero-trust-architecture",
       "label": "Zero Trust Security Framework"
     },
     {

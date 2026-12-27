@@ -468,7 +468,7 @@
       "label": "Binaural Rendering"
     },
     {
-      "slug": "head-tracking",
+      "slug": "optical-tracking",
       "label": "Head Tracking"
     },
     {
@@ -484,11 +484,11 @@
       "label": "Sensor Input"
     },
     {
-      "slug": "sound-localization",
+      "slug": "localisation",
       "label": "Sound Localization"
     },
     {
-      "slug": "spatial-audio-technology",
+      "slug": "spatial-audio",
       "label": "Spatial Audio Technology"
     },
     {

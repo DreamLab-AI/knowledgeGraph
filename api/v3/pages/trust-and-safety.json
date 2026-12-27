@@ -1048,7 +1048,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1144,7 +1144,7 @@
       "label": "Benchmark Evaluation"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1164,11 +1164,11 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "large language models"
     },
     {
-      "slug": "meta-platforms",
+      "slug": "meta",
       "label": "Meta Platforms"
     },
     {

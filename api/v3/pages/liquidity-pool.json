@@ -790,16 +790,12 @@
       "label": "Cryptographic Verification"
     },
     {
-      "slug": "de-fi-protocol",
+      "slug": "defi-protocol",
       "label": "DeFi Protocol"
     },
     {
-      "slug": "decentralized-exchange",
-      "label": "Decentralized Exchange"
-    },
-    {
       "slug": "decentralised-exchange",
-      "label": "Decentralised Exchange"
+      "label": "Decentralized Exchange"
     },
     {
       "slug": "middleware-layer",

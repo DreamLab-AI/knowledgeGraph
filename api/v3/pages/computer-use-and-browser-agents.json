@@ -1081,10 +1081,6 @@
       "label": "EU AI Act Article 50"
     },
     {
-      "slug": "eu-ai-act-article-50-2024",
-      "label": "EU AI Act Article 50 (2024)"
-    },
-    {
       "slug": "form-filling-automation",
       "label": "Form Filling Automation"
     },
@@ -1285,7 +1281,7 @@
       "label": "Skyvern YC W24"
     },
     {
-      "slug": "software-development-automation",
+      "slug": "software-engineering-automation",
       "label": "Software Development Automation"
     },
     {

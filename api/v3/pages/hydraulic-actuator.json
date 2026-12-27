@@ -809,7 +809,7 @@
   },
   "wikilinks": [
     {
-      "slug": "accumulator",
+      "slug": "cryptographic-accumulator",
       "label": "Accumulator"
     },
     {
@@ -833,11 +833,11 @@
       "label": "Bulk Modulus"
     },
     {
-      "slug": "closed-loop-position-control",
+      "slug": "position-control",
       "label": "Closed-Loop Position Control"
     },
     {
-      "slug": "compliant-force-control",
+      "slug": "force-control",
       "label": "Compliant Force Control"
     },
     {
@@ -873,7 +873,7 @@
       "label": "Electric BLDC Actuator"
     },
     {
-      "slug": "electrohydraulic-servo-valve",
+      "slug": "servo-valve",
       "label": "Electrohydraulic Servo Valve"
     },
     {
@@ -933,7 +933,7 @@
       "label": "Heavy Manipulation"
     },
     {
-      "slug": "high-force-industrial-automation",
+      "slug": "industrial-automation",
       "label": "High-Force Industrial Automation"
     },
     {
@@ -961,10 +961,6 @@
       "label": "IIT HyQ Family"
     },
     {
-      "slug": "industrial-automation",
-      "label": "Industrial Automation"
-    },
-    {
       "slug": "industrial-robotics",
       "label": "Industrial Robotics"
     },
@@ -973,7 +969,7 @@
       "label": "ISO 4413 Hydraulics Safety"
     },
     {
-      "slug": "legged-locomotion-research",
+      "slug": "legged-locomotion",
       "label": "Legged Locomotion Research"
     },
     {
@@ -1077,12 +1073,8 @@
       "label": "Series Elastic Actuator"
     },
     {
-      "slug": "servo-controller",
+      "slug": "servo-control",
       "label": "Servo Controller"
-    },
-    {
-      "slug": "servo-valve",
-      "label": "Servo Valve"
     },
     {
       "slug": "subsea-robotics",

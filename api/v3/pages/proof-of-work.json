@@ -831,7 +831,7 @@
       "label": "Computational puzzle"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "consensus mechanisms"
     },
     {
@@ -1091,7 +1091,7 @@
       "label": "Thermodynamic security"
     },
     {
-      "slug": "transaction-fees",
+      "slug": "transaction-fee",
       "label": "transaction fees"
     },
     {
@@ -1123,7 +1123,7 @@
       "label": "wind energy"
     },
     {
-      "slug": "51-attack",
+      "slug": "51-percent-attack",
       "label": "51% attack"
     },
     {
@@ -1157,10 +1157,6 @@
     {
       "slug": "cardano",
       "label": "Cardano"
-    },
-    {
-      "slug": "consensus-mechanism",
-      "label": "consensus mechanism"
     },
     {
       "slug": "consensus-protocol",

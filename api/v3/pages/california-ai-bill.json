@@ -1135,10 +1135,6 @@
       "label": "NIST AI Risk Management Framework"
     },
     {
-      "slug": "nist-ai-rmf",
-      "label": "NIST AI RMF"
-    },
-    {
       "slug": "nist-sp-800-series",
       "label": "NIST SP 800 Series"
     },
@@ -1239,12 +1235,8 @@
       "label": "Voluntary AI Commitments"
     },
     {
-      "slug": "whistleblower-mechanism",
-      "label": "Whistleblower Mechanism"
-    },
-    {
       "slug": "whistleblower-protection",
-      "label": "Whistleblower Protection"
+      "label": "Whistleblower Mechanism"
     },
     {
       "slug": "yann-le-cun",
@@ -1271,7 +1263,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -1279,7 +1271,7 @@
       "label": "Google DeepMind"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     }
   ],

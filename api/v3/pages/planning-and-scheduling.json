@@ -252,7 +252,7 @@
       "label": "Constraint Satisfaction"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "Optimization"
     },
     {
@@ -268,7 +268,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "search-algorithms",
+      "slug": "search-algorithm",
       "label": "Search Algorithms"
     },
     {

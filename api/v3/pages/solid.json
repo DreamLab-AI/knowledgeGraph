@@ -1107,7 +1107,7 @@
       "label": "Blockchain Storage"
     },
     {
-      "slug": "centralised-data-silo",
+      "slug": "centralised-database",
       "label": "Centralised Data Silo"
     },
     {
@@ -1127,7 +1127,7 @@
       "label": "DecentralisedWebDomain"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -1171,7 +1171,7 @@
       "label": "HTTP"
     },
     {
-      "slug": "http-rest",
+      "slug": "rest",
       "label": "HTTP REST"
     },
     {
@@ -1239,7 +1239,7 @@
       "label": "Personal Data Management"
     },
     {
-      "slug": "pod",
+      "slug": "solid-pod",
       "label": "Pod"
     },
     {
@@ -1343,7 +1343,7 @@
       "label": "DataLayer"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -1375,11 +1375,11 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
-      "slug": "web-standards",
+      "slug": "web-standard",
       "label": "Web Standards"
     }
   ],

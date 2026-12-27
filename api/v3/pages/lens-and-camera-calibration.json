@@ -878,7 +878,7 @@
       "label": "Autonomous Driving Perception"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -994,12 +994,8 @@
       "label": "IEEE Transactions on Pattern Analysis and Machine Intelligence"
     },
     {
-      "slug": "imu-preintegration",
-      "label": "IMU Preintegration"
-    },
-    {
       "slug": "inertial-measurement-unit",
-      "label": "Inertial Measurement Unit"
+      "label": "IMU Preintegration"
     },
     {
       "slug": "industrial-machine-vision",

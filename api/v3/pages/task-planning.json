@@ -812,7 +812,7 @@
       "label": "AutomatedReasoningDomain"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -824,7 +824,7 @@
       "label": "Behaviour Tree Execution"
     },
     {
-      "slug": "behaviour-trees",
+      "slug": "behaviour-tree",
       "label": "Behaviour Trees"
     },
     {
@@ -868,15 +868,11 @@
       "label": "Heuristic Function"
     },
     {
-      "slug": "htn-decomposition",
+      "slug": "hierarchical-task-network",
       "label": "HTN Decomposition"
     },
     {
-      "slug": "hierarchical-task-network",
-      "label": "Hierarchical Task Network"
-    },
-    {
-      "slug": "intelligent-agent",
+      "slug": "agent",
       "label": "Intelligent Agent"
     },
     {
@@ -908,20 +904,16 @@
       "label": "Multi-Robot Coordination"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
-      "slug": "open-x-embodiment-dataset",
+      "slug": "open-x-embodiment",
       "label": "Open-X-Embodiment Dataset"
     },
     {
       "slug": "pddl",
       "label": "PDDL"
-    },
-    {
-      "slug": "pddl-standard",
-      "label": "PDDL Standard"
     },
     {
       "slug": "plan-library",
@@ -936,7 +928,7 @@
       "label": "Robot Autonomy"
     },
     {
-      "slug": "ros-2-navigation",
+      "slug": "ros-navigation-stack",
       "label": "ROS 2 Navigation"
     },
     {
@@ -970,10 +962,6 @@
     {
       "slug": "task-and-motion-planning",
       "label": "Task and Motion Planning"
-    },
-    {
-      "slug": "video-game-ai",
-      "label": "Video Game AI"
     },
     {
       "slug": "warehouse-automation",
@@ -1024,7 +1012,7 @@
       "label": "Knowledge Representation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

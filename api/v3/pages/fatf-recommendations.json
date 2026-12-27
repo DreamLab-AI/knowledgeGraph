@@ -659,7 +659,7 @@
   },
   "wikilinks": [
     {
-      "slug": "regulatory-frameworks",
+      "slug": "regulatory-framework",
       "label": "Regulatory Frameworks"
     },
     {
@@ -687,7 +687,7 @@
       "label": "BC-0456-virtual-asset-service-providers"
     },
     {
-      "slug": "bc-0457-aml-kyc-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "BC-0457-aml-kyc-compliance"
     },
     {
@@ -707,7 +707,7 @@
       "label": "Blockchain Analytics"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -723,7 +723,7 @@
       "label": "Counter-Terrorist Financing"
     },
     {
-      "slug": "cross-chain-bridges",
+      "slug": "cross-chain-bridge",
       "label": "Cross-Chain Bridges"
     },
     {
@@ -839,7 +839,7 @@
       "label": "Zcash"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -855,7 +855,7 @@
       "label": "DAO"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {

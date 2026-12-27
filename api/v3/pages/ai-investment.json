@@ -850,7 +850,7 @@
       "label": "Corporate Capital Expenditure"
     },
     {
-      "slug": "data-centre-infrastructure",
+      "slug": "data-centre",
       "label": "Data Centre Infrastructure"
     },
     {
@@ -870,7 +870,7 @@
       "label": "Export Controls"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -926,7 +926,7 @@
       "label": "National AI Strategies"
     },
     {
-      "slug": "openai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI Research Organisation"
     },
     {

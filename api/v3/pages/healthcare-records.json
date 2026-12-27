@@ -506,19 +506,19 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
-      "slug": "bc-0456-self-sovereign-identity",
+      "slug": "self-sovereign-identity",
       "label": "BC-0456-self-sovereign-identity"
     },
     {
-      "slug": "bc-0457-decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "BC-0457-decentralized-identifiers"
     },
     {
-      "slug": "bc-0458-verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "BC-0458-verifiable-credentials"
     },
     {
@@ -526,7 +526,7 @@
       "label": "BC-0459-digital-identity-wallet"
     },
     {
-      "slug": "bc-0476-aml-kyc-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "BC-0476-aml-kyc-compliance"
     },
     {

@@ -1283,7 +1283,7 @@
       "label": "Distributed Hash Table Routing"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1303,7 +1303,7 @@
       "label": "Findy"
     },
     {
-      "slug": "gdpr-data-minimisation",
+      "slug": "data-minimisation",
       "label": "GDPR Data Minimisation"
     },
     {
@@ -1333,10 +1333,6 @@
     {
       "slug": "hyperledger-lf-decentralized-trust-indy-project-documentation",
       "label": "Hyperledger / LF Decentralized Trust Indy Project Documentation"
-    },
-    {
-      "slug": "hyperledger-project",
-      "label": "Hyperledger Project"
     },
     {
       "slug": "hyperledger-ursa",
@@ -1443,7 +1439,7 @@
       "label": "Microsoft Entra Verified ID"
     },
     {
-      "slug": "multi-signature-cryptographic-schemes",
+      "slug": "multisignature",
       "label": "Multi-Signature Cryptographic Schemes"
     },
     {
@@ -1511,7 +1507,7 @@
       "label": "Privacy-Preserving Compliance"
     },
     {
-      "slug": "python-3-6",
+      "slug": "python-3",
       "label": "Python 3.6+"
     },
     {
@@ -1587,15 +1583,11 @@
       "label": "Trust over IP Stack"
     },
     {
-      "slug": "trust-over-ip-technology-stack",
-      "label": "Trust over IP Technology Stack"
-    },
-    {
       "slug": "unlinkable-credential-presentation",
       "label": "Unlinkable Credential Presentation"
     },
     {
-      "slug": "verifiable-organizational-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Organizational Credentials"
     },
     {
@@ -1659,7 +1651,7 @@
       "label": "Public Key Infrastructure"
     },
     {
-      "slug": "rust",
+      "slug": "rust-systems-programming-language",
       "label": "Rust"
     },
     {

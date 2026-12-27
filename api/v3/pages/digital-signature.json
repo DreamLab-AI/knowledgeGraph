@@ -1178,10 +1178,6 @@
       "label": "Lattice Cryptography"
     },
     {
-      "slug": "lattice-trapdoor",
-      "label": "Lattice Trapdoor"
-    },
-    {
       "slug": "let-s-encrypt",
       "label": "Let's Encrypt"
     },
@@ -1358,16 +1354,12 @@
       "label": "Signature Value"
     },
     {
-      "slug": "signing-algorithm",
+      "slug": "cryptographic-signature",
       "label": "Signing Algorithm"
     },
     {
       "slug": "sigstore",
       "label": "Sigstore"
-    },
-    {
-      "slug": "slh-dsa",
-      "label": "SLH-DSA"
     },
     {
       "slug": "slsa",
@@ -1386,7 +1378,7 @@
       "label": "Symmetric Authenticator"
     },
     {
-      "slug": "threshold-signature",
+      "slug": "threshold-signature-scheme",
       "label": "Threshold Signature"
     },
     {
@@ -1422,7 +1414,7 @@
       "label": "Wet Signature"
     },
     {
-      "slug": "x-509",
+      "slug": "x-509-certificate",
       "label": "X.509"
     },
     {

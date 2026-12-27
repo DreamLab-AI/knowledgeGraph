@@ -857,7 +857,7 @@
       "label": "Algorithmic Fairness"
     },
     {
-      "slug": "bfv-scheme",
+      "slug": "encryption-scheme",
       "label": "BFV Scheme"
     },
     {
@@ -885,7 +885,7 @@
       "label": "Cross-Institutional Data Collaboration"
     },
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitives"
     },
     {
@@ -989,7 +989,7 @@
       "label": "Jordon et al 2019 PATEGAN Synthetic Data"
     },
     {
-      "slug": "k-anonymity",
+      "slug": "k-anonymity-in-datasets",
       "label": "k-Anonymity"
     },
     {
@@ -1017,7 +1017,7 @@
       "label": "McMahan et al 2017 FedAvg Federated Learning"
     },
     {
-      "slug": "membership-inference-attack",
+      "slug": "membership-inference",
       "label": "Membership Inference Attack"
     },
     {
@@ -1045,7 +1045,7 @@
       "label": "Noise Calibration"
     },
     {
-      "slug": "noise-mechanism",
+      "slug": "noise-mechanisms",
       "label": "Noise Mechanism"
     },
     {
@@ -1057,7 +1057,7 @@
       "label": "OpenDP Library Harvard NIST"
     },
     {
-      "slug": "privacy-budget",
+      "slug": "privacy-budget-management",
       "label": "Privacy Budget"
     },
     {
@@ -1153,7 +1153,7 @@
       "label": "Zama TFHE Concrete"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

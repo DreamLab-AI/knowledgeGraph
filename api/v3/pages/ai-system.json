@@ -829,10 +829,6 @@
       "label": "monitorsPerformance"
     },
     {
-      "slug": "neural-networks",
-      "label": "Neural Networks"
-    },
-    {
       "slug": "organisational-contexts",
       "label": "Organisational Contexts"
     },
@@ -867,10 +863,6 @@
     {
       "slug": "machine-learning-model",
       "label": "MachineLearningModel"
-    },
-    {
-      "slug": "machine-learning-models",
-      "label": "Machine Learning Models"
     },
     {
       "slug": "metaverse",

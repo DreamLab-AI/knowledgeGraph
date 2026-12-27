@@ -828,7 +828,7 @@
   },
   "wikilinks": [
     {
-      "slug": "adapter-fine-tuning",
+      "slug": "adapter-tuning",
       "label": "Adapter Fine-tuning"
     },
     {
@@ -848,7 +848,7 @@
       "label": "Automatic1111"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -900,7 +900,7 @@
       "label": "Control Signal"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -1192,7 +1192,7 @@
       "label": "Flux.1"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -1208,7 +1208,7 @@
       "label": "IP-Adapter"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

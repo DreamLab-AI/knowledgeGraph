@@ -453,19 +453,19 @@
       "label": "Arianee"
     },
     {
-      "slug": "bc-0013-smart-contracts",
+      "slug": "smart-contract",
       "label": "BC-0013-smart-contracts"
     },
     {
-      "slug": "bc-0023-zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "BC-0023-zero-knowledge-proofs"
     },
     {
-      "slug": "bc-0029-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0029-permissioned-blockchain"
     },
     {
-      "slug": "bc-0066-ethereum",
+      "slug": "ethereum",
       "label": "BC-0066-ethereum"
     },
     {
@@ -473,19 +473,19 @@
       "label": "BC-0197-non-fungible-tokens"
     },
     {
-      "slug": "bc-0214-environmental-sustainability",
+      "slug": "environmental-sustainability",
       "label": "BC-0214-environmental-sustainability"
     },
     {
-      "slug": "bc-0432-consortium-blockchain",
+      "slug": "consortium-blockchain",
       "label": "BC-0432-consortium-blockchain"
     },
     {
-      "slug": "bc-0434-blockchain-as-a-service",
+      "slug": "blockchain-as-a-service",
       "label": "BC-0434-blockchain-as-a-service"
     },
     {
-      "slug": "bc-0441-provenance-tracking",
+      "slug": "provenance-tracking",
       "label": "BC-0441-provenance-tracking"
     },
     {
@@ -527,10 +527,6 @@
     {
       "slug": "blockchain",
       "label": "BlockchainDomain"
-    },
-    {
-      "slug": "ethereum",
-      "label": "Ethereum"
     }
   ],
   "backlinks": [],

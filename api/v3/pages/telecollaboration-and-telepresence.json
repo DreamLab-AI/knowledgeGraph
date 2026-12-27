@@ -439,7 +439,7 @@
       "label": "Accord Project"
     },
     {
-      "slug": "accumulator",
+      "slug": "cryptographic-accumulator",
       "label": "Accumulator"
     },
     {
@@ -575,7 +575,7 @@
       "label": "AMM"
     },
     {
-      "slug": "analytics",
+      "slug": "data-analytics",
       "label": "Analytics"
     },
     {
@@ -711,7 +711,7 @@
       "label": "Autonomous Economic Agent"
     },
     {
-      "slug": "av1",
+      "slug": "av1-codec",
       "label": "AV1"
     },
     {
@@ -731,7 +731,7 @@
       "label": "Avatar Expressions"
     },
     {
-      "slug": "avatars",
+      "slug": "avatar",
       "label": "Avatars"
     },
     {
@@ -775,7 +775,7 @@
       "label": "Azure ExpressRoute"
     },
     {
-      "slug": "azure-spatial-anchors",
+      "slug": "spatial-anchor",
       "label": "Azure Spatial Anchors"
     },
     {
@@ -835,7 +835,7 @@
       "label": "BIM Integration"
     },
     {
-      "slug": "bim-model",
+      "slug": "bim-virtual-model",
       "label": "BIM Model"
     },
     {
@@ -1075,7 +1075,7 @@
       "label": "Congestion Control"
     },
     {
-      "slug": "consent",
+      "slug": "informed-consent",
       "label": "Consent"
     },
     {
@@ -1087,7 +1087,7 @@
       "label": "Coordinape"
     },
     {
-      "slug": "copilot",
+      "slug": "microsoft-copilot",
       "label": "Copilot"
     },
     {
@@ -1171,7 +1171,7 @@
       "label": "DAOhaus"
     },
     {
-      "slug": "daos",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DAOs"
     },
     {
@@ -1211,7 +1211,7 @@
       "label": "Decentralized Autonomous Organizations"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -1275,7 +1275,7 @@
       "label": "Digital Scent Technology"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -1315,7 +1315,7 @@
       "label": "Double Robotics"
     },
     {
-      "slug": "double-spend",
+      "slug": "double-spending",
       "label": "Double Spend"
     },
     {
@@ -1847,7 +1847,7 @@
       "label": "Head-of-Line Blocking"
     },
     {
-      "slug": "head-tracking",
+      "slug": "optical-tracking",
       "label": "Head Tracking"
     },
     {
@@ -1935,7 +1935,7 @@
       "label": "HTC Vive XR Elite"
     },
     {
-      "slug": "http-3",
+      "slug": "http",
       "label": "HTTP/3"
     },
     {
@@ -1975,7 +1975,7 @@
       "label": "Image & Video Manager"
     },
     {
-      "slug": "immersive-telepresence",
+      "slug": "telepresence",
       "label": "Immersive Telepresence"
     },
     {
@@ -2007,7 +2007,7 @@
       "label": "Insertable Streams"
     },
     {
-      "slug": "instant-ngp",
+      "slug": "tele-060-instant-ngp",
       "label": "Instant-NGP"
     },
     {
@@ -2127,7 +2127,7 @@
       "label": "Kleros"
     },
     {
-      "slug": "knowledge-graphs",
+      "slug": "knowledge-graph",
       "label": "Knowledge Graphs"
     },
     {
@@ -2247,7 +2247,7 @@
       "label": "LLaVA"
     },
     {
-      "slug": "llm",
+      "slug": "large-language-model",
       "label": "LLM"
     },
     {
@@ -2551,7 +2551,7 @@
       "label": "MPEG PCC"
     },
     {
-      "slug": "mr",
+      "slug": "mixed-reality",
       "label": "MR"
     },
     {
@@ -2563,7 +2563,7 @@
       "label": "Multi-Layer Perceptrons"
     },
     {
-      "slug": "multimodal-models",
+      "slug": "multimodal-model",
       "label": "Multimodal Models"
     },
     {
@@ -2643,10 +2643,6 @@
       "label": "NFT Tickets"
     },
     {
-      "slug": "nfts",
-      "label": "NFTs"
-    },
-    {
       "slug": "niantic-lightship",
       "label": "Niantic Lightship"
     },
@@ -2699,7 +2695,7 @@
       "label": "Nucleus"
     },
     {
-      "slug": "nvidia-ace",
+      "slug": "nvidia-corporation",
       "label": "Nvidia ACE"
     },
     {
@@ -2795,7 +2791,7 @@
       "label": "Optimistic Rollup"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "Optimization"
     },
     {
@@ -3079,7 +3075,7 @@
       "label": "Radix Tree"
     },
     {
-      "slug": "random-oracle",
+      "slug": "random-oracle-model",
       "label": "Random Oracle"
     },
     {
@@ -3407,7 +3403,7 @@
       "label": "Smart Royalties"
     },
     {
-      "slug": "smpl",
+      "slug": "smpl-body-model",
       "label": "SMPL"
     },
     {
@@ -3419,7 +3415,7 @@
       "label": "Snapshot"
     },
     {
-      "slug": "snark",
+      "slug": "zk-snark",
       "label": "SNARK"
     },
     {
@@ -3495,7 +3491,7 @@
       "label": "SRT"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -3823,7 +3819,7 @@
       "label": "Vector Commitment"
     },
     {
-      "slug": "vector-databases",
+      "slug": "vector-database",
       "label": "Vector Databases"
     },
     {
@@ -3855,7 +3851,7 @@
       "label": "Virbela"
     },
     {
-      "slug": "virtual-assistants",
+      "slug": "virtual-assistant",
       "label": "Virtual Assistants"
     },
     {
@@ -3927,7 +3923,7 @@
       "label": "Volumetric Video"
     },
     {
-      "slug": "volumetric-video-conferencing",
+      "slug": "tele-053-volumetric-video-conferencing",
       "label": "Volumetric Video Conferencing"
     },
     {
@@ -3935,7 +3931,7 @@
       "label": "VP8"
     },
     {
-      "slug": "vp9",
+      "slug": "vp9-codec",
       "label": "VP9"
     },
     {
@@ -3943,7 +3939,7 @@
       "label": "VR"
     },
     {
-      "slug": "vr-headset",
+      "slug": "virtual-reality",
       "label": "VR Headset"
     },
     {
@@ -3983,7 +3979,7 @@
       "label": "W3C Verifiable Credentials"
     },
     {
-      "slug": "watermarking",
+      "slug": "watermarking-service",
       "label": "Watermarking"
     },
     {
@@ -4127,7 +4123,7 @@
       "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "51-attack",
+      "slug": "51-percent-attack",
       "label": "51% Attack"
     },
     {
@@ -4171,7 +4167,7 @@
       "label": "Bitcoin"
     },
     {
-      "slug": "blender",
+      "slug": "blender-3d-creation-suite",
       "label": "Blender"
     },
     {
@@ -4231,11 +4227,7 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "decentralised-autonomous-organisation",
-      "label": "DAO"
-    },
-    {
-      "slug": "decentralized-storage",
+      "slug": "decentralised-storage",
       "label": "Decentralized Storage"
     },
     {
@@ -4247,11 +4239,7 @@
       "label": "Delegated Proof of Stake"
     },
     {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
-    },
-    {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
@@ -4293,10 +4281,6 @@
     {
       "slug": "gas-limit",
       "label": "Gas Limit"
-    },
-    {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
     },
     {
       "slug": "governance",
@@ -4347,7 +4331,7 @@
       "label": "Interoperability"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {
@@ -4403,10 +4387,6 @@
       "label": "Mining"
     },
     {
-      "slug": "mixed-reality",
-      "label": "Mixed Reality"
-    },
-    {
       "slug": "motion-capture",
       "label": "Motion Capture"
     },
@@ -4431,7 +4411,7 @@
       "label": "Nonce"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
@@ -4543,20 +4523,12 @@
       "label": "Solana"
     },
     {
-      "slug": "spatial-anchors",
-      "label": "Spatial Anchors"
-    },
-    {
       "slug": "spatial-audio",
       "label": "Spatial Audio"
     },
     {
       "slug": "spatial-computing",
       "label": "Spatial Computing"
-    },
-    {
-      "slug": "stablecoin",
-      "label": "Stablecoin"
     },
     {
       "slug": "state-channel",
@@ -4579,11 +4551,7 @@
       "label": "Teleoperation"
     },
     {
-      "slug": "telepresence",
-      "label": "Telepresence"
-    },
-    {
-      "slug": "templates",
+      "slug": "reusable-content-template-scaffolds",
       "label": "Templates"
     },
     {
@@ -4611,12 +4579,8 @@
       "label": "Unreal Engine"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
-    },
-    {
-      "slug": "virtual-reality",
-      "label": "Virtual Reality"
     },
     {
       "slug": "volumetric-capture",
@@ -4637,10 +4601,6 @@
     {
       "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proof"
-    },
-    {
-      "slug": "zk-snark",
-      "label": "zk-SNARKs"
     }
   ],
   "backlinks": [],

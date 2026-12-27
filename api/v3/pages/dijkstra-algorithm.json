@@ -578,7 +578,7 @@
       "label": "Graph Theory"
     },
     {
-      "slug": "network-routing",
+      "slug": "routing",
       "label": "Network Routing"
     },
     {
@@ -594,16 +594,12 @@
       "label": "Priority Queue"
     },
     {
-      "slug": "rb-1016-path-planning",
+      "slug": "path-planning",
       "label": "RB-1016-path-planning"
     },
     {
-      "slug": "rb-1017-rrt-algorithm",
+      "slug": "rrt-algorithm",
       "label": "RB-1017-rrt-algorithm"
-    },
-    {
-      "slug": "shortest-path",
-      "label": "Shortest Path"
     },
     {
       "slug": "weighted-graph",
@@ -620,10 +616,6 @@
     {
       "slug": "navigation",
       "label": "Navigation"
-    },
-    {
-      "slug": "path-planning",
-      "label": "Path Planning"
     },
     {
       "slug": "robotics",

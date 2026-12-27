@@ -846,7 +846,7 @@
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "conditional-image-synthesis",
+      "slug": "conditional-image-generation",
       "label": "Conditional Image Synthesis"
     },
     {
@@ -854,7 +854,7 @@
       "label": "ControlNet"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -1102,7 +1102,7 @@
       "label": "SynthID"
     },
     {
-      "slug": "synthetic-dataset-generation",
+      "slug": "synthetic-data-generation",
       "label": "Synthetic Dataset Generation"
     },
     {
@@ -1142,7 +1142,7 @@
       "label": "U-Net"
     },
     {
-      "slug": "uk-online-safety-act-2023",
+      "slug": "online-safety-act-2023",
       "label": "UK Online Safety Act 2023"
     },
     {
@@ -1222,11 +1222,11 @@
       "label": "Deepfakes and fraudulent content"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -1238,7 +1238,7 @@
       "label": "IP-Adapter"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

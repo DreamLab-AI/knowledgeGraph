@@ -526,7 +526,7 @@
       "label": "Contact Limits"
     },
     {
-      "slug": "force-limiting",
+      "slug": "rb-0094-power-and-force-limiting",
       "label": "Force Limiting"
     },
     {
@@ -550,11 +550,11 @@
       "label": "Operational Modes"
     },
     {
-      "slug": "rb-1004-adaptive-control",
+      "slug": "adaptive-control",
       "label": "RB-1004-adaptive-control"
     },
     {
-      "slug": "rb-1012-trust-in-automation",
+      "slug": "trust-in-automation",
       "label": "RB-1012-trust-in-automation"
     },
     {
@@ -574,7 +574,7 @@
       "label": "Safety Standards"
     },
     {
-      "slug": "speed-monitoring",
+      "slug": "rb-0105-speed-and-separation-monitoring",
       "label": "Speed Monitoring"
     },
     {

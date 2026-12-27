@@ -541,7 +541,7 @@
   },
   "wikilinks": [
     {
-      "slug": "conformance-testing",
+      "slug": "standards-conformance-testing",
       "label": "Conformance Testing"
     },
     {
@@ -589,11 +589,11 @@
       "label": "metaverse"
     },
     {
-      "slug": "technical-standards",
+      "slug": "technical-standard",
       "label": "Technical Standards"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

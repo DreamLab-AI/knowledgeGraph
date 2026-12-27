@@ -810,7 +810,7 @@
   },
   "wikilinks": [
     {
-      "slug": "a-search",
+      "slug": "search-algorithm",
       "label": "A* Search"
     },
     {
@@ -846,10 +846,6 @@
       "label": "Behaviour Tree"
     },
     {
-      "slug": "behaviour-trees",
-      "label": "Behaviour Trees"
-    },
-    {
       "slug": "believable-npc-behaviour",
       "label": "Believable NPC Behaviour"
     },
@@ -866,7 +862,7 @@
       "label": "Computational Creativity"
     },
     {
-      "slug": "content-authoring-pipeline",
+      "slug": "content-creation-pipeline",
       "label": "Content Authoring Pipeline"
     },
     {
@@ -878,7 +874,7 @@
       "label": "CryEngine"
     },
     {
-      "slug": "domain-randomization",
+      "slug": "domain-randomisation",
       "label": "Domain Randomization"
     },
     {
@@ -886,7 +882,7 @@
       "label": "DreamerV3"
     },
     {
-      "slug": "dynamic-difficulty-adjustment",
+      "slug": "difficulty-adjustment",
       "label": "Dynamic Difficulty Adjustment"
     },
     {
@@ -930,7 +926,7 @@
       "label": "GameMaker"
     },
     {
-      "slug": "game-playing-agents",
+      "slug": "ai-game-agent",
       "label": "Game-Playing Agents"
     },
     {
@@ -966,7 +962,7 @@
       "label": "HumanComputerInteractionDomain"
     },
     {
-      "slug": "ieee-conference-on-games",
+      "slug": "ieee-cig",
       "label": "IEEE Conference on Games"
     },
     {
@@ -1010,7 +1006,7 @@
       "label": "Navigation Mesh"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1018,7 +1014,7 @@
       "label": "NPC Dialogue System"
     },
     {
-      "slug": "nvidia-ace",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA ACE"
     },
     {
@@ -1058,7 +1054,7 @@
       "label": "Procedural Replayability"
     },
     {
-      "slug": "proximal-policy-optimization",
+      "slug": "proximal-policy-optimisation",
       "label": "Proximal Policy Optimization"
     },
     {
@@ -1082,7 +1078,7 @@
       "label": "Roblox"
     },
     {
-      "slug": "rule-based-expert-systems",
+      "slug": "expert-systems",
       "label": "Rule-Based Expert Systems"
     },
     {
@@ -1166,7 +1162,7 @@
       "label": "Imitation Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1174,7 +1170,7 @@
       "label": "Monte Carlo Tree Search"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -1184,10 +1180,6 @@
     {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
-    },
-    {
-      "slug": "search-algorithms",
-      "label": "Search Algorithms"
     },
     {
       "slug": "unreal-engine",

@@ -752,7 +752,7 @@
       "label": "Automotive Manufacturing"
     },
     {
-      "slug": "autonomous-mobile-robot",
+      "slug": "autonomous-mobile-robots",
       "label": "Autonomous Mobile Robot"
     },
     {
@@ -784,7 +784,7 @@
       "label": "Electronics Assembly"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -868,7 +868,7 @@
       "label": "Mass Customisation"
     },
     {
-      "slug": "mqtt-protocol",
+      "slug": "mqtt",
       "label": "MQTT Protocol"
     },
     {

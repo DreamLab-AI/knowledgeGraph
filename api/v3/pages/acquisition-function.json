@@ -486,7 +486,7 @@
       "label": "Hyperparameter"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -540,10 +540,6 @@
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
-    },
-    {
-      "slug": "machine-learning",
-      "label": "Machine Learning"
     },
     {
       "slug": "grid-search",

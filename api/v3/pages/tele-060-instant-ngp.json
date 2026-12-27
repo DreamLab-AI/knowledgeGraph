@@ -358,7 +358,7 @@
   },
   "wikilinks": [
     {
-      "slug": "neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "Neural Radiance Fields"
     },
     {
@@ -368,10 +368,6 @@
     {
       "slug": "novel-view-synthesis",
       "label": "Novel View Synthesis"
-    },
-    {
-      "slug": "neural-radiance-field",
-      "label": "Neural Radiance Field"
     },
     {
       "slug": "neural-rendering",

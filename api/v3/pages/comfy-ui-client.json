@@ -1015,7 +1015,7 @@
       "label": "CLIP Text Encoder"
     },
     {
-      "slug": "comfy-org",
+      "slug": "comfy-org-github-organisation",
       "label": "Comfy-Org"
     },
     {
@@ -1191,15 +1191,11 @@
       "label": "Model Library Browser"
     },
     {
-      "slug": "node-based-interface",
+      "slug": "node-graph-visual-programming-interface",
       "label": "Node Based Interface"
     },
     {
-      "slug": "node-graph",
-      "label": "Node Graph"
-    },
-    {
-      "slug": "node-graph-editor",
+      "slug": "node-based-editor",
       "label": "Node Graph Editor"
     },
     {
@@ -1249,10 +1245,6 @@
     {
       "slug": "rest-api",
       "label": "REST API"
-    },
-    {
-      "slug": "rest-api-pattern",
-      "label": "REST API Pattern"
     },
     {
       "slug": "rombach-et-al-2022-latent-diffusion-models",
@@ -1403,7 +1395,7 @@
       "label": "JSON"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

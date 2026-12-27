@@ -476,39 +476,39 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0013-smart-contracts",
+      "slug": "smart-contract",
       "label": "BC-0013-smart-contracts"
     },
     {
-      "slug": "bc-0029-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0029-permissioned-blockchain"
     },
     {
-      "slug": "bc-0044-supply-chain-management",
+      "slug": "supply-chain-management",
       "label": "BC-0044-supply-chain-management"
     },
     {
-      "slug": "bc-0067-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0067-hyperledger-fabric"
     },
     {
-      "slug": "bc-0214-environmental-sustainability",
+      "slug": "environmental-sustainability",
       "label": "BC-0214-environmental-sustainability"
     },
     {
-      "slug": "bc-0432-consortium-blockchain",
+      "slug": "consortium-blockchain",
       "label": "BC-0432-consortium-blockchain"
     },
     {
-      "slug": "bc-0434-blockchain-as-a-service",
+      "slug": "blockchain-as-a-service",
       "label": "BC-0434-blockchain-as-a-service"
     },
     {
-      "slug": "bc-0441-provenance-tracking",
+      "slug": "provenance-tracking",
       "label": "BC-0441-provenance-tracking"
     },
     {
-      "slug": "bc-0442-pharmaceutical-traceability",
+      "slug": "pharmaceutical-traceability",
       "label": "BC-0442-pharmaceutical-traceability"
     },
     {
@@ -586,14 +586,6 @@
     {
       "slug": "ethereum",
       "label": "Ethereum"
-    },
-    {
-      "slug": "hyperledger-fabric",
-      "label": "Hyperledger Fabric"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     }
   ],
   "backlinks": [],

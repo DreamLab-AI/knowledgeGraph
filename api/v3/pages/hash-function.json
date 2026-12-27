@@ -947,7 +947,7 @@
       "label": "Commitment Scheme"
     },
     {
-      "slug": "complexity-theory",
+      "slug": "computational-complexity-theory",
       "label": "Complexity Theory"
     },
     {
@@ -1071,7 +1071,7 @@
       "label": "ISO/IEC 10118-3"
     },
     {
-      "slug": "key-derivation",
+      "slug": "key-derivation-function",
       "label": "Key Derivation"
     },
     {
@@ -1223,7 +1223,7 @@
       "label": "Wide-Pipe Construction"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

@@ -614,7 +614,7 @@
   },
   "wikilinks": [
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning"
     },
     {
@@ -678,7 +678,7 @@
       "label": "Model Monitoring"
     },
     {
-      "slug": "graph-neural-networks",
+      "slug": "graph-neural-network",
       "label": "Graph Neural Network"
     },
     {
@@ -738,7 +738,7 @@
       "label": "Precision-Recall Curve"
     },
     {
-      "slug": "shap-values",
+      "slug": "shap",
       "label": "SHAP Values"
     },
     {

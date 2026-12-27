@@ -597,7 +597,7 @@
       "label": "Policy Synchronization"
     },
     {
-      "slug": "regulatory-compliance-framework",
+      "slug": "compliance-framework",
       "label": "Regulatory Compliance Framework"
     },
     {
@@ -625,7 +625,7 @@
       "label": "Unified Compliance Reporting"
     },
     {
-      "slug": "dora",
+      "slug": "do-ra",
       "label": "DORA"
     },
     {
@@ -641,7 +641,7 @@
       "label": "ISO/IEC 42001"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {

@@ -556,7 +556,7 @@
       "label": "Asset Portability"
     },
     {
-      "slug": "conformance-criteria",
+      "slug": "standards-conformance",
       "label": "Conformance Criteria"
     },
     {
@@ -648,7 +648,7 @@
       "label": "System Integration"
     },
     {
-      "slug": "technical-standards",
+      "slug": "technical-standard",
       "label": "Technical Standards"
     }
   ],

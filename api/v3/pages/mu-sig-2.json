@@ -793,16 +793,12 @@
   },
   "wikilinks": [
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
       "slug": "taproot",
       "label": "Taproot"
-    },
-    {
-      "slug": "schnorr-signature",
-      "label": "Schnorr Signature"
     },
     {
       "slug": "multisignature",

@@ -847,7 +847,7 @@
       "label": "Stochastic Block Model"
     },
     {
-      "slug": "graph-neural-networks",
+      "slug": "graph-neural-network",
       "label": "Graph Neural Networks"
     },
     {
@@ -855,11 +855,11 @@
       "label": "Matrix Factorisation"
     },
     {
-      "slug": "random-walks",
+      "slug": "random-walk",
       "label": "Random Walks"
     },
     {
-      "slug": "recommendation-systems",
+      "slug": "recommendation-system",
       "label": "Recommendation Systems"
     },
     {
@@ -887,7 +887,7 @@
       "label": "Network Topology"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

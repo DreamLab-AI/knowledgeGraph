@@ -869,11 +869,7 @@
       "label": "ISO 10218"
     },
     {
-      "slug": "iso-10218-industrial-robot-safety",
-      "label": "ISO 10218 Industrial Robot Safety"
-    },
-    {
-      "slug": "iso-21448-sotif",
+      "slug": "iso-21448",
       "label": "ISO 21448 SOTIF"
     },
     {
@@ -969,7 +965,7 @@
       "label": "Point Cloud Processing"
     },
     {
-      "slug": "radar-sensing",
+      "slug": "radar",
       "label": "Radar Sensing"
     },
     {
@@ -977,7 +973,7 @@
       "label": "Range Sensing"
     },
     {
-      "slug": "ros-sensor-msgs",
+      "slug": "robot-operating-system",
       "label": "ROS sensor_msgs"
     },
     {

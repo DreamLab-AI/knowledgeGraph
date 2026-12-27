@@ -261,7 +261,7 @@
       "label": "KnoWhere"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -313,7 +313,7 @@
       "label": "Image Classification"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {
@@ -345,7 +345,7 @@
       "label": "Stable Diffusion"
     },
     {
-      "slug": "vision-pro",
+      "slug": "apple-vision-pro",
       "label": "Vision Pro"
     }
   ],

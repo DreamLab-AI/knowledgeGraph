@@ -785,7 +785,7 @@
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -805,7 +805,7 @@
       "label": "Transformer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -877,11 +877,11 @@
       "label": "Image Processing"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {
@@ -959,10 +959,6 @@
     {
       "slug": "gan-virtual-landscape-art",
       "label": "GAN Virtual Landscape Art"
-    },
-    {
-      "slug": "generative-adversarial-network",
-      "label": "GAN"
     },
     {
       "slug": "u-net",

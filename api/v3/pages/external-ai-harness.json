@@ -984,7 +984,7 @@
       "label": "Inference"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1060,7 +1060,7 @@
       "label": "Human Oversight"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -1088,7 +1088,7 @@
       "label": "AI Infrastructure"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

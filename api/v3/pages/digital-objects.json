@@ -760,7 +760,7 @@
   },
   "wikilinks": [
     {
-      "slug": "ark",
+      "slug": "ark-protocol",
       "label": "ARK"
     },
     {
@@ -844,7 +844,7 @@
       "label": "Digital Objects (Spatial)"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -1132,7 +1132,7 @@
       "label": "URN"
     },
     {
-      "slug": "usd-scene-description",
+      "slug": "universal-scene-description",
       "label": "USD Scene Description"
     },
     {
@@ -1178,10 +1178,6 @@
     {
       "slug": "digital-ownership",
       "label": "Digital Ownership"
-    },
-    {
-      "slug": "digital-twin",
-      "label": "Digital Twin"
     },
     {
       "slug": "infrastructure",

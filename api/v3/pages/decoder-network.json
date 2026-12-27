@@ -576,7 +576,7 @@
       "label": "Transposed Convolution"
     },
     {
-      "slug": "skip-connection",
+      "slug": "residual-connection",
       "label": "Skip Connection"
     },
     {
@@ -620,7 +620,7 @@
       "label": "Video Generation"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder-Decoder Architecture"
     },
     {

@@ -901,7 +901,7 @@
       "label": "Model Assurance"
     },
     {
-      "slug": "model-cards",
+      "slug": "model-card",
       "label": "Model Cards"
     },
     {
@@ -929,7 +929,7 @@
       "label": "Oracle Risk"
     },
     {
-      "slug": "owasp-llm-top-10",
+      "slug": "owasp-llm-top-10-2025",
       "label": "OWASP LLM Top 10"
     },
     {
@@ -1005,7 +1005,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1041,7 +1041,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

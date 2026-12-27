@@ -941,7 +941,7 @@
       "label": "AnimateAnyone"
     },
     {
-      "slug": "comfyui",
+      "slug": "comfy-ui",
       "label": "ComfyUI"
     },
     {
@@ -1005,7 +1005,7 @@
       "label": "Edge Detection"
     },
     {
-      "slug": "smpl",
+      "slug": "smpl-body-model",
       "label": "SMPL"
     },
     {

@@ -876,7 +876,7 @@
       "label": "Determinism"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -964,7 +964,7 @@
       "label": "Regular Expression"
     },
     {
-      "slug": "replicated-state-machine",
+      "slug": "state-machine-replication",
       "label": "Replicated State Machine"
     },
     {
@@ -1008,7 +1008,7 @@
       "label": "Tape"
     },
     {
-      "slug": "transition-function",
+      "slug": "state-transition-function",
       "label": "Transition Function"
     },
     {

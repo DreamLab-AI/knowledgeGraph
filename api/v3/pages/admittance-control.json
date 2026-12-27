@@ -893,7 +893,7 @@
       "label": "Dynamic Modeling"
     },
     {
-      "slug": "force-limited-operation",
+      "slug": "rb-0094-power-and-force-limiting",
       "label": "Force-Limited Operation"
     },
     {
@@ -937,7 +937,7 @@
       "label": "NASA Robotics Systems Technology Branch"
     },
     {
-      "slug": "parameter-tuning",
+      "slug": "hyperparameter-tuning",
       "label": "Parameter Tuning"
     },
     {
@@ -945,7 +945,7 @@
       "label": "Position-Controlled Robot"
     },
     {
-      "slug": "position-controller",
+      "slug": "position-control",
       "label": "Position Controller"
     },
     {

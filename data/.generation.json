@@ -1,22 +1,26 @@
 {
   "built_by": {
     "name": "ontomark-compile",
-    "version": "0.16.0"
+    "version": "0.17.2"
   },
-  "id": "visionGraph@11601c0a7ba9036966cf1abdc594678bec9e5d6b",
-  "commit": "11601c0a7ba9036966cf1abdc594678bec9e5d6b",
+  "id": "visionGraph@cbb486f97fb1215db36dd3339651a61c97a5ab6e",
+  "commit": "cbb486f97fb1215db36dd3339651a61c97a5ab6e",
   "dirty": false,
-  "content_digest": "075c069e2c0515bfc75759fc4a269f9b66081c059de5b88211187bf671836eba",
-  "ontology_digest": "sha256-12-d847be7aff21",
-  "generated_at": "2026-12-27T15:07:53.670717+00:00",
+  "content_digest": "72355d98c97c2241c3d02314e9dc7700aa4abe945a5aed2932b523dbff0421f5",
+  "ontology_digest": "sha256-12-00b18656cd51",
+  "generated_at": "2026-12-27T18:18:52.258590+00:00",
   "class_count": 9900,
   "page_count": 9900,
   "vocabulary_version": 3,
+  "allow_list": {
+    "entries": 57,
+    "sha256": "a6f4f125364004d5bccd150bd6be02163488a9bf5b092a329c93cba6970b60b7"
+  },
   "artifacts": [
     {
       "name": "ontology.ttl",
-      "sha256": "65a543745c67d534dc3b16936ecca3d3505d110022f85fa7c312a42e1de19dca",
-      "bytes": 22557355
+      "sha256": "8cddbf03b96687c52c4f330cba28e26c24882082544855a9c9a244e90f187921",
+      "bytes": 22557759
     },
     {
       "name": "history.ttl",
@@ -25,17 +29,17 @@
     },
     {
       "name": "ontology-inferred.ttl",
-      "sha256": "a6354d42db4c6eecaade4bb3358d47a8008c8734256d0cdc9bc79c1b4aba88ea",
+      "sha256": "a87fe317df79e6002f8a891b89411d4abdef7a2ac1d06236acc9ff41aaaa4193",
       "bytes": 4456394
     },
     {
       "name": "scaffold-index.json",
-      "sha256": "4fe25af319fc2a2a1ee955facd5630df7b0c9b1f057443d953cbea48e1092dc4",
+      "sha256": "d17c0a0d5a9ed20d17f2f2165840cc81aad0537df61396c8768ebec2589727bb",
       "bytes": 13435389
     },
     {
       "name": "prose-index.json",
-      "sha256": "daca7f9f3ac3200a42b90a56383673f2d040def8925340a52ab0b80ad33bf61e",
+      "sha256": "ee46b1866c93ac72df89920fa2807b2cebdba15e05f0a50a559774c7ac90c62c",
       "bytes": 4186389
     },
     {
@@ -45,8 +49,8 @@
     },
     {
       "name": "graph/overview.json",
-      "sha256": "1c7d9a1febb171e9a76f1d38148dd0a6831e69bcd1b8b68bf6163c33ac3d37ff",
-      "bytes": 56225
+      "sha256": "32c9db1053e1d63e12f8f0c80fe39080d60429340ea9a57a3ae74ad7c470e1f5",
+      "bytes": 56227
     },
     {
       "name": "graph/full.bin",

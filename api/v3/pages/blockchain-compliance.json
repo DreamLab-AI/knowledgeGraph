@@ -537,7 +537,7 @@
       "label": "CTF (Counter-Terrorist Financing)"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -553,7 +553,7 @@
       "label": "GDPR (General Data Protection Regulation)"
     },
     {
-      "slug": "genius-act-2025",
+      "slug": "genius-act",
       "label": "GENIUS Act (2025)"
     },
     {
@@ -563,10 +563,6 @@
     {
       "slug": "know-your-customer",
       "label": "Know Your Customer"
-    },
-    {
-      "slug": "kyc-know-your-customer",
-      "label": "KYC (Know Your Customer)"
     },
     {
       "slug": "mi-ca-markets-in-crypto-assets",

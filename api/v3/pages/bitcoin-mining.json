@@ -1191,10 +1191,6 @@
       "label": "Bitcoin Core"
     },
     {
-      "slug": "bitcoin-core-reference-implementation",
-      "label": "Bitcoin Core Reference Implementation"
-    },
-    {
       "slug": "bitcoin-energy-consumption-index",
       "label": "Bitcoin Energy Consumption Index"
     },
@@ -1503,7 +1499,7 @@
       "label": "Demand Response Services"
     },
     {
-      "slug": "difficulty-adjustment-algorithm",
+      "slug": "difficulty-adjustment",
       "label": "Difficulty Adjustment Algorithm"
     },
     {
@@ -1875,7 +1871,7 @@
       "label": "merge mining"
     },
     {
-      "slug": "merkle-root-construction",
+      "slug": "merkle-root",
       "label": "Merkle Root Construction"
     },
     {
@@ -2127,10 +2123,6 @@
       "label": "Stratum V2"
     },
     {
-      "slug": "stratum-v2-specification",
-      "label": "Stratum V2 Specification"
-    },
-    {
       "slug": "stronghold-digital",
       "label": "Stronghold Digital"
     },
@@ -2147,7 +2139,7 @@
       "label": "Texas"
     },
     {
-      "slug": "transaction-fees",
+      "slug": "transaction-fee",
       "label": "transaction fees"
     },
     {
@@ -2247,10 +2239,6 @@
       "label": "Consensus Mechanism"
     },
     {
-      "slug": "difficulty-adjustment",
-      "label": "difficulty adjustment"
-    },
-    {
       "slug": "difficulty-target",
       "label": "difficulty target"
     },
@@ -2283,10 +2271,6 @@
       "label": "mempool"
     },
     {
-      "slug": "merkle-root",
-      "label": "Merkle root"
-    },
-    {
       "slug": "merkle-tree",
       "label": "Merkle Tree"
     },
@@ -2315,7 +2299,7 @@
       "label": "nonce"
     },
     {
-      "slug": "nvidia",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA"
     },
     {

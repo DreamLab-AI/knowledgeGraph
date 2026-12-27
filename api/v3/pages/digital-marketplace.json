@@ -356,7 +356,7 @@
       "label": "NFT Trading"
     },
     {
-      "slug": "virtual-asset-exchange",
+      "slug": "virtual-asset-trading",
       "label": "Virtual Asset Exchange"
     },
     {
@@ -380,7 +380,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

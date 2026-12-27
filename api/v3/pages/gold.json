@@ -966,7 +966,7 @@
       "label": "Assay Certificate"
     },
     {
-      "slug": "bis-basel-iii-cre20",
+      "slug": "basel-iii",
       "label": "BIS Basel III CRE20"
     },
     {
@@ -1022,7 +1022,7 @@
       "label": "EconomicsDomain"
     },
     {
-      "slug": "erc-20-token-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Token Standard"
     },
     {
@@ -1138,7 +1138,7 @@
       "label": "Sovereign Reserve Policy"
     },
     {
-      "slug": "stellar-network",
+      "slug": "stellar",
       "label": "Stellar Network"
     },
     {
@@ -1166,7 +1166,7 @@
       "label": "AML KYC Compliance"
     },
     {
-      "slug": "asset-tokenization",
+      "slug": "asset-tokenisation",
       "label": "Asset Tokenization"
     },
     {

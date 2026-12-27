@@ -614,7 +614,7 @@
       "label": "Persistence Layer"
     },
     {
-      "slug": "pose-data",
+      "slug": "pose-estimation",
       "label": "Pose Data"
     },
     {

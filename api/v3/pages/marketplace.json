@@ -416,11 +416,11 @@
       "label": "Secure Transaction"
     },
     {
-      "slug": "transaction-engine",
+      "slug": "transaction-processing",
       "label": "Transaction Engine"
     },
     {
-      "slug": "value-exchange",
+      "slug": "value-transfer",
       "label": "Value Exchange"
     },
     {

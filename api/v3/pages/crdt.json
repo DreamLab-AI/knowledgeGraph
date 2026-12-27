@@ -925,7 +925,7 @@
       "label": "Causal Ordering"
     },
     {
-      "slug": "collaborative-ides",
+      "slug": "collaborative-systems-modality",
       "label": "Collaborative IDEs"
     },
     {
@@ -969,7 +969,7 @@
       "label": "Distributed Databases"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -993,7 +993,7 @@
       "label": "G-Set"
     },
     {
-      "slug": "hybrid-logical-clocks",
+      "slug": "vector-clock",
       "label": "Hybrid Logical Clocks"
     },
     {
@@ -1065,10 +1065,6 @@
       "label": "Multiplayer Collaboration Tools"
     },
     {
-      "slug": "offline-first-architecture",
-      "label": "Offline-first Architecture"
-    },
-    {
       "slug": "offline-first-collaboration",
       "label": "Offline-first Collaboration"
     },
@@ -1093,11 +1089,7 @@
       "label": "Order Theory"
     },
     {
-      "slug": "partition-tolerant-databases",
-      "label": "Partition-tolerant Databases"
-    },
-    {
-      "slug": "paxos-consensus",
+      "slug": "paxos",
       "label": "Paxos Consensus"
     },
     {
@@ -1127,14 +1119,6 @@
     {
       "slug": "riak",
       "label": "Riak"
-    },
-    {
-      "slug": "semilattice-merge-function",
-      "label": "Semilattice Merge Function"
-    },
-    {
-      "slug": "semilattice-ordering",
-      "label": "Semilattice Ordering"
     },
     {
       "slug": "shapiro-et-al-2011-so-cc",
@@ -1179,10 +1163,6 @@
     {
       "slug": "unique-replica-identifiers",
       "label": "Unique Replica Identifiers"
-    },
-    {
-      "slug": "vector-clocks",
-      "label": "Vector Clocks"
     },
     {
       "slug": "version-vector",

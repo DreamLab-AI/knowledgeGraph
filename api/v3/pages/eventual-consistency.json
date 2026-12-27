@@ -362,7 +362,7 @@
       "label": "Distributed Storage"
     },
     {
-      "slug": "vector-clocks",
+      "slug": "vector-clock",
       "label": "Vector Clocks"
     }
   ],

@@ -602,7 +602,7 @@
       "label": "Query Processing"
     },
     {
-      "slug": "transaction-management",
+      "slug": "transaction-manager",
       "label": "Transaction Management"
     },
     {
@@ -618,7 +618,7 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "graph-databases",
+      "slug": "graph-database",
       "label": "Graph Databases"
     },
     {
@@ -626,7 +626,7 @@
       "label": "Microservices"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

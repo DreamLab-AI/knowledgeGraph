@@ -725,7 +725,7 @@
       "label": "HardwareAbstractionLayer"
     },
     {
-      "slug": "hardware-agnostic-xr-development",
+      "slug": "hardware-platform-agnostic",
       "label": "Hardware-Agnostic XR Development"
     },
     {
@@ -777,7 +777,7 @@
       "label": "Unity OpenXR Plugin"
     },
     {
-      "slug": "vulkan-api",
+      "slug": "vulkan",
       "label": "Vulkan API"
     },
     {
@@ -789,11 +789,11 @@
       "label": "Windows Mixed Reality Runtime"
     },
     {
-      "slug": "xr-hardware-device",
+      "slug": "xr-hardware",
       "label": "XR Hardware Device"
     },
     {
-      "slug": "xr-runtime",
+      "slug": "xr-runtime-environment",
       "label": "XR Runtime"
     },
     {
@@ -887,10 +887,6 @@
     {
       "slug": "augmented-reality",
       "label": "Augmented Reality"
-    },
-    {
-      "slug": "open-standards",
-      "label": "Open Standards"
     }
   ],
   "backlinks": [

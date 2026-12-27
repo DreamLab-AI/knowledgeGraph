@@ -495,31 +495,31 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0001-blockchain",
+      "slug": "blockchain",
       "label": "BC-0001-blockchain"
     },
     {
-      "slug": "bc-0142-smart-contract",
+      "slug": "smart-contract",
       "label": "BC-0142-smart-contract"
     },
     {
-      "slug": "bc-0315-zero-knowledge-proof",
+      "slug": "zero-knowledge-proof",
       "label": "BC-0315-zero-knowledge-proof"
     },
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
-      "slug": "bc-0428-enterprise-blockchain-architecture",
+      "slug": "enterprise-blockchain",
       "label": "BC-0428-enterprise-blockchain-architecture"
     },
     {
-      "slug": "bc-0429-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0429-permissioned-blockchain"
     },
     {
-      "slug": "bc-0431-privacy-preserving-blockchain",
+      "slug": "privacy-preserving-blockchain",
       "label": "BC-0431-privacy-preserving-blockchain"
     },
     {
@@ -531,16 +531,8 @@
       "label": "InterledgerProtocol"
     },
     {
-      "slug": "blockchain",
-      "label": "BlockchainDomain"
-    },
-    {
       "slug": "consensus-protocol",
       "label": "ConsensusProtocol"
-    },
-    {
-      "slug": "hyperledger-fabric",
-      "label": "Hyperledger Fabric"
     },
     {
       "slug": "pbft",

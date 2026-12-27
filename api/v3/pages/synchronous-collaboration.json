@@ -400,7 +400,7 @@
       "label": "TC-0020-Asynchronous-Collaboration"
     },
     {
-      "slug": "tc-0040-communication-protocols",
+      "slug": "communication-protocol",
       "label": "TC-0040-Communication-Protocols"
     },
     {
@@ -408,19 +408,19 @@
       "label": "TC-0080-Team-Coordination"
     },
     {
-      "slug": "tele-028-horizon-workrooms",
+      "slug": "horizon-workrooms",
       "label": "TELE-028-horizon-workrooms"
     },
     {
-      "slug": "tele-100-ai-avatars",
+      "slug": "ai-avatars",
       "label": "TELE-100-ai-avatars"
     },
     {
-      "slug": "tele-105-real-time-language-translation",
+      "slug": "real-time-language-translation",
       "label": "TELE-105-real-time-language-translation"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {
@@ -428,7 +428,7 @@
       "label": "TELE-153-5g-telepresence"
     },
     {
-      "slug": "tele-251-smart-contract-coordination",
+      "slug": "smart-contract-coordination",
       "label": "TELE-251-smart-contract-coordination"
     },
     {
@@ -436,7 +436,7 @@
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
-      "slug": "tele-301-virtual-office-spaces",
+      "slug": "virtual-office-spaces",
       "label": "TELE-301-virtual-office-spaces"
     },
     {

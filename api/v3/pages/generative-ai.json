@@ -567,7 +567,7 @@
   },
   "wikilinks": [
     {
-      "slug": "ai-art",
+      "slug": "ai-art-generation",
       "label": "AI Art"
     },
     {
@@ -627,7 +627,7 @@
       "label": "Neural Network Training"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -687,16 +687,12 @@
       "label": "DataLayer"
     },
     {
-      "slug": "decentralized-storage",
+      "slug": "decentralised-storage",
       "label": "Decentralized Storage"
     },
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
     },
     {
       "slug": "google-deep-mind",
@@ -707,7 +703,7 @@
       "label": "Image Generation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -719,7 +715,7 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {
@@ -727,11 +723,7 @@
       "label": "Model Architecture"
     },
     {
-      "slug": "neural-network",
-      "label": "Neural Network"
-    },
-    {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

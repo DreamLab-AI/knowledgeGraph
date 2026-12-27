@@ -750,7 +750,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -814,7 +814,7 @@
       "label": "Intellectual Property"
     },
     {
-      "slug": "watermarking",
+      "slug": "watermarking-service",
       "label": "Watermarking"
     },
     {

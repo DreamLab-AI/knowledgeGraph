@@ -759,7 +759,7 @@
       "label": "Neural Radiance Field"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
     },
     {
@@ -863,7 +863,7 @@
       "label": "GPU Compute"
     },
     {
-      "slug": "latent-diffusion-model",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Model"
     },
     {
@@ -875,7 +875,7 @@
       "label": "Objaverse"
     },
     {
-      "slug": "instant-ngp",
+      "slug": "tele-060-instant-ngp",
       "label": "Instant-NGP"
     },
     {

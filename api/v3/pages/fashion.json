@@ -930,7 +930,7 @@
       "label": "Digital Fashion"
     },
     {
-      "slug": "eu-digital-product-passport",
+      "slug": "digital-product-passport",
       "label": "EU Digital Product Passport"
     },
     {
@@ -946,11 +946,11 @@
       "label": "GOTS Organic Textile Standard"
     },
     {
-      "slug": "gri-sustainability-standards",
+      "slug": "gri-standards",
       "label": "GRI Sustainability Standards"
     },
     {
-      "slug": "iso-14040-lca",
+      "slug": "iso-14040",
       "label": "ISO 14040 LCA"
     },
     {
@@ -990,11 +990,7 @@
       "label": "PresentationLayer"
     },
     {
-      "slug": "product-passport",
-      "label": "Product Passport"
-    },
-    {
-      "slug": "recommendation-systems",
+      "slug": "recommendation-system",
       "label": "Recommendation Systems"
     },
     {
@@ -1006,7 +1002,7 @@
       "label": "RetailTechnologyDomain"
     },
     {
-      "slug": "sa8000-labour-standard",
+      "slug": "sa8000",
       "label": "SA8000 Labour Standard"
     },
     {
@@ -1038,7 +1034,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "agentic-metaverse-for-global-creatives",
+      "slug": "decentralised-creative-metaverse-framework",
       "label": "Agentic Metaverse for Global Creatives"
     },
     {
@@ -1138,7 +1134,7 @@
       "label": "Digital Ownership"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

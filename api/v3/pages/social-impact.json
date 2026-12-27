@@ -367,7 +367,7 @@
       "label": "Education and AI"
     },
     {
-      "slug": "equity",
+      "slug": "digital-technology-access-equity",
       "label": "Equity"
     },
     {
@@ -375,15 +375,15 @@
       "label": "Generative AI"
     },
     {
-      "slug": "humans-avatars-character",
+      "slug": "digital-human-avatar-representation",
       "label": "Humans, Avatars , Character"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "meta-platforms",
+      "slug": "meta",
       "label": "Meta Platforms"
     },
     {
@@ -399,15 +399,15 @@
       "label": "Money"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

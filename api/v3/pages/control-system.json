@@ -497,7 +497,7 @@
       "label": "Adaptive Behaviour"
     },
     {
-      "slug": "communication-protocols",
+      "slug": "communication-protocol",
       "label": "Communication Protocols"
     },
     {
@@ -533,7 +533,7 @@
       "label": "Robotics Perception"
     },
     {
-      "slug": "robotic-systems",
+      "slug": "robotic-system",
       "label": "Robotic Systems"
     },
     {
@@ -553,16 +553,12 @@
       "label": "Task Execution"
     },
     {
-      "slug": "timing-synchronisation",
+      "slug": "time-synchronisation",
       "label": "Timing Synchronisation"
     },
     {
       "slug": "ai-agent",
       "label": "AI Agent"
-    },
-    {
-      "slug": "communication-protocol",
-      "label": "Communication Protocol"
     },
     {
       "slug": "control-algorithm",

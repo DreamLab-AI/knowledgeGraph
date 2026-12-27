@@ -878,7 +878,7 @@
       "label": "FairnessDomain"
     },
     {
-      "slug": "fairness-in-ai",
+      "slug": "fairness",
       "label": "Fairness in AI"
     },
     {
@@ -918,7 +918,7 @@
       "label": "Human Rater Pool"
     },
     {
-      "slug": "ico-guidance-on-ai",
+      "slug": "ico-ai-guidance",
       "label": "ICO Guidance on AI"
     },
     {
@@ -998,7 +998,7 @@
       "label": "NeurIPS"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -1050,7 +1050,7 @@
       "label": "Responsible AI Reporting"
     },
     {
-      "slug": "rlhf-pipeline",
+      "slug": "reinforcement-learning-from-human-feedback",
       "label": "RLHF Pipeline"
     },
     {
@@ -1142,7 +1142,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1186,15 +1186,11 @@
       "label": "Red Teaming"
     },
     {
-      "slug": "reinforcement-learning-from-human-feedback",
-      "label": "Reinforcement Learning from Human Feedback"
-    },
-    {
       "slug": "supervised-fine-tuning",
       "label": "Supervised Fine Tuning"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

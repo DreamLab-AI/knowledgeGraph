@@ -912,7 +912,7 @@
       "label": "Animation Pipeline"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -928,7 +928,7 @@
       "label": "Benchmark Dataset"
     },
     {
-      "slug": "body-model",
+      "slug": "smpl-body-model",
       "label": "Body Model"
     },
     {
@@ -980,7 +980,7 @@
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -1182,14 +1182,6 @@
     {
       "slug": "skeleton-graph",
       "label": "Skeleton Graph"
-    },
-    {
-      "slug": "smpl",
-      "label": "SMPL"
-    },
-    {
-      "slug": "smpl-body-model",
-      "label": "SMPL Body Model"
     },
     {
       "slug": "smpl-x",

@@ -982,7 +982,7 @@
       "label": "CUDA"
     },
     {
-      "slug": "diffusers-library",
+      "slug": "hugging-face-diffusers",
       "label": "Diffusers Library"
     },
     {
@@ -996,10 +996,6 @@
     {
       "slug": "gguf-format",
       "label": "GGUF Format"
-    },
-    {
-      "slug": "gguf-specification",
-      "label": "GGUF Specification"
     },
     {
       "slug": "gpu-infrastructure",
@@ -1070,7 +1066,7 @@
       "label": "Quantisation"
     },
     {
-      "slug": "research-reproducibility",
+      "slug": "reproducibility",
       "label": "Research Reproducibility"
     },
     {
@@ -1118,7 +1114,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1178,7 +1174,7 @@
       "label": "Flux.1"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1190,7 +1186,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1214,7 +1210,7 @@
       "label": "Multimodal AI"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "ollama"
     },
     {

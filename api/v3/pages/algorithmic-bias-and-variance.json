@@ -756,7 +756,7 @@
       "label": "Empirical Process Theory"
     },
     {
-      "slug": "ensemble-learning",
+      "slug": "ensemble-methods",
       "label": "Ensemble Learning"
     },
     {
@@ -768,7 +768,7 @@
       "label": "Expectation Operator"
     },
     {
-      "slug": "fairness-in-ai",
+      "slug": "fairness",
       "label": "Fairness in AI"
     },
     {
@@ -888,7 +888,7 @@
       "label": "Nanda et al 2023 Mechanistic Grokking"
     },
     {
-      "slug": "neural-scaling-laws",
+      "slug": "scaling-laws",
       "label": "Neural Scaling Laws"
     },
     {
@@ -968,7 +968,7 @@
       "label": "Tibshirani 1996 Lasso"
     },
     {
-      "slug": "training-distribution",
+      "slug": "training-data-distribution",
       "label": "Training Distribution"
     },
     {

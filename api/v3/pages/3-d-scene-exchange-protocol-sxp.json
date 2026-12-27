@@ -1022,7 +1022,7 @@
       "label": "Scene Composition"
     },
     {
-      "slug": "scene-hierarchy",
+      "slug": "scene-graph",
       "label": "Scene Hierarchy"
     },
     {
@@ -1082,7 +1082,7 @@
       "label": "Vertex Attribute"
     },
     {
-      "slug": "vulkan-api",
+      "slug": "vulkan",
       "label": "Vulkan API"
     },
     {

@@ -1083,7 +1083,7 @@
       "label": "Forward Rendering"
     },
     {
-      "slug": "fragment-shader",
+      "slug": "pixel-shader",
       "label": "Fragment Shader"
     },
     {
@@ -1199,7 +1199,7 @@
       "label": "Path Tracing"
     },
     {
-      "slug": "rasterisation",
+      "slug": "rasterization",
       "label": "Rasterisation"
     },
     {
@@ -1275,7 +1275,7 @@
       "label": "Vertex Buffer"
     },
     {
-      "slug": "video-game-development",
+      "slug": "game-development",
       "label": "Video Game Development"
     },
     {
@@ -1345,10 +1345,6 @@
     {
       "slug": "physically-based-rendering",
       "label": "Physically Based Rendering"
-    },
-    {
-      "slug": "pixel-shader",
-      "label": "Pixel Shader"
     },
     {
       "slug": "post-processing",

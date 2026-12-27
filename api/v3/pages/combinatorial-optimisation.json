@@ -664,7 +664,7 @@
       "label": "NP-Hardness"
     },
     {
-      "slug": "computational-complexity",
+      "slug": "computational-complexity-theory",
       "label": "Computational Complexity"
     },
     {
@@ -700,7 +700,7 @@
       "label": "Graph Colouring"
     },
     {
-      "slug": "scheduling",
+      "slug": "planning-and-scheduling",
       "label": "Scheduling"
     },
     {
@@ -742,10 +742,6 @@
     {
       "slug": "supply-chain",
       "label": "Supply Chain"
-    },
-    {
-      "slug": "planning-and-scheduling",
-      "label": "Planning and Scheduling"
     },
     {
       "slug": "hyperparameter-optimisation",

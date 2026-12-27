@@ -887,7 +887,7 @@
       "label": "Discrete Event Simulation"
     },
     {
-      "slug": "complex-systems-science",
+      "slug": "complexity-science",
       "label": "Complex Systems Science"
     },
     {
@@ -907,7 +907,7 @@
       "label": "Multi-Agent Reinforcement Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -939,7 +939,7 @@
       "label": "Feedback Loop"
     },
     {
-      "slug": "behavioural-modelling",
+      "slug": "behavioral-modeling",
       "label": "Behavioural Modelling"
     },
     {
@@ -1035,6 +1035,11 @@
     "unbound": 0
   },
   "sources": [
+    {
+      "id": "1",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/(SICI)1099-0526(199905/06)4:5%3C41::AID-CPLX9%3E3.0.CO;2-F"
+    },
     {
       "id": "2",
       "rel": "reference",

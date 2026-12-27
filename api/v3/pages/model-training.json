@@ -985,7 +985,7 @@
       "label": "Dettmers et al. 2024 QLoRA"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1069,11 +1069,11 @@
       "label": "Narayanan et al. 2021 Efficient Large-Scale LM Training 3D Parallelism"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
-      "slug": "numerical-computation",
+      "slug": "numerical-methods",
       "label": "Numerical Computation"
     },
     {
@@ -1097,7 +1097,7 @@
       "label": "Policy Optimisation"
     },
     {
-      "slug": "probabilistic-graphical-models",
+      "slug": "graphical-model",
       "label": "Probabilistic Graphical Models"
     },
     {
@@ -1113,7 +1113,7 @@
       "label": "Rajbhandari et al. 2020 ZeRO DeepSpeed"
     },
     {
-      "slug": "responsible-scaling-policies",
+      "slug": "responsible-scaling-policy",
       "label": "Responsible Scaling Policies"
     },
     {
@@ -1249,7 +1249,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "direct-preference-optimization",
+      "slug": "direct-preference-optimisation",
       "label": "Direct Preference Optimization"
     },
     {
@@ -1269,7 +1269,7 @@
       "label": "Benchmark Evaluation"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1289,7 +1289,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1313,7 +1313,7 @@
       "label": "Optimiser"
     },
     {
-      "slug": "pre-training",
+      "slug": "pretraining",
       "label": "Pre-training"
     },
     {

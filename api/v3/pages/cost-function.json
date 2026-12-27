@@ -759,7 +759,7 @@
       "label": "Stochastic Gradient Descent"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -815,10 +815,6 @@
       "label": "Focal Loss"
     },
     {
-      "slug": "contrastive-loss",
-      "label": "Contrastive Loss"
-    },
-    {
       "slug": "utility-function",
       "label": "Utility Function"
     },
@@ -855,7 +851,7 @@
       "label": "Penalty Term"
     },
     {
-      "slug": "softmax",
+      "slug": "softmax-function",
       "label": "Softmax"
     },
     {

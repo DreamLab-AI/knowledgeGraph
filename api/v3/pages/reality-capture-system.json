@@ -412,10 +412,6 @@
       "label": "Point Cloud Processing"
     },
     {
-      "slug": "point-cloud-processor",
-      "label": "Point Cloud Processor"
-    },
-    {
       "slug": "tracking-system",
       "label": "Tracking System"
     },

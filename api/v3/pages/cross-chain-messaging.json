@@ -641,7 +641,7 @@
       "label": "Blockchain Proof"
     },
     {
-      "slug": "cross-chain-function-calls",
+      "slug": "cross-chain-communication",
       "label": "Cross-Chain Function Calls"
     },
     {
@@ -649,7 +649,7 @@
       "label": "Decentralised Computation"
     },
     {
-      "slug": "handler-execution",
+      "slug": "code-execution",
       "label": "Handler Execution"
     },
     {

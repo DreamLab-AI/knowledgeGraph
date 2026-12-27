@@ -388,7 +388,7 @@
       "label": "Census Data"
     },
     {
-      "slug": "city-infrastructure-twin",
+      "slug": "digital-twin-infrastructure",
       "label": "City Infrastructure Twin"
     },
     {
@@ -400,7 +400,7 @@
       "label": "Economic Model"
     },
     {
-      "slug": "environmental-sensor-network",
+      "slug": "io-t-sensor-network",
       "label": "Environmental Sensor Network"
     },
     {
@@ -428,7 +428,7 @@
       "label": "Siemens Industrial Metaverse"
     },
     {
-      "slug": "smart-city-ecosystem",
+      "slug": "smart-city",
       "label": "Smart City Ecosystem"
     },
     {
@@ -474,10 +474,6 @@
     {
       "slug": "infrastructure",
       "label": "InfrastructureDomain"
-    },
-    {
-      "slug": "io-t-sensor-network",
-      "label": "IoT Sensor Network"
     },
     {
       "slug": "middleware-layer",

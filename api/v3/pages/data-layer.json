@@ -874,7 +874,7 @@
       "label": "Avail"
     },
     {
-      "slug": "backup-strategy",
+      "slug": "backup-and-recovery",
       "label": "Backup Strategy"
     },
     {
@@ -892,10 +892,6 @@
     {
       "slug": "celestia",
       "label": "Celestia"
-    },
-    {
-      "slug": "celestia-specifications",
-      "label": "Celestia Specifications"
     },
     {
       "slug": "cidr-architecture",
@@ -934,7 +930,7 @@
       "label": "Data Consistency"
     },
     {
-      "slug": "data-indexing",
+      "slug": "on-chain-data-indexing",
       "label": "Data Indexing"
     },
     {
@@ -994,7 +990,7 @@
       "label": "Hexagonal Architecture"
     },
     {
-      "slug": "horizontal-scaling",
+      "slug": "horizontal-scalability",
       "label": "Horizontal Scaling"
     },
     {
@@ -1094,7 +1090,7 @@
       "label": "Retrieval Augmented Generation"
     },
     {
-      "slug": "rollup-scaling",
+      "slug": "rollup",
       "label": "Rollup Scaling"
     },
     {

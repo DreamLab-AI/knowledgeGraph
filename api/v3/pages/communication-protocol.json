@@ -692,7 +692,7 @@
       "label": "CAN Bus"
     },
     {
-      "slug": "communication-systems",
+      "slug": "communication-infrastructure",
       "label": "Communication Systems"
     },
     {
@@ -704,7 +704,7 @@
       "label": "Cyber-Physical Security"
     },
     {
-      "slug": "data-serialisation",
+      "slug": "serialisation",
       "label": "Data Serialisation"
     },
     {
@@ -736,7 +736,7 @@
       "label": "Message Format"
     },
     {
-      "slug": "network-physical-layer",
+      "slug": "physical-layer",
       "label": "Network Physical Layer"
     },
     {
@@ -748,7 +748,7 @@
       "label": "PROFINET"
     },
     {
-      "slug": "remote-teleoperation",
+      "slug": "teleoperation",
       "label": "Remote Teleoperation"
     },
     {
@@ -760,15 +760,15 @@
       "label": "ROS 2"
     },
     {
-      "slug": "sensor-data-fusion",
+      "slug": "sensor-fusion",
       "label": "Sensor Data Fusion"
     },
     {
-      "slug": "swarm-coordination",
+      "slug": "swarm-control",
       "label": "Swarm Coordination"
     },
     {
-      "slug": "synchronisation-mechanism",
+      "slug": "synchronisation",
       "label": "Synchronisation Mechanism"
     },
     {

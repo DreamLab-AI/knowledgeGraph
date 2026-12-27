@@ -578,7 +578,7 @@
       "label": "Decentralised Trust"
     },
     {
-      "slug": "hardware-security-module-optional",
+      "slug": "hardware-security-module",
       "label": "Hardware Security Module (optional)"
     },
     {
@@ -626,7 +626,7 @@
       "label": "Solid Pod Storage"
     },
     {
-      "slug": "trustless-peer-communication",
+      "slug": "peer-to-peer-network",
       "label": "Trustless Peer Communication"
     },
     {

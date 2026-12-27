@@ -958,7 +958,7 @@
       "label": "Basel Committee on Banking Supervision"
     },
     {
-      "slug": "basel-iii-compliance",
+      "slug": "basel-iii",
       "label": "Basel III Compliance"
     },
     {
@@ -974,12 +974,8 @@
       "label": "Conduct Risk Management"
     },
     {
-      "slug": "consumer-duty",
+      "slug": "fca-consumer-duty",
       "label": "Consumer Duty"
-    },
-    {
-      "slug": "consumer-duty-compliance",
-      "label": "Consumer Duty Compliance"
     },
     {
       "slug": "continuous-controls-monitoring",
@@ -1118,7 +1114,7 @@
       "label": "Identity and Access Management"
     },
     {
-      "slug": "ieee-institute-of-electrical-and-electronics-engineers",
+      "slug": "ieee",
       "label": "IEEE (Institute of Electrical and Electronics Engineers)"
     },
     {
@@ -1314,7 +1310,7 @@
       "label": "Access Control"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1346,7 +1342,7 @@
       "label": "ESG Reporting"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

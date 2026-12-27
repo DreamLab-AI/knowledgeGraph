@@ -210,11 +210,11 @@
       "label": "Ethan Mollick"
     },
     {
-      "slug": "ieee-institute-of-electrical-and-electronics-engineers",
+      "slug": "ieee",
       "label": "IEEE (Institute of Electrical and Electronics Engineers)"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "optimization"
     },
     {
@@ -238,7 +238,7 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "artificial-superintelligence",
+      "slug": "superintelligence",
       "label": "Artificial Superintelligence"
     },
     {
@@ -270,7 +270,7 @@
       "label": "Energy and Power"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -282,7 +282,7 @@
       "label": "Hardware and Edge"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -294,11 +294,11 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

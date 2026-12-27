@@ -773,7 +773,7 @@
       "label": "Assistive Robotics"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -845,7 +845,7 @@
       "label": "Cognitive Science"
     },
     {
-      "slug": "common-sense-reasoning",
+      "slug": "commonsense-reasoning",
       "label": "Common Sense Reasoning"
     },
     {
@@ -905,7 +905,7 @@
       "label": "Flow Matching"
     },
     {
-      "slug": "foundation-models-for-robotics",
+      "slug": "foundation-model",
       "label": "Foundation Models for Robotics"
     },
     {
@@ -921,7 +921,7 @@
       "label": "Gibson 1979 Ecological Approach to Visual Perception"
     },
     {
-      "slug": "gofai",
+      "slug": "symbolic-ai",
       "label": "GOFAI"
     },
     {
@@ -957,7 +957,7 @@
       "label": "Industrial Manipulation"
     },
     {
-      "slug": "isaac-lab",
+      "slug": "nvidia-isaac-sim",
       "label": "Isaac Lab"
     },
     {
@@ -1105,7 +1105,7 @@
       "label": "Variational Inference"
     },
     {
-      "slug": "vision-language-action-model",
+      "slug": "vision-language-action-models",
       "label": "Vision-Language-Action Model"
     },
     {
@@ -1115,10 +1115,6 @@
     {
       "slug": "world-model",
       "label": "World Model"
-    },
-    {
-      "slug": "world-models",
-      "label": "World Models"
     },
     {
       "slug": "ai-companions",
@@ -1163,10 +1159,6 @@
     {
       "slug": "soft-robotics",
       "label": "Soft Robotics"
-    },
-    {
-      "slug": "symbolic-ai",
-      "label": "Symbolic AI"
     }
   ],
   "backlinks": [

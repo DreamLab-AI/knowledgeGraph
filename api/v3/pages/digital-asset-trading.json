@@ -422,11 +422,11 @@
       "label": "Market Making"
     },
     {
-      "slug": "order-matching",
+      "slug": "order-book",
       "label": "Order Matching"
     },
     {
-      "slug": "settlement-systems",
+      "slug": "settlement",
       "label": "Settlement Systems"
     },
     {

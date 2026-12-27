@@ -936,7 +936,7 @@
       "label": "Critical National Infrastructure"
     },
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitives"
     },
     {
@@ -1148,7 +1148,7 @@
       "label": "Threat Modelling"
     },
     {
-      "slug": "threshold-signatures",
+      "slug": "threshold-signature-scheme",
       "label": "Threshold Signatures"
     },
     {
@@ -1172,7 +1172,7 @@
       "label": "Vulnerability Scanning"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

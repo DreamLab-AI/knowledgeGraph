@@ -830,7 +830,7 @@
       "label": "EdDSA"
     },
     {
-      "slug": "electronic-commerce",
+      "slug": "e-commerce",
       "label": "Electronic Commerce"
     },
     {
@@ -894,7 +894,7 @@
       "label": "PAdES"
     },
     {
-      "slug": "pki-x-509",
+      "slug": "x-509-certificate",
       "label": "PKI X.509"
     },
     {
@@ -918,11 +918,11 @@
       "label": "RFC 3161 TSP"
     },
     {
-      "slug": "rsa-signatures",
+      "slug": "digital-signature",
       "label": "RSA Signatures"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1002,10 +1002,6 @@
       "label": "Digital Identity Wallet"
     },
     {
-      "slug": "digital-signature",
-      "label": "Digital Signature"
-    },
-    {
       "slug": "distributed-ledger",
       "label": "Distributed Ledger"
     },
@@ -1062,7 +1058,7 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

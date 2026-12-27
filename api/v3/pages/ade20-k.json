@@ -922,7 +922,7 @@
       "label": "Scene Understanding"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -966,7 +966,7 @@
       "label": "Human-in-the-Loop"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -974,7 +974,7 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "vision-transformers",
+      "slug": "vision-transformer",
       "label": "Vision Transformers"
     },
     {

@@ -761,7 +761,7 @@
       "label": "Access Logs"
     },
     {
-      "slug": "clock-synchronization",
+      "slug": "time-synchronisation",
       "label": "Clock Synchronization"
     },
     {
@@ -773,7 +773,7 @@
       "label": "ETSI GR ARF 010"
     },
     {
-      "slug": "event-logs",
+      "slug": "event-log",
       "label": "Event Logs"
     },
     {

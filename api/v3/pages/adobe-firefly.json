@@ -697,11 +697,11 @@
       "label": "AI Video Generation"
     },
     {
-      "slug": "content-credentials",
+      "slug": "c2-pa-content-credentials",
       "label": "Content Credentials"
     },
     {
-      "slug": "c2pa",
+      "slug": "c2-pa",
       "label": "C2PA"
     },
     {
@@ -709,7 +709,7 @@
       "label": "Digital Content Provenance Marking"
     },
     {
-      "slug": "stable-diffusion-image-model",
+      "slug": "stable-diffusion",
       "label": "Stable Diffusion"
     },
     {
@@ -781,7 +781,7 @@
       "label": "Fine-Tuning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

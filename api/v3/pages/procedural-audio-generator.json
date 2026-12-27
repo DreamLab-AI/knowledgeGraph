@@ -376,7 +376,7 @@
       "label": "Audio Rendering Pipeline"
     },
     {
-      "slug": "audio-synthesis-engine",
+      "slug": "audio-engine",
       "label": "Audio Synthesis Engine"
     },
     {

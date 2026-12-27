@@ -406,7 +406,7 @@
       "label": "Ambient Occlusion"
     },
     {
-      "slug": "brdf-function",
+      "slug": "bidirectional-reflectance-distribution-function",
       "label": "BRDF Function"
     },
     {
@@ -430,11 +430,11 @@
       "label": "Mood and Atmosphere"
     },
     {
-      "slug": "realistic-illumination",
+      "slug": "global-illumination",
       "label": "Realistic Illumination"
     },
     {
-      "slug": "shader-program",
+      "slug": "shader",
       "label": "Shader Program"
     },
     {
@@ -460,10 +460,6 @@
     {
       "slug": "ai-application",
       "label": "CreativeMediaDomain"
-    },
-    {
-      "slug": "global-illumination",
-      "label": "Global Illumination"
     },
     {
       "slug": "light-parameters",

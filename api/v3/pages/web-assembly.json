@@ -598,7 +598,7 @@
       "label": "AI Domain"
     },
     {
-      "slug": "binary-encoding-standard",
+      "slug": "binary-encoding",
       "label": "Binary Encoding Standard"
     },
     {
@@ -626,7 +626,7 @@
       "label": "Deterministic Replay"
     },
     {
-      "slug": "edge-computing-stack",
+      "slug": "edge-computing",
       "label": "Edge Computing Stack"
     },
     {
@@ -634,7 +634,7 @@
       "label": "Edge Inference"
     },
     {
-      "slug": "host-runtime",
+      "slug": "runtime-environment",
       "label": "Host Runtime"
     },
     {

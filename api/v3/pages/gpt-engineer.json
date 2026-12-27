@@ -1156,11 +1156,11 @@
       "label": "AgenticAIDomain"
     },
     {
-      "slug": "agentic-loop",
+      "slug": "agent-loop",
       "label": "Agentic Loop"
     },
     {
-      "slug": "ai-assisted-software-engineering",
+      "slug": "ai-augmented-software-engineering",
       "label": "AI-Assisted Software Engineering"
     },
     {
@@ -1248,7 +1248,7 @@
       "label": "ReAct Framework"
     },
     {
-      "slug": "react",
+      "slug": "re-act",
       "label": "React"
     },
     {
@@ -1372,11 +1372,11 @@
       "label": "Context Window"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1384,7 +1384,7 @@
       "label": "Prompt Engineering"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

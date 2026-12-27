@@ -498,12 +498,8 @@
       "label": "ComplianceLayer"
     },
     {
-      "slug": "conflict-free-minerals",
+      "slug": "conflict-mineral-tracking",
       "label": "Conflict-Free Minerals"
-    },
-    {
-      "slug": "conflict-minerals",
-      "label": "Conflict Minerals"
     },
     {
       "slug": "consumer-trust",
@@ -526,7 +522,7 @@
       "label": "Crane LeBaron Allain Behbahani 2019 Governance Gaps"
     },
     {
-      "slug": "csddd",
+      "slug": "corporate-sustainability-due-diligence-directive",
       "label": "CSDDD"
     },
     {
@@ -910,7 +906,7 @@
       "label": "Sustainable Procurement"
     },
     {
-      "slug": "third-party-audit",
+      "slug": "third-party-verification",
       "label": "Third-Party Audit"
     },
     {
@@ -974,7 +970,7 @@
       "label": "Xu 2020 Uyghurs for Sale ASPI"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

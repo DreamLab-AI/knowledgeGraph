@@ -806,7 +806,7 @@
       "label": "Mixed Precision Training"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -830,7 +830,7 @@
       "label": "Gradient Synchronisation"
     },
     {
-      "slug": "nvidia-nccl",
+      "slug": "nccl",
       "label": "NVIDIA NCCL"
     },
     {

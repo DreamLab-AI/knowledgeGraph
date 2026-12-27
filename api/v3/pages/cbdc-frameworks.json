@@ -982,7 +982,7 @@
       "label": "AML CFT Compliance Layer"
     },
     {
-      "slug": "aml-cft-framework",
+      "slug": "anti-money-laundering",
       "label": "AML CFT Framework"
     },
     {
@@ -1166,7 +1166,7 @@
       "label": "Fast Payment System"
     },
     {
-      "slug": "fatf-aml-cft-standards",
+      "slug": "fatf-recommendations",
       "label": "FATF AML CFT Standards"
     },
     {
@@ -1386,7 +1386,7 @@
       "label": "Wholesale CBDC Settlement"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -1442,15 +1442,11 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
       "slug": "stablecoin",
       "label": "Stablecoin"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     }
   ],

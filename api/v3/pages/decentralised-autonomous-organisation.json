@@ -459,7 +459,7 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0142-smart-contract",
+      "slug": "smart-contract",
       "label": "BC-0142-smart-contract"
     },
     {
@@ -467,15 +467,15 @@
       "label": "BC-0201-decentralization"
     },
     {
-      "slug": "bc-0462-on-chain-voting",
+      "slug": "on-chain-voting",
       "label": "BC-0462-on-chain-voting"
     },
     {
-      "slug": "bc-0463-governance-token",
+      "slug": "governance-token",
       "label": "BC-0463-governance-token"
     },
     {
-      "slug": "bc-0464-treasury-management",
+      "slug": "treasury-management",
       "label": "BC-0464-treasury-management"
     },
     {
@@ -493,10 +493,6 @@
     {
       "slug": "blockchain",
       "label": "BlockchainDomain"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     },
     {
       "slug": "virtual-economy",

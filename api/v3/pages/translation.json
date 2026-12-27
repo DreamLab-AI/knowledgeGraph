@@ -775,12 +775,8 @@
       "label": "BPE Vocabulary"
     },
     {
-      "slug": "comet-benchmark",
-      "label": "COMET Benchmark"
-    },
-    {
       "slug": "comet-metric",
-      "label": "COMET Metric"
+      "label": "COMET Benchmark"
     },
     {
       "slug": "computational-linguistics",
@@ -883,16 +879,12 @@
       "label": "Natural Language Understanding"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
-      "slug": "parallel-corpora",
-      "label": "Parallel Corpora"
-    },
-    {
       "slug": "parallel-corpus",
-      "label": "Parallel Corpus"
+      "label": "Parallel Corpora"
     },
     {
       "slug": "quality-estimation",
@@ -919,11 +911,11 @@
       "label": "Statistical Learning Theory"
     },
     {
-      "slug": "subword-segmentation",
+      "slug": "subword-tokenisation",
       "label": "Subword Segmentation"
     },
     {
-      "slug": "summarisation",
+      "slug": "text-summarisation",
       "label": "Summarisation"
     },
     {
@@ -983,7 +975,7 @@
       "label": "Knowledge Distillation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1011,7 +1003,7 @@
       "label": "Text-to-Speech"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

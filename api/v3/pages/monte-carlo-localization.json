@@ -582,7 +582,7 @@
   },
   "wikilinks": [
     {
-      "slug": "global-localization",
+      "slug": "localisation",
       "label": "Global Localization"
     },
     {
@@ -602,7 +602,7 @@
       "label": "Map"
     },
     {
-      "slug": "mobile-robots",
+      "slug": "mobile-robot",
       "label": "Mobile Robots"
     },
     {
@@ -630,7 +630,7 @@
       "label": "RB-1008-odometry"
     },
     {
-      "slug": "rb-1015-kalman-filter",
+      "slug": "kalman-filter",
       "label": "RB-1015-kalman-filter"
     },
     {
@@ -642,16 +642,8 @@
       "label": "Bayes Filter"
     },
     {
-      "slug": "localization",
-      "label": "Localization"
-    },
-    {
       "slug": "particle-filter",
       "label": "Particle Filter"
-    },
-    {
-      "slug": "rb-1013-localization",
-      "label": "RB-1013-localization"
     },
     {
       "slug": "robotics",

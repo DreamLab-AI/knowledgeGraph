@@ -943,7 +943,7 @@
       "label": "HumanComputerInteractionDomain"
     },
     {
-      "slug": "infrared-illumination",
+      "slug": "infrared-illuminator",
       "label": "Infrared Illumination"
     },
     {
@@ -951,7 +951,7 @@
       "label": "ISO 9241 Ergonomics of Human-System Interaction"
     },
     {
-      "slug": "keypoint-detector",
+      "slug": "keypoint-detection",
       "label": "Keypoint Detector"
     },
     {
@@ -1007,7 +1007,7 @@
       "label": "Robotic Surgery"
     },
     {
-      "slug": "robotic-teleoperation",
+      "slug": "teleoperation",
       "label": "Robotic Teleoperation"
     },
     {

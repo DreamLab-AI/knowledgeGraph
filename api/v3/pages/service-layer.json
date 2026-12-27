@@ -383,11 +383,11 @@
       "label": "Asset Service"
     },
     {
-      "slug": "data-models",
+      "slug": "data-model",
       "label": "Data Models"
     },
     {
-      "slug": "database-systems",
+      "slug": "database",
       "label": "Database Systems"
     },
     {

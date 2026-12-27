@@ -391,7 +391,7 @@
       "label": "Hazard Analysis"
     },
     {
-      "slug": "risk-assessment-ai-0079",
+      "slug": "risk-assessment",
       "label": "Risk Assessment (AI-0079)"
     },
     {
@@ -411,7 +411,7 @@
       "label": "Infrastructure"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -419,7 +419,7 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
@@ -427,7 +427,7 @@
       "label": "Safety and alignment"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {
@@ -439,7 +439,7 @@
       "label": "Trust and Safety"
     },
     {
-      "slug": "webid",
+      "slug": "web-id",
       "label": "webid"
     }
   ],

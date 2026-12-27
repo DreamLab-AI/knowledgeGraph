@@ -510,7 +510,7 @@
     {
       "id": "14",
       "rel": "reference",
-      "resource": "https://www.bis.org/publications?person[0]=36599"
+      "resource": "https://www.bis.org/publications?person%5B0%5D=36599"
     },
     {
       "id": "15",

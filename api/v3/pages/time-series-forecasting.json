@@ -859,7 +859,7 @@
       "label": "Covariates"
     },
     {
-      "slug": "cross-validation-strategy",
+      "slug": "cross-validation",
       "label": "Cross-Validation Strategy"
     },
     {
@@ -971,12 +971,8 @@
       "label": "Point Forecast"
     },
     {
-      "slug": "probabilistic-forecast",
-      "label": "Probabilistic Forecast"
-    },
-    {
       "slug": "probabilistic-forecasting",
-      "label": "Probabilistic Forecasting"
+      "label": "Probabilistic Forecast"
     },
     {
       "slug": "probability-theory",
@@ -991,7 +987,7 @@
       "label": "Reconciliation Step"
     },
     {
-      "slug": "regression-analysis",
+      "slug": "regression",
       "label": "Regression Analysis"
     },
     {
@@ -1015,7 +1011,7 @@
       "label": "Spatial Data Analysis"
     },
     {
-      "slug": "state-space-models",
+      "slug": "state-space-model",
       "label": "State Space Models"
     },
     {

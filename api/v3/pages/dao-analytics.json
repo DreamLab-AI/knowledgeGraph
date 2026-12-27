@@ -1156,7 +1156,7 @@
       "label": "Compound"
     },
     {
-      "slug": "compound-governor",
+      "slug": "compound-governor-bravo",
       "label": "Compound Governor"
     },
     {
@@ -1280,7 +1280,7 @@
       "label": "Grant Analytics"
     },
     {
-      "slug": "graph-databases",
+      "slug": "graph-database",
       "label": "Graph Databases"
     },
     {
@@ -1356,7 +1356,7 @@
       "label": "Optimism RPGF"
     },
     {
-      "slug": "oracle-price-feeds",
+      "slug": "price-oracle",
       "label": "Oracle Price Feeds"
     },
     {
@@ -1480,7 +1480,7 @@
       "label": "Voting Power Distribution"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

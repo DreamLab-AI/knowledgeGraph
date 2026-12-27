@@ -351,11 +351,11 @@
       "label": "achievesFinality"
     },
     {
-      "slug": "consensus-algorithms",
+      "slug": "consensus-algorithm",
       "label": "Consensus Algorithms"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "Consensus Mechanisms"
     },
     {

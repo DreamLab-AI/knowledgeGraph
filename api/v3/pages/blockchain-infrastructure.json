@@ -606,7 +606,7 @@
       "label": "Node"
     },
     {
-      "slug": "distributed-systems-infrastructure",
+      "slug": "distributed-system",
       "label": "Distributed Systems Infrastructure"
     },
     {
@@ -642,7 +642,7 @@
       "label": "Peer-to-Peer Network"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

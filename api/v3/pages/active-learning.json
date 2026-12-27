@@ -624,7 +624,7 @@
       "label": "Cohn et al. 1996 Improving Generalization with Active Learning"
     },
     {
-      "slug": "cost-effective-annotation",
+      "slug": "data-annotation",
       "label": "Cost-Effective Annotation"
     },
     {
@@ -652,7 +652,7 @@
       "label": "Expected Model Change"
     },
     {
-      "slug": "expert-knowledge-elicitation",
+      "slug": "expert-elicitation",
       "label": "Expert Knowledge Elicitation"
     },
     {
@@ -724,7 +724,7 @@
       "label": "Query Strategy"
     },
     {
-      "slug": "rapid-model-development",
+      "slug": "rapid-prototyping",
       "label": "Rapid Model Development"
     },
     {
@@ -756,7 +756,7 @@
       "label": "Statistical Learning Theory"
     },
     {
-      "slug": "stopping-criterion",
+      "slug": "early-stopping",
       "label": "Stopping Criterion"
     },
     {

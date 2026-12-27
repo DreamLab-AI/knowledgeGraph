@@ -643,7 +643,7 @@
       "label": "Component Assembly"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -675,7 +675,7 @@
       "label": "Pick and Place"
     },
     {
-      "slug": "prismatic-actuators",
+      "slug": "actuator",
       "label": "Prismatic Actuators"
     },
     {

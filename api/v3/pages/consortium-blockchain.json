@@ -1006,7 +1006,7 @@
       "label": "Castro Liskov 1999 PBFT"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -1054,7 +1054,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1090,7 +1090,7 @@
       "label": "EthTrust Security Levels v3"
     },
     {
-      "slug": "ethereum-mainnet",
+      "slug": "ethereum",
       "label": "Ethereum Mainnet"
     },
     {
@@ -1190,7 +1190,7 @@
       "label": "Legal Agreement"
     },
     {
-      "slug": "linux-foundation-decentralized-trust",
+      "slug": "lf-decentralized-trust",
       "label": "Linux Foundation Decentralized Trust"
     },
     {
@@ -1250,7 +1250,7 @@
       "label": "Permissionless Blockchain"
     },
     {
-      "slug": "project-agor",
+      "slug": "project-agora",
       "label": "Project Agor\u00e1"
     },
     {
@@ -1318,7 +1318,7 @@
       "label": "Tokenised Deposit"
     },
     {
-      "slug": "tokenised-real-world-asset",
+      "slug": "real-world-asset",
       "label": "Tokenised Real-World Asset"
     },
     {
@@ -1372,10 +1372,6 @@
     {
       "slug": "enterprise-blockchain",
       "label": "Enterprise Blockchain"
-    },
-    {
-      "slug": "ethereum",
-      "label": "Ethereum"
     },
     {
       "slug": "hyperledger-besu",
@@ -1446,7 +1442,7 @@
       "label": "Supply Chain Management"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {
@@ -1454,7 +1450,7 @@
       "label": "Validator Node"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

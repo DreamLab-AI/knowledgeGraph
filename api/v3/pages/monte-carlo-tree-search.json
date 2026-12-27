@@ -341,11 +341,11 @@
   },
   "wikilinks": [
     {
-      "slug": "game-playing-ai",
+      "slug": "game-ai",
       "label": "Game Playing AI"
     },
     {
-      "slug": "search-algorithms",
+      "slug": "search-algorithm",
       "label": "Search Algorithms"
     }
   ],

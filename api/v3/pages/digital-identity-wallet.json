@@ -1488,7 +1488,7 @@
       "label": "W3C Verifiable Credentials Data Model"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1500,7 +1500,7 @@
       "label": "BlockchainDomain"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -1536,7 +1536,7 @@
       "label": "Self-Sovereign Identity"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

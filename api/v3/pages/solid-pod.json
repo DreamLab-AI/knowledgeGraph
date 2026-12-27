@@ -502,10 +502,6 @@
       "label": "Access Control Policy"
     },
     {
-      "slug": "acp-access-control-policy",
-      "label": "ACP Access Control Policy"
-    },
-    {
       "slug": "agent-personalisation",
       "label": "Agent Personalisation"
     },
@@ -526,7 +522,7 @@
       "label": "Decentralised Identity"
     },
     {
-      "slug": "decentralised-web-stack",
+      "slug": "decentralised-web",
       "label": "Decentralised Web Stack"
     },
     {
@@ -546,7 +542,7 @@
       "label": "Inrupt Pod Spaces"
     },
     {
-      "slug": "interoperable-personal-data",
+      "slug": "personal-data-store",
       "label": "Interoperable Personal Data"
     },
     {
@@ -586,7 +582,7 @@
       "label": "Solid-OIDC"
     },
     {
-      "slug": "turtle-serialisation",
+      "slug": "turtle",
       "label": "Turtle Serialisation"
     },
     {
@@ -650,10 +646,6 @@
       "label": "NGM Domain"
     },
     {
-      "slug": "personal-data-store",
-      "label": "Personal Data Store"
-    },
-    {
       "slug": "telecollaboration",
       "label": "Telecollaboration Domain"
     },
@@ -662,7 +654,7 @@
       "label": "Verifiable Credential Surface"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

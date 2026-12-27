@@ -311,7 +311,7 @@
       "label": "Apollo Auto"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "Attention Mechanisms"
     },
     {
@@ -331,11 +331,11 @@
       "label": "Autonomous Mobility"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -447,7 +447,7 @@
       "label": "Environment Mapping"
     },
     {
-      "slug": "ethical-guidelines",
+      "slug": "ethical-framework",
       "label": "Ethical Guidelines"
     },
     {
@@ -471,7 +471,7 @@
       "label": "GM Ultra Cruise"
     },
     {
-      "slug": "hardware-in-the-loop",
+      "slug": "hardware-in-the-loop-testing",
       "label": "Hardware-in-the-Loop"
     },
     {
@@ -675,7 +675,7 @@
       "label": "Skydio"
     },
     {
-      "slug": "smart-cities",
+      "slug": "smart-city",
       "label": "Smart Cities"
     },
     {
@@ -723,7 +723,7 @@
       "label": "Virtual Testing"
     },
     {
-      "slug": "vision-transformers",
+      "slug": "vision-transformer",
       "label": "Vision Transformers"
     },
     {
@@ -775,7 +775,7 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -783,7 +783,7 @@
       "label": "Intelligent Virtual Entity"
     },
     {
-      "slug": "localization",
+      "slug": "localisation",
       "label": "Localization"
     },
     {

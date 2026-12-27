@@ -716,7 +716,7 @@
       "label": "ISO/IEC 23894"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -760,7 +760,7 @@
       "label": "High Risk AI System"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -792,7 +792,7 @@
       "label": "AI for Good"
     },
     {
-      "slug": "ai-liability-frameworks",
+      "slug": "ai-liability",
       "label": "AI Liability Frameworks"
     },
     {
@@ -808,7 +808,7 @@
       "label": "Algorithmic Auditing"
     },
     {
-      "slug": "algorithmic-impact-assessments",
+      "slug": "ai-impact-assessment",
       "label": "Algorithmic Impact Assessments"
     },
     {
@@ -864,7 +864,7 @@
       "label": "Capability Elicitation"
     },
     {
-      "slug": "capability-evaluations",
+      "slug": "capability-evaluation",
       "label": "Capability Evaluations"
     },
     {
@@ -988,10 +988,6 @@
       "label": "International Coordination"
     },
     {
-      "slug": "iso-iec-23894-2023",
-      "label": "ISO/IEC 23894:2023"
-    },
-    {
       "slug": "iso-iec-42001",
       "label": "ISO/IEC 42001"
     },
@@ -1080,7 +1076,7 @@
       "label": "Prompt Injection"
     },
     {
-      "slug": "public-awareness",
+      "slug": "knowledge-graph-publication-classifier",
       "label": "Public Awareness"
     },
     {
@@ -1088,7 +1084,7 @@
       "label": "PublicInterestTechnologyDomain"
     },
     {
-      "slug": "responsible-scaling-policies",
+      "slug": "responsible-scaling-policy",
       "label": "Responsible Scaling Policies"
     },
     {
@@ -1104,7 +1100,7 @@
       "label": "Risk-Based Regulation"
     },
     {
-      "slug": "risk-registers",
+      "slug": "risk-register",
       "label": "Risk Registers"
     },
     {
@@ -1176,7 +1172,7 @@
       "label": "Tiered Capability Thresholds"
     },
     {
-      "slug": "training-data-poisoning",
+      "slug": "data-poisoning",
       "label": "Training Data Poisoning"
     },
     {
@@ -1228,7 +1224,7 @@
       "label": "Deepfakes"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

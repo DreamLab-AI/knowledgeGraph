@@ -863,10 +863,6 @@
       "label": "BIP-340"
     },
     {
-      "slug": "bip-340-cryptography",
-      "label": "BIP-340 Cryptography"
-    },
-    {
       "slug": "bip-340-schnorr-keypair",
       "label": "BIP-340 Schnorr Keypair"
     },
@@ -915,7 +911,7 @@
       "label": "RFC 8610"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {

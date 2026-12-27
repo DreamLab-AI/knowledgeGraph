@@ -1053,7 +1053,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "apache-2-0-open-source-licence",
+      "slug": "apache-license-2-0",
       "label": "Apache 2.0 Open Source Licence"
     },
     {
@@ -1077,7 +1077,7 @@
       "label": "Checkpoint Recovery"
     },
     {
-      "slug": "collaborative-model-ownership",
+      "slug": "collaborative-systems-modality",
       "label": "Collaborative Model Ownership"
     },
     {
@@ -1185,7 +1185,7 @@
       "label": "libp2p"
     },
     {
-      "slug": "llama-architecture",
+      "slug": "meta-llama-model-family",
       "label": "Llama Architecture"
     },
     {
@@ -1233,7 +1233,7 @@
       "label": "Pandemic Preparedness AI"
     },
     {
-      "slug": "permissionless-compute-contribution",
+      "slug": "permissionless-participation",
       "label": "Permissionless Compute Contribution"
     },
     {
@@ -1309,7 +1309,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1365,7 +1365,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1373,7 +1373,7 @@
       "label": "Mixture-of-Experts"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

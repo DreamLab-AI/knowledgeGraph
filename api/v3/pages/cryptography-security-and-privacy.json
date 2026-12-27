@@ -979,7 +979,7 @@
       "label": "Classical Surveillance Systems"
     },
     {
-      "slug": "complexity-theory",
+      "slug": "computational-complexity-theory",
       "label": "Complexity Theory"
     },
     {
@@ -995,7 +995,7 @@
       "label": "Confidential AI"
     },
     {
-      "slug": "confidentiality",
+      "slug": "data-confidentiality",
       "label": "Confidentiality"
     },
     {
@@ -1159,7 +1159,7 @@
       "label": "Modular Arithmetic"
     },
     {
-      "slug": "ncsc-uk",
+      "slug": "ncsc",
       "label": "NCSC UK"
     },
     {
@@ -1283,7 +1283,7 @@
       "label": "Royal Holloway ISG"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1315,7 +1315,7 @@
       "label": "Signal Protocol"
     },
     {
-      "slug": "slh-dsa",
+      "slug": "nist-fips-205",
       "label": "SLH-DSA"
     },
     {

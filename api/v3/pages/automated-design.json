@@ -737,7 +737,7 @@
   },
   "wikilinks": [
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -801,7 +801,7 @@
       "label": "Diffusion Model"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -829,7 +829,7 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

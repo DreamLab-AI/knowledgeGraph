@@ -753,7 +753,7 @@
       "label": "Explainable AI"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -781,11 +781,11 @@
       "label": "National Security"
     },
     {
-      "slug": "bias-mitigation",
+      "slug": "bias-mitigation-techniques",
       "label": "Bias Mitigation"
     },
     {
-      "slug": "ai-model-card",
+      "slug": "model-card",
       "label": "AI Model Card"
     },
     {

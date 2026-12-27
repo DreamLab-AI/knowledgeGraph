@@ -886,11 +886,11 @@
       "label": "Benchmark Evaluation"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -914,7 +914,7 @@
       "label": "Knowledge Distillation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -966,7 +966,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "Open AI"
     },
     {

@@ -459,7 +459,7 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -467,7 +467,7 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

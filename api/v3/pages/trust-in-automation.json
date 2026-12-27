@@ -526,7 +526,7 @@
       "label": "RB-1009-social-robotics"
     },
     {
-      "slug": "rb-1011-cobot-safety-levels",
+      "slug": "cobot-safety-levels",
       "label": "RB-1011-cobot-safety-levels"
     },
     {
@@ -538,7 +538,7 @@
       "label": "Situation Awareness"
     },
     {
-      "slug": "system-performance",
+      "slug": "performance",
       "label": "System Performance"
     },
     {

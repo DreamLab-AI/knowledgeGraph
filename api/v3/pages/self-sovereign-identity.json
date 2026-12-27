@@ -1033,7 +1033,7 @@
       "label": "AnonCreds"
     },
     {
-      "slug": "bbs-signatures",
+      "slug": "bbs-signature",
       "label": "BBS+ Signatures"
     },
     {
@@ -1169,7 +1169,7 @@
       "label": "ISO"
     },
     {
-      "slug": "iso-18013-5",
+      "slug": "iso-iec-18013-5-m-dl",
       "label": "ISO 18013-5"
     },
     {
@@ -1221,7 +1221,7 @@
       "label": "PrivacyDomain"
     },
     {
-      "slug": "privacy-enhancing-technology",
+      "slug": "privacy-enhancing-technologies",
       "label": "Privacy-Enhancing Technology"
     },
     {
@@ -1293,7 +1293,7 @@
       "label": "W3C Verifiable Credentials"
     },
     {
-      "slug": "wallet-software",
+      "slug": "wallet",
       "label": "Wallet Software"
     },
     {
@@ -1309,7 +1309,7 @@
       "label": "Zero-Knowledge Predicate Proof"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1325,7 +1325,7 @@
       "label": "Agents"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1373,7 +1373,7 @@
       "label": "Cryptographic Protocol"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -1413,16 +1413,12 @@
       "label": "Trust Framework"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
       "slug": "verifiable-data-registry",
       "label": "Verifiable Data Registry"
-    },
-    {
-      "slug": "zero-knowledge-proof",
-      "label": "Zero-Knowledge Proof"
     }
   ],
   "backlinks": [

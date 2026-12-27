@@ -1002,10 +1002,6 @@
       "label": "FDA"
     },
     {
-      "slug": "fda-dscsa",
-      "label": "FDA DSCSA"
-    },
-    {
       "slug": "food-safety",
       "label": "Food Safety"
     },
@@ -1182,7 +1178,7 @@
       "label": "World Economic Forum"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1246,7 +1242,7 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {
@@ -1266,7 +1262,7 @@
       "label": "Regulatory Reporting"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

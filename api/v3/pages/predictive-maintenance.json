@@ -846,7 +846,7 @@
       "label": "Condition-Based Maintenance"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -902,12 +902,8 @@
       "label": "IndustrialAIDomain"
     },
     {
-      "slug": "industrial-internet-of-things",
-      "label": "Industrial Internet of Things"
-    },
-    {
       "slug": "industrial-io-t",
-      "label": "Industrial IoT"
+      "label": "Industrial Internet of Things"
     },
     {
       "slug": "iso-10816",
@@ -1066,7 +1062,7 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {

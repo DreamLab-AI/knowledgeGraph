@@ -740,7 +740,7 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -780,7 +780,7 @@
       "label": "Query Rewriting"
     },
     {
-      "slug": "hallucination-mitigation",
+      "slug": "hallucination-reduction",
       "label": "Hallucination Mitigation"
     },
     {
@@ -832,7 +832,7 @@
       "label": "Document Chunking"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {
@@ -888,7 +888,7 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -900,7 +900,7 @@
       "label": "Transformer Architecture"
     },
     {
-      "slug": "hybrid-retrieval",
+      "slug": "hybrid-search",
       "label": "Hybrid Retrieval"
     },
     {

@@ -1012,11 +1012,11 @@
       "label": "Data Sovereignty"
     },
     {
-      "slug": "decentralized-application",
+      "slug": "decentralised-application",
       "label": "Decentralized Application"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -1040,7 +1040,7 @@
       "label": "Distributed Storage"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1090,10 +1090,6 @@
     {
       "slug": "ipld",
       "label": "IPLD"
-    },
-    {
-      "slug": "ipld-specifications",
-      "label": "IPLD Specifications"
     },
     {
       "slug": "juels-kaliski-2007-pors",
@@ -1268,7 +1264,7 @@
       "label": "Censorship Resistance"
     },
     {
-      "slug": "decentralized-storage",
+      "slug": "decentralised-storage",
       "label": "Decentralized Storage"
     },
     {

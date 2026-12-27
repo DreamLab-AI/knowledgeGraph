@@ -882,7 +882,7 @@
       "label": "Deep Generative Model"
     },
     {
-      "slug": "deepfake",
+      "slug": "deepfakes",
       "label": "Deepfake"
     },
     {
@@ -1038,7 +1038,7 @@
       "label": "Singer et al. 2022 Make-A-Video"
     },
     {
-      "slug": "social-media-short-form",
+      "slug": "social-media-platform-infrastructure",
       "label": "Social Media Short-form"
     },
     {
@@ -1174,7 +1174,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

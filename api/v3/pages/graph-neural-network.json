@@ -431,7 +431,7 @@
       "label": "Immersive"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -451,7 +451,7 @@
       "label": "Tom Smoker"
     },
     {
-      "slug": "agentic-metaverse-for-global-creatives",
+      "slug": "decentralised-creative-metaverse-framework",
       "label": "Agentic Metaverse for Global Creatives"
     },
     {
@@ -467,7 +467,7 @@
       "label": "ChatGPT"
     },
     {
-      "slug": "could",
+      "slug": "epistemic-modality-marker",
       "label": "Could"
     },
     {
@@ -499,7 +499,7 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -515,11 +515,11 @@
       "label": "Music and Audio"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -527,11 +527,11 @@
       "label": "Open Webui and Pipelines"
     },
     {
-      "slug": "people",
+      "slug": "domain-expert-contact-index",
       "label": "PEOPLE"
     },
     {
-      "slug": "projects",
+      "slug": "active-research-projects-registry",
       "label": "Projects"
     },
     {
@@ -539,7 +539,7 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "should",
+      "slug": "rfc-2119-should-normative-keyword",
       "label": "SHOULD"
     },
     {

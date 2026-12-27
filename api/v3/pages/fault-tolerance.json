@@ -819,7 +819,7 @@
       "label": "Automatic Recovery"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -919,7 +919,7 @@
       "label": "Distributed Consensus"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -947,7 +947,7 @@
       "label": "Erasure Coding"
     },
     {
-      "slug": "error-correcting-code",
+      "slug": "error-correction",
       "label": "Error Correcting Code"
     },
     {
@@ -963,7 +963,7 @@
       "label": "Failure Model"
     },
     {
-      "slug": "financial-trading-systems",
+      "slug": "financial-trading",
       "label": "Financial Trading Systems"
     },
     {
@@ -1071,7 +1071,7 @@
       "label": "Lamport Shostak Pease 1982 Byzantine Generals"
     },
     {
-      "slug": "linearisability",
+      "slug": "linearizability",
       "label": "Linearisability"
     },
     {
@@ -1103,7 +1103,7 @@
       "label": "Narrative Gold Mine"
     },
     {
-      "slug": "network-protocols",
+      "slug": "network-protocol",
       "label": "Network Protocols"
     },
     {
@@ -1163,7 +1163,7 @@
       "label": "Redundancy"
     },
     {
-      "slug": "reed-solomon-coding",
+      "slug": "reed-solomon-codes",
       "label": "Reed-Solomon Coding"
     },
     {
@@ -1223,7 +1223,7 @@
       "label": "van Renesse Schneider 2004 Chain Replication OSDI"
     },
     {
-      "slug": "vector-clocks",
+      "slug": "vector-clock",
       "label": "Vector Clocks"
     },
     {
@@ -1235,7 +1235,7 @@
       "label": "von Neumann 1956 Probabilistic Logics TMR"
     },
     {
-      "slug": "write-ahead-log",
+      "slug": "write-ahead-logging",
       "label": "Write Ahead Log"
     },
     {

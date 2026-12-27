@@ -674,7 +674,7 @@
       "label": "NIST Post-Quantum Cryptography"
     },
     {
-      "slug": "post-quantum-cryptography-standards",
+      "slug": "post-quantum-cryptography",
       "label": "Post-Quantum Cryptography Standards"
     },
     {
@@ -732,10 +732,6 @@
     {
       "slug": "hash-function",
       "label": "Hash-Function"
-    },
-    {
-      "slug": "post-quantum-cryptography",
-      "label": "Post-Quantum-Cryptography"
     },
     {
       "slug": "quantum-computing",

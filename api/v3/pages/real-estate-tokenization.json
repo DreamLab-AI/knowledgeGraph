@@ -286,19 +286,19 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0432-consortium-blockchain",
+      "slug": "consortium-blockchain",
       "label": "BC-0432-consortium-blockchain"
     },
     {
-      "slug": "bc-0456-self-sovereign-identity",
+      "slug": "self-sovereign-identity",
       "label": "BC-0456-self-sovereign-identity"
     },
     {
-      "slug": "bc-0458-verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "BC-0458-verifiable-credentials"
     },
     {
-      "slug": "bc-0463-governance-token",
+      "slug": "governance-token",
       "label": "BC-0463-governance-token"
     },
     {
@@ -306,7 +306,7 @@
       "label": "BC-0478-securities-regulation"
     },
     {
-      "slug": "bc-0488-licensing-requirements",
+      "slug": "licensing-requirements",
       "label": "BC-0488-licensing-requirements"
     },
     {

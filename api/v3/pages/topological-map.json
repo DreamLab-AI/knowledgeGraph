@@ -850,7 +850,7 @@
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -866,7 +866,7 @@
       "label": "Feature Descriptors"
     },
     {
-      "slug": "graph-neural-networks",
+      "slug": "graph-neural-network",
       "label": "Graph Neural Networks"
     },
     {
@@ -930,7 +930,7 @@
       "label": "Place Node"
     },
     {
-      "slug": "place-recognition-module",
+      "slug": "visual-place-recognition",
       "label": "Place Recognition Module"
     },
     {
@@ -1010,10 +1010,6 @@
       "label": "Visual Odometry"
     },
     {
-      "slug": "visual-place-recognition",
-      "label": "Visual Place Recognition"
-    },
-    {
       "slug": "warehouse-robotics",
       "label": "Warehouse Robotics"
     },
@@ -1030,11 +1026,11 @@
       "label": "Feature Extraction"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
     },
     {
@@ -1046,11 +1042,11 @@
       "label": "Human-Robot Interaction"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "Neural Radiance Fields"
     },
     {

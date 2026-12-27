@@ -746,7 +746,7 @@
       "label": "ARIA"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -834,7 +834,7 @@
       "label": "CUTLASS"
     },
     {
-      "slug": "data-centre-infrastructure",
+      "slug": "data-centre",
       "label": "Data Centre Infrastructure"
     },
     {
@@ -894,7 +894,7 @@
       "label": "Foundation Model Inference"
     },
     {
-      "slug": "fp4-arithmetic",
+      "slug": "floating-point-arithmetic",
       "label": "FP4 Arithmetic"
     },
     {
@@ -954,7 +954,7 @@
       "label": "HardwareLayer"
     },
     {
-      "slug": "hbm-memory",
+      "slug": "high-bandwidth-memory",
       "label": "HBM Memory"
     },
     {
@@ -964,10 +964,6 @@
     {
       "slug": "hbm3e",
       "label": "HBM3e"
-    },
-    {
-      "slug": "high-bandwidth-memory",
-      "label": "High-Bandwidth Memory"
     },
     {
       "slug": "high-performance-computing",
@@ -1046,7 +1042,7 @@
       "label": "Liquid Cooling"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -1114,7 +1110,7 @@
       "label": "Network Fabric"
     },
     {
-      "slug": "nuclear-power",
+      "slug": "nuclear-energy",
       "label": "Nuclear Power"
     },
     {
@@ -1346,7 +1342,7 @@
       "label": "Triton Inference Server"
     },
     {
-      "slug": "tsmc",
+      "slug": "taiwan-semiconductor-manufacturing-company",
       "label": "TSMC"
     },
     {
@@ -1430,7 +1426,7 @@
       "label": "Distributed System"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -1438,7 +1434,7 @@
       "label": "Generative AI"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -1454,7 +1450,7 @@
       "label": "NetworkLayer"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

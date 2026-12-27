@@ -952,7 +952,7 @@
       "label": "Classifier-Free Guidance"
     },
     {
-      "slug": "stable-diffusion-image-model",
+      "slug": "stable-diffusion",
       "label": "Stable Diffusion"
     },
     {
@@ -1048,15 +1048,11 @@
       "label": "Image Conditioning"
     },
     {
-      "slug": "denoising-diffusion",
-      "label": "Denoising Diffusion"
-    },
-    {
       "slug": "variational-autoencoder",
       "label": "Variational Autoencoder"
     },
     {
-      "slug": "comfyui",
+      "slug": "comfy-ui",
       "label": "ComfyUI"
     },
     {

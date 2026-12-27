@@ -854,7 +854,7 @@
       "label": "Agentic Internet"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
@@ -882,7 +882,7 @@
       "label": "Tool Use"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -1002,10 +1002,6 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "decentralised-identifiers",
-      "label": "Decentralised Identifiers"
-    },
-    {
       "slug": "self-sovereign-identity",
       "label": "Self-Sovereign Identity"
     },
@@ -1034,7 +1030,7 @@
       "label": "IETF"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

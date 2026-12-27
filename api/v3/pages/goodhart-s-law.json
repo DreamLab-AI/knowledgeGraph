@@ -588,6 +588,11 @@
       "resource": "https://en.wikipedia.org/wiki/Goodhart's_law"
     },
     {
+      "id": "2",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/(SICI)1234-981X(199707)5:3%3C305::AID-EURO184%3E3.0.CO;2-4"
+    },
+    {
       "id": "3",
       "rel": "reference",
       "resource": "https://larrycuban.wordpress.com/wp-content/uploads/2012/01/08-assessing-the-impact-of-planned-social-change-2.pdf"

@@ -388,7 +388,7 @@
       "label": "ETSI GR ARF 010"
     },
     {
-      "slug": "input-sensors",
+      "slug": "sensor-input",
       "label": "Input Sensors"
     },
     {
@@ -396,7 +396,7 @@
       "label": "Interaction System"
     },
     {
-      "slug": "output-actuators",
+      "slug": "actuator",
       "label": "Output Actuators"
     },
     {

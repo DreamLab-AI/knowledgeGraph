@@ -1041,7 +1041,7 @@
       "label": "Hardware"
     },
     {
-      "slug": "human-tracking-and-slam-capture",
+      "slug": "human-pose-slam-capture-system",
       "label": "Human tracking and SLAM capture"
     },
     {
@@ -1073,7 +1073,7 @@
       "label": "Iot Sensor Network"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "Io T Sensors"
     },
     {

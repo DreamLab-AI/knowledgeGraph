@@ -645,7 +645,7 @@
       "label": "Chainlink VRF"
     },
     {
-      "slug": "commit-reveal-schemes",
+      "slug": "commit-reveal-scheme",
       "label": "commit-reveal schemes"
     },
     {
@@ -661,7 +661,7 @@
       "label": "conditional payments"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "consensus mechanisms"
     },
     {
@@ -677,7 +677,7 @@
       "label": "Cream Finance"
     },
     {
-      "slug": "cross-chain-bridges",
+      "slug": "cross-chain-bridge",
       "label": "Cross-Chain Bridges"
     },
     {
@@ -709,7 +709,7 @@
       "label": "decentralized exchanges"
     },
     {
-      "slug": "decentralized-oracle-network",
+      "slug": "oracle-network",
       "label": "decentralized oracle network"
     },
     {
@@ -741,7 +741,7 @@
       "label": "Dynamic NFTs"
     },
     {
-      "slug": "escrow",
+      "slug": "escrow-system",
       "label": "escrow"
     },
     {
@@ -789,7 +789,7 @@
       "label": "Harvest Finance"
     },
     {
-      "slug": "hashrate",
+      "slug": "hash-rate",
       "label": "hashrate"
     },
     {
@@ -865,16 +865,12 @@
       "label": "multi-party computation"
     },
     {
-      "slug": "multi-source-data-aggregation",
+      "slug": "data-aggregation",
       "label": "multi-source data aggregation"
     },
     {
       "slug": "nft",
       "label": "NFT"
-    },
-    {
-      "slug": "nfts",
-      "label": "NFTs"
     },
     {
       "slug": "oev-auctions",
@@ -897,7 +893,7 @@
       "label": "parametric insurance"
     },
     {
-      "slug": "play-to-earn",
+      "slug": "play-to-earn-p2-e",
       "label": "play-to-earn"
     },
     {
@@ -913,7 +909,7 @@
       "label": "prediction markets"
     },
     {
-      "slug": "proof-of-reserve",
+      "slug": "proof-of-reserves",
       "label": "Proof of Reserve"
     },
     {
@@ -953,7 +949,7 @@
       "label": "sports betting"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "stablecoins"
     },
     {
@@ -1025,10 +1021,6 @@
       "label": "Trusted Execution Environment"
     },
     {
-      "slug": "trusted-execution-environments",
-      "label": "Trusted Execution Environments"
-    },
-    {
       "slug": "tusd",
       "label": "TUSD"
     },
@@ -1061,7 +1053,7 @@
       "label": "Zero-Knowledge Oracles"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "zero-knowledge proofs"
     },
     {
@@ -1097,7 +1089,7 @@
       "label": "difficulty"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital signatures"
     },
     {
@@ -1125,7 +1117,7 @@
       "label": "proof-of-stake"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "smart contracts"
     },
     {
@@ -1139,10 +1131,6 @@
     {
       "slug": "web3",
       "label": "Web3"
-    },
-    {
-      "slug": "zero-knowledge-proof",
-      "label": "zero-knowledge proof"
     },
     {
       "slug": "zk-snark",

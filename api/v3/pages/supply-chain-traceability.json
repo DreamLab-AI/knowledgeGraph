@@ -230,7 +230,7 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0142-smart-contract",
+      "slug": "smart-contract",
       "label": "BC-0142-smart-contract"
     },
     {
@@ -238,7 +238,7 @@
       "label": "BC-0245-internet-of-things"
     },
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
@@ -268,14 +268,6 @@
     {
       "slug": "cold-chain-monitoring",
       "label": "ColdChainMonitoring"
-    },
-    {
-      "slug": "hyperledger-fabric",
-      "label": "HyperledgerFabric"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "SmartContract"
     }
   ],
   "backlinks": [

@@ -1273,7 +1273,7 @@
       "label": "Anti-Collusion Voting"
     },
     {
-      "slug": "aragon-osx-standard",
+      "slug": "aragon",
       "label": "Aragon OSx Standard"
     },
     {
@@ -1313,12 +1313,8 @@
       "label": "Compound"
     },
     {
-      "slug": "compound-governor",
-      "label": "Compound Governor"
-    },
-    {
       "slug": "compound-governor-bravo",
-      "label": "Compound Governor Bravo"
+      "label": "Compound Governor"
     },
     {
       "slug": "compound-governor-bravo-documentation",
@@ -1389,7 +1385,7 @@
       "label": "GovernanceDomain"
     },
     {
-      "slug": "governor-contract",
+      "slug": "open-zeppelin-governor",
       "label": "Governor Contract"
     },
     {
@@ -1421,7 +1417,7 @@
       "label": "Lalley Weyl 2018 Quadratic Voting AEA"
     },
     {
-      "slug": "maci-anti-collusion",
+      "slug": "maci",
       "label": "MACI Anti-Collusion"
     },
     {
@@ -1441,10 +1437,6 @@
       "label": "Manchester Metropolitan Leeds Conviction Voting CHI 2026"
     },
     {
-      "slug": "open-zeppelin-governor",
-      "label": "OpenZeppelin Governor"
-    },
-    {
       "slug": "open-zeppelin-governor-contracts-v5",
       "label": "OpenZeppelin Governor Contracts v5"
     },
@@ -1461,7 +1453,7 @@
       "label": "Parameter Governance"
     },
     {
-      "slug": "prediction-market",
+      "slug": "prediction-markets",
       "label": "Prediction Market"
     },
     {
@@ -1469,7 +1461,7 @@
       "label": "Proposal Threshold"
     },
     {
-      "slug": "protocol-upgrades",
+      "slug": "protocol-upgrade",
       "label": "Protocol Upgrades"
     },
     {
@@ -1521,7 +1513,7 @@
       "label": "Weyl Posner Radical Markets Princeton 2018"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -1575,10 +1567,6 @@
     {
       "slug": "decentralised-web",
       "label": "Decentralised Web"
-    },
-    {
-      "slug": "decentralized-exchange",
-      "label": "Decentralized Exchange"
     },
     {
       "slug": "delegate-democracy",
@@ -1641,7 +1629,7 @@
       "label": "Snapshot Voting"
     },
     {
-      "slug": "stable-coins",
+      "slug": "stablecoin",
       "label": "Stable Coins"
     },
     {
@@ -1649,7 +1637,7 @@
       "label": "Treasury Management"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

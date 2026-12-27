@@ -405,7 +405,7 @@
       "label": "Asset Database"
     },
     {
-      "slug": "bim-model",
+      "slug": "bim-virtual-model",
       "label": "BIM Model"
     },
     {
@@ -413,7 +413,7 @@
       "label": "BSI Digital Built Britain"
     },
     {
-      "slug": "building-information-modeling",
+      "slug": "building-information-modelling",
       "label": "Building Information Modeling"
     },
     {
@@ -425,7 +425,7 @@
       "label": "Construction Data"
     },
     {
-      "slug": "energy-management-system",
+      "slug": "energy-management",
       "label": "Energy Management System"
     },
     {

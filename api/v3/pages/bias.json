@@ -279,7 +279,7 @@
   },
   "wikilinks": [
     {
-      "slug": "confusion-matrices",
+      "slug": "confusion-matrix",
       "label": "confusion matrices"
     },
     {
@@ -287,19 +287,19 @@
       "label": "GDPR (General Data Protection Regulation)"
     },
     {
-      "slug": "ieee-institute-of-electrical-and-electronics-engineers",
+      "slug": "ieee",
       "label": "IEEE (Institute of Electrical and Electronics Engineers)"
     },
     {
-      "slug": "iso-international-organization-for-standardization",
+      "slug": "iso",
       "label": "ISO (International Organization for Standardization)"
     },
     {
-      "slug": "nist-national-institute-of-standards-and-technology",
+      "slug": "nist",
       "label": "NIST (National Institute of Standards and Technology)"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -319,7 +319,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

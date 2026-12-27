@@ -946,12 +946,8 @@
   },
   "wikilinks": [
     {
-      "slug": "accelerate",
+      "slug": "hugging-face-accelerate",
       "label": "Accelerate"
-    },
-    {
-      "slug": "accelerate-training-framework",
-      "label": "Accelerate Training Framework"
     },
     {
       "slug": "adafactor-optimiser",
@@ -962,7 +958,7 @@
       "label": "AdamW Optimiser"
     },
     {
-      "slug": "adapter-layers",
+      "slug": "adapter-modules",
       "label": "Adapter Layers"
     },
     {
@@ -1086,7 +1082,7 @@
       "label": "GenerativeAIDomain"
     },
     {
-      "slug": "generative-image-models",
+      "slug": "generative-model",
       "label": "Generative Image Models"
     },
     {
@@ -1150,11 +1146,11 @@
       "label": "Min-SNR Gamma Weighting"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
-      "slug": "noise-scheduler",
+      "slug": "noise-schedule",
       "label": "Noise Scheduler"
     },
     {
@@ -1266,19 +1262,15 @@
       "label": "IP Adapter"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
-    },
-    {
-      "slug": "lo-ra",
-      "label": "LoRA"
     },
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {

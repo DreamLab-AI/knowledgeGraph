@@ -351,7 +351,7 @@
       "label": "RemoteDesignReview"
     },
     {
-      "slug": "tele-021-augmented-reality-collaboration",
+      "slug": "augmented-reality-collaboration",
       "label": "TELE-021-augmented-reality-collaboration"
     },
     {
@@ -363,7 +363,7 @@
       "label": "TELE-027-spatial-platform"
     },
     {
-      "slug": "tele-028-horizon-workrooms",
+      "slug": "horizon-workrooms",
       "label": "TELE-028-horizon-workrooms"
     },
     {
@@ -371,7 +371,7 @@
       "label": "TELE-058-foveated-rendering"
     },
     {
-      "slug": "tele-100-ai-avatars",
+      "slug": "ai-avatars",
       "label": "TELE-100-ai-avatars"
     },
     {
@@ -383,7 +383,7 @@
       "label": "TELE-110-spatial-audio-processing"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {

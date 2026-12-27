@@ -528,11 +528,11 @@
       "label": "Motion Visualization"
     },
     {
-      "slug": "rb-0003-manipulator",
+      "slug": "manipulator",
       "label": "RB-0003-manipulator"
     },
     {
-      "slug": "rb-1006-inverse-kinematics",
+      "slug": "inverse-kinematics",
       "label": "RB-1006-inverse-kinematics"
     },
     {
@@ -540,7 +540,7 @@
       "label": "Robot Simulation"
     },
     {
-      "slug": "transformation-matrix",
+      "slug": "coordinate-transformation",
       "label": "Transformation Matrix"
     },
     {

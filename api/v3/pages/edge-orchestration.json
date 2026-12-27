@@ -709,7 +709,7 @@
       "label": "IEEE P2048-3"
     },
     {
-      "slug": "load-balancing-system",
+      "slug": "load-balancing",
       "label": "Load Balancing System"
     },
     {
@@ -725,7 +725,7 @@
       "label": "Network Performance Metrics"
     },
     {
-      "slug": "optimized-resource-utilization",
+      "slug": "resource-efficiency",
       "label": "Optimized Resource Utilization"
     },
     {

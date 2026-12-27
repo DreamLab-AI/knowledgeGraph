@@ -1116,7 +1116,7 @@
       "label": "C2PA"
     },
     {
-      "slug": "content-credentials",
+      "slug": "c2-pa-content-credentials",
       "label": "Content Credentials"
     },
     {
@@ -1264,7 +1264,7 @@
       "label": "Programmatic Advertising"
     },
     {
-      "slug": "recommendation-systems",
+      "slug": "recommendation-system",
       "label": "Recommendation Systems"
     },
     {
@@ -1284,7 +1284,7 @@
       "label": "SocialLayer"
     },
     {
-      "slug": "social-media-algorithms",
+      "slug": "social-media-platform-infrastructure",
       "label": "Social Media Algorithms"
     },
     {
@@ -1324,7 +1324,7 @@
       "label": "AI Ethics"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1416,7 +1416,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1428,11 +1428,11 @@
       "label": "Global Inequality"
     },
     {
-      "slug": "human-vs-ai",
+      "slug": "human-ai-capability-complementarity",
       "label": "Human vs AI"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1444,7 +1444,7 @@
       "label": "Media Theory"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

@@ -863,7 +863,7 @@
       "label": "Apache Kafka"
     },
     {
-      "slug": "aws-glue-data-catalog",
+      "slug": "data-catalogue",
       "label": "AWS Glue Data Catalog"
     },
     {
@@ -873,10 +873,6 @@
     {
       "slug": "business-intelligence",
       "label": "Business Intelligence"
-    },
-    {
-      "slug": "data-catalog",
-      "label": "Data Catalog"
     },
     {
       "slug": "data-contracts",
@@ -927,7 +923,7 @@
       "label": "Data Quality"
     },
     {
-      "slug": "data-silos",
+      "slug": "data-silo",
       "label": "Data Silos"
     },
     {

@@ -355,15 +355,15 @@
       "label": "RemoteOfficeAttendance"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {
-      "slug": "tele-201-teleoperation-systems",
+      "slug": "teleoperation",
       "label": "TELE-201-teleoperation-systems"
     },
     {
@@ -371,7 +371,7 @@
       "label": "TELE-202-remote-manipulation"
     },
     {
-      "slug": "tele-203-haptic-feedback-telepresence",
+      "slug": "haptic-feedback-telepresence",
       "label": "TELE-203-haptic-feedback-telepresence"
     },
     {

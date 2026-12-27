@@ -523,7 +523,7 @@
       "label": "Algorithm"
     },
     {
-      "slug": "optimization-algorithm",
+      "slug": "optimisation-algorithm",
       "label": "Optimization Algorithm"
     },
     {
@@ -535,7 +535,7 @@
       "label": "Learning Algorithm"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -551,7 +551,7 @@
       "label": "Bayesian Inference"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning"
     },
     {
@@ -567,7 +567,7 @@
       "label": "Monte Carlo Methods"
     },
     {
-      "slug": "evolutionary-algorithms",
+      "slug": "evolutionary-algorithm",
       "label": "Evolutionary Algorithms"
     },
     {

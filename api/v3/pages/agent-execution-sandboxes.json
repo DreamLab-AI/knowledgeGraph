@@ -923,7 +923,7 @@
       "label": "Multi-Agent Orchestration Frameworks"
     },
     {
-      "slug": "llm-application-frameworks",
+      "slug": "llm-application-framework",
       "label": "LLM Application Frameworks"
     },
     {
@@ -995,7 +995,7 @@
       "label": "External AI Harness"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1051,7 +1051,7 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "serverless-computing",
+      "slug": "serverless-architecture",
       "label": "Serverless Computing"
     },
     {

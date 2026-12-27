@@ -462,7 +462,7 @@
       "label": "Compliance"
     },
     {
-      "slug": "explainability-ai-0063",
+      "slug": "explainability",
       "label": "Explainability (AI-0063)"
     },
     {
@@ -470,15 +470,15 @@
       "label": "GDPR"
     },
     {
-      "slug": "iso-iec-23894-2023",
+      "slug": "iso-iec-23894",
       "label": "ISO/IEC 23894:2023"
     },
     {
-      "slug": "iso-iec-38500-2024",
+      "slug": "iso-iec-38500",
       "label": "ISO/IEC 38500:2024"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -486,11 +486,11 @@
       "label": "OECD"
     },
     {
-      "slug": "risk-management-ai-0078",
+      "slug": "risk-management",
       "label": "Risk Management (AI-0078)"
     },
     {
-      "slug": "transparency-ai-0062",
+      "slug": "transparency",
       "label": "Transparency (AI-0062)"
     },
     {

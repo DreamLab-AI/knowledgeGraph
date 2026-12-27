@@ -407,7 +407,7 @@
       "label": "Isogeny-Based Cryptography"
     },
     {
-      "slug": "lattice-based-cryptography",
+      "slug": "lattice-cryptography",
       "label": "Lattice-Based Cryptography"
     },
     {
@@ -427,7 +427,7 @@
       "label": "Quantum-Resistant Encryption"
     },
     {
-      "slug": "secure-key-exchange",
+      "slug": "key-exchange",
       "label": "Secure Key Exchange"
     },
     {
@@ -447,7 +447,7 @@
       "label": "Data Layer"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital Signatures"
     },
     {

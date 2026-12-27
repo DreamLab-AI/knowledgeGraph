@@ -640,7 +640,7 @@
       "label": "Artificial Intelligence"
     },
     {
-      "slug": "artificial-superintelligence",
+      "slug": "superintelligence",
       "label": "Artificial Superintelligence"
     },
     {
@@ -656,7 +656,7 @@
       "label": "Cortex Agent"
     },
     {
-      "slug": "courses-and-training",
+      "slug": "ai-technology-skills-curriculum",
       "label": "Courses and Training"
     },
     {
@@ -672,7 +672,7 @@
       "label": "Fashion"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
     },
     {
@@ -688,7 +688,7 @@
       "label": "KOHYA Dreambooth and similar"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -720,15 +720,15 @@
       "label": "natural language processing"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
-      "slug": "people",
+      "slug": "domain-expert-contact-index",
       "label": "PEOPLE"
     },
     {
@@ -736,7 +736,7 @@
       "label": "Prompt Engineering"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

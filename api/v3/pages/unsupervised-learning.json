@@ -499,7 +499,7 @@
   },
   "wikilinks": [
     {
-      "slug": "autoencoders",
+      "slug": "autoencoder",
       "label": "Autoencoders"
     },
     {
@@ -507,7 +507,7 @@
       "label": "Clustering"
     },
     {
-      "slug": "generative-models",
+      "slug": "generative-model",
       "label": "Generative Models"
     },
     {

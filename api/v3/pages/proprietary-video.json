@@ -1051,7 +1051,7 @@
       "label": "Amazon Prime Video"
     },
     {
-      "slug": "apple-tv-plus",
+      "slug": "apple-inc-technology-corporation",
       "label": "Apple TV Plus"
     },
     {
@@ -1071,7 +1071,7 @@
       "label": "ATSC Standards"
     },
     {
-      "slug": "av1",
+      "slug": "av1-codec",
       "label": "AV1"
     },
     {
@@ -1243,16 +1243,8 @@
       "label": "ISO IEC"
     },
     {
-      "slug": "iso-iec-standards",
-      "label": "ISO IEC Standards"
-    },
-    {
       "slug": "itu-t",
       "label": "ITU-T"
-    },
-    {
-      "slug": "itu-t-standards",
-      "label": "ITU-T Standards"
     },
     {
       "slug": "itvx",
@@ -1307,7 +1299,7 @@
       "label": "Open Source AI"
     },
     {
-      "slug": "open-standards",
+      "slug": "open-standard",
       "label": "Open Standards"
     },
     {
@@ -1335,7 +1327,7 @@
       "label": "Premium Streaming"
     },
     {
-      "slug": "regulatory-frameworks",
+      "slug": "regulatory-framework",
       "label": "Regulatory Frameworks"
     },
     {
@@ -1367,7 +1359,7 @@
       "label": "Video Codec Standards"
     },
     {
-      "slug": "vp9",
+      "slug": "vp9-codec",
       "label": "VP9"
     },
     {
@@ -1419,7 +1411,7 @@
       "label": "Digital Rights Management"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {

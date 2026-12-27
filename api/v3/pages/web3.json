@@ -1081,7 +1081,7 @@
       "label": "Digital Sovereignty"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1121,7 +1121,7 @@
       "label": "IPFS"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -1261,7 +1261,7 @@
       "label": "Smart Contract"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

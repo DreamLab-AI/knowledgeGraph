@@ -843,7 +843,7 @@
       "label": "AI Winter"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -871,7 +871,7 @@
       "label": "Drug Discovery"
     },
     {
-      "slug": "frontier-ai-evaluation",
+      "slug": "frontier-model-evaluation",
       "label": "Frontier AI Evaluation"
     },
     {
@@ -915,7 +915,7 @@
       "label": "NeurIPS"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1003,7 +1003,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1063,7 +1063,7 @@
       "label": "Gradient Descent"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

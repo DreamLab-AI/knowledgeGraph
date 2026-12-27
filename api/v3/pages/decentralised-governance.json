@@ -934,7 +934,7 @@
       "label": "Community Treasury"
     },
     {
-      "slug": "compound-finance",
+      "slug": "compound",
       "label": "Compound Finance"
     },
     {
@@ -954,7 +954,7 @@
       "label": "Cosmos Governance Module"
     },
     {
-      "slug": "cryptographic-proofs",
+      "slug": "cryptographic-proof",
       "label": "Cryptographic Proofs"
     },
     {
@@ -962,15 +962,11 @@
       "label": "Cryptographic Signatures"
     },
     {
-      "slug": "daos",
-      "label": "DAOs"
-    },
-    {
       "slug": "de-fi-protocols",
       "label": "DeFi Protocols"
     },
     {
-      "slug": "decentralized-finance",
+      "slug": "decentralised-finance",
       "label": "Decentralized Finance"
     },
     {
@@ -982,7 +978,7 @@
       "label": "Discourse Forums"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1006,7 +1002,7 @@
       "label": "Governance Forum"
     },
     {
-      "slug": "governor-contracts",
+      "slug": "open-zeppelin-governor-contracts",
       "label": "Governor Contracts"
     },
     {
@@ -1034,7 +1030,7 @@
       "label": "Mechanism Design"
     },
     {
-      "slug": "multisignature-wallets",
+      "slug": "multi-signature-wallet",
       "label": "Multisignature Wallets"
     },
     {
@@ -1070,7 +1066,7 @@
       "label": "Protocol Decentralization"
     },
     {
-      "slug": "protocol-upgrades",
+      "slug": "protocol-upgrade",
       "label": "Protocol Upgrades"
     },
     {
@@ -1100,10 +1096,6 @@
     {
       "slug": "tally",
       "label": "Tally"
-    },
-    {
-      "slug": "tally-protocol",
-      "label": "Tally Protocol"
     },
     {
       "slug": "tezos",
@@ -1170,7 +1162,7 @@
       "label": "Governance"
     },
     {
-      "slug": "identity-systems",
+      "slug": "identity-system",
       "label": "Identity Systems"
     },
     {
@@ -1184,10 +1176,6 @@
     {
       "slug": "quadratic-voting",
       "label": "Quadratic Voting"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     },
     {
       "slug": "snapshot-voting",

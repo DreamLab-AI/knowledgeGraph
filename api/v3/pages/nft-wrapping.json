@@ -376,7 +376,7 @@
       "label": "Token Registry"
     },
     {
-      "slug": "asset-tokenization",
+      "slug": "asset-tokenisation",
       "label": "Asset Tokenization"
     },
     {
@@ -384,7 +384,7 @@
       "label": "Blockchain Infrastructure"
     },
     {
-      "slug": "cryptographic-keys",
+      "slug": "cryptographic-key",
       "label": "Cryptographic Keys"
     },
     {

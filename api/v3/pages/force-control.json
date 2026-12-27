@@ -848,7 +848,7 @@
       "label": "Collaborative Robotics"
     },
     {
-      "slug": "compliance-frame",
+      "slug": "compliance-framework",
       "label": "Compliance Frame"
     },
     {
@@ -1104,7 +1104,7 @@
       "label": "Series Elastic Actuator"
     },
     {
-      "slug": "six-axis-force-torque-sensor",
+      "slug": "force-torque-sensor",
       "label": "Six-Axis Force Torque Sensor"
     },
     {
@@ -1156,7 +1156,7 @@
       "label": "Whitney 1977 Force Feedback Control of Manipulator Fine Motions"
     },
     {
-      "slug": "whole-body-controller",
+      "slug": "whole-body-control",
       "label": "Whole-Body Controller"
     },
     {
@@ -1178,10 +1178,6 @@
     {
       "slug": "end-effector",
       "label": "End Effector"
-    },
-    {
-      "slug": "force-torque-sensor",
-      "label": "Force Torque Sensor"
     },
     {
       "slug": "haptic-feedback",

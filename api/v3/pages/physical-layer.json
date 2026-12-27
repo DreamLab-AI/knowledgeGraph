@@ -863,7 +863,7 @@
       "label": "ASIC Design"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -1127,7 +1127,7 @@
       "label": "Signal Integrity"
     },
     {
-      "slug": "smart-cities",
+      "slug": "smart-city",
       "label": "Smart Cities"
     },
     {
@@ -1175,7 +1175,7 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRa"
     },
     {

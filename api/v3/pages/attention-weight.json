@@ -599,7 +599,7 @@
       "label": "Positional Encoding"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -683,7 +683,7 @@
       "label": "State Space Model"
     },
     {
-      "slug": "mixture-of-experts-architecture",
+      "slug": "mixture-of-experts",
       "label": "Mixture of Experts"
     },
     {
@@ -691,7 +691,7 @@
       "label": "AI Model Architecture"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
@@ -755,7 +755,7 @@
       "label": "Scaled Dot-Product Attention"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     }
   ],

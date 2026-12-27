@@ -941,7 +941,7 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1049,7 +1049,7 @@
       "label": "AI Safety"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1093,7 +1093,7 @@
       "label": "Workflow Automation"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     }
   ],

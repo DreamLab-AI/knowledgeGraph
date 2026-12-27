@@ -791,7 +791,7 @@
       "label": "Navigation Mesh"
     },
     {
-      "slug": "pathfinding-system",
+      "slug": "pathfinding",
       "label": "Pathfinding System"
     },
     {
@@ -839,7 +839,7 @@
       "label": "InteractionDomain"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -875,7 +875,7 @@
       "label": "Partially Observable MDP"
     },
     {
-      "slug": "proximal-policy-optimization",
+      "slug": "proximal-policy-optimisation",
       "label": "Proximal Policy Optimization"
     },
     {
@@ -887,7 +887,7 @@
       "label": "Curriculum Learning"
     },
     {
-      "slug": "domain-randomization",
+      "slug": "domain-randomisation",
       "label": "Domain Randomization"
     },
     {
@@ -915,7 +915,7 @@
       "label": "Player Modelling"
     },
     {
-      "slug": "dynamic-difficulty-adjustment",
+      "slug": "difficulty-adjustment",
       "label": "Dynamic Difficulty Adjustment"
     },
     {
@@ -943,11 +943,11 @@
       "label": "Inworld AI"
     },
     {
-      "slug": "nvidia-ace",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA ACE"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

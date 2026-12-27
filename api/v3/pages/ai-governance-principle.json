@@ -431,7 +431,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -503,7 +503,7 @@
       "label": "AI Risk Assessment"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -511,7 +511,7 @@
       "label": "Bletchley Declaration"
     },
     {
-      "slug": "g7-hiroshima-ai-process",
+      "slug": "hiroshima-ai-process",
       "label": "G7 Hiroshima AI Process"
     },
     {

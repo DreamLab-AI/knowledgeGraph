@@ -1133,7 +1133,7 @@
       "label": "Claude Desktop"
     },
     {
-      "slug": "cursor-ide",
+      "slug": "cursor",
       "label": "Cursor IDE"
     },
     {
@@ -1141,7 +1141,7 @@
       "label": "Database Connectivity"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1169,10 +1169,6 @@
       "label": "JSON-RPC"
     },
     {
-      "slug": "json-rpc-2-0-specification",
-      "label": "JSON-RPC 2.0 Specification"
-    },
-    {
       "slug": "json-schema",
       "label": "JSON Schema"
     },
@@ -1181,7 +1177,7 @@
       "label": "LangChain Tools"
     },
     {
-      "slug": "llm-tool-use",
+      "slug": "tool-use",
       "label": "LLM Tool Use"
     },
     {
@@ -1245,20 +1241,12 @@
       "label": "SLOP Protocol"
     },
     {
-      "slug": "stdio",
-      "label": "stdio"
-    },
-    {
       "slug": "stdio-transport",
-      "label": "stdio Transport"
+      "label": "stdio"
     },
     {
       "slug": "tool-schema",
       "label": "Tool Schema"
-    },
-    {
-      "slug": "tool-use",
-      "label": "Tool Use"
     },
     {
       "slug": "transport-protocol",
@@ -1301,7 +1289,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1349,7 +1337,7 @@
       "label": "Function Calling"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

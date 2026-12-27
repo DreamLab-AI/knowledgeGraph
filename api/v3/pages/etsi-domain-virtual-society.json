@@ -414,7 +414,7 @@
       "label": "avatar standards"
     },
     {
-      "slug": "avatars",
+      "slug": "avatar",
       "label": "avatars"
     },
     {
@@ -438,7 +438,7 @@
       "label": "Cyber Resilience Act"
     },
     {
-      "slug": "daos",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DAOs"
     },
     {
@@ -450,7 +450,7 @@
       "label": "Decentraland"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "decentralized identity"
     },
     {
@@ -462,7 +462,7 @@
       "label": "digital rights management (DRM)"
     },
     {
-      "slug": "digital-single-market",
+      "slug": "eu-digital-single-market",
       "label": "Digital Single Market"
     },
     {
@@ -546,10 +546,6 @@
       "label": "ISO/IEC"
     },
     {
-      "slug": "iso-iec-standards",
-      "label": "ISO/IEC Standards"
-    },
-    {
       "slug": "itu-t-focus-group-on-metaverse",
       "label": "ITU-T Focus Group on Metaverse"
     },
@@ -590,10 +586,6 @@
       "label": "NFT"
     },
     {
-      "slug": "nfts",
-      "label": "NFTs"
-    },
-    {
       "slug": "open-metaverse-interoperability-group-omi",
       "label": "Open Metaverse Interoperability Group (OMI)"
     },
@@ -614,7 +606,7 @@
       "label": "virtual economies"
     },
     {
-      "slug": "virtual-worlds",
+      "slug": "virtual-world",
       "label": "virtual worlds"
     },
     {
@@ -646,7 +638,7 @@
       "label": "XR (Extended Reality)"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "zero-knowledge proofs"
     },
     {
@@ -658,16 +650,8 @@
       "label": "Augmented Reality"
     },
     {
-      "slug": "avatar",
-      "label": "Avatar"
-    },
-    {
       "slug": "collective-intelligence-system",
       "label": "Collective Intelligence System"
-    },
-    {
-      "slug": "decentralised-autonomous-organisation",
-      "label": "DAO"
     },
     {
       "slug": "digital-citizenship",
@@ -714,7 +698,7 @@
       "label": "Mixed Reality"
     },
     {
-      "slug": "nft-standards",
+      "slug": "nft-standard",
       "label": "NFT standards"
     },
     {
@@ -738,11 +722,7 @@
       "label": "Smart contract"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart contracts"
-    },
-    {
-      "slug": "spatial-anchors",
+      "slug": "spatial-anchor",
       "label": "Spatial anchors"
     },
     {
@@ -754,7 +734,7 @@
       "label": "tokenomics"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "verifiable credentials"
     },
     {

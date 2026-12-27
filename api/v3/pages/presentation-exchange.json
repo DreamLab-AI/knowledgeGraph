@@ -444,7 +444,7 @@
       "label": "Decentralized Identity Foundation"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
@@ -456,7 +456,7 @@
       "label": "Digital Identity"
     },
     {
-      "slug": "decentralized-identifier",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifier"
     }
   ],

@@ -560,7 +560,7 @@
       "label": "Collaborative Writing"
     },
     {
-      "slug": "comments",
+      "slug": "document-comments",
       "label": "Comments"
     },
     {
@@ -748,7 +748,7 @@
       "label": "Sentiment Analysis"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

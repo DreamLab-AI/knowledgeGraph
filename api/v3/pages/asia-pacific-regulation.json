@@ -1219,12 +1219,8 @@
       "label": "Helen Toner"
     },
     {
-      "slug": "hiroshima-ai-code-of-conduct",
-      "label": "Hiroshima AI Code of Conduct"
-    },
-    {
       "slug": "hiroshima-ai-process",
-      "label": "Hiroshima AI Process"
+      "label": "Hiroshima AI Code of Conduct"
     },
     {
       "slug": "hiroshima-ai-process-friends-group",
@@ -1707,7 +1703,7 @@
       "label": "Stakeholder Interaction"
     },
     {
-      "slug": "standard-contract-clauses",
+      "slug": "standard-contractual-clauses",
       "label": "Standard Contract Clauses"
     },
     {
@@ -1831,7 +1827,7 @@
       "label": "Voluntary AI Safety Standard"
     },
     {
-      "slug": "watermarking",
+      "slug": "watermarking-service",
       "label": "Watermarking"
     },
     {

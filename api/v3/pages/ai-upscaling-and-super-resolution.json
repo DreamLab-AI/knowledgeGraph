@@ -547,7 +547,7 @@
       "label": "IPFS"
     },
     {
-      "slug": "latent-diffusion-model",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Model"
     },
     {
@@ -683,7 +683,7 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

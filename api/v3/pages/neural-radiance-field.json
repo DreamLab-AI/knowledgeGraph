@@ -418,7 +418,7 @@
       "label": "Autonomous Robot"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
@@ -426,7 +426,7 @@
       "label": "TELE-050-neural-rendering-telepresence"
     },
     {
-      "slug": "tele-051-3d-gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "TELE-051-3d-gaussian-splatting"
     },
     {

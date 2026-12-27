@@ -733,7 +733,7 @@
       "label": "Collateral"
     },
     {
-      "slug": "commercial-banking",
+      "slug": "traditional-banking",
       "label": "Commercial Banking"
     },
     {
@@ -745,11 +745,11 @@
       "label": "Cryptographic Oracle"
     },
     {
-      "slug": "cryptographic-proofs",
+      "slug": "cryptographic-proof",
       "label": "Cryptographic Proofs"
     },
     {
-      "slug": "cryptographic-protocols",
+      "slug": "cryptographic-protocol",
       "label": "CryptographicProtocols"
     },
     {
@@ -761,7 +761,7 @@
       "label": "EIP-1559"
     },
     {
-      "slug": "erc-20-token-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Token Standard"
     },
     {
@@ -785,7 +785,7 @@
       "label": "Gas Fee Mechanisms"
     },
     {
-      "slug": "gas-fees",
+      "slug": "gas-fee",
       "label": "Gas Fees"
     },
     {
@@ -797,7 +797,7 @@
       "label": "IPFS"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -809,15 +809,11 @@
       "label": "Liquidity Mining"
     },
     {
-      "slug": "liquidity-mining-incentives",
-      "label": "Liquidity Mining Incentives"
-    },
-    {
       "slug": "liquidity-provider",
       "label": "Liquidity Provider"
     },
     {
-      "slug": "merkle-trees",
+      "slug": "merkle-tree",
       "label": "Merkle Trees"
     },
     {
@@ -845,7 +841,7 @@
       "label": "Programmable Money"
     },
     {
-      "slug": "rwa-tokenisation",
+      "slug": "real-world-asset-tokenisation",
       "label": "RWA Tokenisation"
     },
     {
@@ -885,7 +881,7 @@
       "label": "Yield Optimisation"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -985,7 +981,7 @@
       "label": "Public Blockchain"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

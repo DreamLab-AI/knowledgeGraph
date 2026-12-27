@@ -1855,7 +1855,7 @@
       "label": "real-time compositing"
     },
     {
-      "slug": "real-time-ray-tracing",
+      "slug": "ray-tracing",
       "label": "real-time ray tracing"
     },
     {
@@ -2403,7 +2403,7 @@
       "label": "3D Gaussian Splatting"
     },
     {
-      "slug": "blender",
+      "slug": "blender-3d-creation-suite",
       "label": "Blender"
     },
     {
@@ -2431,10 +2431,6 @@
       "label": "game engine"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "generative-ai",
       "label": "Generative AI"
     },
@@ -2447,7 +2443,7 @@
       "label": "GPT 4"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {
@@ -2455,15 +2451,11 @@
       "label": "motion capture"
     },
     {
-      "slug": "neural-radiance-fields",
-      "label": "Neural Radiance Fields"
-    },
-    {
-      "slug": "nvidia",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
@@ -2491,7 +2483,7 @@
       "label": "real-time rendering"
     },
     {
-      "slug": "relighting",
+      "slug": "computational-image-relighting-technique",
       "label": "relighting"
     },
     {

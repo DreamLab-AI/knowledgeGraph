@@ -757,10 +757,6 @@
       "label": "AI Talent"
     },
     {
-      "slug": "ai-talent-capacity",
-      "label": "AI Talent Capacity"
-    },
-    {
       "slug": "ai-talent-war",
       "label": "AI Talent War"
     },
@@ -797,11 +793,7 @@
       "label": "Change Management"
     },
     {
-      "slug": "change-management-programme",
-      "label": "Change Management Programme"
-    },
-    {
-      "slug": "copilot-systems",
+      "slug": "microsoft-copilot",
       "label": "Copilot Systems"
     },
     {
@@ -921,7 +913,7 @@
       "label": "ISO IEC 42001"
     },
     {
-      "slug": "manual-operation",
+      "slug": "manual-control",
       "label": "Manual Operation"
     },
     {
@@ -997,7 +989,7 @@
       "label": "Productivity Improvement"
     },
     {
-      "slug": "public-service-modernisation",
+      "slug": "knowledge-graph-publication-classifier",
       "label": "Public Service Modernisation"
     },
     {
@@ -1129,7 +1121,7 @@
       "label": "Governance Framework"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

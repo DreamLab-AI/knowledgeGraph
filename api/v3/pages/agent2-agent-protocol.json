@@ -1028,7 +1028,7 @@
       "label": "AI Safety"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -1040,7 +1040,7 @@
       "label": "Agent Card"
     },
     {
-      "slug": "protocol-buffers",
+      "slug": "protocol-buffer",
       "label": "Protocol Buffers"
     },
     {
@@ -1096,7 +1096,7 @@
       "label": "Rate Limiting"
     },
     {
-      "slug": "zero-trust-security",
+      "slug": "zero-trust-architecture",
       "label": "Zero-Trust Security"
     },
     {
@@ -1144,7 +1144,7 @@
       "label": "Streaming API"
     },
     {
-      "slug": "task-planner",
+      "slug": "task-and-motion-planning",
       "label": "Task Planner"
     },
     {

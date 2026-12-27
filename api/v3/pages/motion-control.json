@@ -893,7 +893,7 @@
       "label": "Collaborative Robotics"
     },
     {
-      "slug": "collaborative-robots",
+      "slug": "collaborative-robot",
       "label": "Collaborative Robots"
     },
     {
@@ -933,7 +933,7 @@
       "label": "Dynamic Model"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -985,7 +985,7 @@
       "label": "IEC 61158"
     },
     {
-      "slug": "iec-61800-7",
+      "slug": "iec-61800-adjustable-speed-electrical-power-drive-systems",
       "label": "IEC 61800-7"
     },
     {
@@ -1039,10 +1039,6 @@
     {
       "slug": "pid-control",
       "label": "PID Control"
-    },
-    {
-      "slug": "pid-tuning",
-      "label": "PID Tuning"
     },
     {
       "slug": "plc",

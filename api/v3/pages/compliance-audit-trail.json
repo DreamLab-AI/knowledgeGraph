@@ -647,7 +647,7 @@
       "label": "Compliance Event Log"
     },
     {
-      "slug": "compliance-management-system",
+      "slug": "compliance-management",
       "label": "Compliance Management System"
     },
     {
@@ -795,7 +795,7 @@
       "label": "ISO IEC 42001"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {

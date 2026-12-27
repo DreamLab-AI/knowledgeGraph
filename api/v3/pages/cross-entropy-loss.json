@@ -585,7 +585,7 @@
       "label": "Transformer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -645,15 +645,11 @@
       "label": "Mean Squared Error"
     },
     {
-      "slug": "contrastive-loss",
-      "label": "Contrastive Loss"
-    },
-    {
       "slug": "maximum-likelihood-estimation",
       "label": "Maximum Likelihood Estimation"
     },
     {
-      "slug": "perplexity",
+      "slug": "perplexity-ai-search-platform",
       "label": "Perplexity"
     },
     {

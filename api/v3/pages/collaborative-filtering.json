@@ -712,15 +712,11 @@
       "label": "Recommendation Engine"
     },
     {
-      "slug": "recommendation-systems",
-      "label": "Recommendation Systems"
-    },
-    {
       "slug": "machine-learning-technique",
       "label": "Machine Learning Technique"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -784,7 +780,7 @@
       "label": "Vector Database"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {

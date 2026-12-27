@@ -815,7 +815,7 @@
       "label": "Computational Geometry"
     },
     {
-      "slug": "computational-holography",
+      "slug": "holography",
       "label": "Computational Holography"
     },
     {
@@ -827,7 +827,7 @@
       "label": "Computational Photography"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -873,10 +873,6 @@
     {
       "slug": "holographic-display",
       "label": "Holographic Display"
-    },
-    {
-      "slug": "holography",
-      "label": "Holography"
     },
     {
       "slug": "iccv",
@@ -1035,7 +1031,7 @@
       "label": "Depth Estimation"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
     },
     {
@@ -1043,7 +1039,7 @@
       "label": "Lens and Camera Calibration"
     },
     {
-      "slug": "neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "Neural Radiance Fields"
     },
     {

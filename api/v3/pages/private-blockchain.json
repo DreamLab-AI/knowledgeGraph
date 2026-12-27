@@ -479,7 +479,7 @@
       "label": "AustralianSecuritiesExchange"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -743,11 +743,11 @@
       "label": "distributed ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystems"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {

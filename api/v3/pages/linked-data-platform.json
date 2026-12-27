@@ -382,11 +382,11 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "web-standards",
+      "slug": "web-standard",
       "label": "Web Standards"
     },
     {
-      "slug": "knowledge-graphs",
+      "slug": "knowledge-graph",
       "label": "Knowledge Graphs"
     }
   ],

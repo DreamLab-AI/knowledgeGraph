@@ -770,7 +770,7 @@
       "label": "Attention Tiling"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -822,7 +822,7 @@
       "label": "Edge Deployment"
     },
     {
-      "slug": "efficient-transformers",
+      "slug": "transformer-architecture",
       "label": "Efficient Transformers"
     },
     {
@@ -918,7 +918,7 @@
       "label": "Neural Architecture Search"
     },
     {
-      "slug": "neural-network-compression",
+      "slug": "quantisation",
       "label": "Neural Network Compression"
     },
     {
@@ -946,7 +946,7 @@
       "label": "OpenXLA"
     },
     {
-      "slug": "operating-systems",
+      "slug": "operating-system",
       "label": "Operating Systems"
     },
     {
@@ -960,10 +960,6 @@
     {
       "slug": "pruning",
       "label": "Pruning"
-    },
-    {
-      "slug": "quantisation",
-      "label": "Quantisation"
     },
     {
       "slug": "real-time-ai",
@@ -998,7 +994,7 @@
       "label": "SystemsEngineeringDomain"
     },
     {
-      "slug": "tensor-cores",
+      "slug": "tensor-core",
       "label": "Tensor Cores"
     },
     {
@@ -1050,7 +1046,7 @@
       "label": "Knowledge Distillation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1072,10 +1068,6 @@
     {
       "slug": "scaled-dot-product-attention",
       "label": "Scaled Dot Product Attention"
-    },
-    {
-      "slug": "transformer-architecture",
-      "label": "Transformer Architecture"
     }
   ],
   "backlinks": [

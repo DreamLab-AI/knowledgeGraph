@@ -402,7 +402,7 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0315-zero-knowledge-proof",
+      "slug": "zero-knowledge-proof",
       "label": "BC-0315-zero-knowledge-proof"
     },
     {
@@ -410,19 +410,19 @@
       "label": "BC-0316-secure-multi-party-computation"
     },
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
-      "slug": "bc-0427-hyperledger-besu",
+      "slug": "hyperledger-besu",
       "label": "BC-0427-hyperledger-besu"
     },
     {
-      "slug": "bc-0429-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0429-permissioned-blockchain"
     },
     {
-      "slug": "bc-0431-privacy-preserving-blockchain",
+      "slug": "privacy-preserving-blockchain",
       "label": "BC-0431-privacy-preserving-blockchain"
     },
     {
@@ -442,16 +442,8 @@
       "label": "ConsensusProtocol"
     },
     {
-      "slug": "hyperledger-fabric",
-      "label": "HyperledgerFabric"
-    },
-    {
       "slug": "immutability",
       "label": "Immutability"
-    },
-    {
-      "slug": "permissioned-blockchain",
-      "label": "PermissionedBlockchain"
     },
     {
       "slug": "smart-contract",

@@ -512,7 +512,7 @@
   },
   "wikilinks": [
     {
-      "slug": "cryptographic-protocols",
+      "slug": "cryptographic-protocol",
       "label": "Cryptographic Protocols"
     },
     {
@@ -524,7 +524,7 @@
       "label": "Cryptocurrency"
     },
     {
-      "slug": "communication-protocols",
+      "slug": "communication-protocol",
       "label": "Communication Protocols"
     },
     {

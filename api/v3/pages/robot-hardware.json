@@ -973,7 +973,7 @@
       "label": "Embedded Controller"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -1009,11 +1009,11 @@
       "label": "IEC 61800-5-2 Drive Safety 2016"
     },
     {
-      "slug": "iec-61800-drives-standard",
+      "slug": "iec-61800-adjustable-speed-electrical-power-drive-systems",
       "label": "IEC 61800 Drives Standard"
     },
     {
-      "slug": "imu-sensor",
+      "slug": "inertial-measurement-unit",
       "label": "IMU Sensor"
     },
     {
@@ -1113,7 +1113,7 @@
       "label": "ROS 2"
     },
     {
-      "slug": "ros-2-reps",
+      "slug": "ros-rep",
       "label": "ROS 2 REPs"
     },
     {
@@ -1153,7 +1153,7 @@
       "label": "UKRI National Robotarium Hardware Integration Standards 2024"
     },
     {
-      "slug": "urdf-hardware-description",
+      "slug": "urdf",
       "label": "URDF Hardware Description"
     },
     {
@@ -1229,7 +1229,7 @@
       "label": "Navigation"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {

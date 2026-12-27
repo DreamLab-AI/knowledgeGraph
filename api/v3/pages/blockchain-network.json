@@ -1144,7 +1144,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1184,7 +1184,7 @@
       "label": "Ethereum Foundation Gasper Documentation"
     },
     {
-      "slug": "fault-tolerant-system",
+      "slug": "fault-tolerance-system",
       "label": "Fault Tolerant System"
     },
     {
@@ -1232,7 +1232,7 @@
       "label": "Lamport Shostak Pease 1982 Byzantine Generals"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -1284,7 +1284,7 @@
       "label": "Network Theory"
     },
     {
-      "slug": "network-transport-protocol",
+      "slug": "transport-protocol",
       "label": "Network Transport Protocol"
     },
     {
@@ -1304,7 +1304,7 @@
       "label": "Overlay Network"
     },
     {
-      "slug": "peer-discovery-protocol",
+      "slug": "peer-discovery",
       "label": "Peer Discovery Protocol"
     },
     {
@@ -1312,7 +1312,7 @@
       "label": "Polkadot"
     },
     {
-      "slug": "quic-protocol",
+      "slug": "quic",
       "label": "QUIC Protocol"
     },
     {
@@ -1408,10 +1408,6 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "distributed-system",
-      "label": "Distributed System"
-    },
-    {
       "slug": "eclipse-attack",
       "label": "Eclipse Attack"
     },
@@ -1478,10 +1474,6 @@
     {
       "slug": "node",
       "label": "Node"
-    },
-    {
-      "slug": "peer-discovery",
-      "label": "Peer Discovery"
     },
     {
       "slug": "peer-to-peer-network",

@@ -765,7 +765,7 @@
       "label": "Question Answering"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -845,7 +845,7 @@
       "label": "Document Retrieval"
     },
     {
-      "slug": "hybrid-retrieval",
+      "slug": "hybrid-search",
       "label": "Hybrid Retrieval"
     }
   ],

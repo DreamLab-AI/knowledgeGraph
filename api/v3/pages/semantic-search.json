@@ -588,7 +588,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "approximate-nearest-neighbour",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour"
     },
     {
@@ -596,7 +596,7 @@
       "label": "BEIR Benchmark"
     },
     {
-      "slug": "bi-encoder-architecture",
+      "slug": "bi-encoder",
       "label": "Bi-Encoder Architecture"
     },
     {
@@ -656,7 +656,7 @@
       "label": "Enterprise Search"
     },
     {
-      "slug": "evaluation-benchmark",
+      "slug": "benchmark-evaluation",
       "label": "Evaluation Benchmark"
     },
     {
@@ -668,7 +668,7 @@
       "label": "HNSW Index"
     },
     {
-      "slug": "hybrid-retrieval",
+      "slug": "hybrid-search",
       "label": "Hybrid Retrieval"
     },
     {
@@ -700,7 +700,7 @@
       "label": "Knowledge Graph Query"
     },
     {
-      "slug": "knowledge-graphs",
+      "slug": "knowledge-graph",
       "label": "Knowledge Graphs"
     },
     {
@@ -772,7 +772,7 @@
       "label": "Retrieval-Augmented Generation"
     },
     {
-      "slug": "sentence-embeddings",
+      "slug": "embedding",
       "label": "Sentence Embeddings"
     },
     {
@@ -780,7 +780,7 @@
       "label": "Text Embeddings"
     },
     {
-      "slug": "tf-idf-retrieval",
+      "slug": "tf-idf",
       "label": "TF-IDF Retrieval"
     },
     {
@@ -824,7 +824,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1000,6 +1000,11 @@
       "id": "3",
       "rel": "reference",
       "resource": "https://doi.org/10.1145/361219.361220"
+    },
+    {
+      "id": "4",
+      "rel": "reference",
+      "resource": "https://doi.org/10.1002/(SICI)1097-4571(199009)41:6%3C391::AID-ASI1%3E3.0.CO;2-9"
     },
     {
       "id": "5",

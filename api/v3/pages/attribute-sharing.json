@@ -493,7 +493,7 @@
       "label": "Cross-Platform Identity"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -509,7 +509,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

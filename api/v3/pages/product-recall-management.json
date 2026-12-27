@@ -441,23 +441,23 @@
       "label": "Automotive Safety"
     },
     {
-      "slug": "bc-0188-self-sovereign-identity",
+      "slug": "self-sovereign-identity",
       "label": "BC-0188-self-sovereign-identity"
     },
     {
-      "slug": "bc-0202-zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "BC-0202-zero-knowledge-proofs"
     },
     {
-      "slug": "bc-0319-micropayments",
+      "slug": "micropayment",
       "label": "BC-0319-micropayments"
     },
     {
-      "slug": "bc-0440-blockchain-interoperability",
+      "slug": "blockchain-interoperability",
       "label": "BC-0440-blockchain-interoperability"
     },
     {
-      "slug": "bc-0441-supply-chain-traceability",
+      "slug": "supply-chain-traceability",
       "label": "BC-0441-supply-chain-traceability"
     },
     {
@@ -465,7 +465,7 @@
       "label": "BC-0442-certification-and-compliance"
     },
     {
-      "slug": "bc-0445-conflict-mineral-tracking",
+      "slug": "conflict-mineral-tracking",
       "label": "BC-0445-conflict-mineral-tracking"
     },
     {
@@ -485,7 +485,7 @@
       "label": "BC-0449-timber-and-forest-products"
     },
     {
-      "slug": "bc-0453-ethical-sourcing",
+      "slug": "ethical-sourcing",
       "label": "BC-0453-ethical-sourcing"
     },
     {

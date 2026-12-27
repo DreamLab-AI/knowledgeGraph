@@ -528,7 +528,7 @@
       "label": "Large Language Model"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {

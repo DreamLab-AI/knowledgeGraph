@@ -375,7 +375,7 @@
       "label": "carney2019growing; @piffaretti2009reshaping"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -607,10 +607,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "central-bank-digital-currency",
-      "label": "Central Bank Digital Currency"
-    },
-    {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
     },
@@ -649,10 +645,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "smart contracts"
     },
     {
       "slug": "stablecoin",

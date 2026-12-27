@@ -493,7 +493,7 @@
       "label": "Collaborative Robotics"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -517,7 +517,7 @@
       "label": "Machine Vision"
     },
     {
-      "slug": "precision-engineering",
+      "slug": "precision-manufacturing",
       "label": "Precision Engineering"
     },
     {
@@ -549,7 +549,7 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {

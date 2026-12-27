@@ -927,11 +927,7 @@
       "label": "ProcessLayer"
     },
     {
-      "slug": "pull-request-review",
-      "label": "Pull Request Review"
-    },
-    {
-      "slug": "real-time-collaborative-editor",
+      "slug": "collaborative-editing",
       "label": "Real-time Collaborative Editor"
     },
     {

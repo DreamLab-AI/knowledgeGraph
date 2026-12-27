@@ -372,7 +372,7 @@
       "label": "W3C Verifiable Credentials"
     },
     {
-      "slug": "cryptographic-keys",
+      "slug": "cryptographic-key",
       "label": "Cryptographic Keys"
     },
     {
@@ -404,7 +404,7 @@
       "label": "Trust Framework"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

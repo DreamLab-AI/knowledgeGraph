@@ -523,7 +523,7 @@
       "label": "Core Technology"
     },
     {
-      "slug": "federated-access",
+      "slug": "federated-identity",
       "label": "Federated Access"
     },
     {
@@ -531,7 +531,7 @@
       "label": "Single Sign-On"
     },
     {
-      "slug": "trust-relationships",
+      "slug": "trust",
       "label": "Trust Relationships"
     },
     {

@@ -419,7 +419,7 @@
       "label": "Cyber Security and Military"
     },
     {
-      "slug": "cypherpunk",
+      "slug": "cryptographic-privacy-activist",
       "label": "cypherpunk"
     },
     {
@@ -439,7 +439,7 @@
       "label": "Education and AI"
     },
     {
-      "slug": "equity",
+      "slug": "digital-technology-access-equity",
       "label": "Equity"
     },
     {
@@ -455,7 +455,7 @@
       "label": "Infrastructure"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -471,7 +471,7 @@
       "label": "Money"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
@@ -483,7 +483,7 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

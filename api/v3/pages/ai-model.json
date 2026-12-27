@@ -744,7 +744,7 @@
       "label": "Fine Tuning"
     },
     {
-      "slug": "model-quantization",
+      "slug": "quantisation",
       "label": "Model Quantization"
     },
     {
@@ -764,11 +764,11 @@
       "label": "Model Deployment"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "ai-model-card",
+      "slug": "model-card",
       "label": "AI Model Card"
     },
     {
@@ -804,7 +804,7 @@
       "label": "AI Safety"
     },
     {
-      "slug": "model-distillation",
+      "slug": "knowledge-distillation",
       "label": "Model Distillation"
     },
     {
@@ -892,7 +892,7 @@
       "label": "Graph Neural Network"
     },
     {
-      "slug": "bias-mitigation",
+      "slug": "bias-mitigation-techniques",
       "label": "Bias Mitigation"
     },
     {

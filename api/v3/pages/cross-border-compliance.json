@@ -786,11 +786,11 @@
       "label": "Basel Committee on Banking Supervision"
     },
     {
-      "slug": "basel-iii-standards",
+      "slug": "basel-iii",
       "label": "Basel III Standards"
     },
     {
-      "slug": "bc-0479-regulatory-compliance",
+      "slug": "regulatory-compliance",
       "label": "BC-0479-regulatory-compliance"
     },
     {
@@ -802,23 +802,23 @@
       "label": "BC-0484-markets-in-crypto-assets"
     },
     {
-      "slug": "bc-0485-travel-rule",
+      "slug": "travel-rule",
       "label": "BC-0485-travel-rule"
     },
     {
-      "slug": "bc-0486-regulatory-reporting",
+      "slug": "regulatory-reporting",
       "label": "BC-0486-regulatory-reporting"
     },
     {
-      "slug": "bc-0487-compliance-monitoring",
+      "slug": "compliance-monitoring",
       "label": "BC-0487-compliance-monitoring"
     },
     {
-      "slug": "bc-0488-licensing-requirements",
+      "slug": "licensing-requirements",
       "label": "BC-0488-licensing-requirements"
     },
     {
-      "slug": "bc-0489-consumer-protection",
+      "slug": "consumer-protection",
       "label": "BC-0489-consumer-protection"
     },
     {
@@ -914,7 +914,7 @@
       "label": "Data Use and Access Act 2025"
     },
     {
-      "slug": "digital-single-market",
+      "slug": "eu-digital-single-market",
       "label": "Digital Single Market"
     },
     {
@@ -990,7 +990,7 @@
       "label": "GDPR"
     },
     {
-      "slug": "gdpr-standard-contractual-clauses",
+      "slug": "standard-contractual-clauses",
       "label": "GDPR Standard Contractual Clauses"
     },
     {
@@ -1042,16 +1042,12 @@
       "label": "Jurisdictional Mapping"
     },
     {
-      "slug": "kyc-aml-framework",
+      "slug": "aml-kyc-compliance",
       "label": "KYC AML Framework"
     },
     {
-      "slug": "legal-entity-architecture",
-      "label": "Legal Entity Architecture"
-    },
-    {
       "slug": "legal-entity-structure",
-      "label": "Legal Entity Structure"
+      "label": "Legal Entity Architecture"
     },
     {
       "slug": "legal-expertise",
@@ -1182,11 +1178,7 @@
       "label": "Schwartz Solove PII Problem"
     },
     {
-      "slug": "standard-contractual-clauses",
-      "label": "Standard Contractual Clauses"
-    },
-    {
-      "slug": "tax-transparency",
+      "slug": "corporate-tax-compliance-framework",
       "label": "Tax Transparency"
     },
     {
@@ -1202,19 +1194,11 @@
       "label": "AI Trustworthiness"
     },
     {
-      "slug": "compliance-monitoring",
-      "label": "Compliance Monitoring"
-    },
-    {
-      "slug": "consumer-protection",
-      "label": "Consumer Protection"
-    },
-    {
       "slug": "eu-ai-act",
       "label": "EU AI Act"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {

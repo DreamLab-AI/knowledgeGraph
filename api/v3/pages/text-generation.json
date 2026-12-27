@@ -368,7 +368,7 @@
       "label": "Large Language Model"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "neural networks"
     },
     {
@@ -416,7 +416,7 @@
       "label": "Deepfakes and fraudulent content"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -440,10 +440,6 @@
       "label": "Language Modeling"
     },
     {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
-    },
-    {
       "slug": "latent-space",
       "label": "latent space"
     },
@@ -464,7 +460,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
@@ -484,11 +480,11 @@
       "label": "Real Time"
     },
     {
-      "slug": "should",
+      "slug": "rfc-2119-should-normative-keyword",
       "label": "SHOULD"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     },
     {

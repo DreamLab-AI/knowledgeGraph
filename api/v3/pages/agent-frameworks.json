@@ -1036,7 +1036,7 @@
       "label": "Google A2A Protocol Announcement"
     },
     {
-      "slug": "hierarchical-topology",
+      "slug": "network-topology",
       "label": "Hierarchical Topology"
     },
     {
@@ -1096,7 +1096,7 @@
       "label": "Madaan et al 2023 Self-Refine"
     },
     {
-      "slug": "mcp-protocol",
+      "slug": "model-control-protocols-like-mcp",
       "label": "MCP Protocol"
     },
     {
@@ -1116,7 +1116,7 @@
       "label": "Microsoft AutoGen Documentation"
     },
     {
-      "slug": "model-context-protocol-specification",
+      "slug": "model-context-protocol",
       "label": "Model Context Protocol Specification"
     },
     {
@@ -1176,7 +1176,7 @@
       "label": "ReAct Pattern"
     },
     {
-      "slug": "reflexion-pattern",
+      "slug": "reflexion",
       "label": "Reflexion Pattern"
     },
     {
@@ -1328,16 +1328,12 @@
       "label": "Conversational AI"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
       "slug": "function-calling",
       "label": "Function Calling"
-    },
-    {
-      "slug": "model-context-protocol",
-      "label": "Model Context Protocol"
     },
     {
       "slug": "prompt-engineering",

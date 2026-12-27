@@ -747,31 +747,31 @@
       "label": "BC-0120-consensus-mechanism"
     },
     {
-      "slug": "bc-0142-smart-contract",
+      "slug": "smart-contract",
       "label": "BC-0142-smart-contract"
     },
     {
-      "slug": "bc-0315-zero-knowledge-proof",
+      "slug": "zero-knowledge-proof",
       "label": "BC-0315-zero-knowledge-proof"
     },
     {
-      "slug": "bc-0427-hyperledger-besu",
+      "slug": "hyperledger-besu",
       "label": "BC-0427-hyperledger-besu"
     },
     {
-      "slug": "bc-0428-enterprise-blockchain-architecture",
+      "slug": "enterprise-blockchain",
       "label": "BC-0428-enterprise-blockchain-architecture"
     },
     {
-      "slug": "bc-0429-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0429-permissioned-blockchain"
     },
     {
-      "slug": "bc-0430-private-channels",
+      "slug": "private-channels",
       "label": "BC-0430-private-channels"
     },
     {
-      "slug": "bc-0446-supply-chain-traceability",
+      "slug": "supply-chain-traceability",
       "label": "BC-0446-supply-chain-traceability"
     },
     {
@@ -791,16 +791,8 @@
       "label": "PBFT"
     },
     {
-      "slug": "private-channels",
-      "label": "PrivateChannels"
-    },
-    {
       "slug": "public-blockchain",
       "label": "PublicBlockchain"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "SmartContract"
     }
   ],
   "backlinks": [

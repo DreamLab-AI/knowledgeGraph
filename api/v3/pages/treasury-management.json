@@ -1122,7 +1122,7 @@
       "label": "CustodyLayer"
     },
     {
-      "slug": "dao-legal-frameworks",
+      "slug": "dao-legal-structures",
       "label": "DAO Legal Frameworks"
     },
     {
@@ -1230,11 +1230,11 @@
       "label": "Legal Entity Structure"
     },
     {
-      "slug": "lido-finance",
+      "slug": "lido",
       "label": "Lido Finance"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -1250,7 +1250,7 @@
       "label": "MiCA"
     },
     {
-      "slug": "multi-signature-custody",
+      "slug": "multisignature",
       "label": "Multi-Signature Custody"
     },
     {
@@ -1290,7 +1290,7 @@
       "label": "OTC Token Sale"
     },
     {
-      "slug": "pendle-finance",
+      "slug": "pendle",
       "label": "Pendle Finance"
     },
     {
@@ -1322,7 +1322,7 @@
       "label": "Quadratic Funding"
     },
     {
-      "slug": "risk-framework",
+      "slug": "risk-management-framework",
       "label": "Risk Framework"
     },
     {
@@ -1334,7 +1334,7 @@
       "label": "RWA Integration"
     },
     {
-      "slug": "safe-multisig",
+      "slug": "gnosis-safe",
       "label": "Safe Multisig"
     },
     {
@@ -1402,10 +1402,6 @@
       "label": "YieldLayer"
     },
     {
-      "slug": "yield-strategy",
-      "label": "Yield Strategy"
-    },
-    {
       "slug": "blockchain",
       "label": "BlockchainDomain"
     },
@@ -1426,7 +1422,7 @@
       "label": "DAO Governance"
     },
     {
-      "slug": "de-fi-protocol",
+      "slug": "defi-protocol",
       "label": "DeFi Protocol"
     },
     {

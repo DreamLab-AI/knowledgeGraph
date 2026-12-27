@@ -580,7 +580,7 @@
       "label": "Autonomous Navigation Support"
     },
     {
-      "slug": "avatar-representation",
+      "slug": "avatar",
       "label": "Avatar Representation"
     },
     {
@@ -588,15 +588,15 @@
       "label": "Blended Environments"
     },
     {
-      "slug": "brain-computer-interface",
+      "slug": "brain-computer-interfaces",
       "label": "Brain-Computer Interface"
     },
     {
-      "slug": "camera-system",
+      "slug": "camera",
       "label": "Camera System"
     },
     {
-      "slug": "computer-vision-understanding",
+      "slug": "computer-vision",
       "label": "Computer Vision Understanding"
     },
     {
@@ -672,7 +672,7 @@
       "label": "Manipulation Control"
     },
     {
-      "slug": "manipulation-mechanism",
+      "slug": "manipulation",
       "label": "Manipulation Mechanism"
     },
     {
@@ -756,7 +756,7 @@
       "label": "Semi-autonomous Navigation"
     },
     {
-      "slug": "sense-of-presence",
+      "slug": "presence",
       "label": "Sense of Presence"
     },
     {
@@ -812,7 +812,7 @@
       "label": "Task Execution"
     },
     {
-      "slug": "teleoperated-system",
+      "slug": "teleoperated-robot",
       "label": "Teleoperated System"
     },
     {
@@ -832,10 +832,6 @@
       "label": "Wheeled Telepresence Robots"
     },
     {
-      "slug": "computer-vision",
-      "label": "Computer Vision"
-    },
-    {
       "slug": "digital-twin",
       "label": "Digital Twin"
     },
@@ -850,10 +846,6 @@
     {
       "slug": "immersive-learning",
       "label": "Immersive Learning"
-    },
-    {
-      "slug": "manipulation",
-      "label": "Manipulation"
     },
     {
       "slug": "mobile-robot",

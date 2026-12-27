@@ -918,7 +918,7 @@
       "label": "Anthropic Tool Use API"
     },
     {
-      "slug": "application-runtime",
+      "slug": "metaverse-application-platform",
       "label": "Application Runtime"
     },
     {
@@ -950,11 +950,11 @@
       "label": "Code Generation Agents"
     },
     {
-      "slug": "code-interpreter",
+      "slug": "code-execution",
       "label": "Code Interpreter"
     },
     {
-      "slug": "computer-use-agents",
+      "slug": "computer-use-and-browser-agents",
       "label": "Computer Use Agents"
     },
     {
@@ -1006,7 +1006,7 @@
       "label": "Google 2025 Agent-to-Agent Protocol"
     },
     {
-      "slug": "google-gemini-function-declarations",
+      "slug": "gemini-multimodal-language-model",
       "label": "Google Gemini Function Declarations"
     },
     {
@@ -1028,10 +1028,6 @@
     {
       "slug": "json-schema",
       "label": "JSON Schema"
-    },
-    {
-      "slug": "json-schema-draft-2020-12",
-      "label": "JSON Schema Draft 2020-12"
     },
     {
       "slug": "json-schema-specification",
@@ -1086,7 +1082,7 @@
       "label": "OpenAPI 3.1"
     },
     {
-      "slug": "open-api-specification",
+      "slug": "openapi",
       "label": "OpenAPI Specification"
     },
     {
@@ -1110,7 +1106,7 @@
       "label": "Perez Ribeiro 2022 Ignore Previous Prompt"
     },
     {
-      "slug": "personal-ai-assistants",
+      "slug": "personal-assistance",
       "label": "Personal AI Assistants"
     },
     {
@@ -1182,12 +1178,8 @@
       "label": "Streaming Tool Calls"
     },
     {
-      "slug": "structured-output-generation",
+      "slug": "structured-output",
       "label": "Structured Output Generation"
-    },
-    {
-      "slug": "structured-outputs-strict-mode",
-      "label": "Structured Outputs Strict Mode"
     },
     {
       "slug": "tokenizer-special-tokens",
@@ -1198,12 +1190,8 @@
       "label": "Tool-Augmented Reasoning"
     },
     {
-      "slug": "tool-choice-parameter",
-      "label": "Tool Choice Parameter"
-    },
-    {
       "slug": "tool-definition",
-      "label": "Tool Definition"
+      "label": "Tool Choice Parameter"
     },
     {
       "slug": "tool-executor",

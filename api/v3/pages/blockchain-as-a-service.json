@@ -1062,7 +1062,7 @@
       "label": "Castro Liskov 1999 PBFT OSDI"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -1134,7 +1134,7 @@
       "label": "Dib et al. 2018 Consortium Blockchains IJAT"
     },
     {
-      "slug": "digital-assets",
+      "slug": "digital-asset",
       "label": "Digital Assets"
     },
     {
@@ -1150,7 +1150,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1478,7 +1478,7 @@
       "label": "Truffle"
     },
     {
-      "slug": "trusted-execution-environments",
+      "slug": "trusted-execution-environment",
       "label": "Trusted Execution Environments"
     },
     {
@@ -1514,7 +1514,7 @@
       "label": "Xu et al. 2017 Taxonomy Blockchain ICSA"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1558,7 +1558,7 @@
       "label": "Cryptographic Key Management"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
@@ -1586,7 +1586,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1622,7 +1622,7 @@
       "label": "ServiceLayer"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
@@ -1634,11 +1634,11 @@
       "label": "Supply Chain Traceability"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

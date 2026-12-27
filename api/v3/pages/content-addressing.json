@@ -507,11 +507,11 @@
       "label": "Canonical JSON"
     },
     {
-      "slug": "content-addressed-storage-principles",
+      "slug": "content-addressed-storage",
       "label": "Content-Addressed Storage Principles"
     },
     {
-      "slug": "content-hash",
+      "slug": "content-identifier",
       "label": "Content Hash"
     },
     {
@@ -543,7 +543,7 @@
       "label": "Distributed Hash Table"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {

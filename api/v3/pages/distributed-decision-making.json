@@ -886,7 +886,7 @@
       "label": "Arrow Impossibility Theorem"
     },
     {
-      "slug": "asynchronous-collaboration-patterns",
+      "slug": "asynchronous-collaboration",
       "label": "Asynchronous Collaboration Patterns"
     },
     {
@@ -898,7 +898,7 @@
       "label": "Centralised Decision Making"
     },
     {
-      "slug": "collective-action-problems",
+      "slug": "collective-action",
       "label": "Collective Action Problems"
     },
     {
@@ -910,11 +910,11 @@
       "label": "Command-and-Control Organisations"
     },
     {
-      "slug": "commit-reveal-schemes",
+      "slug": "commit-reveal-scheme",
       "label": "Commit-Reveal Schemes"
     },
     {
-      "slug": "common-pool-resource-governance",
+      "slug": "common-pool-resources",
       "label": "Common-Pool Resource Governance"
     },
     {
@@ -938,7 +938,7 @@
       "label": "DAO Treasury Management"
     },
     {
-      "slug": "decentralised-autonomous-organisations",
+      "slug": "decentralised-autonomous-organisation",
       "label": "Decentralised Autonomous Organisations"
     },
     {
@@ -950,7 +950,7 @@
       "label": "Decision Traceability"
     },
     {
-      "slug": "delegation-mechanisms",
+      "slug": "delegation-system",
       "label": "Delegation Mechanisms"
     },
     {
@@ -966,7 +966,7 @@
       "label": "Equitable Voice Across Time Zones"
     },
     {
-      "slug": "ethereum-improvement-proposals",
+      "slug": "ethereum-improvement-proposal",
       "label": "Ethereum Improvement Proposals"
     },
     {
@@ -1086,7 +1086,7 @@
       "label": "W3C Decentralised Identifiers"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1106,7 +1106,7 @@
       "label": "Conviction Voting"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -1122,7 +1122,7 @@
       "label": "Quadratic Voting"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

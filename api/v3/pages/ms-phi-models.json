@@ -1048,7 +1048,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-model-card",
+      "slug": "model-card",
       "label": "AI Model Card"
     },
     {
@@ -1120,7 +1120,7 @@
       "label": "Curriculum Learning"
     },
     {
-      "slug": "direct-preference-optimization",
+      "slug": "direct-preference-optimisation",
       "label": "Direct Preference Optimization"
     },
     {
@@ -1152,7 +1152,7 @@
       "label": "Fine Tuning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1164,7 +1164,7 @@
       "label": "Function Calling"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -1180,7 +1180,7 @@
       "label": "Generative Model"
     },
     {
-      "slug": "gpt-3",
+      "slug": "gpt",
       "label": "GPT 3"
     },
     {
@@ -1204,7 +1204,7 @@
       "label": "Knowledge Distillation for Edge"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1272,7 +1272,7 @@
       "label": "Positional Encoding"
     },
     {
-      "slug": "pre-training",
+      "slug": "pretraining",
       "label": "Pre Training"
     },
     {

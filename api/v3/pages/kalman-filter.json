@@ -654,7 +654,7 @@
       "label": "Probabilistic Robotics"
     },
     {
-      "slug": "rb-1002-closed-loop-control",
+      "slug": "closed-loop-control",
       "label": "RB-1002-closed-loop-control"
     },
     {
@@ -662,7 +662,7 @@
       "label": "RB-1008-odometry"
     },
     {
-      "slug": "rb-1014-monte-carlo-localization",
+      "slug": "monte-carlo-localization",
       "label": "RB-1014-monte-carlo-localization"
     },
     {
@@ -698,7 +698,7 @@
       "label": "Navigation"
     },
     {
-      "slug": "rb-1013-localization",
+      "slug": "localisation",
       "label": "RB-1013-localization"
     },
     {

@@ -1005,7 +1005,7 @@
       "label": "BitcoinPrivacyTools"
     },
     {
-      "slug": "bitcoin-utxo",
+      "slug": "utxo",
       "label": "Bitcoin UTXO"
     },
     {
@@ -1013,16 +1013,8 @@
       "label": "Bitfinex Blog 2024 Cashu Ecash"
     },
     {
-      "slug": "blind-signature-scheme",
+      "slug": "blind-signatures",
       "label": "Blind Signature Scheme"
-    },
-    {
-      "slug": "blind-signatures",
-      "label": "BlindSignatures"
-    },
-    {
-      "slug": "blind-signatures",
-      "label": "Blind Signatures"
     },
     {
       "slug": "bolt11",
@@ -1117,10 +1109,6 @@
       "label": "Chaum Moser 2022 eCash 2.0"
     },
     {
-      "slug": "chaumian-blind-signature-scheme",
-      "label": "Chaumian Blind Signature Scheme"
-    },
-    {
       "slug": "chaumian-ecash",
       "label": "ChaumianEcash"
     },
@@ -1133,7 +1121,7 @@
       "label": "CryptographicProtocolLayer"
     },
     {
-      "slug": "cryptographic-protocols",
+      "slug": "cryptographic-protocol",
       "label": "Cryptographic Protocols"
     },
     {
@@ -1161,7 +1149,7 @@
       "label": "Digital Cash"
     },
     {
-      "slug": "dleq-proofs",
+      "slug": "cryptographic-proof",
       "label": "DLEQ Proofs"
     },
     {
@@ -1173,7 +1161,7 @@
       "label": "eNuts"
     },
     {
-      "slug": "ecash-token",
+      "slug": "ecash",
       "label": "Ecash Token"
     },
     {
@@ -1205,7 +1193,7 @@
       "label": "Gandlaf"
     },
     {
-      "slug": "hash-functions",
+      "slug": "hash-function",
       "label": "Hash Functions"
     },
     {
@@ -1433,7 +1421,7 @@
       "label": "Spent Token Registry"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1477,7 +1465,7 @@
       "label": "Zcash"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -1495,10 +1483,6 @@
     {
       "slug": "censorship-resistance",
       "label": "Censorship Resistance"
-    },
-    {
-      "slug": "ecash",
-      "label": "Ecash"
     },
     {
       "slug": "elliptic-curve-cryptography",

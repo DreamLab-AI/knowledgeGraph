@@ -906,7 +906,7 @@
       "label": "Cross-Embodiment Transfer"
     },
     {
-      "slug": "demonstration-dataset",
+      "slug": "training-dataset",
       "label": "Demonstration Dataset"
     },
     {
@@ -926,15 +926,11 @@
       "label": "Discriminator"
     },
     {
-      "slug": "droid-dataset",
-      "label": "DROID Dataset"
-    },
-    {
       "slug": "drone-acrobatics",
       "label": "Drone Acrobatics"
     },
     {
-      "slug": "expert-demonstration",
+      "slug": "learning-from-demonstration",
       "label": "Expert Demonstration"
     },
     {
@@ -1002,10 +998,6 @@
       "label": "Kostrikov Nachum Tompson 2020 ValueDICE"
     },
     {
-      "slug": "learning-from-demonstration",
-      "label": "Learning from Demonstration"
-    },
-    {
       "slug": "libero",
       "label": "LIBERO"
     },
@@ -1034,7 +1026,7 @@
       "label": "Model Predictive Control"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1162,7 +1154,7 @@
       "label": "Torabi Warnell Stone 2018 BCO"
     },
     {
-      "slug": "transformer-policies",
+      "slug": "transformer-architecture",
       "label": "Transformer Policies"
     },
     {
@@ -1198,15 +1190,15 @@
       "label": "ComputationAndIntelligenceDomain"
     },
     {
-      "slug": "dagger",
+      "slug": "dagger-ci-pipeline-engine",
       "label": "DAgger"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -1236,10 +1228,6 @@
     {
       "slug": "teleoperation",
       "label": "Teleoperation"
-    },
-    {
-      "slug": "transformer-architecture",
-      "label": "Transformer Architecture"
     }
   ],
   "backlinks": [

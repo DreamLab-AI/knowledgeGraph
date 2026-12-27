@@ -1033,7 +1033,7 @@
       "label": "C++ API"
     },
     {
-      "slug": "collaborative-scene-assembly",
+      "slug": "collaborative-systems-modality",
       "label": "Collaborative Scene Assembly"
     },
     {
@@ -1045,7 +1045,7 @@
       "label": "Composition Arcs"
     },
     {
-      "slug": "crate-format",
+      "slug": "serialisation-format",
       "label": "Crate Format"
     },
     {
@@ -1057,7 +1057,7 @@
       "label": "Cross-DCC Interoperability"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -1081,7 +1081,7 @@
       "label": "glTF"
     },
     {
-      "slug": "glsl-shaders",
+      "slug": "glsl",
       "label": "GLSL Shaders"
     },
     {
@@ -1229,7 +1229,7 @@
       "label": "3D File Format"
     },
     {
-      "slug": "blender",
+      "slug": "blender-3d-creation-suite",
       "label": "Blender"
     },
     {
@@ -1237,7 +1237,7 @@
       "label": "Interoperability"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {

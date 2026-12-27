@@ -843,7 +843,7 @@
       "label": "Complexity Science"
     },
     {
-      "slug": "computational-complexity",
+      "slug": "computational-complexity-theory",
       "label": "Computational Complexity"
     },
     {
@@ -1019,7 +1019,7 @@
       "label": "UK Competition and Markets Authority"
     },
     {
-      "slug": "uk-hm-treasury",
+      "slug": "hm-treasury",
       "label": "UK HM Treasury"
     },
     {
@@ -1059,7 +1059,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1151,7 +1151,7 @@
       "label": "ProtocolLayer"
     },
     {
-      "slug": "technical-standards",
+      "slug": "technical-standard",
       "label": "Technical Standards"
     },
     {

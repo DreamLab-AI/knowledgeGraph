@@ -442,7 +442,7 @@
       "label": "Document Integrity"
     },
     {
-      "slug": "hash-algorithm",
+      "slug": "cryptographic-hash-function",
       "label": "Hash Algorithm"
     },
     {

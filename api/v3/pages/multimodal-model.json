@@ -589,10 +589,6 @@
       "label": "Text-to-Image"
     },
     {
-      "slug": "foundation-models",
-      "label": "Foundation Models"
-    },
-    {
       "slug": "multimodal-ai",
       "label": "Multimodal AI"
     }

@@ -927,7 +927,7 @@
       "label": "DistributedCollaborationDomain"
     },
     {
-      "slug": "distributed-state-synchronisation",
+      "slug": "state-synchronisation",
       "label": "Distributed State Synchronisation"
     },
     {
@@ -975,12 +975,8 @@
       "label": "Microsoft Graph Presence API"
     },
     {
-      "slug": "notification-routing",
+      "slug": "notification-system",
       "label": "Notification Routing"
-    },
-    {
-      "slug": "notification-suppression",
-      "label": "Notification Suppression"
     },
     {
       "slug": "open-id-connect",
@@ -1051,7 +1047,7 @@
       "label": "User State Management"
     },
     {
-      "slug": "virtual-office",
+      "slug": "virtual-office-spaces",
       "label": "Virtual Office"
     },
     {

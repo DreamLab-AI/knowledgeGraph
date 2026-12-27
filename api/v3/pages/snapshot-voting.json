@@ -1338,20 +1338,12 @@
       "label": "ECDSA"
     },
     {
-      "slug": "ecdsa-signature-verification",
+      "slug": "digital-signature-verification",
       "label": "ECDSA Signature Verification"
     },
     {
       "slug": "eip-712",
       "label": "EIP-712"
-    },
-    {
-      "slug": "eip-712-signature",
-      "label": "EIP-712 Signature"
-    },
-    {
-      "slug": "eip-712-typed-structured-data",
-      "label": "EIP-712 Typed Structured Data"
     },
     {
       "slug": "eip-712-typed-structured-data-standard",
@@ -1410,7 +1402,7 @@
       "label": "Fritsch et al 2022 Analyzing Voting Power in DAOs"
     },
     {
-      "slug": "gas-fees",
+      "slug": "gas-fee",
       "label": "GasFees"
     },
     {
@@ -1526,7 +1518,7 @@
       "label": "NFT-Gated Governance"
     },
     {
-      "slug": "off-chain-voting",
+      "slug": "snapshot-off-chain-voting",
       "label": "Off-Chain Voting"
     },
     {
@@ -1590,10 +1582,6 @@
       "label": "Snapshot Block"
     },
     {
-      "slug": "snapshot-block-mechanism",
-      "label": "Snapshot Block Mechanism"
-    },
-    {
       "slug": "snapshot-hub",
       "label": "Snapshot Hub"
     },
@@ -1650,7 +1638,7 @@
       "label": "Uniswap Governance Documentation"
     },
     {
-      "slug": "voting-strategy",
+      "slug": "voting-system",
       "label": "Voting Strategy"
     },
     {
@@ -1686,7 +1674,7 @@
       "label": "DAO Legal Structures"
     },
     {
-      "slug": "decentralized-autonomous-organization",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DecentralizedAutonomousOrganization"
     },
     {

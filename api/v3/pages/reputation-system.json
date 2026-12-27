@@ -1006,7 +1006,7 @@
       "label": "Attestation Schema"
     },
     {
-      "slug": "attestation-service",
+      "slug": "ethereum-attestation-service",
       "label": "Attestation Service"
     },
     {
@@ -1030,7 +1030,7 @@
       "label": "Decentralised Governance"
     },
     {
-      "slug": "decentralised-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralised Identifiers"
     },
     {
@@ -1052,10 +1052,6 @@
     {
       "slug": "erc-721",
       "label": "ERC-721"
-    },
-    {
-      "slug": "ethereum-attestation-service",
-      "label": "Ethereum Attestation Service"
     },
     {
       "slug": "farcaster",
@@ -1098,7 +1094,7 @@
       "label": "KYC Compliance"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -1142,7 +1138,7 @@
       "label": "Selective Disclosure"
     },
     {
-      "slug": "social-coordination",
+      "slug": "social-interaction",
       "label": "Social Coordination"
     },
     {
@@ -1150,7 +1146,7 @@
       "label": "SocialCoordinationDomain"
     },
     {
-      "slug": "social-graph-analysis",
+      "slug": "social-network-analysis",
       "label": "Social Graph Analysis"
     },
     {
@@ -1230,7 +1226,7 @@
       "label": "Ethereum"
     },
     {
-      "slug": "identity-systems",
+      "slug": "identity-system",
       "label": "Identity Systems"
     },
     {
@@ -1242,11 +1238,11 @@
       "label": "Self Sovereign Identity"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

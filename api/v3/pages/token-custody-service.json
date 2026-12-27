@@ -372,7 +372,7 @@
       "label": "Audit Trail System"
     },
     {
-      "slug": "cold-storage-system",
+      "slug": "cold-storage",
       "label": "Cold Storage System"
     },
     {
@@ -388,7 +388,7 @@
       "label": "Institutional Trading"
     },
     {
-      "slug": "key-management-service",
+      "slug": "key-management-system",
       "label": "Key Management Service"
     },
     {

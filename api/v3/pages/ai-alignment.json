@@ -569,7 +569,7 @@
       "label": "Reinforcement Learning from Human Feedback"
     },
     {
-      "slug": "constitutional-ai-training-methodology",
+      "slug": "constitutional-ai",
       "label": "Constitutional AI"
     },
     {
@@ -649,11 +649,11 @@
       "label": "Human Oversight"
     },
     {
-      "slug": "sparse-autoencoder",
+      "slug": "sparse-autoencoders",
       "label": "Sparse Autoencoder"
     },
     {
-      "slug": "distributional-shift",
+      "slug": "distribution-shift",
       "label": "Distributional Shift"
     },
     {
@@ -665,7 +665,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {

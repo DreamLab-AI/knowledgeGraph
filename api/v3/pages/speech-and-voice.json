@@ -838,7 +838,7 @@
       "label": "NaturalLanguageProcessingDomain"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -878,7 +878,7 @@
       "label": "Speech Enhancement"
     },
     {
-      "slug": "state-space-models",
+      "slug": "state-space-model",
       "label": "State Space Models"
     },
     {
@@ -982,7 +982,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

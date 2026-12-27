@@ -872,7 +872,7 @@
       "label": "Anderson Corbett Koedinger 1995 Cognitive Tutors"
     },
     {
-      "slug": "applied-ai",
+      "slug": "applied-artificial-intelligence",
       "label": "Applied AI"
     },
     {
@@ -1304,7 +1304,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
@@ -1316,7 +1316,7 @@
       "label": "GPT 4"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1324,7 +1324,7 @@
       "label": "Learning Analytics"
     },
     {
-      "slug": "perplexity",
+      "slug": "perplexity-ai-search-platform",
       "label": "Perplexity"
     }
   ],

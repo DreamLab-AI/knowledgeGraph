@@ -446,11 +446,11 @@
       "label": "Analytics & Reporting"
     },
     {
-      "slug": "api-interface",
+      "slug": "api",
       "label": "API Interface"
     },
     {
-      "slug": "change-management-process",
+      "slug": "change-management",
       "label": "Change Management Process"
     },
     {
@@ -474,7 +474,7 @@
       "label": "OECD Crypto-Asset Registry"
     },
     {
-      "slug": "quality-assurance-system",
+      "slug": "quality-assurance",
       "label": "Quality Assurance System"
     },
     {

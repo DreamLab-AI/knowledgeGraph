@@ -356,7 +356,7 @@
       "label": "Image Generation"
     },
     {
-      "slug": "should",
+      "slug": "rfc-2119-should-normative-keyword",
       "label": "SHOULD"
     }
   ],

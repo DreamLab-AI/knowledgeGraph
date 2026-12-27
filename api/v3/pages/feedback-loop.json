@@ -949,7 +949,7 @@
       "label": "Climate Regulation"
     },
     {
-      "slug": "closed-loop-system",
+      "slug": "closed-loop-control",
       "label": "Closed-Loop System"
     },
     {
@@ -1017,7 +1017,7 @@
       "label": "Forrester 1961 Industrial Dynamics"
     },
     {
-      "slug": "goal-directed-behaviour",
+      "slug": "goal-directed-behavior",
       "label": "Goal-Directed Behaviour"
     },
     {
@@ -1089,7 +1089,7 @@
       "label": "Loop Gain"
     },
     {
-      "slug": "lyapunov-stability",
+      "slug": "lyapunov-stability-theory",
       "label": "Lyapunov Stability"
     },
     {
@@ -1121,7 +1121,7 @@
       "label": "Memoryless System"
     },
     {
-      "slug": "model-alignment",
+      "slug": "ai-alignment",
       "label": "Model Alignment"
     },
     {
@@ -1237,7 +1237,7 @@
       "label": "Sterman 2000 Business Dynamics"
     },
     {
-      "slug": "stochastic-processes",
+      "slug": "stochastic-process",
       "label": "Stochastic Processes"
     },
     {

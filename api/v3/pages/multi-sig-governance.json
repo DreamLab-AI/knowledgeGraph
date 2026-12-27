@@ -1175,7 +1175,7 @@
   },
   "wikilinks": [
     {
-      "slug": "argent-account",
+      "slug": "argent",
       "label": "Argent Account"
     },
     {
@@ -1223,7 +1223,7 @@
       "label": "Committee Governance"
     },
     {
-      "slug": "copper-mpc",
+      "slug": "copper-co",
       "label": "Copper MPC"
     },
     {
@@ -1287,7 +1287,7 @@
       "label": "Fireblocks MPC"
     },
     {
-      "slug": "frost-threshold-signatures",
+      "slug": "threshold-signature-scheme",
       "label": "FROST Threshold Signatures"
     },
     {
@@ -1387,15 +1387,11 @@
       "label": "ROAST Protocol"
     },
     {
-      "slug": "safe-smart-account",
-      "label": "Safe Smart Account"
-    },
-    {
       "slug": "safe-wallet",
       "label": "Safe Wallet"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1419,7 +1415,7 @@
       "label": "Signer Quorum"
     },
     {
-      "slug": "signing-key",
+      "slug": "cryptographic-signature",
       "label": "Signing Key"
     },
     {

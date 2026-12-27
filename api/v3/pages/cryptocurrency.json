@@ -976,7 +976,7 @@
   },
   "wikilinks": [
     {
-      "slug": "24-7-settlement",
+      "slug": "real-time-settlement",
       "label": "24/7 Settlement"
     },
     {
@@ -1024,7 +1024,7 @@
       "label": "BitGo"
     },
     {
-      "slug": "bitcoin-improvement-proposal",
+      "slug": "bitcoin-improvement-proposals",
       "label": "Bitcoin Improvement Proposal"
     },
     {
@@ -1116,7 +1116,7 @@
       "label": "Dogecoin"
     },
     {
-      "slug": "double-spending-prevention",
+      "slug": "double-spend-prevention",
       "label": "Double-Spending Prevention"
     },
     {
@@ -1132,7 +1132,7 @@
       "label": "Ethena"
     },
     {
-      "slug": "ethereum-request-for-comments",
+      "slug": "ethereum",
       "label": "Ethereum Request for Comments"
     },
     {
@@ -1220,7 +1220,7 @@
       "label": "Internet"
     },
     {
-      "slug": "iso-24165-digital-token-identifier",
+      "slug": "iso-24165",
       "label": "ISO 24165 Digital Token Identifier"
     },
     {
@@ -1312,7 +1312,7 @@
       "label": "Polygon"
     },
     {
-      "slug": "predictable-issuance-schedule",
+      "slug": "emission-schedule",
       "label": "Predictable Issuance Schedule"
     },
     {
@@ -1464,10 +1464,6 @@
       "label": "Elliptic Curve Cryptography"
     },
     {
-      "slug": "ethereum",
-      "label": "Ethereum"
-    },
-    {
       "slug": "keccak-256",
       "label": "Keccak-256"
     },
@@ -1528,7 +1524,7 @@
       "label": "Stablecoin"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

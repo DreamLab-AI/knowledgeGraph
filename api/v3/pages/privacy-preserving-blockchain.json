@@ -1116,7 +1116,7 @@
       "label": "Anoma"
     },
     {
-      "slug": "anonymous-transactions",
+      "slug": "confidential-transactions",
       "label": "Anonymous Transactions"
     },
     {
@@ -1204,23 +1204,15 @@
       "label": "Compliance Proofs"
     },
     {
-      "slug": "confidential-assets",
-      "label": "Confidential Assets"
-    },
-    {
       "slug": "confidential-de-fi",
       "label": "Confidential DeFi"
-    },
-    {
-      "slug": "confidential-transactions",
-      "label": "Confidential Transactions"
     },
     {
       "slug": "cosmos",
       "label": "Cosmos"
     },
     {
-      "slug": "cryptographic-hardness-assumption",
+      "slug": "computational-hardness-assumption",
       "label": "Cryptographic Hardness Assumption"
     },
     {
@@ -1368,7 +1360,7 @@
       "label": "Homomorphic Encryption"
     },
     {
-      "slug": "ieee-p2418-1",
+      "slug": "ieee-2418-1",
       "label": "IEEE P2418.1"
     },
     {
@@ -1436,7 +1428,7 @@
       "label": "Monero"
     },
     {
-      "slug": "mpc-wallets",
+      "slug": "multi-signature-wallet",
       "label": "MPC Wallets"
     },
     {
@@ -1452,7 +1444,7 @@
       "label": "Nightfall"
     },
     {
-      "slug": "nist-post-quantum-standards",
+      "slug": "nist-post-quantum-cryptography",
       "label": "NIST Post-Quantum Standards"
     },
     {
@@ -1508,10 +1500,6 @@
       "label": "Pedersen Commitment"
     },
     {
-      "slug": "pedersen-commitment-scheme",
-      "label": "Pedersen Commitment Scheme"
-    },
-    {
       "slug": "pedersen-commitments",
       "label": "Pedersen Commitments"
     },
@@ -1524,7 +1512,7 @@
       "label": "Permissioned Blockchain Without Privacy"
     },
     {
-      "slug": "plonk-proof-system",
+      "slug": "plonk",
       "label": "PLONK Proof System"
     },
     {
@@ -1588,7 +1576,7 @@
       "label": "Secret Network"
     },
     {
-      "slug": "secure-enclaves",
+      "slug": "secure-enclave",
       "label": "Secure Enclaves"
     },
     {
@@ -1604,7 +1592,7 @@
       "label": "Shielded Pool"
     },
     {
-      "slug": "spend-key",
+      "slug": "private-key",
       "label": "Spend Key"
     },
     {
@@ -1624,7 +1612,7 @@
       "label": "Stealth Addresses"
     },
     {
-      "slug": "supply-chain-confidentiality",
+      "slug": "supply-chain-security",
       "label": "Supply Chain Confidentiality"
     },
     {
@@ -1644,10 +1632,6 @@
       "label": "Trusted Execution Environment"
     },
     {
-      "slug": "trusted-execution-environments",
-      "label": "Trusted Execution Environments"
-    },
-    {
       "slug": "trusted-setup-ceremony",
       "label": "Trusted Setup Ceremony"
     },
@@ -1660,7 +1644,7 @@
       "label": "Viewing Key"
     },
     {
-      "slug": "viewing-keys",
+      "slug": "cryptographic-key",
       "label": "Viewing Keys"
     },
     {
@@ -1688,7 +1672,7 @@
       "label": "zebrad"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1760,12 +1744,8 @@
       "label": "Multi-Party Computation"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
-    },
-    {
-      "slug": "zero-knowledge-proof",
-      "label": "Zero-Knowledge Proof"
     },
     {
       "slug": "zk-snark",

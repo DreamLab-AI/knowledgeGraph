@@ -1055,7 +1055,7 @@
       "label": "ComplianceLayer"
     },
     {
-      "slug": "consent-mechanism",
+      "slug": "consent-management",
       "label": "Consent Mechanism"
     },
     {
@@ -1079,7 +1079,7 @@
       "label": "Decentralised Identifier"
     },
     {
-      "slug": "deepfake",
+      "slug": "deepfakes",
       "label": "Deepfake"
     },
     {
@@ -1123,7 +1123,7 @@
       "label": "EU Age Verification Wallet"
     },
     {
-      "slug": "eu-digital-identity-wallet",
+      "slug": "digital-identity-wallet",
       "label": "EU Digital Identity Wallet"
     },
     {
@@ -1135,7 +1135,7 @@
       "label": "European Commission EUDI Wallet ARF v1.5 Mar 2026"
     },
     {
-      "slug": "face-match",
+      "slug": "face-recognition",
       "label": "Face Match"
     },
     {
@@ -1147,16 +1147,12 @@
       "label": "FATF"
     },
     {
-      "slug": "fatf-recommendation-10",
+      "slug": "fatf-recommendations",
       "label": "FATF Recommendation 10"
     },
     {
-      "slug": "fatf-recommendation-16-travel-rule",
-      "label": "FATF Recommendation 16 Travel Rule"
-    },
-    {
       "slug": "fatf-travel-rule",
-      "label": "FATF Travel Rule"
+      "label": "FATF Recommendation 16 Travel Rule"
     },
     {
       "slug": "fatf-updated-guidance-on-digital-identity-2022",
@@ -1395,7 +1391,7 @@
       "label": "Onfido"
     },
     {
-      "slug": "online-safety-act",
+      "slug": "online-safety-act-2023",
       "label": "Online Safety Act"
     },
     {
@@ -1551,14 +1547,6 @@
       "label": "UK Finance Annual Fraud Report 2025"
     },
     {
-      "slug": "online-safety-act-2023",
-      "label": "Online Safety Act 2023"
-    },
-    {
-      "slug": "uk-online-safety-act-2023",
-      "label": "UK Online Safety Act 2023"
-    },
-    {
       "slug": "veridos",
       "label": "Veridos"
     },
@@ -1627,20 +1615,12 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "digital-identity-wallet",
-      "label": "Digital Identity Wallet"
-    },
-    {
       "slug": "public-key-infrastructure",
       "label": "Public Key Infrastructure"
     },
     {
       "slug": "self-sovereign-identity",
       "label": "Self-Sovereign Identity"
-    },
-    {
-      "slug": "verifiable-credentials",
-      "label": "Verifiable Credentials"
     },
     {
       "slug": "web3",

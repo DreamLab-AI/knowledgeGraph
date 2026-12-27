@@ -1051,7 +1051,7 @@
       "label": "ConsensusLayer"
     },
     {
-      "slug": "cosmos-ibc-specification",
+      "slug": "cosmos-ibc",
       "label": "Cosmos IBC Specification"
     },
     {
@@ -1063,7 +1063,7 @@
       "label": "CryptoEconomicsDomain"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -1079,11 +1079,11 @@
       "label": "Decentralised Finance"
     },
     {
-      "slug": "delegated-staking",
+      "slug": "delegated-proof-of-stake",
       "label": "Delegated Staking"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1091,7 +1091,7 @@
       "label": "Distributed Systems Protocol"
     },
     {
-      "slug": "economic-slashing",
+      "slug": "slashing",
       "label": "Economic Slashing"
     },
     {
@@ -1163,7 +1163,7 @@
       "label": "Low-Cost Transaction Processing"
     },
     {
-      "slug": "merkle-trees",
+      "slug": "merkle-tree",
       "label": "Merkle Trees"
     },
     {

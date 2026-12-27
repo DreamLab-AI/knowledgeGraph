@@ -820,7 +820,7 @@
       "label": "OptimisticRollup"
     },
     {
-      "slug": "payment-channels",
+      "slug": "payment-channel",
       "label": "PaymentChannels"
     },
     {
@@ -852,7 +852,7 @@
       "label": "ZKRollup"
     },
     {
-      "slug": "de-fi-protocol",
+      "slug": "defi-protocol",
       "label": "DeFiProtocol"
     },
     {

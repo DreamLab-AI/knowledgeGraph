@@ -364,7 +364,7 @@
   },
   "wikilinks": [
     {
-      "slug": "nfts",
+      "slug": "nft",
       "label": "NFTs"
     },
     {
@@ -412,7 +412,7 @@
       "label": "Digital Objects"
     },
     {
-      "slug": "disruption",
+      "slug": "technology-disruption-dynamics",
       "label": "Disruption"
     },
     {
@@ -420,7 +420,7 @@
       "label": "Distributed Identity"
     },
     {
-      "slug": "dreamlab",
+      "slug": "dreamlab-creative-technology-collective",
       "label": "Dreamlab"
     },
     {
@@ -436,7 +436,7 @@
       "label": "Lightning and Similar L2"
     },
     {
-      "slug": "metaverse-and-spatial-risks",
+      "slug": "spatial-embodiment-harm-taxonomy",
       "label": "Metaverse and Spatial Risks"
     },
     {
@@ -448,11 +448,11 @@
       "label": "Money"
     },
     {
-      "slug": "national-industrial-centre-for-virtual-environments",
+      "slug": "nicve-virtual-reality-research-centre",
       "label": "National Industrial Centre for Virtual Environments"
     },
     {
-      "slug": "octave-multi-model-laboratory",
+      "slug": "octave-immersive-research-facility",
       "label": "Octave Multi Model Laboratory"
     },
     {
@@ -460,11 +460,11 @@
       "label": "Open Generative AI tools"
     },
     {
-      "slug": "overview-of-machine-learning-techniques",
+      "slug": "machine-learning-techniques-survey",
       "label": "Overview of Machine Learning Techniques"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
@@ -484,7 +484,7 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "soon-next-later-ai-futurology",
+      "slug": "ai-capability-temporal-horizon-framework",
       "label": "Soon-Next-Later (AI futurology)"
     },
     {
@@ -496,7 +496,7 @@
       "label": "Spatial Web"
     },
     {
-      "slug": "state-of-the-art-in-ai",
+      "slug": "ai-frontier-capability-survey",
       "label": "State of the art in AI"
     }
   ],

@@ -927,7 +927,7 @@
       "label": "Medical Diagnosis AI"
     },
     {
-      "slug": "robotic-perception",
+      "slug": "robotics-perception",
       "label": "Robotic Perception"
     },
     {
@@ -939,7 +939,7 @@
       "label": "Named Entity Recognition"
     },
     {
-      "slug": "intent-detection",
+      "slug": "intent-recognition",
       "label": "Intent Detection"
     },
     {
@@ -979,7 +979,7 @@
       "label": "Explainable AI"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -987,7 +987,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -1003,7 +1003,7 @@
       "label": "Semi-Supervised Learning"
     },
     {
-      "slug": "ensemble-method",
+      "slug": "ensemble-methods",
       "label": "Ensemble Method"
     },
     {

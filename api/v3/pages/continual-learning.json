@@ -703,7 +703,7 @@
       "label": "Catastrophic Forgetting"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -735,7 +735,7 @@
       "label": "Knowledge Distillation"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -787,7 +787,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -795,11 +795,11 @@
       "label": "Parameter-Efficient Fine-Tuning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {

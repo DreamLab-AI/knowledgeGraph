@@ -825,7 +825,7 @@
       "label": "extended keys"
     },
     {
-      "slug": "fee-estimation",
+      "slug": "fee-market",
       "label": "Fee estimation"
     },
     {
@@ -909,7 +909,7 @@
       "label": "Joinmarket"
     },
     {
-      "slug": "key-derivation",
+      "slug": "key-derivation-function",
       "label": "key derivation"
     },
     {
@@ -1041,7 +1041,7 @@
       "label": "mobile wallets"
     },
     {
-      "slug": "mpc-wallets",
+      "slug": "multi-signature-wallet",
       "label": "MPC wallets"
     },
     {
@@ -1099,10 +1099,6 @@
     {
       "slug": "nft",
       "label": "NFT"
-    },
-    {
-      "slug": "nfts",
-      "label": "NFTs"
     },
     {
       "slug": "non-custodial-wallets",
@@ -1257,7 +1253,7 @@
       "label": "SatoshiLabs"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr signatures"
     },
     {
@@ -1349,7 +1345,7 @@
       "label": "SPV"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "stablecoins"
     },
     {
@@ -1393,7 +1389,7 @@
       "label": "Test transactions"
     },
     {
-      "slug": "threshold-signatures",
+      "slug": "threshold-signature-scheme",
       "label": "Threshold signatures"
     },
     {
@@ -1505,7 +1501,7 @@
       "label": "Whirlpool Coinjoin"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "zero-knowledge proofs"
     },
     {
@@ -1555,10 +1551,6 @@
     {
       "slug": "smart-contract",
       "label": "smart contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "smart contracts"
     },
     {
       "slug": "solana",

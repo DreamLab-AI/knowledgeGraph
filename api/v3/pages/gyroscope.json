@@ -515,10 +515,6 @@
       "label": "Attitude Determination"
     },
     {
-      "slug": "attitude-estimation",
-      "label": "Attitude Estimation"
-    },
-    {
       "slug": "balance-control",
       "label": "Balance Control"
     },

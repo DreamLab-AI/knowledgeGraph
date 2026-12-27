@@ -1210,15 +1210,11 @@
       "label": "Online Safety Act 2023"
     },
     {
-      "slug": "uk-online-safety-act-2023",
-      "label": "UK Online Safety Act 2023"
-    },
-    {
       "slug": "verdoliva-2020-media-forensics-deep-fakes-overview",
       "label": "Verdoliva 2020 Media Forensics DeepFakes Overview"
     },
     {
-      "slug": "voice-clone",
+      "slug": "voice-cloning",
       "label": "Voice Clone"
     },
     {
@@ -1246,7 +1242,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1274,7 +1270,7 @@
       "label": "Face Swap"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

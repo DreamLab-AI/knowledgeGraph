@@ -802,7 +802,7 @@
   },
   "wikilinks": [
     {
-      "slug": "collaborative-xr",
+      "slug": "collaborative-systems-modality",
       "label": "Collaborative XR"
     },
     {
@@ -882,7 +882,7 @@
       "label": "STUN RFC 5389"
     },
     {
-      "slug": "stun-server",
+      "slug": "stun-and-turn",
       "label": "STUN Server"
     },
     {

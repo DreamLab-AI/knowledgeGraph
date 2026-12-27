@@ -991,7 +991,7 @@
       "label": "Graph Theory"
     },
     {
-      "slug": "graph-traversal-algorithm",
+      "slug": "graph-algorithms",
       "label": "Graph Traversal Algorithm"
     },
     {
@@ -1353,14 +1353,6 @@
     {
       "slug": "storage-layer",
       "label": "StorageLayer"
-    },
-    {
-      "slug": "knowledge-graphs",
-      "label": "Knowledge Graphs"
-    },
-    {
-      "slug": "database-systems",
-      "label": "Database Systems"
     },
     {
       "slug": "https-en-wikipedia-org-wiki-graph-database",

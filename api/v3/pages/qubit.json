@@ -300,12 +300,8 @@
   },
   "wikilinks": [
     {
-      "slug": "quantum-computation-paradigm",
-      "label": "Quantum Computation Paradigm"
-    },
-    {
       "slug": "quantum-computing",
-      "label": "Quantum Computing"
+      "label": "Quantum Computation Paradigm"
     },
     {
       "slug": "information-theory",

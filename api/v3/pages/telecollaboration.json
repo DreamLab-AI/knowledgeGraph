@@ -478,7 +478,7 @@
       "label": "Real-Time Communication"
     },
     {
-      "slug": "real-time-protocols",
+      "slug": "tele-151-real-time-protocols",
       "label": "Real-Time Protocols"
     },
     {
@@ -486,7 +486,7 @@
       "label": "Remote Team Productivity"
     },
     {
-      "slug": "tele-003-social-presence-theory",
+      "slug": "social-presence-theory",
       "label": "TELE-003-social-presence-theory"
     },
     {
@@ -510,15 +510,15 @@
       "label": "TELE-027-spatial-platform"
     },
     {
-      "slug": "tele-028-horizon-workrooms",
+      "slug": "horizon-workrooms",
       "label": "TELE-028-horizon-workrooms"
     },
     {
-      "slug": "tele-100-ai-avatars",
+      "slug": "ai-avatars",
       "label": "TELE-100-ai-avatars"
     },
     {
-      "slug": "tele-105-real-time-language-translation",
+      "slug": "real-time-language-translation",
       "label": "TELE-105-real-time-language-translation"
     },
     {
@@ -526,19 +526,15 @@
       "label": "TELE-107-ai-meeting-assistants"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
-    },
-    {
-      "slug": "tele-151-real-time-protocols",
-      "label": "TELE-151-real-time-protocols"
     },
     {
       "slug": "tele-153-5g-telepresence",
       "label": "TELE-153-5g-telepresence"
     },
     {
-      "slug": "tele-251-smart-contract-coordination",
+      "slug": "smart-contract-coordination",
       "label": "TELE-251-smart-contract-coordination"
     },
     {
@@ -546,11 +542,11 @@
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
-      "slug": "tele-301-virtual-office-spaces",
+      "slug": "virtual-office-spaces",
       "label": "TELE-301-virtual-office-spaces"
     },
     {
-      "slug": "tele-302-shared-whiteboards",
+      "slug": "shared-whiteboards",
       "label": "TELE-302-shared-whiteboards"
     },
     {

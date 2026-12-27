@@ -1332,7 +1332,7 @@
       "label": "DigitalAssetDomain"
     },
     {
-      "slug": "digital-asset-standard",
+      "slug": "digital-asset-standards",
       "label": "Digital Asset Standard"
     },
     {
@@ -1412,7 +1412,7 @@
       "label": "ERC-2222"
     },
     {
-      "slug": "erc-2612",
+      "slug": "erc-2612-permit",
       "label": "ERC-2612"
     },
     {
@@ -1864,10 +1864,6 @@
       "label": "Ondo Flux"
     },
     {
-      "slug": "onyx-digital-assets",
-      "label": "Onyx Digital Assets"
-    },
-    {
       "slug": "open-zeppelin",
       "label": "OpenZeppelin"
     },
@@ -1952,7 +1948,7 @@
       "label": "Real-World Asset Tokenisation"
     },
     {
-      "slug": "regulated-financial-instrument",
+      "slug": "financial-instruments",
       "label": "Regulated Financial Instrument"
     },
     {
@@ -2088,7 +2084,7 @@
       "label": "Tokenised Private Equity"
     },
     {
-      "slug": "tokenised-real-estate",
+      "slug": "real-estate-tokenization",
       "label": "Tokenised Real Estate"
     },
     {

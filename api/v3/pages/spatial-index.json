@@ -421,7 +421,7 @@
       "label": "Level of Detail Selection"
     },
     {
-      "slug": "octree",
+      "slug": "octree-spatial-index",
       "label": "Octree"
     },
     {
@@ -433,7 +433,7 @@
       "label": "R-tree Structure"
     },
     {
-      "slug": "view-frustum-culling",
+      "slug": "frustum-culling",
       "label": "View Frustum Culling"
     },
     {

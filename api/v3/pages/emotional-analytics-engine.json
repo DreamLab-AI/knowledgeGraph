@@ -408,7 +408,7 @@
       "label": "Mental Health Monitoring"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -424,7 +424,7 @@
       "label": "Sensor Data Stream"
     },
     {
-      "slug": "sentiment-classification-model",
+      "slug": "sentiment-analysis",
       "label": "Sentiment Classification Model"
     },
     {
@@ -466,10 +466,6 @@
     {
       "slug": "real-time-processing",
       "label": "Real-Time Processing"
-    },
-    {
-      "slug": "sentiment-analysis",
-      "label": "Sentiment Analysis"
     }
   ],
   "backlinks": [

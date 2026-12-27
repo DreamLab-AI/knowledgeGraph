@@ -925,7 +925,7 @@
       "label": "GDPR Compliance Framework"
     },
     {
-      "slug": "gemini-for-workspace",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini for Workspace"
     },
     {
@@ -957,7 +957,7 @@
       "label": "IdentityLayer"
     },
     {
-      "slug": "integration-apis",
+      "slug": "api-integration",
       "label": "Integration APIs"
     },
     {
@@ -965,7 +965,7 @@
       "label": "Intranet Evolution"
     },
     {
-      "slug": "intranet-portal",
+      "slug": "portal-system",
       "label": "Intranet Portal"
     },
     {
@@ -1025,7 +1025,7 @@
       "label": "OWASP Application Security"
     },
     {
-      "slug": "people-analytics-dashboard",
+      "slug": "domain-expert-contact-index",
       "label": "People Analytics Dashboard"
     },
     {
@@ -1105,7 +1105,7 @@
       "label": "Viva Insights"
     },
     {
-      "slug": "wcag-2-2-accessibility",
+      "slug": "wcag-2-2",
       "label": "WCAG 2.2 Accessibility"
     },
     {
@@ -1113,7 +1113,7 @@
       "label": "Webhook Automation"
     },
     {
-      "slug": "workflow-automation-engine",
+      "slug": "workflow-automation",
       "label": "Workflow Automation Engine"
     },
     {

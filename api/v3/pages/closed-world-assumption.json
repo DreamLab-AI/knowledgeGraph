@@ -937,7 +937,7 @@
       "label": "Database Theory"
     },
     {
-      "slug": "expert-system",
+      "slug": "expert-systems",
       "label": "Expert System"
     },
     {
@@ -953,7 +953,7 @@
       "label": "Retrieval-Augmented Generation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

@@ -349,7 +349,7 @@
   },
   "wikilinks": [
     {
-      "slug": "bim",
+      "slug": "bim-virtual-model",
       "label": "BIM"
     },
     {
@@ -373,7 +373,7 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {

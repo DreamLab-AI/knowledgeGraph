@@ -388,11 +388,11 @@
       "label": "Compliance with CCPA"
     },
     {
-      "slug": "compliance-with-gdpr",
+      "slug": "gdpr-compliance",
       "label": "Compliance with GDPR"
     },
     {
-      "slug": "data-anonymisation",
+      "slug": "anonymisation",
       "label": "Data Anonymisation"
     },
     {
@@ -412,7 +412,7 @@
       "label": "HIPAA Regulation"
     },
     {
-      "slug": "machine-learning-optional",
+      "slug": "machine-learning",
       "label": "Machine Learning (optional)"
     },
     {

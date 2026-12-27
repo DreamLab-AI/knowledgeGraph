@@ -884,7 +884,7 @@
       "label": "ARM Ecosystem"
     },
     {
-      "slug": "autonomous-systems-deployment",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems Deployment"
     },
     {
@@ -928,7 +928,7 @@
       "label": "DigitalTransformationDomain"
     },
     {
-      "slug": "dora",
+      "slug": "do-ra",
       "label": "DORA"
     },
     {
@@ -1000,7 +1000,7 @@
       "label": "Internet of Things"
     },
     {
-      "slug": "interoperability-standards",
+      "slug": "interoperability-standard",
       "label": "Interoperability Standards"
     },
     {
@@ -1012,7 +1012,7 @@
       "label": "IoT Adoption"
     },
     {
-      "slug": "iso-iec-42001-ai-management",
+      "slug": "iso-iec-42001",
       "label": "ISO/IEC 42001 AI Management"
     },
     {
@@ -1024,7 +1024,7 @@
       "label": "LlamaIndex"
     },
     {
-      "slug": "matter-standard",
+      "slug": "matter-protocol",
       "label": "Matter Standard"
     },
     {
@@ -1040,7 +1040,7 @@
       "label": "NationalEconomyLayer"
     },
     {
-      "slug": "nbic-convergence-framework",
+      "slug": "nbic-convergence",
       "label": "NBIC Convergence Framework"
     },
     {
@@ -1074,10 +1074,6 @@
     {
       "slug": "regulatory-sandbox",
       "label": "Regulatory Sandbox"
-    },
-    {
-      "slug": "regulatory-sandboxes",
-      "label": "Regulatory Sandboxes"
     },
     {
       "slug": "sector-layer",
@@ -1172,7 +1168,7 @@
       "label": "AI Adoption"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1248,7 +1244,7 @@
       "label": "LangChain"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

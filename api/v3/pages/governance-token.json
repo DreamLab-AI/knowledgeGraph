@@ -1197,11 +1197,11 @@
       "label": "Berle Means 1932 Modern Corporation"
     },
     {
-      "slug": "bitcoin-improvement-proposal",
+      "slug": "bitcoin-improvement-proposals",
       "label": "Bitcoin Improvement Proposal"
     },
     {
-      "slug": "block-number-reference",
+      "slug": "block-height",
       "label": "Block Number Reference"
     },
     {
@@ -1321,7 +1321,7 @@
       "label": "Cross-Chain Governance"
     },
     {
-      "slug": "crypto-asset",
+      "slug": "cryptoasset",
       "label": "Crypto-Asset"
     },
     {
@@ -1365,7 +1365,7 @@
       "label": "Decentralised Governance"
     },
     {
-      "slug": "delegation-mechanism",
+      "slug": "delegation-system",
       "label": "Delegation Mechanism"
     },
     {
@@ -1387,10 +1387,6 @@
     {
       "slug": "eip-712",
       "label": "EIP-712"
-    },
-    {
-      "slug": "eip-712-typed-signatures",
-      "label": "EIP-712 Typed Signatures"
     },
     {
       "slug": "erc-20",
@@ -1609,7 +1605,7 @@
       "label": "Lido DAO"
     },
     {
-      "slug": "link",
+      "slug": "robot-link",
       "label": "LINK"
     },
     {
@@ -1621,7 +1617,7 @@
       "label": "Liquidity Mining"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -2013,10 +2009,6 @@
       "label": "Yearn"
     },
     {
-      "slug": "yearn-finance",
-      "label": "Yearn Finance"
-    },
-    {
       "slug": "yield-farming",
       "label": "Yield Farming"
     },
@@ -2049,7 +2041,7 @@
       "label": "Conviction Voting"
     },
     {
-      "slug": "de-fi-protocol",
+      "slug": "defi-protocol",
       "label": "DeFi Protocol"
     },
     {

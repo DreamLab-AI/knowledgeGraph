@@ -717,7 +717,7 @@
       "label": "CoordinationLayer"
     },
     {
-      "slug": "decentralised-agent-coordination",
+      "slug": "decentralised-agent-coordination-initiative",
       "label": "Decentralised Agent Coordination"
     },
     {
@@ -733,7 +733,7 @@
       "label": "Federation"
     },
     {
-      "slug": "gossip-consensus",
+      "slug": "gossip-protocol",
       "label": "Gossip Consensus"
     },
     {
@@ -749,7 +749,7 @@
       "label": "NIP-01 Nostr Protocol"
     },
     {
-      "slug": "nostr-protocol-nip-01",
+      "slug": "nostr",
       "label": "Nostr Protocol (NIP-01)"
     },
     {
@@ -773,7 +773,7 @@
       "label": "SovereignDataDomain"
     },
     {
-      "slug": "trustless-peer-communication",
+      "slug": "peer-to-peer-network",
       "label": "Trustless Peer Communication"
     },
     {
@@ -809,20 +809,12 @@
       "label": "Ethereum"
     },
     {
-      "slug": "gossip-protocol",
-      "label": "Gossip Protocol"
-    },
-    {
       "slug": "network-layer",
       "label": "NetworkLayer"
     },
     {
       "slug": "peer-discovery",
       "label": "Peer Discovery"
-    },
-    {
-      "slug": "peer-to-peer-network",
-      "label": "Peer-to-Peer Network"
     },
     {
       "slug": "privacy-filter",

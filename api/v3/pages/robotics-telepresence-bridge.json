@@ -572,11 +572,11 @@
       "label": "HazardousEnvironmentAccess"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {
@@ -588,15 +588,15 @@
       "label": "TELE-157-predictive-tracking"
     },
     {
-      "slug": "tele-200-robotic-telepresence",
+      "slug": "robotic-telepresence",
       "label": "TELE-200-robotic-telepresence"
     },
     {
-      "slug": "tele-201-teleoperation-systems",
+      "slug": "teleoperation",
       "label": "TELE-201-teleoperation-systems"
     },
     {
-      "slug": "tele-203-haptic-feedback-telepresence",
+      "slug": "haptic-feedback-telepresence",
       "label": "TELE-203-haptic-feedback-telepresence"
     },
     {

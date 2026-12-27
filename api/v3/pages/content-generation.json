@@ -832,7 +832,7 @@
       "label": "Text-to-Image"
     },
     {
-      "slug": "text-to-video",
+      "slug": "text-to-video-generation",
       "label": "Text-to-Video"
     },
     {
@@ -868,7 +868,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -904,7 +904,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "watermarking",
+      "slug": "watermarking-service",
       "label": "Watermarking"
     },
     {

@@ -786,7 +786,7 @@
       "label": "Inference Optimisation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -906,7 +906,7 @@
       "label": "Triton Inference Server"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

@@ -482,7 +482,7 @@
       "label": "3DPrinting"
     },
     {
-      "slug": "adaptive-grasping",
+      "slug": "adaptive-control",
       "label": "AdaptiveGrasping"
     },
     {
@@ -534,7 +534,7 @@
       "label": "performsGrasping"
     },
     {
-      "slug": "pneumatic-actuation",
+      "slug": "pneumatic-actuator",
       "label": "PneumaticActuation"
     },
     {

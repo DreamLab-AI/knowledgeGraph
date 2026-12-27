@@ -1238,7 +1238,7 @@
       "label": "ConsensusLayer"
     },
     {
-      "slug": "core-carbon-principles",
+      "slug": "icvcm-core-carbon-principles",
       "label": "Core Carbon Principles"
     },
     {
@@ -1324,10 +1324,6 @@
     {
       "slug": "green-mining-pool",
       "label": "Green Mining Pool"
-    },
-    {
-      "slug": "icvcm-core-carbon-principles",
-      "label": "ICVCM Core Carbon Principles"
     },
     {
       "slug": "icvcm-framework",
@@ -1526,7 +1522,7 @@
       "label": "InfrastructureLayer"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {
@@ -1538,7 +1534,7 @@
       "label": "Proof of Work"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
@@ -1546,7 +1542,7 @@
       "label": "Solana"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

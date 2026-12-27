@@ -838,7 +838,7 @@
       "label": "Symbolic Reasoning"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -858,7 +858,7 @@
       "label": "Production Rules"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -870,7 +870,7 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -894,7 +894,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "brain-computer-interface",
+      "slug": "brain-computer-interfaces",
       "label": "Brain-Computer Interface"
     },
     {
@@ -914,7 +914,7 @@
       "label": "Global Workspace Theory"
     },
     {
-      "slug": "intelligent-tutoring-systems",
+      "slug": "intelligent-tutoring-system",
       "label": "Intelligent Tutoring Systems"
     },
     {
@@ -942,7 +942,7 @@
       "label": "Task-Specific Model"
     },
     {
-      "slug": "probabilistic-graphical-models",
+      "slug": "graphical-model",
       "label": "Probabilistic Graphical Models"
     },
     {
@@ -950,7 +950,7 @@
       "label": "Metacognition"
     },
     {
-      "slug": "goal-directed-behaviour",
+      "slug": "goal-directed-behavior",
       "label": "Goal-Directed Behaviour"
     },
     {
@@ -962,7 +962,7 @@
       "label": "Explainable AI"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -974,15 +974,11 @@
       "label": "Transformer Architecture"
     },
     {
-      "slug": "autonomous-agent",
-      "label": "Autonomous Agent"
-    },
-    {
       "slug": "cognitive-modelling",
       "label": "Cognitive Modelling"
     },
     {
-      "slug": "intelligent-agent",
+      "slug": "agent",
       "label": "Intelligent Agent"
     },
     {

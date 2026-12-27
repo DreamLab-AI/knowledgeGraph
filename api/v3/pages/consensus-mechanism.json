@@ -1101,7 +1101,7 @@
       "label": "BFT"
     },
     {
-      "slug": "bitcoin-bips",
+      "slug": "bitcoin-proof-of-work-protocol",
       "label": "Bitcoin BIPs"
     },
     {
@@ -1193,7 +1193,7 @@
       "label": "Cosmos ICS Standards"
     },
     {
-      "slug": "cross-chain-bridges",
+      "slug": "cross-chain-bridge",
       "label": "Cross-Chain Bridges"
     },
     {
@@ -1229,7 +1229,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1257,7 +1257,7 @@
       "label": "Erasure Coding"
     },
     {
-      "slug": "ethereum-eips",
+      "slug": "ethereum",
       "label": "Ethereum EIPs"
     },
     {
@@ -1297,7 +1297,7 @@
       "label": "GRANDPA"
     },
     {
-      "slug": "hashgraph",
+      "slug": "hedera-hashgraph",
       "label": "Hashgraph"
     },
     {
@@ -1321,7 +1321,7 @@
       "label": "IOTA 2.0"
     },
     {
-      "slug": "iso-tc-307-blockchain",
+      "slug": "iso-tc-307-blockchain-standards",
       "label": "ISO TC 307 Blockchain"
     },
     {
@@ -1385,7 +1385,7 @@
       "label": "NIST FIPS 204 CRYSTALS-Dilithium 2024"
     },
     {
-      "slug": "nist-fips-204-post-quantum",
+      "slug": "nist-post-quantum-cryptography",
       "label": "NIST FIPS 204 Post-Quantum"
     },
     {
@@ -1477,7 +1477,7 @@
       "label": "Sybil Resistance"
     },
     {
-      "slug": "synchronised-clock",
+      "slug": "time-synchronisation",
       "label": "Synchronised Clock"
     },
     {
@@ -1489,7 +1489,7 @@
       "label": "Threshold Cryptography"
     },
     {
-      "slug": "threshold-signature",
+      "slug": "threshold-signature-scheme",
       "label": "Threshold Signature"
     },
     {

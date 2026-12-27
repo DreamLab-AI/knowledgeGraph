@@ -746,7 +746,7 @@
       "label": "Diffusion Model"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -762,7 +762,7 @@
       "label": "Text-to-Image"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -826,7 +826,7 @@
       "label": "Automated Design"
     },
     {
-      "slug": "ai-art",
+      "slug": "ai-art-generation",
       "label": "AI Art"
     },
     {
@@ -850,7 +850,7 @@
       "label": "Text-to-Speech"
     },
     {
-      "slug": "comfyui",
+      "slug": "comfy-ui",
       "label": "ComfyUI"
     },
     {

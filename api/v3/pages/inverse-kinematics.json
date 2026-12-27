@@ -604,7 +604,7 @@
       "label": "Numerical Methods"
     },
     {
-      "slug": "rb-0003-manipulator",
+      "slug": "manipulator",
       "label": "RB-0003-manipulator"
     },
     {
@@ -612,11 +612,11 @@
       "label": "RB-0004-humanoid-robot"
     },
     {
-      "slug": "rb-1005-forward-kinematics",
+      "slug": "forward-kinematics",
       "label": "RB-1005-forward-kinematics"
     },
     {
-      "slug": "rb-1016-path-planning",
+      "slug": "path-planning",
       "label": "RB-1016-path-planning"
     },
     {

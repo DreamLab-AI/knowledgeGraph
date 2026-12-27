@@ -1078,10 +1078,6 @@
       "label": "DLT"
     },
     {
-      "slug": "dlt-ledger-design",
-      "label": "DLT Ledger Design"
-    },
-    {
       "slug": "e-money",
       "label": "E-Money"
     },
@@ -1306,7 +1302,7 @@
       "label": "Sovereign Money"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1338,7 +1334,7 @@
       "label": "Wholesale CBDC"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -1390,7 +1386,7 @@
       "label": "Privacy By Design"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {
@@ -1422,7 +1418,7 @@
       "label": "Payment Protocol"
     },
     {
-      "slug": "settlement-system",
+      "slug": "settlement",
       "label": "Settlement System"
     },
     {

@@ -932,7 +932,7 @@
       "label": "Generic Content Delivery"
     },
     {
-      "slug": "graph-neural-networks",
+      "slug": "graph-neural-network",
       "label": "Graph Neural Networks"
     },
     {
@@ -1032,7 +1032,7 @@
       "label": "User Behaviour Data"
     },
     {
-      "slug": "vector-databases",
+      "slug": "vector-database",
       "label": "Vector Databases"
     },
     {
@@ -1048,7 +1048,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1124,7 +1124,7 @@
       "label": "Federated Learning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1132,7 +1132,7 @@
       "label": "Identity Graph"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

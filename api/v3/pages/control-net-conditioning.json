@@ -1116,7 +1116,7 @@
       "label": "Textual Inversion"
     },
     {
-      "slug": "t2i-adapter",
+      "slug": "adapter-modules",
       "label": "T2I-Adapter"
     },
     {
@@ -1176,7 +1176,7 @@
       "label": "Video Generation"
     },
     {
-      "slug": "animatediff",
+      "slug": "temporal-motion-diffusion-adapter",
       "label": "AnimateDiff"
     },
     {

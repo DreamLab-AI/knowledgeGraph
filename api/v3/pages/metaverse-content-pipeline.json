@@ -465,12 +465,8 @@
       "label": "Asset Optimization"
     },
     {
-      "slug": "cdn-distribution",
-      "label": "CDN Distribution"
-    },
-    {
       "slug": "content-delivery-network",
-      "label": "Content Delivery Network"
+      "label": "CDN Distribution"
     },
     {
       "slug": "content-interoperability",
@@ -557,7 +553,7 @@
       "label": "DataLayer"
     },
     {
-      "slug": "metadata-standards",
+      "slug": "metadata-standard",
       "label": "Metadata Standards"
     },
     {

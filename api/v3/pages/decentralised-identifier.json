@@ -1120,7 +1120,7 @@
       "label": "Public-Key Cryptography"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
@@ -1180,7 +1180,7 @@
       "label": "BankID"
     },
     {
-      "slug": "bbs-signatures",
+      "slug": "bbs-signature",
       "label": "BBS+ Signatures"
     },
     {
@@ -1320,10 +1320,6 @@
       "label": "did:plc Specification"
     },
     {
-      "slug": "did-resolution-protocol",
-      "label": "DID Resolution Protocol"
-    },
-    {
       "slug": "did-resolver",
       "label": "DID Resolver"
     },
@@ -1452,7 +1448,7 @@
       "label": "European Commission"
     },
     {
-      "slug": "european-digital-identity-wallet",
+      "slug": "digital-identity-wallet",
       "label": "European Digital Identity Wallet"
     },
     {
@@ -1942,10 +1938,6 @@
     {
       "slug": "blockchain",
       "label": "BlockchainDomain"
-    },
-    {
-      "slug": "digital-identity-wallet",
-      "label": "Digital Identity Wallet"
     },
     {
       "slug": "hyperledger-indy",

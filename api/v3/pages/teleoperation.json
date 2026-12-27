@@ -536,7 +536,7 @@
       "label": "controlsRobot"
     },
     {
-      "slug": "dashboard",
+      "slug": "monitoring-dashboard",
       "label": "Dashboard"
     },
     {
@@ -636,16 +636,12 @@
       "label": "da Vinci"
     },
     {
-      "slug": "tele-200-robotic-telepresence",
+      "slug": "robotic-telepresence",
       "label": "TELE-200-robotic-telepresence"
     },
     {
-      "slug": "tele-203-haptic-feedback-telepresence",
+      "slug": "haptic-feedback-telepresence",
       "label": "TELE-203-haptic-feedback-telepresence"
-    },
-    {
-      "slug": "robotic-telepresence",
-      "label": "Robotic Telepresence"
     },
     {
       "slug": "robotics-telepresence-bridge",

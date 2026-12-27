@@ -612,7 +612,7 @@
       "label": "Expert Systems"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -652,7 +652,7 @@
       "label": "Supervised Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -664,7 +664,7 @@
       "label": "Interpretability"
     },
     {
-      "slug": "neurosymbolic-ai",
+      "slug": "neuro-symbolic-ai",
       "label": "Neurosymbolic AI"
     },
     {

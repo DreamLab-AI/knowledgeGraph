@@ -468,11 +468,11 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "knowledge-graphs",
+      "slug": "knowledge-graph",
       "label": "Knowledge Graphs"
     },
     {
@@ -488,7 +488,7 @@
       "label": "Cognitive AI"
     },
     {
-      "slug": "intelligent-tutoring-systems",
+      "slug": "intelligent-tutoring-system",
       "label": "Intelligent Tutoring Systems"
     },
     {
@@ -540,7 +540,7 @@
       "label": "Cognitive Bias"
     },
     {
-      "slug": "neurosymbolic-ai",
+      "slug": "neuro-symbolic-ai",
       "label": "Neurosymbolic AI"
     },
     {

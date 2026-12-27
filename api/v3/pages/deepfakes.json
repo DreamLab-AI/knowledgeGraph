@@ -832,7 +832,7 @@
       "label": "Face Recognition"
     },
     {
-      "slug": "face-swapping",
+      "slug": "face-swap",
       "label": "Face Swapping"
     },
     {
@@ -900,7 +900,7 @@
       "label": "Generative Adversarial Network"
     },
     {
-      "slug": "machine-learning-models",
+      "slug": "machine-learning-model",
       "label": "Machine Learning Models"
     },
     {

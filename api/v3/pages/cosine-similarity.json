@@ -651,7 +651,7 @@
       "label": "Retrieval-Augmented Generation"
     },
     {
-      "slug": "nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Nearest Neighbour Search"
     },
     {
@@ -705,10 +705,6 @@
     {
       "slug": "faiss",
       "label": "FAISS"
-    },
-    {
-      "slug": "approximate-nearest-neighbour",
-      "label": "Approximate Nearest Neighbour"
     },
     {
       "slug": "dense-retrieval",

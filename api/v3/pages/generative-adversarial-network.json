@@ -525,7 +525,7 @@
       "label": "MetaverseDomain"
     },
     {
-      "slug": "research-tools",
+      "slug": "ai-augmented-research-tooling-suite",
       "label": "Research Tools"
     },
     {
@@ -565,7 +565,7 @@
       "label": "Convolution"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -721,7 +721,7 @@
       "label": "Mescheder et al. 2018 Which Training Methods for GANs Actually Converge"
     },
     {
-      "slug": "minimax-optimisation",
+      "slug": "minimax-algorithm",
       "label": "Minimax Optimisation"
     },
     {

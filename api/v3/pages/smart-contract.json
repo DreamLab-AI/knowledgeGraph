@@ -1119,7 +1119,7 @@
       "label": "Dill et al 2022 Move Prover TACAS"
     },
     {
-      "slug": "ecdsa-signature",
+      "slug": "ecdsa",
       "label": "ECDSA Signature"
     },
     {
@@ -1145,10 +1145,6 @@
     {
       "slug": "erc-20",
       "label": "ERC-20"
-    },
-    {
-      "slug": "erc-20-token-standard",
-      "label": "ERC-20 Token Standard"
     },
     {
       "slug": "erc-4337",
@@ -1395,7 +1391,7 @@
       "label": "DAO"
     },
     {
-      "slug": "decentralized-exchange",
+      "slug": "decentralised-exchange",
       "label": "Decentralized Exchange"
     },
     {
@@ -1403,7 +1399,7 @@
       "label": "Digital Signature"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -1435,7 +1431,7 @@
       "label": "ProtocolLayer"
     },
     {
-      "slug": "rust",
+      "slug": "rust-systems-programming-language",
       "label": "Rust"
     },
     {
@@ -1447,7 +1443,7 @@
       "label": "Virtual Machine"
     },
     {
-      "slug": "voting-systems",
+      "slug": "voting-system",
       "label": "Voting Systems"
     },
     {
@@ -1459,7 +1455,7 @@
       "label": "Zero Knowledge Proof"
     },
     {
-      "slug": "decentralized-application",
+      "slug": "decentralised-application",
       "label": "Decentralized Application"
     },
     {

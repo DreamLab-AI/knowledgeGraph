@@ -207,7 +207,7 @@
       "label": "EnvironmentPerception"
     },
     {
-      "slug": "llm",
+      "slug": "large-language-model",
       "label": "LLM"
     },
     {
@@ -215,7 +215,7 @@
       "label": "NPCInteraction"
     },
     {
-      "slug": "transformer-model",
+      "slug": "transformer-architecture",
       "label": "TransformerModel"
     },
     {

@@ -514,7 +514,7 @@
       "label": "Astria"
     },
     {
-      "slug": "atomic-swaps",
+      "slug": "atomic-swap",
       "label": "atomic swaps"
     },
     {
@@ -710,7 +710,7 @@
       "label": "Harmony Horizon Bridge"
     },
     {
-      "slug": "hash-time-locked-contracts",
+      "slug": "hash-time-locked-contract",
       "label": "hash time-locked contracts"
     },
     {
@@ -1066,7 +1066,7 @@
       "label": "Web3"
     },
     {
-      "slug": "common-data-formats",
+      "slug": "standardized-formats",
       "label": "Common Data Formats"
     },
     {

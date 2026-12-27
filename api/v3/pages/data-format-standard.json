@@ -544,7 +544,7 @@
       "label": "Content Portability"
     },
     {
-      "slug": "cross-platform-exchange",
+      "slug": "cross-platform-asset-exchange",
       "label": "Cross-Platform Exchange"
     },
     {
@@ -588,7 +588,7 @@
       "label": "Standards Body"
     },
     {
-      "slug": "technical-standards",
+      "slug": "technical-standard",
       "label": "Technical Standards"
     }
   ],

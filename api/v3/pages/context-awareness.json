@@ -438,7 +438,7 @@
       "label": "Adaptive Interfaces"
     },
     {
-      "slug": "ambient-intelligence",
+      "slug": "ambient-computing",
       "label": "Ambient Intelligence"
     },
     {
@@ -526,7 +526,7 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "intelligent-systems",
+      "slug": "intelligent-system",
       "label": "Intelligent Systems"
     },
     {
@@ -566,7 +566,7 @@
       "label": "Data Analytics"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {

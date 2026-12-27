@@ -1107,7 +1107,7 @@
       "label": "AnonCreds"
     },
     {
-      "slug": "bbs-plus-signatures",
+      "slug": "bbs-signature",
       "label": "BBS Plus Signatures"
     },
     {
@@ -1147,7 +1147,7 @@
       "label": "Cryptographic Accumulator"
     },
     {
-      "slug": "cryptographic-wallet",
+      "slug": "wallet",
       "label": "Cryptographic Wallet"
     },
     {
@@ -1215,7 +1215,7 @@
       "label": "IdentityDomain"
     },
     {
-      "slug": "identity-resolver",
+      "slug": "identity-resolution",
       "label": "Identity Resolver"
     },
     {
@@ -1371,10 +1371,6 @@
       "label": "Selective Disclosure"
     },
     {
-      "slug": "selective-disclosure-mechanism",
-      "label": "Selective Disclosure Mechanism"
-    },
-    {
       "slug": "siopv2",
       "label": "SIOPv2"
     },
@@ -1467,11 +1463,11 @@
       "label": "Decentralised Web"
     },
     {
-      "slug": "decentralized-autonomous-organization",
+      "slug": "decentralised-autonomous-organisation",
       "label": "Decentralized Autonomous Organization"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -1539,7 +1535,7 @@
       "label": "Trust Framework"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

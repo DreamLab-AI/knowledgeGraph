@@ -911,7 +911,7 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
@@ -925,10 +925,6 @@
     {
       "slug": "bitcoin-script",
       "label": "Bitcoin Script"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "Smart Contract"
     }
   ],
   "backlinks": [

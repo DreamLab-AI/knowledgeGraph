@@ -1091,7 +1091,7 @@
       "label": "AutoGen"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -1135,7 +1135,7 @@
       "label": "Braintree"
     },
     {
-      "slug": "browser-agent",
+      "slug": "computer-use-and-browser-agents",
       "label": "Browser Agent"
     },
     {
@@ -1147,7 +1147,7 @@
       "label": "Browser-Centric Internet"
     },
     {
-      "slug": "browser-use",
+      "slug": "browser-automation",
       "label": "Browser Use"
     },
     {
@@ -1243,7 +1243,7 @@
       "label": "data exfiltration"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {
@@ -1471,7 +1471,7 @@
       "label": "Linux Foundation"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -1505,10 +1505,6 @@
     {
       "slug": "mastra",
       "label": "Mastra"
-    },
-    {
-      "slug": "meta-llama",
-      "label": "Meta Llama"
     },
     {
       "slug": "microsoft",
@@ -1635,7 +1631,7 @@
       "label": "Personal AI"
     },
     {
-      "slug": "personal-assistants",
+      "slug": "personal-assistance",
       "label": "Personal Assistants"
     },
     {
@@ -2051,7 +2047,7 @@
       "label": "Death of the Internet"
     },
     {
-      "slug": "decentralized-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifiers"
     },
     {
@@ -2063,11 +2059,7 @@
       "label": "Function Calling"
     },
     {
-      "slug": "gemini",
-      "label": "Gemini"
-    },
-    {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -2099,11 +2091,11 @@
       "label": "Model Context Protocol"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
-      "slug": "perplexity",
+      "slug": "perplexity-ai-search-platform",
       "label": "Perplexity"
     },
     {
@@ -2115,7 +2107,7 @@
       "label": "Public Key Infrastructure"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

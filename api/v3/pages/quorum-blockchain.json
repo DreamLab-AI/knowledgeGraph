@@ -1208,7 +1208,7 @@
       "label": "DigitalAssetDomain"
     },
     {
-      "slug": "digital-securities-settlement",
+      "slug": "securities-settlement",
       "label": "Digital Securities Settlement"
     },
     {
@@ -1252,11 +1252,11 @@
       "label": "Enterprise Identity Management"
     },
     {
-      "slug": "erc-20-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Standard"
     },
     {
-      "slug": "erc-721-standard",
+      "slug": "erc-721",
       "label": "ERC-721 Standard"
     },
     {
@@ -1264,7 +1264,7 @@
       "label": "EthSigner"
     },
     {
-      "slug": "ethereum-protocol",
+      "slug": "ethereum",
       "label": "Ethereum Protocol"
     },
     {
@@ -1340,7 +1340,7 @@
       "label": "JPMorgan 2025 Kinexys Milestone Report"
     },
     {
-      "slug": "jpmorgan-chase",
+      "slug": "jpmorgan",
       "label": "JPMorgan Chase"
     },
     {
@@ -1384,15 +1384,11 @@
       "label": "Ongaro Ousterhout 2014 Raft Consensus"
     },
     {
-      "slug": "onyx-digital-assets",
-      "label": "Onyx Digital Assets"
-    },
-    {
       "slug": "p2-p-networking",
       "label": "P2P Networking"
     },
     {
-      "slug": "permissioned-ledger",
+      "slug": "permissioned-blockchain",
       "label": "Permissioned Ledger"
     },
     {
@@ -1412,7 +1408,7 @@
       "label": "Private Transaction Manager"
     },
     {
-      "slug": "private-transactions",
+      "slug": "confidential-transactions",
       "label": "Private Transactions"
     },
     {
@@ -1420,16 +1416,12 @@
       "label": "Public Ethereum"
     },
     {
-      "slug": "qbft-consensus",
+      "slug": "qbft",
       "label": "QBFT Consensus"
     },
     {
       "slug": "qbft-consensus-protocol-specification",
       "label": "QBFT Consensus Protocol Specification"
-    },
-    {
-      "slug": "qbft-protocol",
-      "label": "QBFT Protocol"
     },
     {
       "slug": "raft",
@@ -1448,15 +1440,11 @@
       "label": "Tessera"
     },
     {
-      "slug": "tessera-privacy-manager",
-      "label": "Tessera Privacy Manager"
-    },
-    {
       "slug": "tessera-privacy-manager-technical-documentation",
       "label": "Tessera Privacy Manager Technical Documentation"
     },
     {
-      "slug": "tokenised-assets",
+      "slug": "real-world-asset",
       "label": "Tokenised Assets"
     },
     {
@@ -1528,20 +1516,12 @@
       "label": "Enterprise Blockchain"
     },
     {
-      "slug": "ethereum",
-      "label": "Ethereum"
-    },
-    {
       "slug": "hyperledger-besu",
       "label": "Hyperledger Besu"
     },
     {
       "slug": "hyperledger-fabric",
       "label": "Hyperledger Fabric"
-    },
-    {
-      "slug": "permissioned-blockchain",
-      "label": "Permissioned Blockchain"
     },
     {
       "slug": "proof-of-stake",
@@ -1560,7 +1540,7 @@
       "label": "R3 Corda"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

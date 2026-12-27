@@ -792,7 +792,7 @@
       "label": "Aschenbrenner 2024 Situational Awareness"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -892,7 +892,7 @@
       "label": "Existential Risk Studies"
     },
     {
-      "slug": "expert-system",
+      "slug": "expert-systems",
       "label": "Expert System"
     },
     {
@@ -964,7 +964,7 @@
       "label": "Humanity's Last Exam"
     },
     {
-      "slug": "inference-time-compute",
+      "slug": "inference-compute",
       "label": "Inference-Time Compute"
     },
     {
@@ -1020,7 +1020,7 @@
       "label": "Narrow AI"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -1108,7 +1108,7 @@
       "label": "SWE-bench"
     },
     {
-      "slug": "tool-use-capability",
+      "slug": "tool-use",
       "label": "Tool Use Capability"
     },
     {

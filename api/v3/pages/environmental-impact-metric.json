@@ -388,7 +388,7 @@
   },
   "wikilinks": [
     {
-      "slug": "data-collection-system",
+      "slug": "data-collection",
       "label": "Data Collection System"
     },
     {
@@ -456,12 +456,8 @@
       "label": "Sustainability Framework"
     },
     {
-      "slug": "sustainability-report",
-      "label": "Sustainability Report"
-    },
-    {
       "slug": "sustainability-reporting",
-      "label": "Sustainability Reporting"
+      "label": "Sustainability Report"
     },
     {
       "slug": "benchmark-standard",

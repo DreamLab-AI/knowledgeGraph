@@ -521,10 +521,6 @@
       "label": "Universal Scene Description"
     },
     {
-      "slug": "pixar-usd",
-      "label": "Pixar USD"
-    },
-    {
       "slug": "tool-interoperability",
       "label": "Tool Interoperability"
     },
@@ -541,7 +537,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "technical-standards",
+      "slug": "technical-standard",
       "label": "Technical Standards"
     }
   ],

@@ -728,7 +728,7 @@
   },
   "wikilinks": [
     {
-      "slug": "action-unit-encoding",
+      "slug": "facial-action-coding-system",
       "label": "Action Unit Encoding"
     },
     {
@@ -752,7 +752,7 @@
       "label": "Biomechanics"
     },
     {
-      "slug": "blendshape-rig",
+      "slug": "animation-rig",
       "label": "Blendshape Rig"
     },
     {
@@ -800,11 +800,11 @@
       "label": "DeepLabCut"
     },
     {
-      "slug": "digital-human",
+      "slug": "digital-humans",
       "label": "Digital Human"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -824,7 +824,7 @@
       "label": "Facial Capture System"
     },
     {
-      "slug": "fbx-format",
+      "slug": "fbx",
       "label": "FBX Format"
     },
     {
@@ -832,7 +832,7 @@
       "label": "Film VFX"
     },
     {
-      "slug": "games",
+      "slug": "video-games",
       "label": "Games"
     },
     {
@@ -852,7 +852,7 @@
       "label": "IMU Suit"
     },
     {
-      "slug": "infrared-lighting",
+      "slug": "infrared-light-source",
       "label": "Infrared Lighting"
     },
     {
@@ -876,7 +876,7 @@
       "label": "Optical Flow"
     },
     {
-      "slug": "optical-tracking-system",
+      "slug": "optical-tracking",
       "label": "Optical Tracking System"
     },
     {

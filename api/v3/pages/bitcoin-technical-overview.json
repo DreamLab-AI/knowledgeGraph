@@ -1179,7 +1179,7 @@
       "label": "Bloom Filters"
     },
     {
-      "slug": "bolt-specification",
+      "slug": "bolt-specifications",
       "label": "BOLT Specification"
     },
     {
@@ -1235,7 +1235,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1335,7 +1335,7 @@
       "label": "Pass Seeman Shelat 2017 Asynchronous Networks"
     },
     {
-      "slug": "payment-channels",
+      "slug": "payment-channel",
       "label": "Payment Channels"
     },
     {
@@ -1367,11 +1367,11 @@
       "label": "Runes"
     },
     {
-      "slug": "scaling-solutions",
+      "slug": "scalability-solutions",
       "label": "scaling solutions"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr signatures"
     },
     {
@@ -1415,7 +1415,7 @@
       "label": "Time-locked Contracts"
     },
     {
-      "slug": "transaction-fees",
+      "slug": "transaction-fee",
       "label": "transaction fees"
     },
     {
@@ -1467,7 +1467,7 @@
       "label": "Digital Currency"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital Signatures"
     },
     {
@@ -1547,7 +1547,7 @@
       "label": "SHA-256"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

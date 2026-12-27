@@ -876,7 +876,7 @@
       "label": "Exoskeleton Control"
     },
     {
-      "slug": "gazebo",
+      "slug": "gazebo-simulator",
       "label": "Gazebo"
     },
     {
@@ -932,7 +932,7 @@
       "label": "Linear Algebra"
     },
     {
-      "slug": "manipulability-ellipsoid",
+      "slug": "rb-0032-manipulability",
       "label": "Manipulability Ellipsoid"
     },
     {
@@ -980,7 +980,7 @@
       "label": "Reference Frames"
     },
     {
-      "slug": "rigid-body-mechanics",
+      "slug": "rigid-body-dynamics",
       "label": "Rigid Body Mechanics"
     },
     {
@@ -1038,10 +1038,6 @@
     {
       "slug": "urdf",
       "label": "URDF"
-    },
-    {
-      "slug": "urdf-specification",
-      "label": "URDF Specification"
     },
     {
       "slug": "visual-servoing",

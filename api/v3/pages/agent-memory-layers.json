@@ -959,7 +959,7 @@
       "label": "Knowledge Graph"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1067,7 +1067,7 @@
       "label": "CoALA"
     },
     {
-      "slug": "reflexion-pattern",
+      "slug": "reflexion",
       "label": "Reflexion Pattern"
     },
     {
@@ -1099,7 +1099,7 @@
       "label": "Self-Reflection"
     },
     {
-      "slug": "compression",
+      "slug": "data-compression",
       "label": "Compression"
     },
     {

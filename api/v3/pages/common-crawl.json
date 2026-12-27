@@ -885,7 +885,7 @@
       "label": "Synthetic Data"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -901,11 +901,11 @@
       "label": "Data Curation"
     },
     {
-      "slug": "pre-training",
+      "slug": "pretraining",
       "label": "Pre-training"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -917,7 +917,7 @@
       "label": "Deduplication"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {
@@ -985,11 +985,7 @@
       "label": "Multimodal AI"
     },
     {
-      "slug": "gpt-3",
-      "label": "GPT-3"
-    },
-    {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {

@@ -556,7 +556,7 @@
       "label": "Compliant Motion Control"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -572,7 +572,7 @@
       "label": "Hybrid Control"
     },
     {
-      "slug": "safe-human-interaction",
+      "slug": "safe-human-robot-interaction",
       "label": "Safe Human Interaction"
     },
     {

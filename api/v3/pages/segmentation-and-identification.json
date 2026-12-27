@@ -786,7 +786,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "annotated-training-data",
+      "slug": "annotated-dataset",
       "label": "Annotated Training Data"
     },
     {
@@ -806,11 +806,11 @@
       "label": "BDD100K"
     },
     {
-      "slug": "cityscapes-benchmark",
+      "slug": "benchmark-evaluation",
       "label": "Cityscapes Benchmark"
     },
     {
-      "slug": "cityscapes-evaluation",
+      "slug": "model-evaluation",
       "label": "Cityscapes Evaluation"
     },
     {
@@ -818,19 +818,15 @@
       "label": "CLIP"
     },
     {
-      "slug": "coco-benchmark",
-      "label": "COCO Benchmark"
-    },
-    {
       "slug": "coco-dataset",
-      "label": "COCO Dataset"
+      "label": "COCO Benchmark"
     },
     {
       "slug": "computer-vision",
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -846,7 +842,7 @@
       "label": "DETR"
     },
     {
-      "slug": "dice-loss",
+      "slug": "loss-function",
       "label": "Dice Loss"
     },
     {
@@ -910,7 +906,7 @@
       "label": "MedicalImagingDomain"
     },
     {
-      "slug": "medical-segmentation",
+      "slug": "medical-imaging",
       "label": "Medical Segmentation"
     },
     {
@@ -946,7 +942,7 @@
       "label": "OWLv2"
     },
     {
-      "slug": "panoptic-fpn",
+      "slug": "panoptic-segmentation",
       "label": "Panoptic FPN"
     },
     {
@@ -962,7 +958,7 @@
       "label": "Pixel Classification Head"
     },
     {
-      "slug": "promptable-segmentation",
+      "slug": "image-segmentation",
       "label": "Promptable Segmentation"
     },
     {
@@ -970,7 +966,7 @@
       "label": "SAM 2"
     },
     {
-      "slug": "satellite-earth-observation",
+      "slug": "satellite-monitoring",
       "label": "Satellite Earth Observation"
     },
     {
@@ -1038,7 +1034,7 @@
       "label": "Depth Estimation"
     },
     {
-      "slug": "human-tracking-and-slam-capture",
+      "slug": "human-pose-slam-capture-system",
       "label": "Human tracking and SLAM capture"
     },
     {
@@ -1052,10 +1048,6 @@
     {
       "slug": "object-detection",
       "label": "Object Detection"
-    },
-    {
-      "slug": "panoptic-segmentation",
-      "label": "Panoptic Segmentation"
     },
     {
       "slug": "scene-understanding",

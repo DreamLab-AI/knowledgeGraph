@@ -906,7 +906,7 @@
       "label": "LLM Agents"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -946,7 +946,7 @@
       "label": "Instruction Following"
     },
     {
-      "slug": "model-optimisation",
+      "slug": "model-optimisation-and-performance",
       "label": "Model Optimisation and Performance"
     },
     {
@@ -954,7 +954,7 @@
       "label": "Hallucination"
     },
     {
-      "slug": "evaluation-benchmarks",
+      "slug": "benchmark-evaluation",
       "label": "Evaluation Benchmarks and Leaderboards"
     },
     {

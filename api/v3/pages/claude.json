@@ -1019,11 +1019,11 @@
       "label": "Anthropic"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "constitutional-ai-training-methodology",
+      "slug": "constitutional-ai",
       "label": "Constitutional AI Training Methodology"
     },
     {
@@ -1051,7 +1051,7 @@
       "label": "Agentic AI"
     },
     {
-      "slug": "pre-training",
+      "slug": "pretraining",
       "label": "Pre Training"
     },
     {
@@ -1163,7 +1163,7 @@
       "label": "Amazon Bedrock"
     },
     {
-      "slug": "eu-ai-act-regulatory-instrument",
+      "slug": "eu-ai-act",
       "label": "EU AI Act Regulatory Instrument"
     }
   ],

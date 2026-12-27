@@ -589,7 +589,7 @@
   },
   "wikilinks": [
     {
-      "slug": "audit-system",
+      "slug": "audit",
       "label": "Audit System"
     },
     {
@@ -669,7 +669,7 @@
       "label": "Blockchain"
     },
     {
-      "slug": "cryptographic-keys",
+      "slug": "cryptographic-key",
       "label": "Cryptographic Keys"
     },
     {

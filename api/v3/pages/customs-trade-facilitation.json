@@ -1265,7 +1265,7 @@
       "label": "Alan Turing Institute"
     },
     {
-      "slug": "anti-fraud-verification",
+      "slug": "fraud-detection",
       "label": "Anti-Fraud Verification"
     },
     {
@@ -1305,7 +1305,7 @@
       "label": "Corda"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -1317,7 +1317,7 @@
       "label": "Data Governance"
     },
     {
-      "slug": "decentralised-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralised Identifiers"
     },
     {
@@ -1353,7 +1353,7 @@
       "label": "GS1"
     },
     {
-      "slug": "gs1-epcis-standards",
+      "slug": "gs1-epcis",
       "label": "GS1 EPCIS Standards"
     },
     {
@@ -1389,7 +1389,7 @@
       "label": "International Chamber of Commerce"
     },
     {
-      "slug": "interoperability-standards",
+      "slug": "interoperability-standard",
       "label": "Interoperability Standards"
     },
     {
@@ -1433,7 +1433,7 @@
       "label": "Risk Assessment Engine"
     },
     {
-      "slug": "risk-scoring-algorithm",
+      "slug": "risk-scoring-engine",
       "label": "Risk Scoring Algorithm"
     },
     {
@@ -1513,7 +1513,7 @@
       "label": "University of Sheffield"
     },
     {
-      "slug": "wco",
+      "slug": "world-customs-organization",
       "label": "WCO"
     },
     {
@@ -1525,15 +1525,11 @@
       "label": "WCO SAFE Framework of Standards"
     },
     {
-      "slug": "world-customs-organisation",
-      "label": "World Customs Organisation"
-    },
-    {
       "slug": "wto-trade-facilitation-agreement",
       "label": "WTO Trade Facilitation Agreement"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1605,7 +1601,7 @@
       "label": "Regulatory Technology"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

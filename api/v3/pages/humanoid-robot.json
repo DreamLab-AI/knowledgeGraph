@@ -812,7 +812,7 @@
       "label": "Control Layer"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -828,16 +828,12 @@
       "label": "Drone"
     },
     {
-      "slug": "elder-care-robotics",
+      "slug": "social-robotics",
       "label": "Elder Care Robotics"
     },
     {
-      "slug": "embodied-agent",
-      "label": "Embodied Agent"
-    },
-    {
       "slug": "embodied-ai",
-      "label": "Embodied AI"
+      "label": "Embodied Agent"
     },
     {
       "slug": "exoskeleton",
@@ -900,7 +896,7 @@
       "label": "Multi-Modal Sensing"
     },
     {
-      "slug": "onboard-compute",
+      "slug": "compute-resources",
       "label": "Onboard Compute"
     },
     {
@@ -948,7 +944,7 @@
       "label": "Vision-Language-Action Models"
     },
     {
-      "slug": "vision-system",
+      "slug": "computer-vision-system",
       "label": "Vision System"
     },
     {
@@ -980,7 +976,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {

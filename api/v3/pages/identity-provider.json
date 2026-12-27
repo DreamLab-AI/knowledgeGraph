@@ -883,7 +883,7 @@
       "label": "Cryptographic Hash Function"
     },
     {
-      "slug": "delegated-authorization",
+      "slug": "authorisation",
       "label": "Delegated Authorization"
     },
     {
@@ -915,7 +915,7 @@
       "label": "IdentityAndAccessManagementDomain"
     },
     {
-      "slug": "identity-governance",
+      "slug": "identity-and-access-management",
       "label": "Identity Governance"
     },
     {
@@ -1177,10 +1177,6 @@
     {
       "slug": "pki-infrastructure",
       "label": "PKI Infrastructure"
-    },
-    {
-      "slug": "single-sign-on-sso",
-      "label": "Single Sign-On (SSO)"
     },
     {
       "slug": "token-issuer",

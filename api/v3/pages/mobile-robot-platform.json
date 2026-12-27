@@ -843,12 +843,8 @@
       "label": "Communication Interface"
     },
     {
-      "slug": "cyber-physical-system",
-      "label": "Cyber Physical System"
-    },
-    {
       "slug": "cyber-physical-systems",
-      "label": "CyberPhysicalSystemsDomain"
+      "label": "Cyber Physical System"
     },
     {
       "slug": "dds-middleware",
@@ -891,7 +887,7 @@
       "label": "Fleet Management"
     },
     {
-      "slug": "gazebo",
+      "slug": "gazebo-simulator",
       "label": "Gazebo"
     },
     {
@@ -927,7 +923,7 @@
       "label": "Legged Locomotion"
     },
     {
-      "slug": "locomotion-system",
+      "slug": "locomotion",
       "label": "Locomotion System"
     },
     {
@@ -979,11 +975,11 @@
       "label": "PointCloud Library"
     },
     {
-      "slug": "power-system",
+      "slug": "power-systems",
       "label": "Power System"
     },
     {
-      "slug": "rep-103",
+      "slug": "ros-rep",
       "label": "REP 103"
     },
     {
@@ -1001,10 +997,6 @@
     {
       "slug": "ros-2",
       "label": "ROS 2"
-    },
-    {
-      "slug": "ros-2-humble",
-      "label": "ROS 2 Humble"
     },
     {
       "slug": "ros-2-iron",
@@ -1039,7 +1031,7 @@
       "label": "TurtleBot 4"
     },
     {
-      "slug": "unmanned-ground-vehicle",
+      "slug": "ground-robot",
       "label": "Unmanned Ground Vehicle"
     },
     {

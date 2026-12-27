@@ -372,7 +372,7 @@
   },
   "wikilinks": [
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitives"
     },
     {
@@ -408,7 +408,7 @@
       "label": "Secure Computation Protocols"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

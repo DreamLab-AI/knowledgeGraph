@@ -670,7 +670,7 @@
       "label": "ISO/IEC 22989:2022"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -754,7 +754,7 @@
       "label": "LSTM"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -894,7 +894,7 @@
       "label": "Choromanski et al. 2021 Performer"
     },
     {
-      "slug": "content-based-addressing",
+      "slug": "content-addressing",
       "label": "Content-Based Addressing"
     },
     {
@@ -1002,10 +1002,6 @@
       "label": "Kwon et al. 2023 PagedAttention vLLM"
     },
     {
-      "slug": "large-language-model",
-      "label": "Large Language Model"
-    },
-    {
       "slug": "linear-algebra",
       "label": "Linear Algebra"
     },
@@ -1022,7 +1018,7 @@
       "label": "Liu et al. 2023 Ring Attention"
     },
     {
-      "slug": "long-context-window",
+      "slug": "context-window",
       "label": "Long Context Window"
     },
     {
@@ -1114,10 +1110,6 @@
       "label": "Rotary Position Embedding"
     },
     {
-      "slug": "scaled-dot-product",
-      "label": "Scaled Dot Product"
-    },
-    {
       "slug": "sequence-model",
       "label": "Sequence Model"
     },
@@ -1136,10 +1128,6 @@
     {
       "slug": "soft-alignment",
       "label": "Soft Alignment"
-    },
-    {
-      "slug": "softmax",
-      "label": "Softmax"
     },
     {
       "slug": "state-space-model",

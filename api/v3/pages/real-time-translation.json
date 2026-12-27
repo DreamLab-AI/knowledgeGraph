@@ -1080,7 +1080,7 @@
       "label": "Customer Support"
     },
     {
-      "slug": "dialogue-systems",
+      "slug": "dialogue-system",
       "label": "Dialogue Systems"
     },
     {
@@ -1200,7 +1200,7 @@
       "label": "Multilingual Model"
     },
     {
-      "slug": "multilingual-teams",
+      "slug": "distributed-teams",
       "label": "Multilingual Teams"
     },
     {
@@ -1232,12 +1232,8 @@
       "label": "Neural Sequence Transduction"
     },
     {
-      "slug": "opus-corpus",
-      "label": "OPUS Corpus"
-    },
-    {
       "slug": "parallel-corpus",
-      "label": "Parallel Corpus"
+      "label": "OPUS Corpus"
     },
     {
       "slug": "post-editing-machine-translation",
@@ -1276,7 +1272,7 @@
       "label": "Speaker Diarisation"
     },
     {
-      "slug": "speech-technology",
+      "slug": "speech-processing",
       "label": "Speech Technology"
     },
     {
@@ -1300,7 +1296,7 @@
       "label": "Telemedicine"
     },
     {
-      "slug": "text-to-speech-synthesis",
+      "slug": "text-to-speech",
       "label": "Text-to-Speech Synthesis"
     },
     {
@@ -1324,7 +1320,7 @@
       "label": "WaveNet"
     },
     {
-      "slug": "wmt-benchmark",
+      "slug": "benchmark-evaluation",
       "label": "WMT Benchmark"
     },
     {

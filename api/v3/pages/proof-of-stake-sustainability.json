@@ -819,11 +819,11 @@
       "label": "Polkadot"
     },
     {
-      "slug": "slashing-conditions",
+      "slug": "slashing-condition",
       "label": "Slashing Conditions"
     },
     {
-      "slug": "staking-mechanism",
+      "slug": "staking",
       "label": "Staking Mechanism"
     },
     {

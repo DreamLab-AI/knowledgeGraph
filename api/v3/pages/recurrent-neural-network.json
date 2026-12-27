@@ -332,7 +332,7 @@
       "label": "Attention-augmented RNNs"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "attention mechanisms"
     },
     {
@@ -412,7 +412,7 @@
       "label": "Edge AI RNNs"
     },
     {
-      "slug": "electronic-health-records",
+      "slug": "electronic-health-record",
       "label": "Electronic health records"
     },
     {
@@ -492,7 +492,7 @@
       "label": "ISO/IEC 22989:2022"
     },
     {
-      "slug": "iso-iec-23894-2023",
+      "slug": "iso-iec-23894",
       "label": "ISO/IEC 23894:2023"
     },
     {
@@ -516,7 +516,7 @@
       "label": "Kyunghyun Cho"
     },
     {
-      "slug": "layer-normalization",
+      "slug": "layer-normalisation",
       "label": "Layer normalization"
     },
     {
@@ -592,7 +592,7 @@
       "label": "Neural network layers"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "neural networks"
     },
     {
@@ -632,7 +632,7 @@
       "label": "ONNX"
     },
     {
-      "slug": "optimizer",
+      "slug": "optimiser",
       "label": "Optimizer"
     },
     {
@@ -800,7 +800,7 @@
       "label": "vanishing gradient problem"
     },
     {
-      "slug": "video-analysis",
+      "slug": "computer-vision-video-analysis",
       "label": "Video analysis"
     },
     {
@@ -828,10 +828,6 @@
       "label": "ArtificialIntelligenceDomain"
     },
     {
-      "slug": "attention-mechanism",
-      "label": "Attention Mechanism"
-    },
-    {
       "slug": "backpropagation",
       "label": "backpropagation"
     },
@@ -852,7 +848,7 @@
       "label": "Dropout"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
@@ -898,10 +894,6 @@
     {
       "slug": "natural-language-processing",
       "label": "natural language processing"
-    },
-    {
-      "slug": "neural-network",
-      "label": "neural network"
     },
     {
       "slug": "neuromorphic-computing",

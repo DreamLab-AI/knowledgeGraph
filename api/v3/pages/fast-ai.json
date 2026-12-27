@@ -931,7 +931,7 @@
       "label": "Collaborative Filtering"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -1051,7 +1051,7 @@
       "label": "Hugging Face Accelerate"
     },
     {
-      "slug": "hugging-face-transformers",
+      "slug": "transformer-architecture",
       "label": "Hugging Face Transformers"
     },
     {
@@ -1087,7 +1087,7 @@
       "label": "Medical Imaging"
     },
     {
-      "slug": "mixup-augmentation",
+      "slug": "mixup",
       "label": "Mixup Augmentation"
     },
     {
@@ -1301,10 +1301,6 @@
     {
       "slug": "stochastic-gradient-descent",
       "label": "Stochastic Gradient Descent"
-    },
-    {
-      "slug": "transformer-architecture",
-      "label": "Transformer Architecture"
     }
   ],
   "backlinks": [

@@ -764,7 +764,7 @@
       "label": "Fee Calculation"
     },
     {
-      "slug": "instant-settlements",
+      "slug": "instant-settlement",
       "label": "Instant Settlements"
     },
     {
@@ -792,7 +792,7 @@
       "label": "Reed Smith"
     },
     {
-      "slug": "settlement-mechanism",
+      "slug": "settlement",
       "label": "Settlement Mechanism"
     },
     {
@@ -932,7 +932,7 @@
       "label": "Payment Channel"
     },
     {
-      "slug": "payment-systems",
+      "slug": "payment-system",
       "label": "Payment Systems"
     },
     {
@@ -952,7 +952,7 @@
       "label": "Sablier V2 Documentation Streaming Payments 2023"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -980,7 +980,7 @@
       "label": "Traditional Banking"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero Knowledge Proofs"
     },
     {
@@ -1104,11 +1104,11 @@
       "label": "Money"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

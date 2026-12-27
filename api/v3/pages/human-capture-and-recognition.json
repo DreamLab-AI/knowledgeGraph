@@ -398,7 +398,7 @@
       "label": "Biometric Analysis"
     },
     {
-      "slug": "depth-cameras",
+      "slug": "depth-camera",
       "label": "Depth Cameras"
     },
     {
@@ -450,7 +450,7 @@
       "label": "Digital Twin Generation"
     },
     {
-      "slug": "machine-learning-models",
+      "slug": "machine-learning-model",
       "label": "Machine Learning Models"
     },
     {

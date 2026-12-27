@@ -453,11 +453,11 @@
   },
   "wikilinks": [
     {
-      "slug": "tele-002-telecollaboration",
+      "slug": "telecollaboration",
       "label": "TELE-002-telecollaboration"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
@@ -469,15 +469,15 @@
       "label": "TELE-027-spatial-platform"
     },
     {
-      "slug": "tele-028-horizon-workrooms",
+      "slug": "horizon-workrooms",
       "label": "TELE-028-horizon-workrooms"
     },
     {
-      "slug": "tele-300-digital-twin-collaboration",
+      "slug": "digital-twin-collaboration",
       "label": "TELE-300-digital-twin-collaboration"
     },
     {
-      "slug": "tele-302-shared-whiteboards",
+      "slug": "shared-whiteboards",
       "label": "TELE-302-shared-whiteboards"
     },
     {

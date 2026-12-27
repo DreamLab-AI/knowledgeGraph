@@ -1141,7 +1141,7 @@
       "label": "Identifiable Legal Person"
     },
     {
-      "slug": "ieee-7000-series",
+      "slug": "ieee-7000",
       "label": "IEEE 7000 Series"
     },
     {
@@ -1319,10 +1319,6 @@
     {
       "slug": "uk-ai-safety-institute",
       "label": "UK AI Safety Institute"
-    },
-    {
-      "slug": "vicarious-liability",
-      "label": "Vicarious Liability"
     },
     {
       "slug": "voluntary-code",

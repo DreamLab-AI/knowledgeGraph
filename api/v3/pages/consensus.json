@@ -451,11 +451,11 @@
   },
   "wikilinks": [
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "Consensus Mechanisms"
     },
     {

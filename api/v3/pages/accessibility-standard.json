@@ -469,7 +469,7 @@
   },
   "wikilinks": [
     {
-      "slug": "accessibility-guideline",
+      "slug": "xr-accessibility-guideline",
       "label": "Accessibility Guideline"
     },
     {
@@ -529,20 +529,12 @@
       "label": "User Interface Standard"
     },
     {
-      "slug": "xr-accessibility-guideline",
-      "label": "XR Accessibility Guideline"
-    },
-    {
       "slug": "assistive-technology-integration",
       "label": "Assistive Technology Integration"
     },
     {
       "slug": "design-standards",
       "label": "Design Standards"
-    },
-    {
-      "slug": "inclusive-virtual-experiences",
-      "label": "Inclusive Virtual Experiences"
     },
     {
       "slug": "multi-modal-interfaces",

@@ -1086,7 +1086,7 @@
       "label": "CoAP"
     },
     {
-      "slug": "csa-matter-specification",
+      "slug": "matter-protocol",
       "label": "CSA Matter Specification"
     },
     {
@@ -1210,14 +1210,6 @@
       "label": "Lovelace Dashboard"
     },
     {
-      "slug": "matter-commissioning",
-      "label": "Matter Commissioning"
-    },
-    {
-      "slug": "matter-protocol",
-      "label": "Matter Protocol"
-    },
-    {
       "slug": "matter-server",
       "label": "Matter Server"
     },
@@ -1258,7 +1250,7 @@
       "label": "Odroid-N2"
     },
     {
-      "slug": "ollama-integration",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama Integration"
     },
     {
@@ -1382,10 +1374,6 @@
       "label": "Whisper"
     },
     {
-      "slug": "whisper-stt",
-      "label": "Whisper STT"
-    },
-    {
       "slug": "wi-fi",
       "label": "Wi-Fi"
     },
@@ -1406,12 +1394,8 @@
       "label": "Z-Wave Alliance"
     },
     {
-      "slug": "z-wave-js",
-      "label": "Z-Wave JS"
-    },
-    {
       "slug": "z-wave-js-ui",
-      "label": "Z-Wave JS UI"
+      "label": "Z-Wave JS"
     },
     {
       "slug": "z-wave-protocol",
@@ -1426,7 +1410,7 @@
       "label": "Zigbee Home Automation"
     },
     {
-      "slug": "zigbee-protocol",
+      "slug": "zigbee",
       "label": "Zigbee Protocol"
     },
     {
@@ -1450,7 +1434,7 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
@@ -1462,12 +1446,8 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
-    },
-    {
-      "slug": "ollama",
-      "label": "Ollama"
     }
   ],
   "backlinks": [

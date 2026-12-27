@@ -424,7 +424,7 @@
       "label": "Medical Imaging Analysis"
     },
     {
-      "slug": "personalized-medicine",
+      "slug": "precision-medicine",
       "label": "Personalized Medicine"
     },
     {
@@ -466,10 +466,6 @@
     {
       "slug": "medical-imaging-ai",
       "label": "Medical Imaging AI"
-    },
-    {
-      "slug": "precision-medicine",
-      "label": "Precision Medicine"
     }
   ],
   "backlinks": [

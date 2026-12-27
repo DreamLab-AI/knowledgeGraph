@@ -937,7 +937,7 @@
       "label": "Action Space"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1005,7 +1005,7 @@
       "label": "Anthropic"
     },
     {
-      "slug": "openai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

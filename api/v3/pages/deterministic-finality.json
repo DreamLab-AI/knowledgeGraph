@@ -709,7 +709,7 @@
   },
   "wikilinks": [
     {
-      "slug": "absolute-transaction-guarantee",
+      "slug": "finality",
       "label": "Absolute Transaction Guarantee"
     },
     {
@@ -739,10 +739,6 @@
     {
       "slug": "probabilistic-finality",
       "label": "Probabilistic Finality"
-    },
-    {
-      "slug": "finality",
-      "label": "Finality"
     },
     {
       "slug": "virtual-economy",

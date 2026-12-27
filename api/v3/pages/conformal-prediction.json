@@ -730,7 +730,7 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "statistical-learning",
+      "slug": "statistical-learning-theory",
       "label": "Statistical Learning"
     },
     {
@@ -802,11 +802,11 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {

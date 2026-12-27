@@ -822,7 +822,7 @@
       "label": "Centralised Exchange"
     },
     {
-      "slug": "chainlink-oracle",
+      "slug": "chainlink-oracles",
       "label": "Chainlink Oracle"
     },
     {
@@ -878,7 +878,7 @@
       "label": "ERC-20 Token"
     },
     {
-      "slug": "erc-20-token-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Token Standard"
     },
     {
@@ -958,10 +958,6 @@
       "label": "Liquidity Mining"
     },
     {
-      "slug": "liquidity-mining-reward",
-      "label": "Liquidity Mining Reward"
-    },
-    {
       "slug": "lp-token",
       "label": "LP Token"
     },
@@ -978,7 +974,7 @@
       "label": "MEV-Boost"
     },
     {
-      "slug": "mev-extraction",
+      "slug": "mev",
       "label": "MEV Extraction"
     },
     {
@@ -998,7 +994,7 @@
       "label": "Permissionless Trading"
     },
     {
-      "slug": "perpetual-dex",
+      "slug": "decentralised-exchange",
       "label": "Perpetual DEX"
     },
     {
@@ -1038,7 +1034,7 @@
       "label": "Tick"
     },
     {
-      "slug": "token-swap",
+      "slug": "token-swapping",
       "label": "Token Swap"
     },
     {
@@ -1062,7 +1058,7 @@
       "label": "Uniswap V3 Core Whitepaper"
     },
     {
-      "slug": "vote-escrowed-token",
+      "slug": "vote-escrow",
       "label": "Vote-Escrowed Token"
     },
     {
@@ -1096,10 +1092,6 @@
     {
       "slug": "blockchain-network",
       "label": "Blockchain Network"
-    },
-    {
-      "slug": "decentralized-exchange",
-      "label": "Decentralized Exchange"
     },
     {
       "slug": "decentralized-finance-de-fi",

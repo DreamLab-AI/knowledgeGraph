@@ -774,11 +774,11 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
@@ -902,7 +902,7 @@
       "label": "Dynamic Programming"
     },
     {
-      "slug": "inference-time-compute",
+      "slug": "inference-compute",
       "label": "Inference-Time Compute"
     },
     {

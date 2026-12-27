@@ -581,7 +581,7 @@
       "label": "Precision-Recall Curve"
     },
     {
-      "slug": "roc-auc",
+      "slug": "auc",
       "label": "ROC-AUC"
     },
     {

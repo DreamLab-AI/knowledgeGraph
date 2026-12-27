@@ -633,7 +633,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -689,7 +689,7 @@
       "label": "Counterfactual Explanation"
     },
     {
-      "slug": "bias-detection",
+      "slug": "bias-detection-methods",
       "label": "Bias Detection"
     },
     {

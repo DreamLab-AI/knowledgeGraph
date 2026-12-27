@@ -326,7 +326,7 @@
       "label": "BERT"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -336,10 +336,6 @@
     {
       "slug": "knowledge-graphing",
       "label": "Knowledge Graphing"
-    },
-    {
-      "slug": "large-language-models",
-      "label": "Large Language Models"
     },
     {
       "slug": "metaverse-and-telecollaboration",
@@ -354,11 +350,11 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

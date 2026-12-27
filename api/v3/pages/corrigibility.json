@@ -684,7 +684,7 @@
       "label": "Bletchley Declaration"
     },
     {
-      "slug": "distributional-shift",
+      "slug": "distribution-shift",
       "label": "Distributional Shift"
     },
     {
@@ -692,7 +692,7 @@
       "label": "Explainable AI"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {

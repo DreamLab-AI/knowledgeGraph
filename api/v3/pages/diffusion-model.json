@@ -1157,7 +1157,7 @@
       "label": "Sauer et al. 2024 Adversarial Diffusion Distillation"
     },
     {
-      "slug": "score-based-model",
+      "slug": "score-based-generative-model",
       "label": "Score-Based Model"
     },
     {
@@ -1205,7 +1205,7 @@
       "label": "Text Encoder"
     },
     {
-      "slug": "text-to-video",
+      "slug": "text-to-video-generation",
       "label": "Text-to-Video"
     },
     {
@@ -1237,7 +1237,7 @@
       "label": "Video Synthesis"
     },
     {
-      "slug": "world-models",
+      "slug": "world-model",
       "label": "World Models"
     },
     {
@@ -1273,7 +1273,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

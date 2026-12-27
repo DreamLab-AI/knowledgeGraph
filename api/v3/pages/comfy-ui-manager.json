@@ -696,7 +696,7 @@
       "label": "ControlNet"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {
@@ -728,7 +728,7 @@
       "label": "AUTOMATIC1111 Stable Diffusion WebUI"
     },
     {
-      "slug": "node-based-visual-programming",
+      "slug": "node-graph-visual-programming-interface",
       "label": "Node-Based Programming"
     },
     {
@@ -808,7 +808,7 @@
       "label": "Civitai Workflow Sharing"
     },
     {
-      "slug": "generative-ai-tooling",
+      "slug": "open-generative-ai-tools",
       "label": "Generative AI Tooling"
     },
     {
@@ -856,7 +856,7 @@
       "label": "Text-to-Image Generation"
     },
     {
-      "slug": "esrgan-upscaling",
+      "slug": "real-esrgan",
       "label": "ESRGAN Upscaling"
     },
     {

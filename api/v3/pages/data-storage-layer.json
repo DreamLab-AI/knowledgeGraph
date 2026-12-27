@@ -605,7 +605,7 @@
       "label": "Asset Persistence"
     },
     {
-      "slug": "backup-systems",
+      "slug": "backup-and-recovery",
       "label": "Backup Systems"
     },
     {
@@ -625,7 +625,7 @@
       "label": "Content Distribution"
     },
     {
-      "slug": "data-indexing",
+      "slug": "on-chain-data-indexing",
       "label": "Data Indexing"
     },
     {

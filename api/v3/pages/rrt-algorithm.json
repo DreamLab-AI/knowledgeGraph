@@ -510,11 +510,11 @@
   },
   "wikilinks": [
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
-      "slug": "collision-checker",
+      "slug": "collision-detection",
       "label": "Collision Checker"
     },
     {
@@ -530,7 +530,7 @@
       "label": "Manipulators"
     },
     {
-      "slug": "mobile-robots",
+      "slug": "mobile-robot",
       "label": "Mobile Robots"
     },
     {
@@ -542,11 +542,11 @@
       "label": "Randomization"
     },
     {
-      "slug": "rb-1016-path-planning",
+      "slug": "path-planning",
       "label": "RB-1016-path-planning"
     },
     {
-      "slug": "rb-1018-dijkstra-algorithm",
+      "slug": "dijkstra-algorithm",
       "label": "RB-1018-dijkstra-algorithm"
     },
     {
@@ -574,20 +574,12 @@
       "label": "A-Star Algorithm"
     },
     {
-      "slug": "collision-detection",
-      "label": "Collision Detection"
-    },
-    {
       "slug": "motion-planning",
       "label": "Motion Planning"
     },
     {
       "slug": "nearest-neighbor-search",
       "label": "Nearest Neighbor Search"
-    },
-    {
-      "slug": "path-planning",
-      "label": "Path Planning"
     },
     {
       "slug": "robotics",

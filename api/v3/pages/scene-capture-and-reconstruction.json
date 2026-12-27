@@ -724,12 +724,8 @@
       "label": "CVPR"
     },
     {
-      "slug": "differentiable-renderer",
-      "label": "Differentiable Renderer"
-    },
-    {
       "slug": "differentiable-rendering",
-      "label": "Differentiable Rendering"
+      "label": "Differentiable Renderer"
     },
     {
       "slug": "eccv",
@@ -748,7 +744,7 @@
       "label": "Gao et al. 2024 NeRF Survey IEEE TPAMI"
     },
     {
-      "slug": "gaussian-splatting-rasterisation",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting Rasterisation"
     },
     {
@@ -960,10 +956,6 @@
       "label": "3D File Format"
     },
     {
-      "slug": "3-d-gaussian-splatting",
-      "label": "3D Gaussian Splatting"
-    },
-    {
       "slug": "3-d-reconstruction",
       "label": "3D Reconstruction"
     },
@@ -1036,7 +1028,7 @@
       "label": "Human Capture & Recognition"
     },
     {
-      "slug": "human-tracking-and-slam-capture",
+      "slug": "human-pose-slam-capture-system",
       "label": "Human tracking and SLAM capture"
     },
     {

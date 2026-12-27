@@ -490,7 +490,7 @@
   },
   "wikilinks": [
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -504,10 +504,6 @@
     {
       "slug": "deep-learning",
       "label": "Deep Learning"
-    },
-    {
-      "slug": "machine-learning",
-      "label": "Machine Learning"
     },
     {
       "slug": "natural-language-processing",
@@ -554,7 +550,7 @@
       "label": "Planning and Search"
     },
     {
-      "slug": "expert-system",
+      "slug": "expert-systems",
       "label": "Expert System"
     },
     {
@@ -562,7 +558,7 @@
       "label": "Robotics"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -590,7 +586,7 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -634,7 +630,7 @@
       "label": "Information Theory"
     },
     {
-      "slug": "statistical-learning",
+      "slug": "statistical-learning-theory",
       "label": "Statistical Learning"
     },
     {

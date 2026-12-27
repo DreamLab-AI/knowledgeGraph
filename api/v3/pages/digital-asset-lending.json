@@ -394,7 +394,7 @@
       "label": "Collateral Management"
     },
     {
-      "slug": "leverage-trading",
+      "slug": "leveraged-trading",
       "label": "Leverage Trading"
     },
     {
@@ -422,7 +422,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

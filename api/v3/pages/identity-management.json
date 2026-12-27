@@ -718,12 +718,8 @@
       "label": "PolicyLayer"
     },
     {
-      "slug": "privilege-access-management",
-      "label": "Privilege Access Management"
-    },
-    {
       "slug": "privileged-access-management",
-      "label": "Privileged Access Management"
+      "label": "Privilege Access Management"
     },
     {
       "slug": "provisioning-engine",
@@ -858,11 +854,11 @@
       "label": "Security Architecture"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

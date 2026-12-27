@@ -300,7 +300,7 @@
       "label": "Reed Smith + OMA3"
     },
     {
-      "slug": "token-standard-protocol",
+      "slug": "token-standard",
       "label": "Token Standard Protocol"
     },
     {
@@ -324,7 +324,7 @@
       "label": "Consensus Mechanism"
     },
     {
-      "slug": "cryptographic-keys",
+      "slug": "cryptographic-key",
       "label": "Cryptographic Keys"
     },
     {
@@ -362,10 +362,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "token-standard",
-      "label": "Token Standard"
     },
     {
       "slug": "virtual-economy",

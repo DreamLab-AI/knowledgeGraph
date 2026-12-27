@@ -842,11 +842,11 @@
       "label": "BS 8878"
     },
     {
-      "slug": "captioning-users",
+      "slug": "accessibility-captioning",
       "label": "Captioning Users"
     },
     {
-      "slug": "captions",
+      "slug": "live-captions",
       "label": "Captions"
     },
     {
@@ -1190,7 +1190,7 @@
       "label": "Safety"
     },
     {
-      "slug": "web-standards",
+      "slug": "web-standard",
       "label": "Web Standards"
     }
   ],

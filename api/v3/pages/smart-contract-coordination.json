@@ -660,11 +660,11 @@
   },
   "wikilinks": [
     {
-      "slug": "tele-002-telecollaboration",
+      "slug": "telecollaboration",
       "label": "TELE-002-telecollaboration"
     },
     {
-      "slug": "tele-250-blockchain-collaboration",
+      "slug": "blockchain-collaboration",
       "label": "TELE-250-blockchain-collaboration"
     },
     {
@@ -672,16 +672,12 @@
       "label": "TELE-252-dao-governance-telecollaboration"
     },
     {
-      "slug": "tele-253-cryptocurrency-remuneration",
+      "slug": "cryptocurrency-remuneration",
       "label": "TELE-253-cryptocurrency-remuneration"
     },
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "SmartContracts"
     }
   ],
   "backlinks": [],

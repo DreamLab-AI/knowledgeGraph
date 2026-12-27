@@ -441,7 +441,7 @@
       "label": "Adaptive Control Algorithms"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -453,7 +453,7 @@
       "label": "control algorithms"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -525,7 +525,7 @@
       "label": "proprioception"
     },
     {
-      "slug": "robotic-systems",
+      "slug": "robotic-system",
       "label": "robotic systems"
     },
     {

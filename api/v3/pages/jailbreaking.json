@@ -799,7 +799,7 @@
   },
   "wikilinks": [
     {
-      "slug": "adversarial-evaluation",
+      "slug": "adversarial-testing",
       "label": "Adversarial Evaluation"
     },
     {
@@ -811,7 +811,7 @@
       "label": "AdversarialMLDomain"
     },
     {
-      "slug": "ai-red-teaming",
+      "slug": "red-teaming",
       "label": "AI Red Teaming"
     },
     {
@@ -887,7 +887,7 @@
       "label": "MITRE ATLAS"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -955,7 +955,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -995,7 +995,7 @@
       "label": "Instruction Tuning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1005,10 +1005,6 @@
     {
       "slug": "prompt-engineering",
       "label": "Prompt Engineering"
-    },
-    {
-      "slug": "red-teaming",
-      "label": "Red Teaming"
     },
     {
       "slug": "responsible-ai",

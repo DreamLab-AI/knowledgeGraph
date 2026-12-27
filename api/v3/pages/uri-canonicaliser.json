@@ -542,7 +542,7 @@
       "label": "Deterministic Serialisation"
     },
     {
-      "slug": "hash-computation",
+      "slug": "cryptographic-hash-function",
       "label": "Hash Computation"
     },
     {
@@ -550,7 +550,7 @@
       "label": "IETF Content-Addressable Architecture"
     },
     {
-      "slug": "json-stringification",
+      "slug": "json-serialisation",
       "label": "JSON Stringification"
     },
     {
@@ -570,7 +570,7 @@
       "label": "SemanticWebDomain"
     },
     {
-      "slug": "sha-256-hash-function",
+      "slug": "sha-256",
       "label": "SHA-256 Hash Function"
     },
     {
@@ -608,10 +608,6 @@
     {
       "slug": "infrastructure-layer",
       "label": "InfrastructureLayer"
-    },
-    {
-      "slug": "sha-256",
-      "label": "SHA-256"
     },
     {
       "slug": "verifiable-credential-surface",

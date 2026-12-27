@@ -943,10 +943,6 @@
       "label": "C4 Model"
     },
     {
-      "slug": "c4-model-convention",
-      "label": "C4 Model Convention"
-    },
-    {
       "slug": "claude-3-5",
       "label": "Claude 3.5"
     },
@@ -1115,7 +1111,7 @@
       "label": "Markdown"
     },
     {
-      "slug": "mermaid-chart",
+      "slug": "markdown-diagramming-as-code-tool",
       "label": "Mermaid Chart"
     },
     {
@@ -1125,14 +1121,6 @@
     {
       "slug": "mermaid-js-documentation-2024",
       "label": "Mermaid.js Documentation 2024"
-    },
-    {
-      "slug": "mermaid-specification",
-      "label": "Mermaid Specification"
-    },
-    {
-      "slug": "mermaid-syntax",
-      "label": "Mermaid Syntax"
     },
     {
       "slug": "miro-ai",
@@ -1223,10 +1211,6 @@
       "label": "Structurizr DSL Reference"
     },
     {
-      "slug": "structurizr-dsl-specification",
-      "label": "Structurizr DSL Specification"
-    },
-    {
       "slug": "sugiyama-hierarchical-layout",
       "label": "Sugiyama Hierarchical Layout"
     },
@@ -1251,7 +1235,7 @@
       "label": "Tamassia 1987 Orthogonal Embedding"
     },
     {
-      "slug": "technical-writing",
+      "slug": "technical-documentation",
       "label": "Technical Writing"
     },
     {
@@ -1319,7 +1303,7 @@
       "label": "Knowledge Graph Construction"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {

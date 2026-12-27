@@ -588,7 +588,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {
@@ -624,7 +624,7 @@
       "label": "Contextual Retrieval"
     },
     {
-      "slug": "corpus-preprocessing",
+      "slug": "data-preprocessing",
       "label": "Corpus Preprocessing"
     },
     {
@@ -848,7 +848,7 @@
       "label": "Fine Tuning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -876,7 +876,7 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -900,7 +900,7 @@
       "label": "Transformers"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

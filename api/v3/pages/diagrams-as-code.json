@@ -963,7 +963,7 @@
       "label": "GCP"
     },
     {
-      "slug": "generative-image-models",
+      "slug": "generative-model",
       "label": "Generative Image Models"
     },
     {
@@ -1079,7 +1079,7 @@
       "label": "Markdown Code Fence"
     },
     {
-      "slug": "mermaid-open-source-project",
+      "slug": "markdown-diagramming-as-code-tool",
       "label": "Mermaid Open-Source Project"
     },
     {
@@ -1123,7 +1123,7 @@
       "label": "OMG"
     },
     {
-      "slug": "open-api-specification",
+      "slug": "openapi",
       "label": "OpenAPI Specification"
     },
     {
@@ -1159,7 +1159,7 @@
       "label": "Pull Request"
     },
     {
-      "slug": "pull-request-review",
+      "slug": "code-review",
       "label": "Pull Request Review"
     },
     {
@@ -1353,10 +1353,6 @@
     {
       "slug": "infrastructure",
       "label": "InfrastructureDomain"
-    },
-    {
-      "slug": "mermaid",
-      "label": "Mermaid"
     }
   ],
   "backlinks": [

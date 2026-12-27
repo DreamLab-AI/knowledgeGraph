@@ -907,7 +907,7 @@
       "label": "Broadcast Webinar"
     },
     {
-      "slug": "chat-messaging",
+      "slug": "instant-messaging",
       "label": "Chat Messaging"
     },
     {
@@ -971,7 +971,7 @@
       "label": "Hosting Privileges"
     },
     {
-      "slug": "ieee-802-11-wireless-lan",
+      "slug": "ieee-802-11",
       "label": "IEEE 802.11 Wireless LAN"
     },
     {

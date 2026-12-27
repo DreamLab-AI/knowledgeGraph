@@ -376,7 +376,7 @@
       "label": "Authentication System"
     },
     {
-      "slug": "behavioral-analysis",
+      "slug": "behavior-analysis",
       "label": "Behavioral Analysis"
     },
     {
@@ -420,7 +420,7 @@
       "label": "Trust Establishment"
     },
     {
-      "slug": "verification-mechanism",
+      "slug": "verification",
       "label": "Verification Mechanism"
     },
     {

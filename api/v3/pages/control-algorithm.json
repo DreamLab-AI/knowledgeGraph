@@ -904,11 +904,11 @@
       "label": "AutomationDomain"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -960,7 +960,7 @@
       "label": "EmbeddedSystemLayer"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -1016,7 +1016,7 @@
       "label": "Linear Quadratic Regulator"
     },
     {
-      "slug": "lyapunov-stability",
+      "slug": "lyapunov-stability-theory",
       "label": "Lyapunov Stability"
     },
     {
@@ -1024,7 +1024,7 @@
       "label": "Model Predictive Control"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {

@@ -555,39 +555,39 @@
       "label": "Azure Blockchain Service"
     },
     {
-      "slug": "bc-0013-smart-contracts",
+      "slug": "smart-contract",
       "label": "BC-0013-smart-contracts"
     },
     {
-      "slug": "bc-0029-permissioned-blockchain",
+      "slug": "permissioned-blockchain",
       "label": "BC-0029-permissioned-blockchain"
     },
     {
-      "slug": "bc-0067-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0067-hyperledger-fabric"
     },
     {
-      "slug": "bc-0432-consortium-blockchain",
+      "slug": "consortium-blockchain",
       "label": "BC-0432-consortium-blockchain"
     },
     {
-      "slug": "bc-0434-blockchain-as-a-service",
+      "slug": "blockchain-as-a-service",
       "label": "BC-0434-blockchain-as-a-service"
     },
     {
-      "slug": "bc-0442-pharmaceutical-traceability",
+      "slug": "pharmaceutical-traceability",
       "label": "BC-0442-pharmaceutical-traceability"
     },
     {
-      "slug": "bc-0443-food-safety-blockchain",
+      "slug": "food-safety-blockchain",
       "label": "BC-0443-food-safety-blockchain"
     },
     {
-      "slug": "bc-0444-luxury-goods-authentication",
+      "slug": "luxury-goods-authentication",
       "label": "BC-0444-luxury-goods-authentication"
     },
     {
-      "slug": "bc-0445-conflict-mineral-tracking",
+      "slug": "conflict-mineral-tracking",
       "label": "BC-0445-conflict-mineral-tracking"
     },
     {
@@ -659,24 +659,8 @@
       "label": "Blockchain"
     },
     {
-      "slug": "consortium-blockchain",
-      "label": "Consortium Blockchain"
-    },
-    {
       "slug": "ethereum",
       "label": "Ethereum"
-    },
-    {
-      "slug": "hyperledger-fabric",
-      "label": "Hyperledger Fabric"
-    },
-    {
-      "slug": "permissioned-blockchain",
-      "label": "Permissioned Blockchain"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     }
   ],
   "backlinks": [

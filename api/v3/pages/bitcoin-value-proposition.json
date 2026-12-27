@@ -1112,7 +1112,7 @@
       "label": "AI Economy"
     },
     {
-      "slug": "ai-economy-payments",
+      "slug": "ai-agent-payments",
       "label": "AI Economy Payments"
     },
     {
@@ -1228,7 +1228,7 @@
       "label": "cryptocurrency adoption"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -1440,7 +1440,7 @@
       "label": "Mubadala"
     },
     {
-      "slug": "multisignature-wallets",
+      "slug": "multi-signature-wallet",
       "label": "Multisignature Wallets"
     },
     {
@@ -1496,7 +1496,7 @@
       "label": "Saifedean Ammous"
     },
     {
-      "slug": "saifedean-ammous-bitcoin-standard",
+      "slug": "bitcoin-standard",
       "label": "Saifedean Ammous Bitcoin Standard"
     },
     {
@@ -1520,7 +1520,7 @@
       "label": "Sound Money Principles"
     },
     {
-      "slug": "sovereign-bitcoin-reserve",
+      "slug": "strategic-bitcoin-reserve",
       "label": "Sovereign Bitcoin Reserve"
     },
     {
@@ -1532,7 +1532,7 @@
       "label": "Spot Bitcoin ETFs"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1542,10 +1542,6 @@
     {
       "slug": "store-of-value",
       "label": "Store of Value"
-    },
-    {
-      "slug": "strategic-bitcoin-reserve",
-      "label": "Strategic Bitcoin Reserve"
     },
     {
       "slug": "sustainable-mining",
@@ -1656,7 +1652,7 @@
       "label": "RGB and Client Side Validation"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

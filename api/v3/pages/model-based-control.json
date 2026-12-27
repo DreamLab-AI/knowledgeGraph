@@ -909,7 +909,7 @@
       "label": "Differential Dynamic Programming"
     },
     {
-      "slug": "drake-toolbox",
+      "slug": "drake",
       "label": "Drake Toolbox"
     },
     {
@@ -917,7 +917,7 @@
       "label": "Dynamic Model"
     },
     {
-      "slug": "gaussian-processes",
+      "slug": "gaussian-process",
       "label": "Gaussian Processes"
     },
     {
@@ -1049,7 +1049,7 @@
       "label": "Robust Locomotion"
     },
     {
-      "slug": "sample-efficient-learning",
+      "slug": "data-efficient-learning",
       "label": "Sample Efficient Learning"
     },
     {
@@ -1061,7 +1061,7 @@
       "label": "Sim to Real Transfer"
     },
     {
-      "slug": "state-estimator",
+      "slug": "state-estimation",
       "label": "State Estimator"
     },
     {
@@ -1115,10 +1115,6 @@
     {
       "slug": "robotics",
       "label": "RoboticsDomain"
-    },
-    {
-      "slug": "state-estimation",
-      "label": "State Estimation"
     }
   ],
   "backlinks": [

@@ -127,7 +127,7 @@
   "inheritedRelations": {},
   "wikilinks": [
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -159,7 +159,7 @@
       "label": "ISO-IEC 23053"
     },
     {
-      "slug": "iso-iec-23894-2023",
+      "slug": "iso-iec-23894",
       "label": "ISO/IEC 23894:2023"
     },
     {
@@ -171,11 +171,11 @@
       "label": "Mark Zuckerberg"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -191,7 +191,7 @@
       "label": "user experience"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -247,7 +247,7 @@
       "label": "Infrastructure"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

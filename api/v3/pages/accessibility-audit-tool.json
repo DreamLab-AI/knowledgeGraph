@@ -373,7 +373,7 @@
       "label": "Accessibility Reporting"
     },
     {
-      "slug": "automated-testing-engine",
+      "slug": "test-automation",
       "label": "Automated Testing Engine"
     },
     {
@@ -389,7 +389,7 @@
       "label": "Report Generator"
     },
     {
-      "slug": "testing-framework",
+      "slug": "software-testing",
       "label": "Testing Framework"
     },
     {
@@ -415,10 +415,6 @@
     {
       "slug": "accessibility-standard",
       "label": "Accessibility Standard"
-    },
-    {
-      "slug": "accessibility-standards",
-      "label": "Accessibility Standards"
     },
     {
       "slug": "application-layer",

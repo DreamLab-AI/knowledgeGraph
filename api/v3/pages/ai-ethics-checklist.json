@@ -757,7 +757,7 @@
       "label": "Accountability Framework"
     },
     {
-      "slug": "ai-system-documentation",
+      "slug": "ai-documentation-standards",
       "label": "AI System Documentation"
     },
     {
@@ -765,7 +765,7 @@
       "label": "Assessment Methodology"
     },
     {
-      "slug": "bias-detection-protocol",
+      "slug": "bias-detection-methods",
       "label": "Bias Detection Protocol"
     },
     {
@@ -773,7 +773,7 @@
       "label": "Ethical AI Deployment"
     },
     {
-      "slug": "ethical-guidelines",
+      "slug": "ethical-framework",
       "label": "Ethical Guidelines"
     },
     {
@@ -783,10 +783,6 @@
     {
       "slug": "ieee-7000",
       "label": "IEEE 7000"
-    },
-    {
-      "slug": "ieee-7000-standard",
-      "label": "IEEE 7000 Standard"
     },
     {
       "slug": "oecd-ai-principles",
@@ -833,7 +829,7 @@
       "label": "TrustAndGovernanceDomain"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {

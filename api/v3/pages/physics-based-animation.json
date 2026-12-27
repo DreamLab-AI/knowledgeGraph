@@ -409,7 +409,7 @@
       "label": "SIGGRAPH Standards"
     },
     {
-      "slug": "soft-body-simulation",
+      "slug": "soft-body-dynamics",
       "label": "Soft Body Simulation"
     },
     {
@@ -425,7 +425,7 @@
       "label": "Dynamic Character Animation"
     },
     {
-      "slug": "particle-systems",
+      "slug": "particle-system",
       "label": "Particle Systems"
     },
     {

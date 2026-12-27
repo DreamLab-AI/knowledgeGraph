@@ -920,7 +920,7 @@
       "label": "Creative Tools"
     },
     {
-      "slug": "cuda-toolkit",
+      "slug": "cuda",
       "label": "CUDA Toolkit"
     },
     {
@@ -936,7 +936,7 @@
       "label": "Educational AI Demonstrations"
     },
     {
-      "slug": "faceswap",
+      "slug": "face-swap",
       "label": "Faceswap"
     },
     {
@@ -1024,11 +1024,11 @@
       "label": "IC-Light"
     },
     {
-      "slug": "image-prompt-ip-adapter-module",
+      "slug": "ip-adapter",
       "label": "Image Prompt IP-Adapter Module"
     },
     {
-      "slug": "indie-game-asset-creation",
+      "slug": "game-asset-generation",
       "label": "Indie Game Asset Creation"
     },
     {
@@ -1052,7 +1052,7 @@
       "label": "Karras et al. 2022 EDM Sampler Design Space"
     },
     {
-      "slug": "latent-diffusion-model",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Model"
     },
     {
@@ -1080,7 +1080,7 @@
       "label": "LoRA Blending Module"
     },
     {
-      "slug": "local-ai-art-creation",
+      "slug": "ai-art-generation",
       "label": "Local AI Art Creation"
     },
     {
@@ -1212,7 +1212,7 @@
       "label": "Stable Diffusion Frontend"
     },
     {
-      "slug": "stable-diffusion-xl",
+      "slug": "stable-diffusion",
       "label": "Stable Diffusion XL"
     },
     {
@@ -1288,7 +1288,7 @@
       "label": "Inpainting"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
     },
     {

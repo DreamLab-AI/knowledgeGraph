@@ -808,11 +808,11 @@
       "label": "I2C"
     },
     {
-      "slug": "iec-61800-adjustable-speed-drives",
+      "slug": "iec-61800-adjustable-speed-electrical-power-drive-systems",
       "label": "IEC 61800 Adjustable Speed Drives"
     },
     {
-      "slug": "ieee-1451-sensor-standard",
+      "slug": "ieee-1451",
       "label": "IEEE 1451 Sensor Standard"
     },
     {
@@ -820,7 +820,7 @@
       "label": "Inertial Measurement Unit"
     },
     {
-      "slug": "iso-9283-robot-performance-standard",
+      "slug": "iso-9283",
       "label": "ISO 9283 Robot Performance Standard"
     },
     {
@@ -892,7 +892,7 @@
       "label": "Robotic Subsystem"
     },
     {
-      "slug": "safe-physical-human-robot-interaction",
+      "slug": "safe-human-robot-interaction",
       "label": "Safe Physical Human-Robot Interaction"
     },
     {
@@ -912,7 +912,7 @@
       "label": "SPI"
     },
     {
-      "slug": "ssi-protocol",
+      "slug": "self-sovereign-identity",
       "label": "SSI Protocol"
     },
     {

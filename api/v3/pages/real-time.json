@@ -854,11 +854,11 @@
       "label": "Automotive Control"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -898,7 +898,7 @@
       "label": "Constant Bandwidth Server"
     },
     {
-      "slug": "control-systems",
+      "slug": "control-system",
       "label": "Control Systems"
     },
     {
@@ -946,7 +946,7 @@
       "label": "ELISA Project Safety PREEMPT_RT Linux 2024"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -994,16 +994,12 @@
       "label": "IEC IEEE 60802 2024 TSN Industrial Automation"
     },
     {
-      "slug": "ieee-1588",
+      "slug": "ieee-1588-ptp",
       "label": "IEEE 1588"
     },
     {
       "slug": "ieee-1588-2019-precision-time-protocol",
       "label": "IEEE 1588-2019 Precision Time Protocol"
-    },
-    {
-      "slug": "ieee-1588-ptp",
-      "label": "IEEE 1588 PTP"
     },
     {
       "slug": "ieee-802-1-qbv-2015-time-aware-shaper",
@@ -1054,10 +1050,6 @@
       "label": "Medical Devices"
     },
     {
-      "slug": "omg-dds-specification",
-      "label": "OMG DDS Specification"
-    },
-    {
       "slug": "omg-dds-specification-v1-4",
       "label": "OMG DDS Specification v1.4"
     },
@@ -1066,7 +1058,7 @@
       "label": "OperatingSystemLayer"
     },
     {
-      "slug": "operating-systems",
+      "slug": "operating-system",
       "label": "Operating Systems"
     },
     {
@@ -1114,16 +1106,12 @@
       "label": "RTOS"
     },
     {
-      "slug": "safety-critical-computing",
+      "slug": "safety-critical-systems",
       "label": "Safety Critical Computing"
     },
     {
       "slug": "safety-critical-domain",
       "label": "SafetyCriticalDomain"
-    },
-    {
-      "slug": "safety-critical-systems",
-      "label": "Safety Critical Systems"
     },
     {
       "slug": "schedulability-analysis",

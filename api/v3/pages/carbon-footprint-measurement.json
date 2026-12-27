@@ -921,12 +921,8 @@
       "label": "Digital Product Passport"
     },
     {
-      "slug": "emission-factor-databases",
-      "label": "Emission Factor Databases"
-    },
-    {
       "slug": "emission-factors",
-      "label": "Emission Factors"
+      "label": "Emission Factor Databases"
     },
     {
       "slug": "emission-inventory",
@@ -969,7 +965,7 @@
       "label": "ISO 14067"
     },
     {
-      "slug": "lifecycle-assessment",
+      "slug": "life-cycle-assessment",
       "label": "Lifecycle Assessment"
     },
     {
@@ -1081,7 +1077,7 @@
       "label": "Verification and Assurance"
     },
     {
-      "slug": "voluntary-carbon-markets",
+      "slug": "voluntary-carbon-market",
       "label": "Voluntary Carbon Markets"
     },
     {

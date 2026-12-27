@@ -890,10 +890,6 @@
       "label": "Intraframe Refresh"
     },
     {
-      "slug": "itu-t-h-264",
-      "label": "ITU-T H.264"
-    },
-    {
       "slug": "live-code-demonstration",
       "label": "Live Code Demonstration"
     },
@@ -922,7 +918,7 @@
       "label": "Operating System Graphics APIs"
     },
     {
-      "slug": "peer-to-peer-networking",
+      "slug": "peer-to-peer-network",
       "label": "Peer-to-Peer Networking"
     },
     {
@@ -950,7 +946,7 @@
       "label": "Remote Desktop Technology"
     },
     {
-      "slug": "remote-technical-support",
+      "slug": "remote-assistance",
       "label": "Remote Technical Support"
     },
     {
@@ -966,11 +962,11 @@
       "label": "Session Signalling"
     },
     {
-      "slug": "smpte-ndi-standard",
+      "slug": "smpte-st-2128",
       "label": "SMPTE NDI Standard"
     },
     {
-      "slug": "stun-turn-servers",
+      "slug": "stun-and-turn",
       "label": "STUN TURN Servers"
     },
     {

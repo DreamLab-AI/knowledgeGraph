@@ -903,7 +903,7 @@
       "label": "Colour Palette"
     },
     {
-      "slug": "3d-modeling",
+      "slug": "3d-modelling",
       "label": "3D Modeling"
     },
     {
@@ -927,7 +927,7 @@
       "label": "Creative AI"
     },
     {
-      "slug": "ai-art",
+      "slug": "ai-art-generation",
       "label": "AI Art"
     },
     {
@@ -955,7 +955,7 @@
       "label": "Moodboard"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {

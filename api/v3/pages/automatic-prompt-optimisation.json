@@ -848,7 +848,7 @@
       "label": "Prompt Engineering"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -948,7 +948,7 @@
       "label": "Bayesian Optimisation"
     },
     {
-      "slug": "evolutionary-algorithms",
+      "slug": "evolutionary-algorithm",
       "label": "Evolutionary Algorithms"
     },
     {

@@ -1072,10 +1072,6 @@
       "label": "Know Your Customer"
     },
     {
-      "slug": "kyc-verification",
-      "label": "KYC Verification"
-    },
-    {
       "slug": "law-enforcement-access",
       "label": "Law Enforcement Access"
     },
@@ -1090,10 +1086,6 @@
     {
       "slug": "mixer-services",
       "label": "Mixer Services"
-    },
-    {
-      "slug": "money-laundering-regulations",
-      "label": "Money Laundering Regulations"
     },
     {
       "slug": "notabene",
@@ -1156,7 +1148,7 @@
       "label": "Self-Hosted Wallets"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1196,7 +1188,7 @@
       "label": "Veriscope"
     },
     {
-      "slug": "virtual-asset-service-provider",
+      "slug": "bc-0456-virtual-asset-service-providers",
       "label": "Virtual Asset Service Provider"
     },
     {
@@ -1204,7 +1196,7 @@
       "label": "Virtual Assets"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {

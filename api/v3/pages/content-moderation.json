@@ -965,7 +965,7 @@
       "label": "Community Standards"
     },
     {
-      "slug": "machine-learning-models",
+      "slug": "machine-learning-model",
       "label": "Machine Learning Models"
     },
     {
@@ -1049,11 +1049,11 @@
       "label": "DSA Transparency Database"
     },
     {
-      "slug": "online-safety-act",
+      "slug": "online-safety-act-2023",
       "label": "Online Safety Act"
     },
     {
-      "slug": "watermarking",
+      "slug": "watermarking-service",
       "label": "Watermarking"
     }
   ],

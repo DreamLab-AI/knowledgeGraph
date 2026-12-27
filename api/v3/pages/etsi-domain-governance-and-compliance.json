@@ -639,7 +639,7 @@
   },
   "wikilinks": [
     {
-      "slug": "audit-systems",
+      "slug": "audit",
       "label": "Audit Systems"
     },
     {
@@ -655,7 +655,7 @@
       "label": "ETSI GR MEC 032"
     },
     {
-      "slug": "governance-frameworks",
+      "slug": "governance-framework",
       "label": "Governance Frameworks"
     },
     {
@@ -663,7 +663,7 @@
       "label": "Industry Regulations"
     },
     {
-      "slug": "reporting-tools",
+      "slug": "reporting-mechanisms",
       "label": "Reporting Tools"
     },
     {

@@ -463,11 +463,11 @@
       "label": "RLHF"
     },
     {
-      "slug": "direct-preference-optimization",
+      "slug": "direct-preference-optimisation",
       "label": "Direct Preference Optimization"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

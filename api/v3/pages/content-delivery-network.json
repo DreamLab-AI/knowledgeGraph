@@ -578,7 +578,7 @@
   },
   "wikilinks": [
     {
-      "slug": "cache-system",
+      "slug": "cache-layer",
       "label": "Cache System"
     },
     {
@@ -590,7 +590,7 @@
       "label": "DDoS Protection"
     },
     {
-      "slug": "dns-service",
+      "slug": "dns",
       "label": "DNS Service"
     },
     {
@@ -634,7 +634,7 @@
       "label": "Scalable Distribution"
     },
     {
-      "slug": "storage-system",
+      "slug": "storage-systems",
       "label": "Storage System"
     },
     {

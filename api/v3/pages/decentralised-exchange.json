@@ -1008,7 +1008,7 @@
       "label": "CCAF 2024 Global Cryptoasset Benchmarking Study"
     },
     {
-      "slug": "centralized-exchange",
+      "slug": "centralised-exchange",
       "label": "Centralized Exchange"
     },
     {
@@ -1046,10 +1046,6 @@
     {
       "slug": "constant-product-formula",
       "label": "Constant Product Formula"
-    },
-    {
-      "slug": "constant-product-invariant",
-      "label": "Constant Product Invariant"
     },
     {
       "slug": "cosmos",
@@ -1228,7 +1224,7 @@
       "label": "KyberSwap"
     },
     {
-      "slug": "layer-2-rollup",
+      "slug": "rollup",
       "label": "Layer-2 Rollup"
     },
     {
@@ -1272,7 +1268,7 @@
       "label": "Maverick Protocol"
     },
     {
-      "slug": "maximal-extractable-value",
+      "slug": "mev",
       "label": "Maximal Extractable Value"
     },
     {

@@ -815,7 +815,7 @@
       "label": "ComplianceLayer"
     },
     {
-      "slug": "cross-border-data-sharing",
+      "slug": "cross-border-data-transfer",
       "label": "Cross-Border Data Sharing"
     },
     {
@@ -827,7 +827,7 @@
       "label": "Data Quality Management"
     },
     {
-      "slug": "dora",
+      "slug": "do-ra",
       "label": "DORA"
     },
     {
@@ -903,10 +903,6 @@
       "label": "Legal Entity Identifier"
     },
     {
-      "slug": "lei-system",
-      "label": "LEI System"
-    },
-    {
       "slug": "market-abuse-detection",
       "label": "Market Abuse Detection"
     },
@@ -971,7 +967,7 @@
       "label": "Supervisory Technology"
     },
     {
-      "slug": "suspicious-activity-reports",
+      "slug": "suspicious-activity-report",
       "label": "Suspicious Activity Reports"
     },
     {

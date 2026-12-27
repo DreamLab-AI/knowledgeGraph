@@ -878,7 +878,7 @@
       "label": "Astrom Wittenmark 1995 Adaptive Control"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -910,7 +910,7 @@
       "label": "Classical Optimisation Without Feedback"
     },
     {
-      "slug": "closed-loop-operation",
+      "slug": "closed-loop-control",
       "label": "Closed-Loop Operation"
     },
     {
@@ -986,7 +986,7 @@
       "label": "Evans 1948 Graphical Analysis Root Locus"
     },
     {
-      "slug": "feedback-loops",
+      "slug": "feedback-loop",
       "label": "Feedback Loops"
     },
     {
@@ -1034,7 +1034,7 @@
       "label": "IEC 61131-3"
     },
     {
-      "slug": "iec-61508-functional-safety",
+      "slug": "iec-61508",
       "label": "IEC 61508 Functional Safety"
     },
     {

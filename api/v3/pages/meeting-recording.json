@@ -993,7 +993,7 @@
       "label": "Automatic Speech Recognition"
     },
     {
-      "slug": "automatic-transcription",
+      "slug": "real-time-transcription",
       "label": "Automatic Transcription"
     },
     {
@@ -1045,7 +1045,7 @@
       "label": "Meeting Documentation"
     },
     {
-      "slug": "mp4-encoding",
+      "slug": "video-encoding",
       "label": "MP4 Encoding"
     },
     {
@@ -1069,19 +1069,15 @@
       "label": "Screen Recording"
     },
     {
-      "slug": "speaker-attribution",
-      "label": "Speaker Attribution"
-    },
-    {
       "slug": "speaker-diarisation",
-      "label": "Speaker Diarisation"
+      "label": "Speaker Attribution"
     },
     {
       "slug": "transcription-layer",
       "label": "TranscriptionLayer"
     },
     {
-      "slug": "uk-ico-guidance",
+      "slug": "ico-ai-guidance",
       "label": "UK ICO Guidance"
     },
     {
@@ -1105,15 +1101,11 @@
       "label": "Video Compression"
     },
     {
-      "slug": "video-encoding",
-      "label": "Video Encoding"
-    },
-    {
       "slug": "web-m-encoding",
       "label": "WebM Encoding"
     },
     {
-      "slug": "whisper-asr",
+      "slug": "whisper",
       "label": "Whisper ASR"
     },
     {

@@ -894,7 +894,7 @@
       "label": "Drug Discovery"
     },
     {
-      "slug": "materials-science",
+      "slug": "material-science",
       "label": "Materials Science"
     },
     {
@@ -942,7 +942,7 @@
       "label": "Expected Improvement"
     },
     {
-      "slug": "exploration-exploitation-trade-off",
+      "slug": "exploration-exploitation-tradeoff",
       "label": "Exploration-Exploitation Trade-off"
     },
     {

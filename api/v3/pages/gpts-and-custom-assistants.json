@@ -1023,7 +1023,7 @@
       "label": "OpenAPI Schema"
     },
     {
-      "slug": "open-api-specification",
+      "slug": "openapi",
       "label": "OpenAPI Specification"
     },
     {
@@ -1159,16 +1159,8 @@
       "label": "Context Window"
     },
     {
-      "slug": "foundation-models",
-      "label": "Foundation Models"
-    },
-    {
       "slug": "function-calling",
       "label": "Function Calling"
-    },
-    {
-      "slug": "gemini",
-      "label": "Gemini"
     },
     {
       "slug": "gpt-4",
@@ -1179,7 +1171,7 @@
       "label": "Knowledge Management"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

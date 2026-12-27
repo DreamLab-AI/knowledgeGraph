@@ -508,11 +508,11 @@
       "label": "Face-to-Face Interaction"
     },
     {
-      "slug": "real-time-communication-protocols",
+      "slug": "real-time-communication",
       "label": "Real-Time Communication Protocols"
     },
     {
-      "slug": "tc-0010-synchronous-collaboration",
+      "slug": "synchronous-collaboration",
       "label": "TC-0010-Synchronous-Collaboration"
     },
     {
@@ -528,19 +528,19 @@
       "label": "TC-0016-Remote-Pair-Programming"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
-      "slug": "tele-021-augmented-reality-collaboration",
+      "slug": "augmented-reality-collaboration",
       "label": "TELE-021-augmented-reality-collaboration"
     },
     {
-      "slug": "tele-100-ai-avatars",
+      "slug": "ai-avatars",
       "label": "TELE-100-ai-avatars"
     },
     {
-      "slug": "tele-105-real-time-language-translation",
+      "slug": "real-time-language-translation",
       "label": "TELE-105-real-time-language-translation"
     },
     {
@@ -548,7 +548,7 @@
       "label": "TELE-107-ai-meeting-assistants"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {

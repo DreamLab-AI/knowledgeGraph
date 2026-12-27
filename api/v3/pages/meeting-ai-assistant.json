@@ -856,7 +856,7 @@
   },
   "wikilinks": [
     {
-      "slug": "abstractive-summarisation",
+      "slug": "text-summarisation",
       "label": "Abstractive Summarisation"
     },
     {
@@ -916,11 +916,11 @@
       "label": "Decision Audit Trail"
     },
     {
-      "slug": "diarisation-models",
+      "slug": "speaker-diarisation",
       "label": "Diarisation Models"
     },
     {
-      "slug": "digital-provenance",
+      "slug": "provenance",
       "label": "Digital Provenance"
     },
     {
@@ -932,7 +932,7 @@
       "label": "Distributed Collaboration Technology"
     },
     {
-      "slug": "distributed-team-coordination",
+      "slug": "tc-0080-team-coordination",
       "label": "Distributed Team Coordination"
     },
     {
@@ -976,7 +976,7 @@
       "label": "IntegrationLayer"
     },
     {
-      "slug": "intent-detection",
+      "slug": "intent-recognition",
       "label": "Intent Detection"
     },
     {
@@ -1064,31 +1064,15 @@
       "label": "Slot Filling"
     },
     {
-      "slug": "speaker-diarisation",
-      "label": "Speaker Diarisation"
-    },
-    {
-      "slug": "speaker-identity-model",
-      "label": "Speaker Identity Model"
-    },
-    {
       "slug": "speech-processing",
       "label": "Speech Processing"
     },
     {
-      "slug": "summarisation",
-      "label": "Summarisation"
-    },
-    {
-      "slug": "summarisation-models",
-      "label": "Summarisation Models"
-    },
-    {
-      "slug": "transcription-engine",
+      "slug": "meeting-transcription",
       "label": "Transcription Engine"
     },
     {
-      "slug": "transformer-models",
+      "slug": "transformer-architecture",
       "label": "Transformer Models"
     },
     {
@@ -1112,7 +1096,7 @@
       "label": "Virtual Meetings"
     },
     {
-      "slug": "whisper-asr",
+      "slug": "whisper",
       "label": "Whisper ASR"
     },
     {
@@ -1164,7 +1148,7 @@
       "label": "Knowledge Management"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

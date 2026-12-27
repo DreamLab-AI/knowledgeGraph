@@ -1045,11 +1045,7 @@
       "label": "Bank Secrecy Act"
     },
     {
-      "slug": "bank-secrecy-act-1970",
-      "label": "Bank Secrecy Act 1970"
-    },
-    {
-      "slug": "banking-correspondent-relationships",
+      "slug": "correspondent-banking",
       "label": "Banking Correspondent Relationships"
     },
     {
@@ -1121,10 +1117,6 @@
       "label": "ComplyAdvantage"
     },
     {
-      "slug": "correspondent-banking",
-      "label": "Correspondent Banking"
-    },
-    {
       "slug": "cross-border-payment-compliance",
       "label": "Cross-Border Payment Compliance"
     },
@@ -1189,7 +1181,7 @@
       "label": "Egmont Group Information Sharing"
     },
     {
-      "slug": "electronic-identity-verification",
+      "slug": "identity-verification",
       "label": "Electronic Identity Verification"
     },
     {
@@ -1233,7 +1225,7 @@
       "label": "FATF 40 Recommendations"
     },
     {
-      "slug": "fatf-recommendation-15",
+      "slug": "fatf-recommendations",
       "label": "FATF Recommendation 15"
     },
     {
@@ -1241,12 +1233,8 @@
       "label": "FATF Recommendation 15 Virtual Assets"
     },
     {
-      "slug": "fatf-recommendation-16-travel-rule",
-      "label": "FATF Recommendation 16 Travel Rule"
-    },
-    {
       "slug": "fatf-travel-rule",
-      "label": "FATF Travel Rule"
+      "label": "FATF Recommendation 16 Travel Rule"
     },
     {
       "slug": "fca",
@@ -1329,11 +1317,11 @@
       "label": "IDnow"
     },
     {
-      "slug": "independent-audit-function",
+      "slug": "audit-function",
       "label": "Independent Audit Function"
     },
     {
-      "slug": "iso-20022-payment-messaging",
+      "slug": "iso-20022",
       "label": "ISO 20022 Payment Messaging"
     },
     {
@@ -1445,7 +1433,7 @@
       "label": "PEP Databases"
     },
     {
-      "slug": "pep-screening",
+      "slug": "sanctions-screening",
       "label": "PEP Screening"
     },
     {
@@ -1493,10 +1481,6 @@
       "label": "Risk-Based Approach"
     },
     {
-      "slug": "risk-based-approach-methodology",
-      "label": "Risk-Based Approach Methodology"
-    },
-    {
       "slug": "risk-management-framework",
       "label": "Risk Management Framework"
     },
@@ -1515,10 +1499,6 @@
     {
       "slug": "sanctions-lists",
       "label": "Sanctions Lists"
-    },
-    {
-      "slug": "sanctions-screening",
-      "label": "Sanctions Screening"
     },
     {
       "slug": "sanctions-screening-engine",
@@ -1585,7 +1565,7 @@
       "label": "Takats 2011 Crying Wolf Money Laundering Enforcement"
     },
     {
-      "slug": "tax-evasion-detection",
+      "slug": "corporate-tax-compliance-framework",
       "label": "Tax Evasion Detection"
     },
     {
@@ -1597,7 +1577,7 @@
       "label": "TD Bank AML Settlement"
     },
     {
-      "slug": "terrorist-financing-disruption",
+      "slug": "counter-terrorist-financing",
       "label": "Terrorist Financing Disruption"
     },
     {
@@ -1613,7 +1593,7 @@
       "label": "Transaction Monitoring"
     },
     {
-      "slug": "travel-rule-compliance",
+      "slug": "travel-rule",
       "label": "Travel Rule Compliance"
     },
     {
@@ -1653,7 +1633,7 @@
       "label": "USA PATRIOT Act 2001"
     },
     {
-      "slug": "vasp-licensing",
+      "slug": "licensing-requirements",
       "label": "VASP Licensing"
     },
     {
@@ -1713,11 +1693,7 @@
       "label": "Self-Sovereign Identity"
     },
     {
-      "slug": "travel-rule",
-      "label": "Travel Rule"
-    },
-    {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

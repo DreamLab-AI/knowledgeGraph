@@ -726,7 +726,7 @@
   },
   "wikilinks": [
     {
-      "slug": "containerization",
+      "slug": "containerisation",
       "label": "Containerization"
     },
     {
@@ -734,7 +734,7 @@
       "label": "Control Groups"
     },
     {
-      "slug": "namespaces",
+      "slug": "namespace",
       "label": "Namespaces"
     },
     {
@@ -778,7 +778,7 @@
       "label": "Serverless"
     },
     {
-      "slug": "virtualization",
+      "slug": "virtualisation",
       "label": "Virtualization"
     },
     {

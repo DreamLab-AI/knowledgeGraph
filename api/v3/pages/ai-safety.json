@@ -501,11 +501,11 @@
       "label": "Reward Hacking"
     },
     {
-      "slug": "distributional-shift",
+      "slug": "distribution-shift",
       "label": "Distributional Shift"
     },
     {
-      "slug": "cyber-security",
+      "slug": "security",
       "label": "Cyber Security"
     },
     {
@@ -521,7 +521,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -545,7 +545,7 @@
       "label": "Direct Preference Optimisation"
     },
     {
-      "slug": "sparse-autoencoder",
+      "slug": "sparse-autoencoders",
       "label": "Sparse Autoencoder"
     },
     {

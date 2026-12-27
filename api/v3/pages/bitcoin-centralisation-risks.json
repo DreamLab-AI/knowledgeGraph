@@ -984,7 +984,7 @@
       "label": "Geographic Hashrate Concentration"
     },
     {
-      "slug": "gini-coefficient-analysis",
+      "slug": "gini-coefficient",
       "label": "Gini Coefficient Analysis"
     },
     {
@@ -1180,7 +1180,7 @@
       "label": "Vinanz Limited"
     },
     {
-      "slug": "51-attack",
+      "slug": "51-percent-attack",
       "label": "51% Attack"
     },
     {

@@ -534,10 +534,6 @@
       "label": "DecentralizedID"
     },
     {
-      "slug": "decentralized-identity",
-      "label": "DecentralizedIdentity"
-    },
-    {
       "slug": "dt-authenticated-by",
       "label": "dt:authenticatedBy"
     },
@@ -586,7 +582,7 @@
       "label": "supportsActivity"
     },
     {
-      "slug": "voice-chat",
+      "slug": "voice-interaction",
       "label": "VoiceChat"
     },
     {

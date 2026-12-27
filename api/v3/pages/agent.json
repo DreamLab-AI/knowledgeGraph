@@ -697,7 +697,7 @@
       "label": "Agentic Workflow"
     },
     {
-      "slug": "ai-software-engineering",
+      "slug": "ai-augmented-software-engineering",
       "label": "AI Software Engineering"
     },
     {
@@ -727,10 +727,6 @@
     {
       "slug": "baby-agi-nakajima-2023",
       "label": "BabyAGI Nakajima 2023"
-    },
-    {
-      "slug": "bdi-architecture",
-      "label": "BDI Architecture"
     },
     {
       "slug": "bratman-1987-intention-plans-and-practical-reason",
@@ -969,7 +965,7 @@
       "label": "Smith 1980 Contract Net Protocol"
     },
     {
-      "slug": "software-development-automation",
+      "slug": "software-engineering-automation",
       "label": "Software Development Automation"
     },
     {

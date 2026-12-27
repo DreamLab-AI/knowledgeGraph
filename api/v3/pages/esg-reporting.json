@@ -1129,7 +1129,7 @@
       "label": "Carney 2015 Tragedy of the Horizon Lloyd's"
     },
     {
-      "slug": "cdp",
+      "slug": "chrome-devtools-protocol",
       "label": "CDP"
     },
     {
@@ -1241,10 +1241,6 @@
       "label": "EU Taxonomy"
     },
     {
-      "slug": "eu-taxonomy-regulation-2020-852",
-      "label": "EU Taxonomy Regulation 2020/852"
-    },
-    {
       "slug": "european-commission",
       "label": "European Commission"
     },
@@ -1305,12 +1301,8 @@
       "label": "Greenwashing Detection"
     },
     {
-      "slug": "gri",
-      "label": "GRI"
-    },
-    {
       "slug": "gri-standards",
-      "label": "GRI Standards"
+      "label": "GRI"
     },
     {
       "slug": "gri-universal-standards-2021",
@@ -1601,10 +1593,6 @@
       "label": "TCFD"
     },
     {
-      "slug": "tcfd-recommendations",
-      "label": "TCFD Recommendations"
-    },
-    {
       "slug": "tcfd-recommendations-june-2017",
       "label": "TCFD Recommendations June 2017"
     },
@@ -1619,10 +1607,6 @@
     {
       "slug": "tnfd",
       "label": "TNFD"
-    },
-    {
-      "slug": "tnfd-recommendations",
-      "label": "TNFD Recommendations"
     },
     {
       "slug": "tnfd-recommendations-september-2023",
@@ -1661,12 +1645,8 @@
       "label": "Workiva"
     },
     {
-      "slug": "xbrl-digital-tagging",
+      "slug": "xbrl",
       "label": "XBRL Digital Tagging"
-    },
-    {
-      "slug": "xbrl-inline-reporting",
-      "label": "XBRL Inline Reporting"
     },
     {
       "slug": "blockchain",

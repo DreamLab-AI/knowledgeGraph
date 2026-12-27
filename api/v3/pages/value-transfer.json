@@ -801,7 +801,7 @@
       "label": "Base"
     },
     {
-      "slug": "bbs-signatures",
+      "slug": "bbs-signature",
       "label": "BBS+ Signatures"
     },
     {
@@ -949,7 +949,7 @@
       "label": "Decentraland"
     },
     {
-      "slug": "digital-dollar",
+      "slug": "central-bank-digital-currency",
       "label": "Digital Dollar"
     },
     {
@@ -1457,10 +1457,6 @@
       "label": "Blockchain Transaction"
     },
     {
-      "slug": "central-bank-digital-currency",
-      "label": "Central Bank Digital Currency"
-    },
-    {
       "slug": "conceptual-layer",
       "label": "ConceptualLayer"
     },
@@ -1509,7 +1505,7 @@
       "label": "Money"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -1545,7 +1541,7 @@
       "label": "Transaction"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

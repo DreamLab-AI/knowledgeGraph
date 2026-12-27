@@ -650,7 +650,7 @@
       "label": "Sequence To Sequence Learning"
     },
     {
-      "slug": "encoder-decoder-architecture",
+      "slug": "encoder-decoder",
       "label": "Encoder Decoder Architecture"
     },
     {
@@ -658,7 +658,7 @@
       "label": "Attention Mechanism"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

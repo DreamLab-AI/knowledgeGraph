@@ -291,7 +291,7 @@
       "label": "Full Fine Tuning"
     },
     {
-      "slug": "lo-ra",
+      "slug": "low-rank-adaptation",
       "label": "LoRA"
     },
     {

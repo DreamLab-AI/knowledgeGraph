@@ -989,7 +989,7 @@
       "label": "Tool Use"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1105,7 +1105,7 @@
       "label": "Cognitive Architecture"
     },
     {
-      "slug": "reflexion-pattern",
+      "slug": "reflexion",
       "label": "Reflexion Pattern"
     },
     {
@@ -1205,7 +1205,7 @@
       "label": "Emergence"
     },
     {
-      "slug": "decentralised-autonomous-organisations",
+      "slug": "decentralised-autonomous-organisation",
       "label": "Decentralised Autonomous Organisations"
     },
     {
@@ -1245,10 +1245,6 @@
       "label": "Workflow Automation"
     },
     {
-      "slug": "vector-databases",
-      "label": "Vector Databases"
-    },
-    {
       "slug": "re-act-framework",
       "label": "ReAct Framework"
     },
@@ -1257,19 +1253,11 @@
       "label": "Plan and Execute"
     },
     {
-      "slug": "robotic-systems",
+      "slug": "robotic-system",
       "label": "Robotic Systems"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
-    },
-    {
-      "slug": "foundation-models",
-      "label": "Foundation Models"
-    },
-    {
-      "slug": "emergent-behaviour",
+      "slug": "emergent-behavior",
       "label": "Emergent Behaviour"
     },
     {
@@ -1297,7 +1285,7 @@
       "label": "Action Space"
     },
     {
-      "slug": "adaptive-behavior",
+      "slug": "adaptive-behaviour",
       "label": "Adaptive Behavior"
     },
     {
@@ -1785,10 +1773,6 @@
       "label": "Test Generation"
     },
     {
-      "slug": "tool-use-system",
-      "label": "Tool Use System"
-    },
-    {
       "slug": "trading-bot",
       "label": "Trading Bot"
     },
@@ -1885,7 +1869,7 @@
       "label": "Decentralized Finance (DeFi)"
     },
     {
-      "slug": "decentralized-governance",
+      "slug": "decentralised-governance",
       "label": "Decentralized Governance"
     },
     {
@@ -1941,7 +1925,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -1951,10 +1935,6 @@
     {
       "slug": "reward-function",
       "label": "Reward Function"
-    },
-    {
-      "slug": "robotic-system",
-      "label": "Robotic System"
     },
     {
       "slug": "self-driving-car",

@@ -837,7 +837,7 @@
       "label": "Pattern Recognition"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -861,11 +861,11 @@
       "label": "Benchmarks"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
-      "slug": "neurosymbolic-ai",
+      "slug": "neuro-symbolic-ai",
       "label": "Neurosymbolic AI"
     },
     {

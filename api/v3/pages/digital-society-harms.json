@@ -904,7 +904,7 @@
       "label": "Algorithmic Amplification"
     },
     {
-      "slug": "algorithmic-audit",
+      "slug": "algorithmic-auditing",
       "label": "Algorithmic Audit"
     },
     {
@@ -972,7 +972,7 @@
       "label": "EU AI Act Regulation 2024 1689"
     },
     {
-      "slug": "eu-digital-services-act",
+      "slug": "digital-services-act",
       "label": "EU Digital Services Act"
     },
     {
@@ -1220,7 +1220,7 @@
       "label": "AI-GroundedDomain"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {

@@ -589,7 +589,7 @@
       "label": "Transformer"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -601,7 +601,7 @@
       "label": "Multimodal AI"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     }
   ],

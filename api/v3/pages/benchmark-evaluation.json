@@ -1002,7 +1002,7 @@
       "label": "Human Evaluation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1314,7 +1314,7 @@
       "label": "MLCommons AILuminate v1.0"
     },
     {
-      "slug": "model-cards",
+      "slug": "model-card",
       "label": "Model Cards"
     },
     {
@@ -1322,7 +1322,7 @@
       "label": "Model Comparison"
     },
     {
-      "slug": "multimodal-models",
+      "slug": "multimodal-model",
       "label": "Multimodal Models"
     },
     {
@@ -1402,7 +1402,7 @@
       "label": "Statistical Inference"
     },
     {
-      "slug": "statistical-significance-testing",
+      "slug": "statistical-testing",
       "label": "Statistical Significance Testing"
     },
     {
@@ -1422,7 +1422,7 @@
       "label": "Test-Train Separation"
     },
     {
-      "slug": "third-party-audit",
+      "slug": "third-party-verification",
       "label": "Third-Party Audit"
     },
     {

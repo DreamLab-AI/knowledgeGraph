@@ -372,11 +372,11 @@
       "label": "Asset Authentication"
     },
     {
-      "slug": "authenticity-checking",
+      "slug": "content-authenticity",
       "label": "Authenticity Checking"
     },
     {
-      "slug": "chain-of-custody-tracking",
+      "slug": "chain-of-custody",
       "label": "Chain of Custody Tracking"
     },
     {
@@ -432,7 +432,7 @@
       "label": "DataLayer"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital Signatures"
     },
     {
@@ -444,7 +444,7 @@
       "label": "InfrastructureDomain"
     },
     {
-      "slug": "metadata-standards",
+      "slug": "metadata-standard",
       "label": "Metadata Standards"
     },
     {

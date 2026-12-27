@@ -188,7 +188,7 @@
       "label": "Agents"
     },
     {
-      "slug": "collaborative",
+      "slug": "collaborative-systems-modality",
       "label": "collaborative"
     },
     {
@@ -216,15 +216,15 @@
       "label": "Metaverse and Telecollaboration"
     },
     {
-      "slug": "politics-law-privacy",
+      "slug": "ai-governance-law-and-privacy",
       "label": "Politics, Law, Privacy"
     },
     {
-      "slug": "sam-hammond",
+      "slug": "sam-hammond-ai-policy-economist",
       "label": "Sam Hammond"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     }
   ],

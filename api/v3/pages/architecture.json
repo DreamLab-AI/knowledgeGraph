@@ -756,7 +756,7 @@
       "label": "Foundation Model"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -780,7 +780,7 @@
       "label": "Neural Architecture Search"
     },
     {
-      "slug": "model-distillation",
+      "slug": "knowledge-distillation",
       "label": "Model Distillation"
     },
     {

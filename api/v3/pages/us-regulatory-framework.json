@@ -293,7 +293,7 @@
       "label": "BC-0456-virtual-asset-service-providers"
     },
     {
-      "slug": "bc-0457-aml-kyc-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "BC-0457-aml-kyc-compliance"
     },
     {
@@ -309,7 +309,7 @@
       "label": "BitLicense"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {

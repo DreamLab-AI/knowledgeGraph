@@ -1138,7 +1138,7 @@
       "label": "CFRP Laminate"
     },
     {
-      "slug": "collaborative-robots",
+      "slug": "collaborative-robot",
       "label": "Collaborative Robots"
     },
     {
@@ -1202,7 +1202,7 @@
       "label": "IEEE Robotics Standards"
     },
     {
-      "slug": "industrial-manipulators",
+      "slug": "industrial-robot",
       "label": "Industrial Manipulators"
     },
     {

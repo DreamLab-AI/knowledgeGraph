@@ -927,10 +927,6 @@
       "label": "Digital Asset Custody"
     },
     {
-      "slug": "digital-asset-custody-innovation",
-      "label": "Digital Asset Custody Innovation"
-    },
-    {
       "slug": "digital-asset-law",
       "label": "Digital Asset Law"
     },
@@ -1147,7 +1143,7 @@
       "label": "Securities Counsel Opinion"
     },
     {
-      "slug": "securities-exchange-act",
+      "slug": "securities-exchange-act-1934",
       "label": "Securities Exchange Act"
     },
     {

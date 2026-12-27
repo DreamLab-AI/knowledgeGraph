@@ -912,7 +912,7 @@
       "label": "Decentralised Finance"
     },
     {
-      "slug": "erc-3643-standard",
+      "slug": "erc3643-standard",
       "label": "ERC-3643 Standard"
     },
     {
@@ -1090,10 +1090,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     }
   ],
   "backlinks": [

@@ -501,7 +501,7 @@
       "label": "Dense Retrieval"
     },
     {
-      "slug": "hybrid-retrieval",
+      "slug": "hybrid-search",
       "label": "Hybrid Retrieval"
     },
     {
@@ -529,7 +529,7 @@
       "label": "Self-Attention"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {
@@ -545,7 +545,7 @@
       "label": "Neural Information Retrieval"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

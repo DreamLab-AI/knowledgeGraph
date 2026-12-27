@@ -376,7 +376,7 @@
       "label": "Graphics Pipeline"
     },
     {
-      "slug": "lighting-system",
+      "slug": "dynamic-lighting",
       "label": "Lighting System"
     },
     {
@@ -392,7 +392,7 @@
       "label": "Presentation Infrastructure"
     },
     {
-      "slug": "shader-system",
+      "slug": "shader",
       "label": "Shader System"
     },
     {
@@ -416,7 +416,7 @@
       "label": "Graphics API"
     },
     {
-      "slug": "immersive-experiences",
+      "slug": "immersive-experience",
       "label": "Immersive Experiences"
     },
     {

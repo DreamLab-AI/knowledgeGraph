@@ -828,7 +828,7 @@
       "label": "Signature Aggregator"
     },
     {
-      "slug": "signature-verification",
+      "slug": "digital-signature-verification",
       "label": "Signature Verification"
     },
     {

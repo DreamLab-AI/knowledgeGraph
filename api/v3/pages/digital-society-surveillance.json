@@ -1099,7 +1099,7 @@
       "label": "LegalDomain"
     },
     {
-      "slug": "legal-frameworks",
+      "slug": "legal-framework",
       "label": "Legal Frameworks"
     },
     {
@@ -1239,7 +1239,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {

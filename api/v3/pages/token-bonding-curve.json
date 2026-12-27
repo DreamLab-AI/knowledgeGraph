@@ -396,7 +396,7 @@
       "label": "Price Oracle"
     },
     {
-      "slug": "pricing-formula",
+      "slug": "constant-product-formula",
       "label": "Pricing Formula"
     },
     {
@@ -404,7 +404,7 @@
       "label": "Reserve Pool"
     },
     {
-      "slug": "reserve-token",
+      "slug": "reserve-asset",
       "label": "Reserve Token"
     },
     {
@@ -424,7 +424,7 @@
       "label": "Blockchain Infrastructure"
     },
     {
-      "slug": "decentralized-exchange",
+      "slug": "decentralised-exchange",
       "label": "Decentralized Exchange"
     },
     {

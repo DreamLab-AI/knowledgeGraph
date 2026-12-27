@@ -712,7 +712,7 @@
       "label": "AI Domain"
     },
     {
-      "slug": "autonomous-systems-platform",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems Platform"
     },
     {
@@ -736,12 +736,8 @@
       "label": "CommunicationLayer"
     },
     {
-      "slug": "cyclone-dds",
-      "label": "CycloneDDS"
-    },
-    {
       "slug": "data-distribution-service",
-      "label": "Data Distribution Service"
+      "label": "CycloneDDS"
     },
     {
       "slug": "dds-rtps-protocol",
@@ -764,10 +760,6 @@
       "label": "micro-ROS Project"
     },
     {
-      "slug": "omg-dds-specification",
-      "label": "OMG DDS Specification"
-    },
-    {
       "slug": "onnx-runtime",
       "label": "ONNX Runtime"
     },
@@ -788,7 +780,7 @@
       "label": "Python rclpy"
     },
     {
-      "slug": "rep-standards",
+      "slug": "ros-rep",
       "label": "REP Standards"
     },
     {

@@ -707,7 +707,7 @@
       "label": "Chain-of-Thought"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -807,11 +807,11 @@
       "label": "Result Validation"
     },
     {
-      "slug": "scheduling",
+      "slug": "planning-and-scheduling",
       "label": "Scheduling"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -835,7 +835,7 @@
       "label": "Customer Support"
     },
     {
-      "slug": "software-development-automation",
+      "slug": "software-engineering-automation",
       "label": "Software Development Automation"
     },
     {
@@ -867,7 +867,7 @@
       "label": "Hallucination"
     },
     {
-      "slug": "bdi-architecture",
+      "slug": "bdi-model",
       "label": "BDI Architecture"
     },
     {
@@ -883,10 +883,6 @@
       "label": "POLARIS Framework"
     },
     {
-      "slug": "software-engineering-automation",
-      "label": "Software Engineering Automation"
-    },
-    {
       "slug": "it-operations",
       "label": "IT Operations"
     },
@@ -899,7 +895,7 @@
       "label": "Autonomous Coding"
     },
     {
-      "slug": "evaluation",
+      "slug": "model-evaluation",
       "label": "Evaluation"
     },
     {

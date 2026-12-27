@@ -881,7 +881,7 @@
       "label": "Game Asset Generation"
     },
     {
-      "slug": "gemini-api",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini API"
     },
     {
@@ -913,7 +913,7 @@
       "label": "InferenceServiceLayer"
     },
     {
-      "slug": "iso-iec-jtc1-sc42",
+      "slug": "iso-iec-jtc-1-sc-42",
       "label": "ISO/IEC JTC1 SC42"
     },
     {
@@ -925,7 +925,7 @@
       "label": "Large Scale Compute"
     },
     {
-      "slug": "latent-diffusion-architecture",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Architecture"
     },
     {
@@ -941,11 +941,11 @@
       "label": "ModelArchitectureLayer"
     },
     {
-      "slug": "multimodal-editing",
+      "slug": "multimodal-ai",
       "label": "Multimodal Editing"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -985,7 +985,7 @@
       "label": "Safety Filter"
     },
     {
-      "slug": "social-media-content",
+      "slug": "social-media-platform-infrastructure",
       "label": "Social Media Content"
     },
     {
@@ -1073,7 +1073,7 @@
       "label": "FLUX.1"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -1081,12 +1081,8 @@
       "label": "Generative AI"
     },
     {
-      "slug": "midjourney",
+      "slug": "midjourney-text-to-image-service",
       "label": "Midjourney"
-    },
-    {
-      "slug": "multimodal-ai",
-      "label": "Multimodal AI"
     },
     {
       "slug": "prompt-engineering",

@@ -417,7 +417,7 @@
       "label": "Cultural Heritage Management System"
     },
     {
-      "slug": "cultural-heritage-tracking",
+      "slug": "cultural-heritage-preservation",
       "label": "Cultural Heritage Tracking"
     },
     {
@@ -433,12 +433,8 @@
       "label": "Museum Information System"
     },
     {
-      "slug": "ownership-chain",
-      "label": "Ownership Chain"
-    },
-    {
       "slug": "ownership-transfer",
-      "label": "Ownership Transfer"
+      "label": "Ownership Chain"
     },
     {
       "slug": "spectrum-museum-standard",

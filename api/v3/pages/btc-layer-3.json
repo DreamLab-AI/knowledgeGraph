@@ -1151,7 +1151,7 @@
       "label": "Asigna"
     },
     {
-      "slug": "atomic-swaps",
+      "slug": "atomic-swap",
       "label": "Atomic Swaps"
     },
     {
@@ -1207,7 +1207,7 @@
       "label": "Bitcoin Improvement Proposals"
     },
     {
-      "slug": "bitcoin-nfts",
+      "slug": "bitcoin-proof-of-work-protocol",
       "label": "Bitcoin NFTs"
     },
     {
@@ -1303,7 +1303,7 @@
       "label": "Cryptographic Commitments"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -1335,7 +1335,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1383,7 +1383,7 @@
       "label": "Fournier 2020 One-Time Verifiably Encrypted Signatures DLCs"
     },
     {
-      "slug": "fraud-proofs",
+      "slug": "fraud-proof",
       "label": "Fraud Proofs"
     },
     {
@@ -1399,11 +1399,11 @@
       "label": "GlobeNewswire 2025 RGB20 BitMask Mainnet Tether Bitcoin"
     },
     {
-      "slug": "hash-functions",
+      "slug": "hash-function",
       "label": "hash functions"
     },
     {
-      "slug": "hash-time-locked-contracts",
+      "slug": "hash-time-locked-contract",
       "label": "Hash Time-Locked Contracts"
     },
     {
@@ -1411,7 +1411,7 @@
       "label": "hozk 2026 Bitcoin L2s Reality Check"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -1475,7 +1475,7 @@
       "label": "Merkle Proofs"
     },
     {
-      "slug": "merkle-trees",
+      "slug": "merkle-tree",
       "label": "Merkle trees"
     },
     {
@@ -1491,7 +1491,7 @@
       "label": "Nakamoto upgrade"
     },
     {
-      "slug": "nfts",
+      "slug": "nft",
       "label": "NFTs"
     },
     {
@@ -1543,7 +1543,7 @@
       "label": "Proof of Transfer"
     },
     {
-      "slug": "remittance",
+      "slug": "remittances",
       "label": "remittance"
     },
     {
@@ -1587,11 +1587,11 @@
       "label": "sBTC"
     },
     {
-      "slug": "scaling-solutions",
+      "slug": "scalability-solutions",
       "label": "Scaling Solutions"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1603,11 +1603,11 @@
       "label": "Segregated Witness"
     },
     {
-      "slug": "sidechains",
+      "slug": "sidechain",
       "label": "sidechains"
     },
     {
-      "slug": "smart-contracts-on-bitcoin",
+      "slug": "smart-contract",
       "label": "Smart Contracts on Bitcoin"
     },
     {
@@ -1627,7 +1627,7 @@
       "label": "Stablecoin Issuance"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "stablecoins"
     },
     {
@@ -1643,7 +1643,7 @@
       "label": "Stacks 2024 Nakamoto Upgrade sBTC Announcement"
     },
     {
-      "slug": "state-channels",
+      "slug": "state-channel",
       "label": "State Channels"
     },
     {
@@ -1653,10 +1653,6 @@
     {
       "slug": "taproot",
       "label": "Taproot"
-    },
-    {
-      "slug": "taproot-upgrade",
-      "label": "Taproot Upgrade"
     },
     {
       "slug": "taproot-witnesses",
@@ -1675,7 +1671,7 @@
       "label": "Tron"
     },
     {
-      "slug": "trustless-bridges",
+      "slug": "cross-chain-bridge",
       "label": "Trustless Bridges"
     },
     {
@@ -1703,7 +1699,7 @@
       "label": "yield generation"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "zero-knowledge proofs"
     },
     {
@@ -1717,10 +1713,6 @@
     {
       "slug": "application-layer",
       "label": "ApplicationLayer"
-    },
-    {
-      "slug": "atomic-swap",
-      "label": "atomic swap"
     },
     {
       "slug": "bitcoin",
@@ -1783,16 +1775,8 @@
       "label": "proof-of-work"
     },
     {
-      "slug": "smart-contract",
-      "label": "smart contract"
-    },
-    {
       "slug": "smart-contract-platform",
       "label": "Smart Contract Platform"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "smart contracts"
     },
     {
       "slug": "solana",

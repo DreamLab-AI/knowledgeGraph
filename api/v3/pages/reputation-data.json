@@ -396,7 +396,7 @@
       "label": "OpenReputation Protocol"
     },
     {
-      "slug": "social-graph",
+      "slug": "social-network-graph",
       "label": "Social Graph"
     },
     {
@@ -452,7 +452,7 @@
       "label": "Trust Framework"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

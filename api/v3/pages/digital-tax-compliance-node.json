@@ -717,7 +717,7 @@
       "label": "Regulatory Reporting Module"
     },
     {
-      "slug": "tax-calculation-engine",
+      "slug": "corporate-tax-compliance-framework",
       "label": "Tax Calculation Engine"
     },
     {
@@ -725,7 +725,7 @@
       "label": "Transaction Ledger"
     },
     {
-      "slug": "transaction-monitor",
+      "slug": "transaction-monitoring",
       "label": "Transaction Monitor"
     },
     {

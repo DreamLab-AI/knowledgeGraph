@@ -744,16 +744,12 @@
       "label": "Community Alignment"
     },
     {
-      "slug": "dao-structure",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DAO Structure"
     },
     {
-      "slug": "decentralized-decision-making",
+      "slug": "decentralised-decision-making",
       "label": "Decentralized Decision-Making"
-    },
-    {
-      "slug": "decentralized-organization",
-      "label": "Decentralized Organization"
     },
     {
       "slug": "protocol-evolution",
@@ -782,10 +778,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "Smart Contracts"
     },
     {
       "slug": "telecollaboration",

@@ -804,7 +804,7 @@
       "label": "Automatic Differentiation"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -1016,7 +1016,7 @@
       "label": "Score Matching"
     },
     {
-      "slug": "statistical-learning",
+      "slug": "statistical-learning-theory",
       "label": "Statistical Learning"
     },
     {
@@ -1024,7 +1024,7 @@
       "label": "StatisticsDomain"
     },
     {
-      "slug": "stochastic-processes",
+      "slug": "stochastic-process",
       "label": "Stochastic Processes"
     },
     {

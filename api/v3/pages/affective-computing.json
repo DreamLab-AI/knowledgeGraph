@@ -707,7 +707,7 @@
       "label": "Convolutional Neural Network"
     },
     {
-      "slug": "multimodal-fusion",
+      "slug": "multimodal-ai",
       "label": "Multimodal Fusion"
     },
     {
@@ -813,10 +813,6 @@
     {
       "slug": "eu-ai-act",
       "label": "EU AI Act"
-    },
-    {
-      "slug": "multimodal-ai",
-      "label": "Multimodal AI"
     },
     {
       "slug": "attention-mechanism",

@@ -914,7 +914,7 @@
       "label": "AES-256 Encryption"
     },
     {
-      "slug": "ai-model-training",
+      "slug": "model-training",
       "label": "AI Model Training"
     },
     {
@@ -950,7 +950,7 @@
       "label": "Cloud Native"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "Consensus Mechanisms"
     },
     {
@@ -974,7 +974,7 @@
       "label": "CRUSH Algorithm"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -986,7 +986,7 @@
       "label": "Data Engineering"
     },
     {
-      "slug": "data-lakes",
+      "slug": "data-lake",
       "label": "Data Lakes"
     },
     {
@@ -998,7 +998,7 @@
       "label": "Data Warehousing"
     },
     {
-      "slug": "decentralised-applications",
+      "slug": "decentralised-application",
       "label": "Decentralised Applications"
     },
     {
@@ -1070,7 +1070,7 @@
       "label": "Lakehouse Architecture"
     },
     {
-      "slug": "merkle-trees",
+      "slug": "merkle-tree",
       "label": "Merkle Trees"
     },
     {
@@ -1118,7 +1118,7 @@
       "label": "Raft"
     },
     {
-      "slug": "rag",
+      "slug": "retrieval-augmented-generation",
       "label": "RAG"
     },
     {
@@ -1162,7 +1162,7 @@
       "label": "Terraform"
     },
     {
-      "slug": "vector-databases",
+      "slug": "vector-database",
       "label": "Vector Databases"
     },
     {
@@ -1210,7 +1210,7 @@
       "label": "Data Replication"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

@@ -663,7 +663,7 @@
       "label": "Regulatory Compliance"
     },
     {
-      "slug": "eu-ai-act-regulatory-instrument",
+      "slug": "eu-ai-act",
       "label": "EU AI Act Regulatory Instrument"
     },
     {
@@ -679,7 +679,7 @@
       "label": "ISO/IEC JTC 1/SC 42"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI Risk Management Framework"
     },
     {

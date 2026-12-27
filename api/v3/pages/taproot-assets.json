@@ -1260,12 +1260,8 @@
       "label": "Asset Witness Proof"
     },
     {
-      "slug": "atomic-cross-asset-swaps",
+      "slug": "atomic-swap",
       "label": "Atomic Cross-Asset Swaps"
-    },
-    {
-      "slug": "atomic-swaps",
-      "label": "Atomic Swaps"
     },
     {
       "slug": "bip-327",
@@ -1340,7 +1336,7 @@
       "label": "Copper Technologies"
     },
     {
-      "slug": "cryptographic-commitment-scheme",
+      "slug": "commitment-scheme",
       "label": "Cryptographic Commitment Scheme"
     },
     {
@@ -1412,7 +1408,7 @@
       "label": "Liquid Network"
     },
     {
-      "slug": "lnp-bp-association",
+      "slug": "lnp-bp-standards-association",
       "label": "LNP/BP Association"
     },
     {
@@ -1452,7 +1448,7 @@
       "label": "Omni Layer"
     },
     {
-      "slug": "ordinals-protocol",
+      "slug": "ordinals",
       "label": "Ordinals Protocol"
     },
     {
@@ -1488,7 +1484,7 @@
       "label": "Runes Protocol"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1496,7 +1492,7 @@
       "label": "Sparse Merkle Tree"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1524,15 +1520,11 @@
       "label": "Taproot Transactions"
     },
     {
-      "slug": "taproot-upgrade",
-      "label": "Taproot Upgrade"
-    },
-    {
       "slug": "tether",
       "label": "Tether"
     },
     {
-      "slug": "tether-usdt",
+      "slug": "usdt",
       "label": "Tether USDt"
     },
     {
@@ -1564,7 +1556,7 @@
       "label": "Voltage"
     },
     {
-      "slug": "x402-protocol",
+      "slug": "x402-and-l402-payment-protocols",
       "label": "X402 Protocol"
     },
     {

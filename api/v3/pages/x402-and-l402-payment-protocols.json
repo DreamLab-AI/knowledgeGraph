@@ -327,7 +327,7 @@
       "label": "AI systems"
     },
     {
-      "slug": "aml-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "AML compliance"
     },
     {
@@ -335,7 +335,7 @@
       "label": "amount"
     },
     {
-      "slug": "analytics",
+      "slug": "data-analytics",
       "label": "analytics"
     },
     {
@@ -427,7 +427,7 @@
       "label": "autonomous"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "autonomous agents"
     },
     {
@@ -435,7 +435,7 @@
       "label": "Autonomous Research Agent"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "autonomous systems"
     },
     {
@@ -555,7 +555,7 @@
       "label": "c-lightning"
     },
     {
-      "slug": "cad",
+      "slug": "cad-software",
       "label": "CAD"
     },
     {
@@ -567,7 +567,7 @@
       "label": "caveats"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -675,7 +675,7 @@
       "label": "crop analytics"
     },
     {
-      "slug": "cross-chain-bridges",
+      "slug": "cross-chain-bridge",
       "label": "Cross-chain bridges"
     },
     {
@@ -715,7 +715,7 @@
       "label": "Data API"
     },
     {
-      "slug": "data-centers",
+      "slug": "data-centre",
       "label": "data centers"
     },
     {
@@ -757,10 +757,6 @@
     {
       "slug": "developers",
       "label": "Developers"
-    },
-    {
-      "slug": "digital-dollar",
-      "label": "Digital dollar"
     },
     {
       "slug": "digital-euro",
@@ -839,7 +835,7 @@
       "label": "Europe"
     },
     {
-      "slug": "event-logs",
+      "slug": "event-log",
       "label": "event logs"
     },
     {
@@ -903,10 +899,6 @@
       "label": "Gas fee"
     },
     {
-      "slug": "gas-fees",
-      "label": "gas fees"
-    },
-    {
       "slug": "gcp",
       "label": "GCP"
     },
@@ -937,10 +929,6 @@
     {
       "slug": "google-cloud-ai",
       "label": "Google Cloud AI"
-    },
-    {
-      "slug": "google-cloud-platform",
-      "label": "Google Cloud Platform"
     },
     {
       "slug": "google-maps",
@@ -1083,7 +1071,7 @@
       "label": "KYC"
     },
     {
-      "slug": "l2",
+      "slug": "earth-observation-level-2-processing-state",
       "label": "L2"
     },
     {
@@ -1161,10 +1149,6 @@
     {
       "slug": "liquidity-marketplace",
       "label": "liquidity marketplace"
-    },
-    {
-      "slug": "llm",
-      "label": "LLM"
     },
     {
       "slug": "lnd",
@@ -1511,7 +1495,7 @@
       "label": "query"
     },
     {
-      "slug": "rag",
+      "slug": "retrieval-augmented-generation",
       "label": "RAG"
     },
     {
@@ -1543,7 +1527,7 @@
       "label": "Regulatory"
     },
     {
-      "slug": "reputation",
+      "slug": "reputation-system",
       "label": "Reputation"
     },
     {
@@ -1557,10 +1541,6 @@
     {
       "slug": "research-papers",
       "label": "research papers"
-    },
-    {
-      "slug": "retrieval-augmented-generation",
-      "label": "Retrieval-Augmented Generation"
     },
     {
       "slug": "reuters",
@@ -1595,7 +1575,7 @@
       "label": "route optimization"
     },
     {
-      "slug": "rpc",
+      "slug": "json-rpc",
       "label": "RPC"
     },
     {
@@ -1647,7 +1627,7 @@
       "label": "slashing"
     },
     {
-      "slug": "smart-cities",
+      "slug": "smart-city",
       "label": "Smart Cities"
     },
     {
@@ -1671,7 +1651,7 @@
       "label": "Sphinx Chat"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "stablecoins"
     },
     {
@@ -1859,7 +1839,7 @@
       "label": "X402 support"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-knowledge proofs"
     },
     {
@@ -1903,7 +1883,7 @@
       "label": "cryptocurrency"
     },
     {
-      "slug": "cypherpunk",
+      "slug": "cryptographic-privacy-activist",
       "label": "Cypherpunk"
     },
     {
@@ -1935,7 +1915,7 @@
       "label": "gas"
     },
     {
-      "slug": "google",
+      "slug": "google-ai-technology-corporation",
       "label": "Google"
     },
     {
@@ -1955,7 +1935,7 @@
       "label": "model"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -1991,16 +1971,8 @@
       "label": "Smart contract"
     },
     {
-      "slug": "smart-contracts",
-      "label": "Smart contracts"
-    },
-    {
       "slug": "solana",
       "label": "Solana"
-    },
-    {
-      "slug": "stablecoin",
-      "label": "stablecoin"
     },
     {
       "slug": "testnet",

@@ -1138,7 +1138,7 @@
       "label": "Balancer"
     },
     {
-      "slug": "bonding-curve",
+      "slug": "token-bonding-curve",
       "label": "Bonding Curve"
     },
     {
@@ -1210,7 +1210,7 @@
       "label": "ENS"
     },
     {
-      "slug": "erc-20-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Standard"
     },
     {
@@ -1228,10 +1228,6 @@
     {
       "slug": "gauge-voting",
       "label": "Gauge Voting"
-    },
-    {
-      "slug": "gauge-weighting",
-      "label": "Gauge Weighting"
     },
     {
       "slug": "gmx",
@@ -1274,7 +1270,7 @@
       "label": "Meta-governance Attack Resistance"
     },
     {
-      "slug": "multisignature-wallet",
+      "slug": "multi-signature-wallet",
       "label": "Multisignature Wallet"
     },
     {

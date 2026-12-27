@@ -569,7 +569,7 @@
       "label": "Cross-Platform Identity"
     },
     {
-      "slug": "cryptographic-keys",
+      "slug": "cryptographic-key",
       "label": "Cryptographic Keys"
     },
     {
@@ -577,7 +577,7 @@
       "label": "DID Nostr Identity"
     },
     {
-      "slug": "identity-systems",
+      "slug": "identity-system",
       "label": "Identity Systems"
     },
     {
@@ -585,7 +585,7 @@
       "label": "metaverse"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

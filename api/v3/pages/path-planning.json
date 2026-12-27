@@ -575,11 +575,11 @@
   },
   "wikilinks": [
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -603,7 +603,7 @@
       "label": "Mapping"
     },
     {
-      "slug": "mobile-robots",
+      "slug": "mobile-robot",
       "label": "Mobile Robots"
     },
     {
@@ -619,7 +619,7 @@
       "label": "Path"
     },
     {
-      "slug": "rb-1003-optimal-control",
+      "slug": "optimal-control",
       "label": "RB-1003-optimal-control"
     },
     {
@@ -627,15 +627,15 @@
       "label": "RB-1007-trajectory-generation"
     },
     {
-      "slug": "rb-1017-rrt-algorithm",
+      "slug": "rrt-algorithm",
       "label": "RB-1017-rrt-algorithm"
     },
     {
-      "slug": "rb-1018-dijkstra-algorithm",
+      "slug": "dijkstra-algorithm",
       "label": "RB-1018-dijkstra-algorithm"
     },
     {
-      "slug": "rb-1019-obstacle-avoidance",
+      "slug": "obstacle-avoidance",
       "label": "RB-1019-obstacle-avoidance"
     },
     {
@@ -651,7 +651,7 @@
       "label": "Navigation"
     },
     {
-      "slug": "rb-1013-localization",
+      "slug": "localisation",
       "label": "RB-1013-localization"
     },
     {

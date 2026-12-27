@@ -875,7 +875,7 @@
       "label": "AggLayer"
     },
     {
-      "slug": "ai-inference",
+      "slug": "inference",
       "label": "AI-inference"
     },
     {
@@ -923,7 +923,7 @@
       "label": "Argent"
     },
     {
-      "slug": "ark",
+      "slug": "ark-protocol",
       "label": "Ark"
     },
     {
@@ -935,7 +935,7 @@
       "label": "Astria"
     },
     {
-      "slug": "atomic-swaps",
+      "slug": "atomic-swap",
       "label": "Atomic-Swaps"
     },
     {
@@ -1115,7 +1115,7 @@
       "label": "Connext"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "consensus-mechanisms"
     },
     {
@@ -1155,7 +1155,7 @@
       "label": "cryptoeconomic-security"
     },
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "cryptographic-primitives"
     },
     {
@@ -1167,7 +1167,7 @@
       "label": "Danksharding"
     },
     {
-      "slug": "daos",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DAOs"
     },
     {
@@ -1255,10 +1255,6 @@
       "label": "EVM"
     },
     {
-      "slug": "evm-equivalence",
-      "label": "EVM-equivalence"
-    },
-    {
       "slug": "ezkl",
       "label": "EZKL"
     },
@@ -1295,10 +1291,6 @@
       "label": "fraud-proof-games"
     },
     {
-      "slug": "fraud-proofs",
-      "label": "fraud-proofs"
-    },
-    {
       "slug": "fraxtal",
       "label": "Fraxtal"
     },
@@ -1331,7 +1323,7 @@
       "label": "Gamma"
     },
     {
-      "slug": "gas-fees",
+      "slug": "gas-fee",
       "label": "gas-fees"
     },
     {
@@ -1431,7 +1423,7 @@
       "label": "Kraken"
     },
     {
-      "slug": "kzg-commitments",
+      "slug": "kzg-commitment",
       "label": "KZG-commitments"
     },
     {
@@ -1451,7 +1443,7 @@
       "label": "layer2.finance"
     },
     {
-      "slug": "layer3",
+      "slug": "layer-3",
       "label": "Layer3"
     },
     {
@@ -1545,10 +1537,6 @@
     {
       "slug": "nft",
       "label": "NFT"
-    },
-    {
-      "slug": "nfts",
-      "label": "NFTs"
     },
     {
       "slug": "nil-foundation",
@@ -1791,7 +1779,7 @@
       "label": "scaffold-eth"
     },
     {
-      "slug": "scaling-solutions",
+      "slug": "scalability-solutions",
       "label": "scaling-solutions"
     },
     {
@@ -1859,7 +1847,7 @@
       "label": "Sorare"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -1887,7 +1875,7 @@
       "label": "Starknet-Stack"
     },
     {
-      "slug": "streaming-payments",
+      "slug": "streaming-payment",
       "label": "streaming-payments"
     },
     {
@@ -2051,7 +2039,7 @@
       "label": "zkSNARK"
     },
     {
-      "slug": "zk-stark",
+      "slug": "zk-starks",
       "label": "zkSTARK"
     },
     {
@@ -2083,7 +2071,7 @@
       "label": "account-abstraction"
     },
     {
-      "slug": "asset-tokenization",
+      "slug": "asset-tokenisation",
       "label": "asset-tokenization"
     },
     {
@@ -2123,7 +2111,7 @@
       "label": "Proof-of-Work"
     },
     {
-      "slug": "rust",
+      "slug": "rust-systems-programming-language",
       "label": "Rust"
     },
     {
@@ -2137,10 +2125,6 @@
     {
       "slug": "smart-contract",
       "label": "smart-contract"
-    },
-    {
-      "slug": "smart-contracts",
-      "label": "smart-contracts"
     },
     {
       "slug": "state-channel",

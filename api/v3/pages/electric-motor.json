@@ -596,7 +596,7 @@
       "label": "CAN Bus"
     },
     {
-      "slug": "electrical-power-supply",
+      "slug": "power-supply",
       "label": "Electrical Power Supply"
     },
     {
@@ -620,11 +620,11 @@
       "label": "Mechanical Load"
     },
     {
-      "slug": "mobile-robots",
+      "slug": "mobile-robot",
       "label": "Mobile Robots"
     },
     {
-      "slug": "motor-driver-electronics",
+      "slug": "motor-driver",
       "label": "Motor Driver Electronics"
     },
     {

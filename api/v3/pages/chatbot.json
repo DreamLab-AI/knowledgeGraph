@@ -847,7 +847,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -863,7 +863,7 @@
       "label": "BERTScore"
     },
     {
-      "slug": "bleu",
+      "slug": "bleu-score",
       "label": "BLEU"
     },
     {
@@ -875,7 +875,7 @@
       "label": "Dialogue State Tracking"
     },
     {
-      "slug": "dialogue-systems",
+      "slug": "dialogue-system",
       "label": "Dialogue Systems"
     },
     {
@@ -939,7 +939,7 @@
       "label": "Lead Generation"
     },
     {
-      "slug": "model-context-protocol-specification",
+      "slug": "model-context-protocol",
       "label": "Model Context Protocol Specification"
     },
     {
@@ -983,11 +983,11 @@
       "label": "Task Automation"
     },
     {
-      "slug": "vector-databases",
+      "slug": "vector-database",
       "label": "Vector Databases"
     },
     {
-      "slug": "virtual-assistants",
+      "slug": "virtual-assistant",
       "label": "Virtual Assistants"
     },
     {
@@ -1039,16 +1039,12 @@
       "label": "Expert Systems"
     },
     {
-      "slug": "gemini",
+      "slug": "gemini-multimodal-language-model",
       "label": "Gemini"
     },
     {
       "slug": "machine-learning",
       "label": "Machine Learning"
-    },
-    {
-      "slug": "model-context-protocol",
-      "label": "Model Context Protocol"
     },
     {
       "slug": "reinforcement-learning-from-human-feedback",

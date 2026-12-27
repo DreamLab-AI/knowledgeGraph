@@ -1268,7 +1268,7 @@
       "label": "Collaborative Robotics"
     },
     {
-      "slug": "compliant-grasping",
+      "slug": "robotic-grasping",
       "label": "Compliant Grasping"
     },
     {
@@ -1330,10 +1330,6 @@
     {
       "slug": "exoskeleton",
       "label": "Exoskeleton"
-    },
-    {
-      "slug": "exoskeleton-design",
-      "label": "Exoskeleton Design"
     },
     {
       "slug": "explosion-proof-actuation",
@@ -1408,7 +1404,7 @@
       "label": "HSE HSG244"
     },
     {
-      "slug": "iec-61000-emc-standards-for-control-valves",
+      "slug": "emc-standard",
       "label": "IEC 61000 EMC Standards for Control Valves"
     },
     {
@@ -1572,7 +1568,7 @@
       "label": "RoboticsGroundedDomain"
     },
     {
-      "slug": "safe-physical-interaction",
+      "slug": "safe-human-robot-interaction",
       "label": "Safe Physical Interaction"
     },
     {

@@ -921,7 +921,7 @@
       "label": "Carbon Footprint"
     },
     {
-      "slug": "carbon-neutrality-goals",
+      "slug": "carbon-neutrality",
       "label": "Carbon Neutrality Goals"
     },
     {
@@ -949,7 +949,7 @@
       "label": "ConsensusLayer"
     },
     {
-      "slug": "cooling-infrastructure",
+      "slug": "cooling-system",
       "label": "Cooling Infrastructure"
     },
     {
@@ -1005,7 +1005,7 @@
       "label": "E-waste"
     },
     {
-      "slug": "electricity-grid",
+      "slug": "grid-infrastructure",
       "label": "Electricity Grid"
     },
     {
@@ -1121,7 +1121,7 @@
       "label": "Immersion Cooling"
     },
     {
-      "slug": "iso-14040-lca-standard",
+      "slug": "iso-14040",
       "label": "ISO 14040 LCA Standard"
     },
     {

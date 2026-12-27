@@ -421,7 +421,7 @@
       "label": "Data Pipeline"
     },
     {
-      "slug": "etl",
+      "slug": "etl-pipeline",
       "label": "ETL"
     },
     {
@@ -429,7 +429,7 @@
       "label": "Data Warehouse"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems Domain"
     },
     {

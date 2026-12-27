@@ -938,7 +938,7 @@
       "label": "Adhocracy"
     },
     {
-      "slug": "agora-forum",
+      "slug": "project-agora",
       "label": "Agora Forum"
     },
     {
@@ -1026,16 +1026,8 @@
       "label": "Compound 2020 Governor Bravo Reference Implementation"
     },
     {
-      "slug": "compound-bravo",
+      "slug": "compound-governor-bravo",
       "label": "Compound Bravo"
-    },
-    {
-      "slug": "compound-bravo-governance",
-      "label": "Compound Bravo Governance"
-    },
-    {
-      "slug": "compound-governor-bravo-reference-implementation",
-      "label": "Compound Governor Bravo Reference Implementation"
     },
     {
       "slug": "computational-social-choice-domain",
@@ -1070,7 +1062,7 @@
       "label": "Curve Wars"
     },
     {
-      "slug": "dao-operations",
+      "slug": "decentralised-autonomous-organisation",
       "label": "DAO Operations"
     },
     {
@@ -1122,7 +1114,7 @@
       "label": "ENS DAO"
     },
     {
-      "slug": "erc-20-token-standard",
+      "slug": "erc-20",
       "label": "ERC-20 Token Standard"
     },
     {
@@ -1186,7 +1178,7 @@
       "label": "Imperial College 2024 Empirical Analysis of Delegation Networks Ethereum DAOs"
     },
     {
-      "slug": "instant-revocation",
+      "slug": "revocation-mechanism",
       "label": "Instant Revocation"
     },
     {
@@ -1294,7 +1286,7 @@
       "label": "Optimism"
     },
     {
-      "slug": "optimism-citizens-house",
+      "slug": "optimism-collective",
       "label": "Optimism Citizens House"
     },
     {
@@ -1342,7 +1334,7 @@
       "label": "Quorum"
     },
     {
-      "slug": "rational-delegation",
+      "slug": "vote-delegation",
       "label": "Rational Delegation"
     },
     {
@@ -1370,11 +1362,11 @@
       "label": "Snapshot Labs Strategy Specification"
     },
     {
-      "slug": "snapshot-off-chain-signed-voting",
+      "slug": "snapshot-off-chain-voting",
       "label": "Snapshot Off-Chain Signed Voting"
     },
     {
-      "slug": "snapshot-strategy-specification",
+      "slug": "snapshot",
       "label": "Snapshot Strategy Specification"
     },
     {
@@ -1390,7 +1382,7 @@
       "label": "Sortition Foundation"
     },
     {
-      "slug": "soulbound-token",
+      "slug": "soulbound-tokens",
       "label": "Soulbound Token"
     },
     {
@@ -1414,10 +1406,6 @@
       "label": "Tang 2020 vTaiwan Pol.is"
     },
     {
-      "slug": "transitive-re-delegation",
-      "label": "Transitive Re-delegation"
-    },
-    {
       "slug": "uk-law-commission-2024-decentralised-autonomous-organisations-final-report-law-com-414",
       "label": "UK Law Commission 2024 Decentralised Autonomous Organisations Final Report Law Com 414"
     },
@@ -1432,10 +1420,6 @@
     {
       "slug": "vitalik-buterin",
       "label": "Vitalik Buterin"
-    },
-    {
-      "slug": "vote-delegation",
-      "label": "Vote Delegation"
     },
     {
       "slug": "voting-power-accounting",
@@ -1470,7 +1454,7 @@
       "label": "quadratic voting"
     },
     {
-      "slug": "robin-hanson",
+      "slug": "robin-hanson-ai-sceptic-economist",
       "label": "Robin Hanson"
     }
   ],

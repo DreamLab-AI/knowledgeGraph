@@ -900,7 +900,7 @@
       "label": "ITIL Framework"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -1016,7 +1016,7 @@
       "label": "Data Protection Regulation"
     },
     {
-      "slug": "decentralized-governance",
+      "slug": "decentralised-governance",
       "label": "Decentralized Governance"
     },
     {
@@ -1072,7 +1072,7 @@
       "label": "Trust Framework Policy"
     },
     {
-      "slug": "voting-systems",
+      "slug": "voting-system",
       "label": "Voting Systems"
     }
   ],

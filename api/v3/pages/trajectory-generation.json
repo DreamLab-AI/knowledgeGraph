@@ -545,7 +545,7 @@
   },
   "wikilinks": [
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -569,23 +569,23 @@
       "label": "Kinematic Constraints"
     },
     {
-      "slug": "rb-1003-optimal-control",
+      "slug": "optimal-control",
       "label": "RB-1003-optimal-control"
     },
     {
-      "slug": "rb-1005-forward-kinematics",
+      "slug": "forward-kinematics",
       "label": "RB-1005-forward-kinematics"
     },
     {
-      "slug": "rb-1006-inverse-kinematics",
+      "slug": "inverse-kinematics",
       "label": "RB-1006-inverse-kinematics"
     },
     {
-      "slug": "rb-1016-path-planning",
+      "slug": "path-planning",
       "label": "RB-1016-path-planning"
     },
     {
-      "slug": "rb-1019-obstacle-avoidance",
+      "slug": "obstacle-avoidance",
       "label": "RB-1019-obstacle-avoidance"
     },
     {

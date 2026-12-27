@@ -766,7 +766,7 @@
       "label": "AI and Blockchain"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -850,7 +850,7 @@
       "label": "Network Effects"
     },
     {
-      "slug": "nist-ai-rmf",
+      "slug": "nist-ai-risk-management-framework",
       "label": "NIST AI RMF"
     },
     {
@@ -858,7 +858,7 @@
       "label": "OECD STI Directorate"
     },
     {
-      "slug": "open-standards",
+      "slug": "open-standard",
       "label": "Open Standards"
     },
     {
@@ -886,7 +886,7 @@
       "label": "Schumpeterian Innovation"
     },
     {
-      "slug": "semiconductor-technology",
+      "slug": "semiconductor-manufacturing",
       "label": "Semiconductor Technology"
     },
     {
@@ -894,7 +894,7 @@
       "label": "Silo Innovation"
     },
     {
-      "slug": "smart-cities",
+      "slug": "smart-city",
       "label": "Smart Cities"
     },
     {
@@ -914,7 +914,7 @@
       "label": "Systems of Systems Design"
     },
     {
-      "slug": "technological-singularity",
+      "slug": "singularity",
       "label": "Technological Singularity"
     },
     {
@@ -970,7 +970,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

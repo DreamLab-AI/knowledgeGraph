@@ -733,7 +733,7 @@
       "label": "Large-Scale Datasets"
     },
     {
-      "slug": "meta-ai-research",
+      "slug": "meta-ai",
       "label": "Meta AI Research"
     },
     {
@@ -801,7 +801,7 @@
       "label": "Fine Tuning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

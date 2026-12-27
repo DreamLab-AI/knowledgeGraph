@@ -377,11 +377,11 @@
       "label": "attention-based processing"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "attention mechanisms"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -389,7 +389,7 @@
       "label": "Autonomous Vehicle Patents"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -485,7 +485,7 @@
       "label": "Communication Patents"
     },
     {
-      "slug": "communication-systems",
+      "slug": "communication-infrastructure",
       "label": "communication systems"
     },
     {
@@ -493,7 +493,7 @@
       "label": "complex communication systems"
     },
     {
-      "slug": "compression",
+      "slug": "data-compression",
       "label": "compression"
     },
     {
@@ -949,7 +949,7 @@
       "label": "Neural Network Patents"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1577,7 +1577,7 @@
       "label": "Computer Vision"
     },
     {
-      "slug": "could",
+      "slug": "epistemic-modality-marker",
       "label": "Could"
     },
     {
@@ -1589,7 +1589,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "distributed systems"
     },
     {
@@ -1599,10 +1599,6 @@
     {
       "slug": "federated-learning",
       "label": "Federated Learning"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
     },
     {
       "slug": "latent-space",
@@ -1629,10 +1625,6 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "neural-network",
-      "label": "Neural Network"
-    },
-    {
       "slug": "reinforcement-learning",
       "label": "Reinforcement Learning"
     },
@@ -1641,7 +1633,7 @@
       "label": "Signal Processing"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

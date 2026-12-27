@@ -762,7 +762,7 @@
       "label": "Continuous Integration"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -802,7 +802,7 @@
       "label": "Hyperparameter Tuning"
     },
     {
-      "slug": "ci-cd-pipeline",
+      "slug": "ci-cd",
       "label": "CI/CD Pipeline"
     },
     {
@@ -838,7 +838,7 @@
       "label": "Kubeflow"
     },
     {
-      "slug": "airflow",
+      "slug": "apache-airflow",
       "label": "Apache Airflow"
     },
     {
@@ -846,7 +846,7 @@
       "label": "Kubernetes"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {

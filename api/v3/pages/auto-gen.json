@@ -839,7 +839,7 @@
       "label": "Function Calling"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -911,7 +911,7 @@
       "label": "Semantic Kernel"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -959,7 +959,7 @@
       "label": "API Integration"
     },
     {
-      "slug": "microsoft-azure",
+      "slug": "azure",
       "label": "Microsoft Azure"
     },
     {

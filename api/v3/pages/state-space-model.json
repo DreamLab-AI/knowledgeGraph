@@ -555,7 +555,7 @@
       "label": "Neural Network"
     },
     {
-      "slug": "generative-models",
+      "slug": "generative-model",
       "label": "Generative Models"
     },
     {
@@ -563,7 +563,7 @@
       "label": "Recurrent Neural Network"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "Attention Mechanisms"
     }
   ],

@@ -985,7 +985,7 @@
       "label": "ARM Ethos NPU"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -1009,7 +1009,7 @@
       "label": "Data Centre GPU"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
     },
     {
@@ -1029,7 +1029,7 @@
       "label": "Google Coral Edge TPU"
     },
     {
-      "slug": "hailo-accelerator",
+      "slug": "edge-ai-accelerator",
       "label": "Hailo Accelerator"
     },
     {
@@ -1201,7 +1201,7 @@
       "label": "Federated Learning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1213,7 +1213,7 @@
       "label": "Knowledge Distillation"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

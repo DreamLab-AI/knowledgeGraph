@@ -565,7 +565,7 @@
       "label": "documentation"
     },
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -573,11 +573,11 @@
       "label": "MotionDirector"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "neural networks"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "optimization"
     },
     {
@@ -677,7 +677,7 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -697,7 +697,7 @@
       "label": "natural language processing"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama"
     },
     {
@@ -709,7 +709,7 @@
       "label": "Open Webui and Pipelines"
     },
     {
-      "slug": "overview-of-machine-learning-techniques",
+      "slug": "machine-learning-techniques-survey",
       "label": "Overview of Machine Learning Techniques"
     },
     {
@@ -737,7 +737,7 @@
       "label": "software engineering"
     },
     {
-      "slug": "soon-next-later-ai-futurology",
+      "slug": "ai-capability-temporal-horizon-framework",
       "label": "Soon-Next-Later (AI futurology)"
     },
     {
@@ -745,7 +745,7 @@
       "label": "Stable Diffusion"
     },
     {
-      "slug": "state-of-the-art-in-ai",
+      "slug": "ai-frontier-capability-survey",
       "label": "State of the art in AI"
     },
     {

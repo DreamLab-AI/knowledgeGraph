@@ -688,10 +688,6 @@
       "label": "Imperial College London"
     },
     {
-      "slug": "machine-learning-discipline",
-      "label": "Machine Learning Discipline"
-    },
-    {
       "slug": "open-source-software",
       "label": "Open Source Software"
     },
@@ -720,7 +716,7 @@
       "label": "Privacy-Preserving Machine Learning"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

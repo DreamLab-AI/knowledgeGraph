@@ -911,7 +911,7 @@
       "label": "Language Model"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1003,7 +1003,7 @@
       "label": "Amazon Web Services"
     },
     {
-      "slug": "microsoft-azure",
+      "slug": "azure",
       "label": "Microsoft Azure"
     },
     {
@@ -1027,7 +1027,7 @@
       "label": "Regulatory Compliance"
     },
     {
-      "slug": "summarisation",
+      "slug": "text-summarisation",
       "label": "Summarisation"
     },
     {

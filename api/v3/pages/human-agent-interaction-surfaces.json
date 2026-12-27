@@ -303,11 +303,11 @@
       "label": "Infrastructure"
     },
     {
-      "slug": "interfaces",
+      "slug": "human-agent-interaction-surfaces",
       "label": "Interfaces"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {

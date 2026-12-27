@@ -526,7 +526,7 @@
   },
   "wikilinks": [
     {
-      "slug": "accurate-retrieval",
+      "slug": "information-retrieval",
       "label": "Accurate Retrieval"
     },
     {
@@ -562,11 +562,11 @@
       "label": "metaverse"
     },
     {
-      "slug": "consistent-indexing",
+      "slug": "on-chain-data-indexing",
       "label": "Consistent Indexing"
     },
     {
-      "slug": "governance-process",
+      "slug": "governance",
       "label": "Governance Process"
     },
     {
@@ -578,15 +578,11 @@
       "label": "Taxonomy Development"
     },
     {
-      "slug": "information-retrieval",
-      "label": "Information Retrieval"
-    },
-    {
       "slug": "knowledge-organization",
       "label": "Knowledge Organization"
     },
     {
-      "slug": "metadata-standards",
+      "slug": "metadata-standard",
       "label": "Metadata Standards"
     },
     {

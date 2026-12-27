@@ -798,7 +798,7 @@
       "label": "Acceleration Structure"
     },
     {
-      "slug": "ai-upscaling",
+      "slug": "ai-upscaling-and-super-resolution",
       "label": "AI Upscaling"
     },
     {
@@ -1198,7 +1198,7 @@
       "label": "Metaverse"
     },
     {
-      "slug": "neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "Neural Radiance Fields"
     },
     {

@@ -855,7 +855,7 @@
       "label": "AltspaceVR"
     },
     {
-      "slug": "apache-2-0-licence",
+      "slug": "apache-license-2-0",
       "label": "Apache 2.0 Licence"
     },
     {
@@ -1091,7 +1091,7 @@
       "label": "Avatar System"
     },
     {
-      "slug": "blender",
+      "slug": "blender-3d-creation-suite",
       "label": "Blender"
     },
     {
@@ -1107,7 +1107,7 @@
       "label": "Distributed Identity"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -1131,7 +1131,7 @@
       "label": "Network Layer"
     },
     {
-      "slug": "nvidia-omniverse",
+      "slug": "nvidia-omniverse-platform",
       "label": "NVIDIA Omniverse"
     },
     {
@@ -1163,7 +1163,7 @@
       "label": "Universal Scene Description"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

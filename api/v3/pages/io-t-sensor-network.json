@@ -973,12 +973,8 @@
       "label": "Edge Gateway"
     },
     {
-      "slug": "embedded-systems",
+      "slug": "embedded-system",
       "label": "Embedded Systems"
-    },
-    {
-      "slug": "embedded-systems",
-      "label": "EmbeddedSystemsDomain"
     },
     {
       "slug": "energy-management",
@@ -1045,12 +1041,8 @@
       "label": "LPWAN"
     },
     {
-      "slug": "matter-csa",
-      "label": "Matter CSA"
-    },
-    {
       "slug": "matter-protocol",
-      "label": "Matter Protocol"
+      "label": "Matter CSA"
     },
     {
       "slug": "mqtt",
@@ -1097,11 +1089,11 @@
       "label": "Sensor Node"
     },
     {
-      "slug": "smart-buildings",
+      "slug": "smart-building",
       "label": "Smart Buildings"
     },
     {
-      "slug": "smart-cities",
+      "slug": "smart-city",
       "label": "Smart Cities"
     },
     {
@@ -1125,10 +1117,6 @@
       "label": "Time Synchronisation"
     },
     {
-      "slug": "time-synchronisation-protocol",
-      "label": "Time Synchronisation Protocol"
-    },
-    {
       "slug": "transport-layer-security",
       "label": "TLS"
     },
@@ -1145,7 +1133,7 @@
       "label": "WirelessHART"
     },
     {
-      "slug": "wireless-sensor-network",
+      "slug": "io-t-sensor-network",
       "label": "Wireless Sensor Network"
     },
     {
@@ -1181,7 +1169,7 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {

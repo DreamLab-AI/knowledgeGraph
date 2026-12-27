@@ -1000,11 +1000,11 @@
       "label": "Hohpe & Woolf 2003 Enterprise Integration Patterns"
     },
     {
-      "slug": "http-2",
+      "slug": "http2",
       "label": "HTTP/2"
     },
     {
-      "slug": "http-3",
+      "slug": "http",
       "label": "HTTP/3"
     },
     {
@@ -1084,10 +1084,6 @@
       "label": "LiteLLM Documentation"
     },
     {
-      "slug": "llm",
-      "label": "LLM"
-    },
-    {
       "slug": "load-balancer",
       "label": "Load Balancer"
     },
@@ -1140,7 +1136,7 @@
       "label": "OpenAPI Initiative"
     },
     {
-      "slug": "open-api-specification",
+      "slug": "openapi",
       "label": "OpenAPI Specification"
     },
     {
@@ -1192,7 +1188,7 @@
       "label": "Prometheus"
     },
     {
-      "slug": "protocol-buffers",
+      "slug": "protocol-buffer",
       "label": "Protocol Buffers"
     },
     {

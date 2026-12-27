@@ -682,11 +682,11 @@
       "label": "Generative AI"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Network"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -698,7 +698,7 @@
       "label": "Variational Autoencoder"
     },
     {
-      "slug": "neural-style-transfer",
+      "slug": "style-transfer",
       "label": "Neural Style Transfer"
     },
     {
@@ -722,7 +722,7 @@
       "label": "Text-to-Speech"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {
@@ -858,7 +858,7 @@
       "label": "Automated Design"
     },
     {
-      "slug": "ai-art",
+      "slug": "ai-art-generation",
       "label": "AI Art"
     }
   ],

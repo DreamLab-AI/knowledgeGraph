@@ -1278,7 +1278,7 @@
       "label": "Destination Chain Execution"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "DistributedSystemsDomain"
     },
     {
@@ -1346,7 +1346,7 @@
       "label": "ISO 20022"
     },
     {
-      "slug": "iso-international-organization-for-standardization",
+      "slug": "iso",
       "label": "ISO (International Organization for Standardization)"
     },
     {
@@ -1358,7 +1358,7 @@
       "label": "Kwon Buchman 2016 Cosmos Whitepaper"
     },
     {
-      "slug": "kyc-know-your-customer",
+      "slug": "know-your-customer",
       "label": "KYC (Know Your Customer)"
     },
     {
@@ -1394,7 +1394,7 @@
       "label": "Message Ordering"
     },
     {
-      "slug": "message-passing-protocol",
+      "slug": "message-passing",
       "label": "Message Passing Protocol"
     },
     {
@@ -1404,10 +1404,6 @@
     {
       "slug": "multi-chain-de-fi",
       "label": "Multi-Chain DeFi"
-    },
-    {
-      "slug": "multi-chain-governance",
-      "label": "Multi-Chain Governance"
     },
     {
       "slug": "multi-party-computation",

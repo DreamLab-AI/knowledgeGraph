@@ -455,7 +455,7 @@
       "label": "Sybil Resistance"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {
@@ -467,7 +467,7 @@
       "label": "Identity"
     },
     {
-      "slug": "decentralized-identity",
+      "slug": "decentralised-identity",
       "label": "Decentralized Identity"
     },
     {

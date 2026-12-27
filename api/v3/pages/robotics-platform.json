@@ -898,7 +898,7 @@
       "label": "Assistive Robotics"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -942,16 +942,12 @@
       "label": "Digital Manufacturing"
     },
     {
-      "slug": "eigen",
+      "slug": "eigen-layer",
       "label": "Eigen"
     },
     {
       "slug": "embedded-system",
       "label": "Embedded System"
-    },
-    {
-      "slug": "embedded-systems",
-      "label": "EmbeddedSystemsDomain"
     },
     {
       "slug": "ether-cat",
@@ -1030,10 +1026,6 @@
       "label": "Nav2"
     },
     {
-      "slug": "omg-dds-standard",
-      "label": "OMG DDS Standard"
-    },
-    {
       "slug": "omniverse-usd",
       "label": "Omniverse USD"
     },
@@ -1082,7 +1074,7 @@
       "label": "Manipulation"
     },
     {
-      "slug": "ros-1",
+      "slug": "robot-operating-system",
       "label": "ROS 1"
     },
     {
@@ -1218,15 +1210,11 @@
       "label": "Reinforcement Learning"
     },
     {
-      "slug": "robot-operating-system",
-      "label": "Robot Operating System"
-    },
-    {
       "slug": "robotics",
       "label": "RoboticsDomain"
     },
     {
-      "slug": "rust",
+      "slug": "rust-systems-programming-language",
       "label": "Rust"
     },
     {

@@ -807,7 +807,7 @@
       "label": "Image Segmentation"
     },
     {
-      "slug": "annotation",
+      "slug": "data-annotation",
       "label": "Annotation"
     },
     {

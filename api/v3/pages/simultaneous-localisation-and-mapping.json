@@ -551,7 +551,7 @@
   },
   "wikilinks": [
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "AutonomousVehicles"
     },
     {
@@ -599,7 +599,7 @@
       "label": "LocalizationTechnique"
     },
     {
-      "slug": "loop-closure",
+      "slug": "loop-closure-detection",
       "label": "LoopClosure"
     },
     {
@@ -643,7 +643,7 @@
       "label": "DeepLearning"
     },
     {
-      "slug": "localization",
+      "slug": "localisation",
       "label": "Localization"
     },
     {

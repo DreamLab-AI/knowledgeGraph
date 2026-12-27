@@ -1192,7 +1192,7 @@
       "label": "Cryptographic Signature"
     },
     {
-      "slug": "cypherpunk-movement",
+      "slug": "cryptographic-privacy-activist",
       "label": "Cypherpunk Movement"
     },
     {
@@ -1252,7 +1252,7 @@
       "label": "ENS"
     },
     {
-      "slug": "eu-digital-identity-wallet",
+      "slug": "digital-identity-wallet",
       "label": "EU Digital Identity Wallet"
     },
     {
@@ -1452,7 +1452,7 @@
       "label": "O'Hara Hall 2018 Four Internets CIGI"
     },
     {
-      "slug": "offline-first-applications",
+      "slug": "local-first-software",
       "label": "Offline-First Applications"
     },
     {
@@ -1460,7 +1460,7 @@
       "label": "Open Data Institute"
     },
     {
-      "slug": "open-knowledge-graphs",
+      "slug": "knowledge-graph",
       "label": "Open Knowledge Graphs"
     },
     {
@@ -1520,7 +1520,7 @@
       "label": "QUIC"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1712,10 +1712,6 @@
       "label": "Cryptography"
     },
     {
-      "slug": "decentralized-identifiers",
-      "label": "Decentralized Identifiers"
-    },
-    {
       "slug": "distributed-system",
       "label": "Distributed System"
     },
@@ -1768,7 +1764,7 @@
       "label": "StorageLayer"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     },
     {

@@ -355,7 +355,7 @@
       "label": "carlsten2016instability"
     },
     {
-      "slug": "cbdc",
+      "slug": "central-bank-digital-currency",
       "label": "CBDC"
     },
     {
@@ -555,7 +555,7 @@
       "label": "Srinivasan2022"
     },
     {
-      "slug": "stablecoins",
+      "slug": "stablecoin",
       "label": "Stablecoins"
     },
     {
@@ -647,14 +647,6 @@
       "label": "Blockchain"
     },
     {
-      "slug": "central-bank-digital-currency",
-      "label": "CBDCs"
-    },
-    {
-      "slug": "central-bank-digital-currency",
-      "label": "central bank digital currency"
-    },
-    {
       "slug": "decentralized-finance-de-fi",
       "label": "Decentralized Finance (DeFi)"
     },
@@ -693,10 +685,6 @@
     {
       "slug": "smart-contract",
       "label": "Smart Contract"
-    },
-    {
-      "slug": "stablecoin",
-      "label": "Stablecoin"
     }
   ],
   "backlinks": [

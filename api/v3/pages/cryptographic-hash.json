@@ -612,7 +612,7 @@
       "label": "Blockchain Validation"
     },
     {
-      "slug": "cryptographic-hash-functions",
+      "slug": "cryptographic-hash-function",
       "label": "Cryptographic Hash Functions"
     },
     {
@@ -620,11 +620,11 @@
       "label": "Data Integrity"
     },
     {
-      "slug": "hash-functions",
+      "slug": "hash-function",
       "label": "Hash Functions"
     },
     {
-      "slug": "merkle-trees",
+      "slug": "merkle-tree",
       "label": "Merkle Trees"
     },
     {
@@ -652,7 +652,7 @@
       "label": "BlockchainDomain"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital Signatures"
     }
   ],

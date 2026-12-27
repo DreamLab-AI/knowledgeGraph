@@ -890,7 +890,7 @@
       "label": "Participatory Design"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -906,7 +906,7 @@
       "label": "Automatic Speech Recognition"
     },
     {
-      "slug": "digital-equity",
+      "slug": "digital-technology-access-equity",
       "label": "Digital Equity"
     },
     {
@@ -942,7 +942,7 @@
       "label": "Cognitive Accessibility"
     },
     {
-      "slug": "captions",
+      "slug": "live-captions",
       "label": "Captions"
     },
     {
@@ -966,7 +966,7 @@
       "label": "Equitable Access"
     },
     {
-      "slug": "bias-mitigation",
+      "slug": "bias-mitigation-techniques",
       "label": "Bias Mitigation"
     },
     {

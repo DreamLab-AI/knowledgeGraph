@@ -556,31 +556,31 @@
   },
   "wikilinks": [
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
-      "slug": "bc-0432-consortium-blockchain",
+      "slug": "consortium-blockchain",
       "label": "BC-0432-consortium-blockchain"
     },
     {
-      "slug": "bc-0441-provenance-tracking",
+      "slug": "provenance-tracking",
       "label": "BC-0441-provenance-tracking"
     },
     {
-      "slug": "bc-0442-pharmaceutical-traceability",
+      "slug": "pharmaceutical-traceability",
       "label": "BC-0442-pharmaceutical-traceability"
     },
     {
-      "slug": "bc-0444-luxury-goods-authentication",
+      "slug": "luxury-goods-authentication",
       "label": "BC-0444-luxury-goods-authentication"
     },
     {
-      "slug": "bc-0446-supply-chain-traceability",
+      "slug": "supply-chain-traceability",
       "label": "BC-0446-supply-chain-traceability"
     },
     {
-      "slug": "bc-0476-aml-kyc-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "BC-0476-aml-kyc-compliance"
     },
     {

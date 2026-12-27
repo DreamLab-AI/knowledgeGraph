@@ -900,7 +900,7 @@
       "label": "Anderson et al. 2018 VLN R2R"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -908,11 +908,11 @@
       "label": "AutonomousSystemsDomain"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
-      "slug": "behaviour-trees",
+      "slug": "behaviour-tree",
       "label": "Behaviour Trees"
     },
     {
@@ -960,7 +960,7 @@
       "label": "Gammell et al. 2014 Informed RRT Star"
     },
     {
-      "slug": "gaussian-processes",
+      "slug": "gaussian-process",
       "label": "Gaussian Processes"
     },
     {
@@ -988,7 +988,7 @@
       "label": "IEEE 1872 2015 Robotics Ontology"
     },
     {
-      "slug": "ieee-1872-ontology-for-robotics",
+      "slug": "ieee-1872",
       "label": "IEEE 1872 Ontology for Robotics"
     },
     {
@@ -1056,7 +1056,7 @@
       "label": "Nav2 Documentation 2024"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1092,15 +1092,15 @@
       "label": "R\u00f6smann et al. 2013 TEB"
     },
     {
-      "slug": "rgb-d-cameras",
+      "slug": "rgb-d-camera",
       "label": "RGB-D Cameras"
     },
     {
-      "slug": "ros-2-nav2",
+      "slug": "nav2",
       "label": "ROS 2 Nav2"
     },
     {
-      "slug": "rrt",
+      "slug": "rrt-algorithm",
       "label": "RRT"
     },
     {
@@ -1188,7 +1188,7 @@
       "label": "Digital Twin"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {

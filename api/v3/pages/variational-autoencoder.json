@@ -709,7 +709,7 @@
       "label": "AR"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "Attention Mechanisms"
     },
     {
@@ -857,7 +857,7 @@
       "label": "De Novo Drug Design"
     },
     {
-      "slug": "decentralized-identifier",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifier"
     },
     {
@@ -877,7 +877,7 @@
       "label": "Denoising Autoencoder"
     },
     {
-      "slug": "dialogue-systems",
+      "slug": "dialogue-system",
       "label": "Dialogue Systems"
     },
     {
@@ -921,7 +921,7 @@
       "label": "Elliptic"
     },
     {
-      "slug": "encoder-network",
+      "slug": "encoder",
       "label": "Encoder Network"
     },
     {
@@ -977,10 +977,6 @@
       "label": "Gaussian Distribution"
     },
     {
-      "slug": "generative-models",
-      "label": "Generative Models"
-    },
-    {
       "slug": "generative-query-network",
       "label": "Generative Query Network"
     },
@@ -1005,7 +1001,7 @@
       "label": "Grammar VAE"
     },
     {
-      "slug": "graph-neural-networks",
+      "slug": "graph-neural-network",
       "label": "Graph Neural Networks"
     },
     {
@@ -1157,7 +1153,7 @@
       "label": "Layer 2"
     },
     {
-      "slug": "layer-normalization",
+      "slug": "layer-normalisation",
       "label": "Layer Normalization"
     },
     {
@@ -1165,7 +1161,7 @@
       "label": "Leaky Integrate-and-Fire"
     },
     {
-      "slug": "learning-rate-scheduling",
+      "slug": "learning-rate-schedule",
       "label": "Learning Rate Scheduling"
     },
     {
@@ -1201,7 +1197,7 @@
       "label": "Masked Attention"
     },
     {
-      "slug": "materials-science",
+      "slug": "material-science",
       "label": "Materials Science"
     },
     {
@@ -1221,7 +1217,7 @@
       "label": "Mean Squared Error"
     },
     {
-      "slug": "medical-diagnosis",
+      "slug": "medical-diagnosis-ai",
       "label": "Medical Diagnosis"
     },
     {
@@ -1233,7 +1229,7 @@
       "label": "MLOps"
     },
     {
-      "slug": "mode-collapse",
+      "slug": "model-collapse",
       "label": "Mode Collapse"
     },
     {
@@ -1453,7 +1449,7 @@
       "label": "Reentrancy Attack"
     },
     {
-      "slug": "regularization",
+      "slug": "regularisation",
       "label": "Regularization"
     },
     {
@@ -1477,7 +1473,7 @@
       "label": "Rollup"
     },
     {
-      "slug": "ros2",
+      "slug": "ros-2",
       "label": "ROS2"
     },
     {
@@ -1517,7 +1513,7 @@
       "label": "Signed Distance Function"
     },
     {
-      "slug": "skip-connection",
+      "slug": "residual-connection",
       "label": "Skip Connection"
     },
     {
@@ -1613,7 +1609,7 @@
       "label": "Text Style Transfer"
     },
     {
-      "slug": "text-to-image-synthesis",
+      "slug": "text-to-image-generation",
       "label": "Text-to-Image Synthesis"
     },
     {
@@ -1633,7 +1629,7 @@
       "label": "Transformer Decoders"
     },
     {
-      "slug": "transformer-models",
+      "slug": "transformer-architecture",
       "label": "Transformer Models"
     },
     {
@@ -1677,10 +1673,6 @@
       "label": "Vision Transformer"
     },
     {
-      "slug": "vision-transformers",
-      "label": "Vision Transformers"
-    },
-    {
       "slug": "visual-servoing",
       "label": "Visual Servoing"
     },
@@ -1709,7 +1701,7 @@
       "label": "WaveNet"
     },
     {
-      "slug": "world-models",
+      "slug": "world-model",
       "label": "World Models"
     },
     {
@@ -1749,7 +1741,7 @@
       "label": "Convolutional Neural Network"
     },
     {
-      "slug": "dall-e",
+      "slug": "dall-e-3",
       "label": "DALL-E"
     },
     {
@@ -1777,10 +1769,6 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "encoder",
-      "label": "Encoder"
-    },
-    {
       "slug": "ethereum",
       "label": "Ethereum"
     },
@@ -1793,12 +1781,8 @@
       "label": "Federated Learning"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
-    },
-    {
-      "slug": "generative-adversarial-networks",
-      "label": "Generative Adversarial Networks"
     },
     {
       "slug": "google-deep-mind",
@@ -1825,7 +1809,7 @@
       "label": "Imitation Learning"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1849,7 +1833,7 @@
       "label": "Neural Network"
     },
     {
-      "slug": "neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "Neural Radiance Fields"
     },
     {
@@ -1857,11 +1841,11 @@
       "label": "Neuromorphic Computing"
     },
     {
-      "slug": "nvidia",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -1919,10 +1903,6 @@
     {
       "slug": "text-generation",
       "label": "Text Generation"
-    },
-    {
-      "slug": "transformer-architecture",
-      "label": "Transformer"
     },
     {
       "slug": "unsupervised-learning",

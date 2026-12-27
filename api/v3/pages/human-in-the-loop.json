@@ -512,7 +512,7 @@
       "label": "error correction"
     },
     {
-      "slug": "ethical-alignment",
+      "slug": "ai-alignment",
       "label": "ethical alignment"
     },
     {
@@ -536,7 +536,7 @@
       "label": "Convergence"
     },
     {
-      "slug": "disruption",
+      "slug": "technology-disruption-dynamics",
       "label": "Disruption"
     },
     {
@@ -556,7 +556,7 @@
       "label": "Risk Management"
     },
     {
-      "slug": "social-contract-and-jobs",
+      "slug": "employment-social-contract-under-automation",
       "label": "Social contract and jobs"
     }
   ],

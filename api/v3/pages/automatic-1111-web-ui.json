@@ -915,7 +915,7 @@
       "label": "Variational Autoencoder"
     },
     {
-      "slug": "latent-diffusion-model",
+      "slug": "latent-diffusion",
       "label": "Latent Diffusion Model"
     },
     {
@@ -947,10 +947,6 @@
       "label": "Classifier-Free Guidance"
     },
     {
-      "slug": "stable-diffusion-xl",
-      "label": "Stable Diffusion XL"
-    },
-    {
       "slug": "flux-1",
       "label": "Flux.1"
     },
@@ -975,16 +971,12 @@
       "label": "Outpainting"
     },
     {
-      "slug": "dreambooth",
+      "slug": "kohya-dreambooth-and-similar",
       "label": "DreamBooth"
     },
     {
       "slug": "hypernetwork",
       "label": "Hypernetwork"
-    },
-    {
-      "slug": "stable-diffusion-image-model",
-      "label": "Stable Diffusion Image Model"
     },
     {
       "slug": "open-generative-ai-tools",

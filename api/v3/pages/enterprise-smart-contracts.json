@@ -1187,7 +1187,7 @@
       "label": "DTCC Digital Securities Initiative Project Ion"
     },
     {
-      "slug": "edi",
+      "slug": "electronic-data-interchange",
       "label": "EDI"
     },
     {
@@ -1231,16 +1231,8 @@
       "label": "ERC-3475"
     },
     {
-      "slug": "erc-3475-abstract-bond",
-      "label": "ERC-3475 Abstract Bond"
-    },
-    {
       "slug": "erc-3643",
       "label": "ERC-3643"
-    },
-    {
-      "slug": "erc-3643-t-rex",
-      "label": "ERC-3643 T-REX"
     },
     {
       "slug": "ethereum-mainnet-contracts",
@@ -1259,12 +1251,8 @@
       "label": "FINOS 2023-2025 Common Domain Model"
     },
     {
-      "slug": "finos-cdm",
+      "slug": "isda-common-domain-model",
       "label": "FINOS CDM"
-    },
-    {
-      "slug": "finos-common-domain-model",
-      "label": "FINOS Common Domain Model"
     },
     {
       "slug": "flow-logic",
@@ -1307,10 +1295,6 @@
       "label": "ISDA 2024 Common Domain Model v6"
     },
     {
-      "slug": "isda-common-domain-model",
-      "label": "ISDA Common Domain Model"
-    },
-    {
       "slug": "iso-tc-307",
       "label": "ISO TC 307"
     },
@@ -1331,7 +1315,7 @@
       "label": "JPMorgan Onyx Kinexys Whitepapers Project Guardian"
     },
     {
-      "slug": "key-management-service",
+      "slug": "key-management-system",
       "label": "Key Management Service"
     },
     {
@@ -1383,7 +1367,7 @@
       "label": "Oracle Service"
     },
     {
-      "slug": "orion",
+      "slug": "hsbc-orion",
       "label": "Orion"
     },
     {
@@ -1479,7 +1463,7 @@
       "label": "Traditional Legal Contract"
     },
     {
-      "slug": "trusted-execution-environments",
+      "slug": "trusted-execution-environment",
       "label": "Trusted Execution Environments"
     },
     {
@@ -1507,7 +1491,7 @@
       "label": "Yin Malkhi Reiter Gueta Abraham 2019 HotStuff"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1575,7 +1559,7 @@
       "label": "Regulatory Compliance"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
@@ -1583,16 +1567,12 @@
       "label": "Solana"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {
       "slug": "web-assembly",
       "label": "WebAssembly"
-    },
-    {
-      "slug": "zero-knowledge-proof",
-      "label": "Zero-Knowledge Proof"
     }
   ],
   "backlinks": [

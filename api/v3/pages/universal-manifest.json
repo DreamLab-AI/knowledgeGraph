@@ -396,7 +396,7 @@
       "label": "Cryptographic Signature"
     },
     {
-      "slug": "decentralized-identifier",
+      "slug": "decentralised-identifier",
       "label": "Decentralized Identifier"
     },
     {
@@ -428,7 +428,7 @@
       "label": "Permissioned Access"
     },
     {
-      "slug": "provenance-record",
+      "slug": "provenance",
       "label": "Provenance Record"
     },
     {

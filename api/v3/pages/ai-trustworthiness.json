@@ -286,7 +286,7 @@
       "label": "GDPR"
     },
     {
-      "slug": "governance-framework-ai-0035",
+      "slug": "governance-framework",
       "label": "Governance Framework (AI-0035)"
     },
     {
@@ -294,11 +294,11 @@
       "label": "IEEE P7009"
     },
     {
-      "slug": "responsible-ai-ai-0033",
+      "slug": "responsible-ai",
       "label": "Responsible AI (AI-0033)"
     },
     {
-      "slug": "risk-management-ai-0062",
+      "slug": "risk-management",
       "label": "Risk Management (AI-0062)"
     },
     {

@@ -347,7 +347,7 @@
       "label": "Bitcoin Gold"
     },
     {
-      "slug": "blockchain-reorganization",
+      "slug": "chain-reorganization",
       "label": "blockchain reorganization"
     },
     {
@@ -367,7 +367,7 @@
       "label": "Consensus Attack"
     },
     {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "consensus mechanisms"
     },
     {

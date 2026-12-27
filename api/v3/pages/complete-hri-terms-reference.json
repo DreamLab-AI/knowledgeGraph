@@ -435,7 +435,7 @@
       "label": "CCPA (California Consumer Privacy Act)"
     },
     {
-      "slug": "communication-protocols",
+      "slug": "communication-protocol",
       "label": "Communication Protocols"
     },
     {
@@ -447,11 +447,11 @@
       "label": "GDPR (General Data Protection Regulation)"
     },
     {
-      "slug": "ieee-institute-of-electrical-and-electronics-engineers",
+      "slug": "ieee",
       "label": "IEEE (Institute of Electrical and Electronics Engineers)"
     },
     {
-      "slug": "iso-international-organization-for-standardization",
+      "slug": "iso",
       "label": "ISO (International Organization for Standardization)"
     },
     {

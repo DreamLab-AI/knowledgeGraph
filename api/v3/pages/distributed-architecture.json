@@ -438,7 +438,7 @@
       "label": "Load Balancing"
     },
     {
-      "slug": "peer-to-peer-networking",
+      "slug": "peer-to-peer-network",
       "label": "Peer-to-Peer Networking"
     },
     {
@@ -494,7 +494,7 @@
       "label": "Reference Architecture"
     },
     {
-      "slug": "state-synchronization",
+      "slug": "state-synchronisation",
       "label": "State Synchronization"
     },
     {

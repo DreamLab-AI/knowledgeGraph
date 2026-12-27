@@ -823,10 +823,6 @@
       "label": "LLM Application Framework"
     },
     {
-      "slug": "llm-application-stack",
-      "label": "LLM Application Stack"
-    },
-    {
       "slug": "model-context-protocol-integration",
       "label": "Model Context Protocol Integration"
     },

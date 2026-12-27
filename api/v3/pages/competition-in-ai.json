@@ -931,7 +931,7 @@
       "label": "Meta AI"
     },
     {
-      "slug": "mistral-ai",
+      "slug": "mistral-ai-open-weight-model-family",
       "label": "Mistral AI"
     },
     {
@@ -959,7 +959,7 @@
       "label": "PolicyLayer"
     },
     {
-      "slug": "regulatory-frameworks",
+      "slug": "regulatory-framework",
       "label": "Regulatory Frameworks"
     },
     {
@@ -1019,7 +1019,7 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1031,7 +1031,7 @@
       "label": "Mixture of Experts"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

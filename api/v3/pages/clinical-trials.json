@@ -437,27 +437,27 @@
       "label": "AML (Anti-Money Laundering)"
     },
     {
-      "slug": "bc-0426-hyperledger-fabric",
+      "slug": "hyperledger-fabric",
       "label": "BC-0426-hyperledger-fabric"
     },
     {
-      "slug": "bc-0442-pharmaceutical-traceability",
+      "slug": "pharmaceutical-traceability",
       "label": "BC-0442-pharmaceutical-traceability"
     },
     {
-      "slug": "bc-0456-self-sovereign-identity",
+      "slug": "self-sovereign-identity",
       "label": "BC-0456-self-sovereign-identity"
     },
     {
-      "slug": "bc-0458-verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "BC-0458-verifiable-credentials"
     },
     {
-      "slug": "bc-0476-aml-kyc-compliance",
+      "slug": "aml-kyc-compliance",
       "label": "BC-0476-aml-kyc-compliance"
     },
     {
-      "slug": "bc-0486-regulatory-reporting",
+      "slug": "regulatory-reporting",
       "label": "BC-0486-regulatory-reporting"
     },
     {
@@ -469,11 +469,11 @@
       "label": "GDPR (General Data Protection Regulation)"
     },
     {
-      "slug": "iso-international-organization-for-standardization",
+      "slug": "iso",
       "label": "ISO (International Organization for Standardization)"
     },
     {
-      "slug": "kyc-know-your-customer",
+      "slug": "know-your-customer",
       "label": "KYC (Know Your Customer)"
     },
     {

@@ -1079,11 +1079,11 @@
       "label": "DBpedia"
     },
     {
-      "slug": "description-logics",
+      "slug": "description-logic",
       "label": "Description Logics"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -1115,7 +1115,7 @@
       "label": "Financial Regulation"
     },
     {
-      "slug": "graph-databases",
+      "slug": "graph-database",
       "label": "Graph Databases"
     },
     {
@@ -1179,7 +1179,7 @@
       "label": "Neo4j"
     },
     {
-      "slug": "neural-networks",
+      "slug": "neural-network",
       "label": "Neural Networks"
     },
     {
@@ -1191,7 +1191,7 @@
       "label": "Ontology Engineering"
     },
     {
-      "slug": "open-standards",
+      "slug": "open-standard",
       "label": "Open Standards"
     },
     {
@@ -1215,7 +1215,7 @@
       "label": "RDF"
     },
     {
-      "slug": "recommendation-systems",
+      "slug": "recommendation-system",
       "label": "Recommendation Systems"
     },
     {
@@ -1223,7 +1223,7 @@
       "label": "Relation Extraction"
     },
     {
-      "slug": "relational-databases",
+      "slug": "relational-database",
       "label": "Relational Databases"
     },
     {
@@ -1233,10 +1233,6 @@
     {
       "slug": "schema-org",
       "label": "Schema.org"
-    },
-    {
-      "slug": "schema-org-vocabulary",
-      "label": "schema.org Vocabulary"
     },
     {
       "slug": "semantic-web-domain",
@@ -1259,7 +1255,7 @@
       "label": "Triple Store"
     },
     {
-      "slug": "vector-databases",
+      "slug": "vector-database",
       "label": "Vector Databases"
     },
     {
@@ -1375,7 +1371,7 @@
       "label": "LangChain"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1399,7 +1395,7 @@
       "label": "Natural Language Processing"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama"
     },
     {

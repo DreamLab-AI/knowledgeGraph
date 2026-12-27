@@ -788,7 +788,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "apple-intelligence",
+      "slug": "apple-inc-technology-corporation",
       "label": "Apple Intelligence"
     },
     {
@@ -832,7 +832,7 @@
       "label": "Conditional Generation"
     },
     {
-      "slug": "conditional-image-synthesis",
+      "slug": "conditional-image-generation",
       "label": "Conditional Image Synthesis"
     },
     {
@@ -848,7 +848,7 @@
       "label": "ControlNet"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -856,7 +856,7 @@
       "label": "Criminisi Perez Toyama 2004 Exemplar-Based Inpainting"
     },
     {
-      "slug": "cultural-heritage-restoration",
+      "slug": "cultural-heritage-preservation",
       "label": "Cultural Heritage Restoration"
     },
     {
@@ -1016,11 +1016,7 @@
       "label": "PDE Anisotropic Diffusion"
     },
     {
-      "slug": "photo-editing-software",
-      "label": "Photo Editing Software"
-    },
-    {
-      "slug": "photo-restoration",
+      "slug": "image-and-video-restoration",
       "label": "Photo Restoration"
     },
     {
@@ -1076,7 +1072,7 @@
       "label": "Variational Inference"
     },
     {
-      "slug": "video-post-production",
+      "slug": "video-production-pipeline",
       "label": "Video Post-Production"
     },
     {

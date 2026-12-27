@@ -1091,7 +1091,7 @@
       "label": "Corda Vault"
     },
     {
-      "slug": "cross-border-payment",
+      "slug": "cross-border-payments",
       "label": "Cross-Border Payment"
     },
     {
@@ -1159,7 +1159,7 @@
       "label": "Gradle"
     },
     {
-      "slug": "http-rest-api",
+      "slug": "rest-api",
       "label": "HTTP REST API"
     },
     {
@@ -1175,7 +1175,7 @@
       "label": "ISDA"
     },
     {
-      "slug": "iso-tc307",
+      "slug": "iso-tc-307",
       "label": "ISO TC307"
     },
     {
@@ -1199,7 +1199,7 @@
       "label": "Network Map Service"
     },
     {
-      "slug": "notary",
+      "slug": "notary-service",
       "label": "Notary"
     },
     {
@@ -1219,7 +1219,7 @@
       "label": "PostgreSQL"
     },
     {
-      "slug": "privacy-preserving-ledger",
+      "slug": "privacy-preserving-blockchain",
       "label": "Privacy-Preserving Ledger"
     },
     {
@@ -1311,7 +1311,7 @@
       "label": "Distributed Ledger"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {
@@ -1367,11 +1367,11 @@
       "label": "Smart Contract Platform"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     },
     {

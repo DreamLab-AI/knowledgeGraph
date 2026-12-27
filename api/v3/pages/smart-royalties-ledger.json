@@ -384,11 +384,11 @@
       "label": "Royalty Calculator"
     },
     {
-      "slug": "settlement-system",
+      "slug": "settlement",
       "label": "Settlement System"
     },
     {
-      "slug": "transaction-processor",
+      "slug": "transaction-processing",
       "label": "Transaction Processor"
     },
     {

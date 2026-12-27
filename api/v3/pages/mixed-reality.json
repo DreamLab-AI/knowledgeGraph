@@ -763,7 +763,7 @@
       "label": "Avatar Presence"
     },
     {
-      "slug": "azure-spatial-anchors",
+      "slug": "spatial-anchor",
       "label": "Azure Spatial Anchors"
     },
     {
@@ -787,7 +787,7 @@
       "label": "DeviceLayer"
     },
     {
-      "slug": "diffractive-waveguide",
+      "slug": "waveguide-optics",
       "label": "Diffractive Waveguide"
     },
     {
@@ -883,7 +883,7 @@
       "label": "Microsoft Mesh"
     },
     {
-      "slug": "milgram-kishino-continuum",
+      "slug": "reality-virtuality-continuum",
       "label": "Milgram-Kishino Continuum"
     },
     {
@@ -931,7 +931,7 @@
       "label": "Remote Assistance"
     },
     {
-      "slug": "scene-reconstruction",
+      "slug": "3-d-scene-reconstruction",
       "label": "Scene Reconstruction"
     },
     {
@@ -983,7 +983,7 @@
       "label": "Traditional 2D Interface"
     },
     {
-      "slug": "transformer-vision-model",
+      "slug": "vision-transformer",
       "label": "Transformer Vision Model"
     },
     {
@@ -995,7 +995,7 @@
       "label": "Unreal Engine XR"
     },
     {
-      "slug": "usd-aousd",
+      "slug": "universal-scene-description",
       "label": "USD AOUSD"
     },
     {
@@ -1013,10 +1013,6 @@
     {
       "slug": "web-xr",
       "label": "WebXR"
-    },
-    {
-      "slug": "waveguide-optics",
-      "label": "Waveguide Optics"
     },
     {
       "slug": "world-anchor",
@@ -1051,7 +1047,7 @@
       "label": "Eye Tracking"
     },
     {
-      "slug": "gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "Gaussian Splatting"
     },
     {
@@ -1085,10 +1081,6 @@
     {
       "slug": "real-time-rendering",
       "label": "Real-Time Rendering"
-    },
-    {
-      "slug": "reality-virtuality-continuum",
-      "label": "Reality-Virtuality Continuum"
     },
     {
       "slug": "simultaneous-localisation-and-mapping",

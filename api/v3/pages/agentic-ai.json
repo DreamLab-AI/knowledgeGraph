@@ -832,7 +832,7 @@
   },
   "wikilinks": [
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -852,7 +852,7 @@
       "label": "Multi-Agent System"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -992,7 +992,7 @@
       "label": "Embedding Model"
     },
     {
-      "slug": "reactive-system",
+      "slug": "reactive-systems",
       "label": "Reactive System"
     },
     {

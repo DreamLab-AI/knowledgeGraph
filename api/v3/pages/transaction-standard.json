@@ -393,7 +393,7 @@
   },
   "wikilinks": [
     {
-      "slug": "atomic-swaps",
+      "slug": "atomic-swap",
       "label": "Atomic Swaps"
     },
     {
@@ -429,7 +429,7 @@
       "label": "Secure Asset Transfer"
     },
     {
-      "slug": "settlement-protocol",
+      "slug": "settlement",
       "label": "Settlement Protocol"
     },
     {

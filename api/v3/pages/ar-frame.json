@@ -934,7 +934,7 @@
       "label": "Holographic Display"
     },
     {
-      "slug": "holographic-waveguide",
+      "slug": "waveguide-optics",
       "label": "Holographic Waveguide"
     },
     {
@@ -960,10 +960,6 @@
     {
       "slug": "inertial-navigation",
       "label": "Inertial Navigation"
-    },
-    {
-      "slug": "inertial-sensors",
-      "label": "Inertial Sensors"
     },
     {
       "slug": "interaction-layer",
@@ -1082,7 +1078,7 @@
       "label": "Projection Mapping System"
     },
     {
-      "slug": "remote-expert-guidance",
+      "slug": "remote-assistance",
       "label": "Remote Expert Guidance"
     },
     {
@@ -1090,12 +1086,8 @@
       "label": "Retail Assistance"
     },
     {
-      "slug": "slam-algorithm",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "SLAM Algorithm"
-    },
-    {
-      "slug": "slam-tracking",
-      "label": "SLAM Tracking"
     },
     {
       "slug": "smartphone-ar",
@@ -1114,7 +1106,7 @@
       "label": "SpatialComputingDomain"
     },
     {
-      "slug": "spatial-computing-platform",
+      "slug": "spatial-computing",
       "label": "Spatial Computing Platform"
     },
     {
@@ -1158,15 +1150,11 @@
       "label": "WebXR"
     },
     {
-      "slug": "waveguide-optics",
-      "label": "Waveguide Optics"
-    },
-    {
       "slug": "wearable-ai",
       "label": "Wearable AI"
     },
     {
-      "slug": "wearable-device",
+      "slug": "wearable-device-integration",
       "label": "Wearable Device"
     },
     {
@@ -1228,10 +1216,6 @@
     {
       "slug": "sensor-fusion",
       "label": "Sensor Fusion"
-    },
-    {
-      "slug": "spatial-computing",
-      "label": "Spatial Computing"
     }
   ],
   "backlinks": [

@@ -937,7 +937,7 @@
       "label": "Blockchain Interoperability"
     },
     {
-      "slug": "cryptographic-primitives",
+      "slug": "cryptographic-primitive",
       "label": "Cryptographic Primitives"
     },
     {
@@ -1013,11 +1013,11 @@
       "label": "Lightning Network Whitepaper"
     },
     {
-      "slug": "merkle-proof-verification",
+      "slug": "merkle-proof",
       "label": "Merkle Proof Verification"
     },
     {
-      "slug": "merkle-tree-structure",
+      "slug": "merkle-tree",
       "label": "Merkle Tree Structure"
     },
     {
@@ -1033,7 +1033,7 @@
       "label": "NFT Token Standards"
     },
     {
-      "slug": "peer-to-peer-protocol",
+      "slug": "peerto-peer-protocol",
       "label": "Peer-to-Peer Protocol"
     },
     {
@@ -1057,7 +1057,7 @@
       "label": "Quantum-Resistant Cryptography"
     },
     {
-      "slug": "slashing-conditions",
+      "slug": "slashing-condition",
       "label": "Slashing Conditions"
     },
     {
@@ -1097,7 +1097,7 @@
       "label": "Trustless Execution"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -1153,10 +1153,6 @@
       "label": "Hash Function"
     },
     {
-      "slug": "merkle-tree",
-      "label": "Merkle Tree"
-    },
-    {
       "slug": "nakamoto-consensus",
       "label": "Nakamoto Consensus"
     },
@@ -1169,7 +1165,7 @@
       "label": "Network Synchronization"
     },
     {
-      "slug": "nft-standards",
+      "slug": "nft-standard",
       "label": "NFT Standards"
     },
     {

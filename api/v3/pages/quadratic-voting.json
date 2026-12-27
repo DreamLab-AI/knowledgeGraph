@@ -1127,7 +1127,7 @@
       "label": "Edinburgh BLT EPSRC Year 1 Report 2024"
     },
     {
-      "slug": "ethereum-mainnet",
+      "slug": "ethereum",
       "label": "Ethereum Mainnet"
     },
     {
@@ -1221,10 +1221,6 @@
     {
       "slug": "maci-git-hub",
       "label": "MACI GitHub"
-    },
-    {
-      "slug": "maci-v2",
-      "label": "MACI v2"
     },
     {
       "slug": "matching-pool",
@@ -1447,7 +1443,7 @@
       "label": "ProtocolLayer"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {

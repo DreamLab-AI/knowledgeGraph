@@ -534,7 +534,7 @@
   },
   "wikilinks": [
     {
-      "slug": "authenticity-tracking",
+      "slug": "content-authenticity",
       "label": "Authenticity Tracking"
     },
     {
@@ -550,7 +550,7 @@
       "label": "Digital Metadata"
     },
     {
-      "slug": "documentation-practices",
+      "slug": "technical-documentation",
       "label": "Documentation Practices"
     },
     {
@@ -558,7 +558,7 @@
       "label": "Blockchain"
     },
     {
-      "slug": "metadata-standards",
+      "slug": "metadata-standard",
       "label": "Metadata Standards"
     },
     {

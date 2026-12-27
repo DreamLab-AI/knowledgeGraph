@@ -885,7 +885,7 @@
       "label": "Application AI Companies"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -1105,7 +1105,7 @@
       "label": "Microsoft 10-Q Q2 FY2025"
     },
     {
-      "slug": "mistral-ai",
+      "slug": "mistral-ai-open-weight-model-family",
       "label": "Mistral AI"
     },
     {
@@ -1181,11 +1181,11 @@
       "label": "Retrieval Augmented Generation"
     },
     {
-      "slug": "rlhf-alignment",
+      "slug": "reinforcement-learning-from-human-feedback",
       "label": "RLHF Alignment"
     },
     {
-      "slug": "safety-research-programmes",
+      "slug": "ai-safety-research",
       "label": "Safety Research Programmes"
     },
     {
@@ -1225,7 +1225,7 @@
       "label": "State of AI Report 2024 Benaich"
     },
     {
-      "slug": "synthetic-media-creation",
+      "slug": "synthetic-media",
       "label": "Synthetic Media Creation"
     },
     {
@@ -1257,7 +1257,7 @@
       "label": "UK AI Opportunities Action Plan 2025 Clifford"
     },
     {
-      "slug": "uk-ai-security-institute",
+      "slug": "uk-ai-safety-institute",
       "label": "UK AI Security Institute"
     },
     {
@@ -1309,7 +1309,7 @@
       "label": "Google DeepMind"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
     },
     {
@@ -1317,16 +1317,12 @@
       "label": "Mixture of Experts"
     },
     {
-      "slug": "nvidia",
+      "slug": "nvidia-corporation",
       "label": "NVIDIA"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
-    },
-    {
-      "slug": "reinforcement-learning-from-human-feedback",
-      "label": "Reinforcement Learning from Human Feedback"
     },
     {
       "slug": "training-data",

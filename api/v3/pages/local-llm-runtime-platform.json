@@ -376,7 +376,7 @@
   },
   "wikilinks": [
     {
-      "slug": "llama",
+      "slug": "meta-llama-model-family",
       "label": "Llama"
     },
     {
@@ -396,7 +396,7 @@
       "label": "Knowledge Graphing"
     },
     {
-      "slug": "ollama",
+      "slug": "local-llm-runtime-platform",
       "label": "Ollama"
     },
     {

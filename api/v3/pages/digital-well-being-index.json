@@ -401,11 +401,11 @@
       "label": "Activity Logging"
     },
     {
-      "slug": "behavioral-tracking",
+      "slug": "behavioural-analytics",
       "label": "Behavioral Tracking"
     },
     {
-      "slug": "cognitive-load-measurements",
+      "slug": "cognitive-load-metric",
       "label": "Cognitive Load Measurements"
     },
     {
@@ -425,7 +425,7 @@
       "label": "Physical Activity Indicators"
     },
     {
-      "slug": "platform-governance-framework",
+      "slug": "platform-governance",
       "label": "Platform Governance Framework"
     },
     {

@@ -790,7 +790,7 @@
       "label": "Data Protection Law"
     },
     {
-      "slug": "decentralised-identifiers",
+      "slug": "decentralised-identifier",
       "label": "Decentralised Identifiers"
     },
     {
@@ -836,10 +836,6 @@
     {
       "slug": "identity-and-access-management",
       "label": "Identity and Access Management"
-    },
-    {
-      "slug": "identity-governance",
-      "label": "Identity Governance"
     },
     {
       "slug": "identity-governance-domain",
@@ -942,7 +938,7 @@
       "label": "Trust Mark"
     },
     {
-      "slug": "trust-over-ip",
+      "slug": "trust-over-ip-stack",
       "label": "Trust over IP"
     },
     {
@@ -990,7 +986,7 @@
       "label": "Digital Identity"
     },
     {
-      "slug": "digital-signatures",
+      "slug": "digital-signature",
       "label": "Digital Signatures"
     },
     {
@@ -1018,7 +1014,7 @@
       "label": "Self-Sovereign Identity"
     },
     {
-      "slug": "verifiable-credentials",
+      "slug": "verifiable-credential",
       "label": "Verifiable Credentials"
     }
   ],

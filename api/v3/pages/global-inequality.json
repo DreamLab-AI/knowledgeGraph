@@ -1047,7 +1047,7 @@
       "label": "Sustainable Development Goals"
     },
     {
-      "slug": "tax-record-microdata",
+      "slug": "corporate-tax-compliance-framework",
       "label": "Tax Record Microdata"
     },
     {
@@ -1057,14 +1057,6 @@
     {
       "slug": "trickle-down-economics",
       "label": "Trickle-Down Economics"
-    },
-    {
-      "slug": "undp-human-development-index",
-      "label": "UNDP Human Development Index"
-    },
-    {
-      "slug": "united-nations-sustainable-development-goals",
-      "label": "United Nations Sustainable Development Goals"
     },
     {
       "slug": "universal-basic-income",

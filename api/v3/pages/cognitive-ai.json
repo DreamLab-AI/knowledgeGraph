@@ -983,7 +983,7 @@
       "label": "Cognitive Science Society"
     },
     {
-      "slug": "common-sense-reasoning",
+      "slug": "commonsense-reasoning",
       "label": "Common Sense Reasoning"
     },
     {
@@ -1011,7 +1011,7 @@
       "label": "DARPA MCS Machine Common Sense Programme"
     },
     {
-      "slug": "decision-support-system",
+      "slug": "decision-support",
       "label": "Decision Support System"
     },
     {
@@ -1127,7 +1127,7 @@
       "label": "NARS"
     },
     {
-      "slug": "neurosymbolic-ai",
+      "slug": "neuro-symbolic-ai",
       "label": "Neurosymbolic AI"
     },
     {

@@ -367,15 +367,15 @@
       "label": "SpeechSynthesis"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
-      "slug": "tele-051-3d-gaussian-splatting",
+      "slug": "3-d-gaussian-splatting",
       "label": "TELE-051-3d-gaussian-splatting"
     },
     {
-      "slug": "tele-052-neural-radiance-fields",
+      "slug": "neural-radiance-field",
       "label": "TELE-052-neural-radiance-fields"
     },
     {

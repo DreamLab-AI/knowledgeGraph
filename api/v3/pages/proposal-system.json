@@ -369,7 +369,7 @@
       "label": "Aave Improvement Proposals"
     },
     {
-      "slug": "bc-0142-smart-contract",
+      "slug": "smart-contract",
       "label": "BC-0142-smart-contract"
     },
     {
@@ -377,15 +377,15 @@
       "label": "BC-0461-decentralized-autonomous-organization"
     },
     {
-      "slug": "bc-0462-on-chain-voting",
+      "slug": "on-chain-voting",
       "label": "BC-0462-on-chain-voting"
     },
     {
-      "slug": "bc-0463-governance-token",
+      "slug": "governance-token",
       "label": "BC-0463-governance-token"
     },
     {
-      "slug": "bc-0464-treasury-management",
+      "slug": "treasury-management",
       "label": "BC-0464-treasury-management"
     },
     {
@@ -413,7 +413,7 @@
       "label": "Snapshot Off-Chain Voting"
     },
     {
-      "slug": "tally-governance",
+      "slug": "tally",
       "label": "Tally Governance"
     },
     {
@@ -431,18 +431,6 @@
     {
       "slug": "decentralised-autonomous-organisation",
       "label": "DAO"
-    },
-    {
-      "slug": "governance-token",
-      "label": "GovernanceToken"
-    },
-    {
-      "slug": "on-chain-voting",
-      "label": "OnChainVoting"
-    },
-    {
-      "slug": "smart-contract",
-      "label": "SmartContract"
     }
   ],
   "backlinks": [

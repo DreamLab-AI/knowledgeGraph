@@ -1057,16 +1057,12 @@
       "label": "Cognitive Load"
     },
     {
-      "slug": "annotated-training-data",
+      "slug": "annotated-dataset",
       "label": "Annotated Dataset"
     },
     {
       "slug": "data-labelling",
       "label": "Data Labelling"
-    },
-    {
-      "slug": "multimodal-fusion",
-      "label": "Multimodal Fusion"
     },
     {
       "slug": "ai-regulation",

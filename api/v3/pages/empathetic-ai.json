@@ -928,7 +928,7 @@
       "label": "AIApplicationDomain"
     },
     {
-      "slug": "attention-mechanisms",
+      "slug": "attention-mechanism",
       "label": "Attention Mechanisms"
     },
     {
@@ -1040,7 +1040,7 @@
       "label": "IEEE P7014 Standard for Ethical Considerations in Emulated Empathy"
     },
     {
-      "slug": "informed-consent-mechanism",
+      "slug": "informed-consent",
       "label": "Informed Consent Mechanism"
     },
     {
@@ -1080,19 +1080,15 @@
       "label": "Mollahosseini et al. 2019 AffectNet IEEE Trans Affective Computing"
     },
     {
-      "slug": "multimodal-fusion",
+      "slug": "multimodal-ai",
       "label": "Multimodal Fusion"
-    },
-    {
-      "slug": "multimodal-perception",
-      "label": "Multimodal Perception"
     },
     {
       "slug": "perception-layer",
       "label": "PerceptionLayer"
     },
     {
-      "slug": "personalised-education",
+      "slug": "personalised-learning",
       "label": "Personalised Education"
     },
     {
@@ -1192,7 +1188,7 @@
       "label": "AI Liability"
     },
     {
-      "slug": "ai-risks",
+      "slug": "ai-risk",
       "label": "AI Risks"
     },
     {
@@ -1236,12 +1232,8 @@
       "label": "EU AI Act"
     },
     {
-      "slug": "large-language-models",
+      "slug": "large-language-model",
       "label": "Large Language Models"
-    },
-    {
-      "slug": "multimodal-ai",
-      "label": "Multimodal AI"
     },
     {
       "slug": "natural-language-processing",

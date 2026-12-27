@@ -446,7 +446,7 @@
       "label": "Real-time Rendering Engine"
     },
     {
-      "slug": "rendering-cluster",
+      "slug": "rendering-pipeline",
       "label": "Rendering Cluster"
     },
     {

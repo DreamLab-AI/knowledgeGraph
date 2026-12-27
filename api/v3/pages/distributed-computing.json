@@ -749,10 +749,6 @@
       "label": "CoordinationLayer"
     },
     {
-      "slug": "coordination-service",
-      "label": "Coordination Service"
-    },
-    {
       "slug": "coordination-systems",
       "label": "Coordination Systems"
     },
@@ -849,7 +845,7 @@
       "label": "Identity and Naming"
     },
     {
-      "slug": "ietf-quic",
+      "slug": "quic",
       "label": "IETF QUIC"
     },
     {
@@ -941,7 +937,7 @@
       "label": "Parallel Computing"
     },
     {
-      "slug": "partial-failure-tolerance",
+      "slug": "fault-tolerance",
       "label": "Partial Failure Tolerance"
     },
     {
@@ -953,7 +949,7 @@
       "label": "PBFT"
     },
     {
-      "slug": "peer-to-peer-computing",
+      "slug": "peer-to-peer-network",
       "label": "Peer-to-Peer Computing"
     },
     {
@@ -969,7 +965,7 @@
       "label": "Ray"
     },
     {
-      "slug": "replication-mechanism",
+      "slug": "replication",
       "label": "Replication Mechanism"
     },
     {
@@ -1017,7 +1013,7 @@
       "label": "Valiant 1990 Bridging Model BSP"
     },
     {
-      "slug": "vector-clocks",
+      "slug": "vector-clock",
       "label": "Vector Clocks"
     },
     {
@@ -1067,10 +1063,6 @@
     {
       "slug": "edge-computing",
       "label": "Edge Computing"
-    },
-    {
-      "slug": "fault-tolerance",
-      "label": "Fault Tolerance"
     },
     {
       "slug": "federated-learning",

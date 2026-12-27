@@ -256,7 +256,7 @@
       "label": "Tree"
     },
     {
-      "slug": "shortest-path",
+      "slug": "path-planning",
       "label": "Shortest Path"
     },
     {
@@ -276,7 +276,7 @@
       "label": "Linear Algebra"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems Domain"
     },
     {

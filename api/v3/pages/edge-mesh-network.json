@@ -354,7 +354,7 @@
       "label": "Decentralized Computation"
     },
     {
-      "slug": "distributed-coordination-protocol",
+      "slug": "coordination-protocol",
       "label": "Distributed Coordination Protocol"
     },
     {
@@ -378,7 +378,7 @@
       "label": "Load Balancer"
     },
     {
-      "slug": "mesh-router",
+      "slug": "mesh-routing-software",
       "label": "Mesh Router"
     },
     {

@@ -994,7 +994,7 @@
       "label": "Digital Product Passport"
     },
     {
-      "slug": "digital-twins",
+      "slug": "digital-twin",
       "label": "Digital Twins"
     },
     {
@@ -1014,7 +1014,7 @@
       "label": "Environmental Policy"
     },
     {
-      "slug": "epcis",
+      "slug": "gs1-epcis",
       "label": "EPCIS"
     },
     {
@@ -1158,7 +1158,7 @@
       "label": "Reverse Logistics"
     },
     {
-      "slug": "sdgs",
+      "slug": "sustainable-development-goals",
       "label": "SDGs"
     },
     {
@@ -1210,7 +1210,7 @@
       "label": "Volvo"
     },
     {
-      "slug": "waste-hierarchy",
+      "slug": "waste-management",
       "label": "Waste Hierarchy"
     },
     {
@@ -1254,12 +1254,8 @@
       "label": "Sustainable Development"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
-    },
-    {
-      "slug": "waste-management",
-      "label": "Waste Management"
     }
   ],
   "backlinks": [

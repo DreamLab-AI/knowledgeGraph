@@ -677,7 +677,7 @@
       "label": "Authentication"
     },
     {
-      "slug": "tls",
+      "slug": "transport-layer-security",
       "label": "TLS"
     },
     {

@@ -1175,7 +1175,7 @@
       "label": "FinancialInfrastructureDomain"
     },
     {
-      "slug": "hash-time-locked-contracts",
+      "slug": "hash-time-locked-contract",
       "label": "Hash Time-Locked Contracts"
     },
     {
@@ -1199,7 +1199,7 @@
       "label": "LNURL Protocol"
     },
     {
-      "slug": "machine-payments",
+      "slug": "machine-to-machine-payments",
       "label": "Machine Payments"
     },
     {
@@ -1231,7 +1231,7 @@
       "label": "Routing Algorithm"
     },
     {
-      "slug": "schnorr-signatures",
+      "slug": "schnorr-signature",
       "label": "Schnorr Signatures"
     },
     {
@@ -1247,7 +1247,7 @@
       "label": "Splicing"
     },
     {
-      "slug": "streaming-payments",
+      "slug": "streaming-payment",
       "label": "Streaming Payments"
     },
     {
@@ -1391,16 +1391,12 @@
       "label": "Micropayments"
     },
     {
-      "slug": "stable-coins",
+      "slug": "stablecoin",
       "label": "Stable Coins"
     },
     {
       "slug": "taproot-assets",
       "label": "Taproot Assets"
-    },
-    {
-      "slug": "hash-time-locked-contract",
-      "label": "HTLC"
     },
     {
       "slug": "instant-settlement",

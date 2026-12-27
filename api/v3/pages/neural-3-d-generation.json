@@ -707,10 +707,6 @@
       "label": "Game Engine"
     },
     {
-      "slug": "gaussian-splatting",
-      "label": "Gaussian Splatting"
-    },
-    {
       "slug": "generative-ai",
       "label": "Generative AI"
     },
@@ -731,7 +727,7 @@
       "label": "Neural Network"
     },
     {
-      "slug": "procedural-content-generation",
+      "slug": "procedural-generation",
       "label": "Procedural Content Generation"
     },
     {

@@ -763,7 +763,7 @@
   },
   "wikilinks": [
     {
-      "slug": "collateral-reserves",
+      "slug": "collateral-management",
       "label": "Collateral Reserves"
     },
     {
@@ -851,7 +851,7 @@
       "label": "Avalanche"
     },
     {
-      "slug": "base-network",
+      "slug": "base",
       "label": "Base Network"
     },
     {
@@ -911,11 +911,11 @@
       "label": "FASB ASC 350-60"
     },
     {
-      "slug": "fca-stablecoin-rules",
+      "slug": "stablecoin-regulation",
       "label": "FCA Stablecoin Rules"
     },
     {
-      "slug": "financial-instrument",
+      "slug": "financial-instruments",
       "label": "Financial Instrument"
     },
     {
@@ -927,7 +927,7 @@
       "label": "Fractional Reserve Model"
     },
     {
-      "slug": "genius-act-2025",
+      "slug": "genius-act",
       "label": "GENIUS Act 2025"
     },
     {
@@ -963,7 +963,7 @@
       "label": "Oracle Network"
     },
     {
-      "slug": "overcollateralisation",
+      "slug": "over-collateralisation",
       "label": "Overcollateralisation"
     },
     {
@@ -1007,7 +1007,7 @@
       "label": "Smart Contract Vault"
     },
     {
-      "slug": "tokenised-asset",
+      "slug": "tokenized-asset",
       "label": "Tokenised Asset"
     },
     {

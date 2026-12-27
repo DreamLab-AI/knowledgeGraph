@@ -927,7 +927,7 @@
       "label": "Apple Vision Pro"
     },
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -1043,7 +1043,7 @@
       "label": "Ericson 2004 Real-Time Collision Detection"
     },
     {
-      "slug": "fcl",
+      "slug": "full-container-load",
       "label": "FCL"
     },
     {
@@ -1239,7 +1239,7 @@
       "label": "Provot 1997 Cloth Self-Collision"
     },
     {
-      "slug": "quaternion-mathematics",
+      "slug": "quaternion-math",
       "label": "Quaternion Mathematics"
     },
     {
@@ -1279,7 +1279,7 @@
       "label": "Siemens NX"
     },
     {
-      "slug": "signed-distance-field",
+      "slug": "signed-distance-function",
       "label": "Signed Distance Field"
     },
     {

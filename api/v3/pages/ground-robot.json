@@ -847,7 +847,7 @@
       "label": "ANSI/RIA R15.08"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -855,7 +855,7 @@
       "label": "Battery Management System"
     },
     {
-      "slug": "cartographer-slam",
+      "slug": "simultaneous-localisation-and-mapping",
       "label": "Cartographer SLAM"
     },
     {
@@ -887,7 +887,7 @@
       "label": "Fixed Robot Arm"
     },
     {
-      "slug": "gazebo-simulation",
+      "slug": "gazebo-simulator",
       "label": "Gazebo Simulation"
     },
     {
@@ -895,7 +895,7 @@
       "label": "IEC 62061"
     },
     {
-      "slug": "ieee-1872-2015",
+      "slug": "ieee-1872",
       "label": "IEEE 1872-2015"
     },
     {
@@ -935,7 +935,7 @@
       "label": "Localisation"
     },
     {
-      "slug": "locomotion-mechanism",
+      "slug": "locomotion",
       "label": "Locomotion Mechanism"
     },
     {
@@ -959,12 +959,8 @@
       "label": "Multi-Robot Systems"
     },
     {
-      "slug": "nav2-navigation-stack",
-      "label": "Nav2 Navigation Stack"
-    },
-    {
       "slug": "navigation-stack",
-      "label": "Navigation Stack"
+      "label": "Nav2 Navigation Stack"
     },
     {
       "slug": "nvidia-isaac-sim",
@@ -983,7 +979,7 @@
       "label": "Path Planning Algorithms"
     },
     {
-      "slug": "pcl-point-cloud-library",
+      "slug": "point-cloud-processing",
       "label": "PCL Point Cloud Library"
     },
     {
@@ -995,11 +991,7 @@
       "label": "Planetary Exploration"
     },
     {
-      "slug": "point-cloud-processing",
-      "label": "Point Cloud Processing"
-    },
-    {
-      "slug": "power-system",
+      "slug": "power-systems",
       "label": "Power System"
     },
     {
@@ -1019,7 +1011,7 @@
       "label": "Safety System"
     },
     {
-      "slug": "scientific-exploration",
+      "slug": "scientific-discovery",
       "label": "Scientific Exploration"
     },
     {
@@ -1031,23 +1023,19 @@
       "label": "Security Patrol"
     },
     {
-      "slug": "simultaneous-localisation-and-mapping",
-      "label": "Simultaneous Localisation and Mapping"
-    },
-    {
       "slug": "slam-toolbox",
       "label": "SLAM Toolbox"
     },
     {
-      "slug": "soft-robot",
+      "slug": "soft-robotics",
       "label": "Soft Robot"
     },
     {
-      "slug": "task-planner",
+      "slug": "task-and-motion-planning",
       "label": "Task Planner"
     },
     {
-      "slug": "teleoperated-system",
+      "slug": "teleoperated-robot",
       "label": "Teleoperated System"
     },
     {
@@ -1063,7 +1051,7 @@
       "label": "UL 3100"
     },
     {
-      "slug": "unmanned-ground-vehicle",
+      "slug": "ground-robot",
       "label": "Unmanned Ground Vehicle"
     },
     {
@@ -1103,7 +1091,7 @@
       "label": "Edge Computing"
     },
     {
-      "slug": "foundation-models",
+      "slug": "foundation-model",
       "label": "Foundation Models"
     },
     {
@@ -1145,10 +1133,6 @@
     {
       "slug": "robotics",
       "label": "Robotics"
-    },
-    {
-      "slug": "simultaneous-localisation-and-mapping",
-      "label": "SLAM"
     }
   ],
   "backlinks": [

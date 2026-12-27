@@ -879,7 +879,7 @@
       "label": "Adaptive Bitrate Streaming"
     },
     {
-      "slug": "apple-hls-rfc-8216",
+      "slug": "apple-inc-technology-corporation",
       "label": "Apple HLS RFC 8216"
     },
     {
@@ -987,7 +987,7 @@
       "label": "HTTP3"
     },
     {
-      "slug": "ietf-rfc-9000-quic",
+      "slug": "quic",
       "label": "IETF RFC 9000 QUIC"
     },
     {
@@ -1069,10 +1069,6 @@
     {
       "slug": "quality-of-experience",
       "label": "Quality of Experience"
-    },
-    {
-      "slug": "quic-protocol",
-      "label": "QUIC Protocol"
     },
     {
       "slug": "rate-distortion-optimisation",

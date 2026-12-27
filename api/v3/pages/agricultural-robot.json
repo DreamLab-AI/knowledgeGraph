@@ -483,7 +483,7 @@
       "label": "Crop Quality Improvement"
     },
     {
-      "slug": "environmental-sensors",
+      "slug": "environmental-sensor",
       "label": "Environmental Sensors"
     },
     {
@@ -511,7 +511,7 @@
       "label": "Precision Agriculture Sensors"
     },
     {
-      "slug": "precision-agriculture-system",
+      "slug": "precision-agriculture",
       "label": "Precision Agriculture System"
     },
     {

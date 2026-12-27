@@ -966,7 +966,7 @@
       "label": "Autonomous Agent"
     },
     {
-      "slug": "distributed-systems",
+      "slug": "distributed-system",
       "label": "Distributed Systems"
     },
     {
@@ -1006,7 +1006,7 @@
       "label": "Semantic Web"
     },
     {
-      "slug": "bdi-architecture",
+      "slug": "bdi-model",
       "label": "BDI Architecture"
     },
     {

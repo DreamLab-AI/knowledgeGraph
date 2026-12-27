@@ -748,7 +748,7 @@
       "label": "antonopoulos2021mastering"
     },
     {
-      "slug": "ark",
+      "slug": "ark-protocol",
       "label": "Ark"
     },
     {
@@ -756,11 +756,11 @@
       "label": "ark2023spec"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
-      "slug": "basis-of-lightning-technology",
+      "slug": "lightning-network",
       "label": "Basis of Lightning Technology"
     },
     {
@@ -860,7 +860,7 @@
       "label": "divakaruni2022lightning"
     },
     {
-      "slug": "double-spend",
+      "slug": "double-spending",
       "label": "Double-Spend"
     },
     {
@@ -960,10 +960,6 @@
       "label": "Liquidity"
     },
     {
-      "slug": "llm",
-      "label": "LLM"
-    },
-    {
       "slug": "lnbits",
       "label": "LNBits"
     },
@@ -1020,7 +1016,7 @@
       "label": "Pay-per-use"
     },
     {
-      "slug": "payment-channels",
+      "slug": "payment-channel",
       "label": "Payment Channels"
     },
     {
@@ -1076,7 +1072,7 @@
       "label": "Satoshi"
     },
     {
-      "slug": "scaling-solutions",
+      "slug": "scalability-solutions",
       "label": "Scaling Solutions"
     },
     {
@@ -1096,7 +1092,7 @@
       "label": "Spotify"
     },
     {
-      "slug": "streaming-payments",
+      "slug": "streaming-payment",
       "label": "Streaming Payments"
     },
     {
@@ -1144,7 +1140,7 @@
       "label": "Watchtower"
     },
     {
-      "slug": "x402-protocol",
+      "slug": "x402-and-l402-payment-protocols",
       "label": "X402 Protocol"
     },
     {
@@ -1176,20 +1172,12 @@
       "label": "Cashu"
     },
     {
-      "slug": "cypherpunk",
+      "slug": "cryptographic-privacy-activist",
       "label": "Cypherpunk"
-    },
-    {
-      "slug": "double-spending",
-      "label": "Double-Spending"
     },
     {
       "slug": "full-node",
       "label": "Full Node"
-    },
-    {
-      "slug": "lightning-network",
-      "label": "Lightning Network"
     },
     {
       "slug": "liquidity-pool",
@@ -1212,7 +1200,7 @@
       "label": "Micropayment"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {

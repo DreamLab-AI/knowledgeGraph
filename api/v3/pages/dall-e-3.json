@@ -733,7 +733,7 @@
       "label": "Image Generation"
     },
     {
-      "slug": "open-ai",
+      "slug": "openai-research-organisation",
       "label": "OpenAI"
     },
     {
@@ -769,7 +769,7 @@
       "label": "Generative Adversarial Network"
     },
     {
-      "slug": "stable-diffusion-image-model",
+      "slug": "stable-diffusion",
       "label": "Stable Diffusion Image Model"
     },
     {

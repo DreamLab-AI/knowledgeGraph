@@ -457,7 +457,7 @@
       "label": "Deep Q-Network"
     },
     {
-      "slug": "policy-gradient",
+      "slug": "policy-gradient-methods",
       "label": "Policy Gradient"
     },
     {

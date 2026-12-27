@@ -460,11 +460,11 @@
       "label": "CollaborativeDesign"
     },
     {
-      "slug": "tele-002-telecollaboration",
+      "slug": "telecollaboration",
       "label": "TELE-002-telecollaboration"
     },
     {
-      "slug": "tele-020-virtual-reality-telepresence",
+      "slug": "virtual-reality-telepresence",
       "label": "TELE-020-virtual-reality-telepresence"
     },
     {
@@ -476,15 +476,15 @@
       "label": "TELE-026-microsoft-mesh"
     },
     {
-      "slug": "tele-100-ai-avatars",
+      "slug": "ai-avatars",
       "label": "TELE-100-ai-avatars"
     },
     {
-      "slug": "tele-150-webrtc",
+      "slug": "web-rtc",
       "label": "TELE-150-webrtc"
     },
     {
-      "slug": "tele-203-haptic-feedback-telepresence",
+      "slug": "haptic-feedback-telepresence",
       "label": "TELE-203-haptic-feedback-telepresence"
     },
     {

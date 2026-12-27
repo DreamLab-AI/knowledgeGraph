@@ -723,7 +723,7 @@
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -859,7 +859,7 @@
       "label": "MiDaS"
     },
     {
-      "slug": "middlebury-stereo",
+      "slug": "stereo-vision",
       "label": "Middlebury Stereo"
     },
     {
@@ -899,7 +899,7 @@
       "label": "Optical Flow"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "Optimization"
     },
     {
@@ -911,7 +911,7 @@
       "label": "Photometric Consistency"
     },
     {
-      "slug": "photometric-loss",
+      "slug": "loss-function",
       "label": "Photometric Loss"
     },
     {
@@ -921,10 +921,6 @@
     {
       "slug": "psmnet",
       "label": "PSMNet"
-    },
-    {
-      "slug": "raft-stereo",
-      "label": "RAFT-Stereo"
     },
     {
       "slug": "ranftl-et-al-2021-dpt",
@@ -995,7 +991,7 @@
       "label": "Time-of-Flight Camera"
     },
     {
-      "slug": "vision-transformers",
+      "slug": "vision-transformer",
       "label": "Vision Transformers"
     },
     {
@@ -1049,10 +1045,6 @@
     {
       "slug": "digital-twin",
       "label": "Digital Twin"
-    },
-    {
-      "slug": "loss-function",
-      "label": "Loss Function"
     },
     {
       "slug": "obstacle-avoidance",

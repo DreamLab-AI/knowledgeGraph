@@ -895,11 +895,11 @@
   },
   "wikilinks": [
     {
-      "slug": "blockchain-light-client",
+      "slug": "light-client",
       "label": "Blockchain Light Client"
     },
     {
-      "slug": "channel-protocol",
+      "slug": "state-channel",
       "label": "Channel Protocol"
     },
     {
@@ -907,12 +907,8 @@
       "label": "Connection Protocol"
     },
     {
-      "slug": "cosmos-ecosystem",
+      "slug": "cosmos",
       "label": "Cosmos Ecosystem"
-    },
-    {
-      "slug": "cosmos-network",
-      "label": "Cosmos Network"
     },
     {
       "slug": "cross-chain-communication",
@@ -923,7 +919,7 @@
       "label": "Cross-Chain Contracts"
     },
     {
-      "slug": "ibc-protocol",
+      "slug": "inter-blockchain-communication",
       "label": "IBC Protocol"
     },
     {

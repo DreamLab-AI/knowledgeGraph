@@ -1159,16 +1159,12 @@
       "label": "Cosmos SDK"
     },
     {
-      "slug": "cross-border-retail-payment",
+      "slug": "cross-border-payments",
       "label": "Cross-Border Retail Payment"
     },
     {
       "slug": "ed25519",
       "label": "Ed25519"
-    },
-    {
-      "slug": "ed25519-signatures",
-      "label": "Ed25519 Signatures"
     },
     {
       "slug": "enterprise-blockchain-framework",
@@ -1221,10 +1217,6 @@
     {
       "slug": "hyperledger-iroha-documentation-iroha-readthedocs-io",
       "label": "Hyperledger Iroha Documentation iroha.readthedocs.io"
-    },
-    {
-      "slug": "hyperledger-project",
-      "label": "Hyperledger Project"
     },
     {
       "slug": "hyperledger-sawtooth",
@@ -1295,7 +1287,7 @@
       "label": "MUFG Coin"
     },
     {
-      "slug": "multi-signature-transactions",
+      "slug": "multi-party-transactions",
       "label": "Multi-Signature Transactions"
     },
     {
@@ -1339,7 +1331,7 @@
       "label": "Project Agora"
     },
     {
-      "slug": "protocol-buffers",
+      "slug": "protocol-buffer",
       "label": "Protocol Buffers"
     },
     {
@@ -1359,12 +1351,8 @@
       "label": "Russian Federal Cadastre"
     },
     {
-      "slug": "rust-programming-language",
+      "slug": "rust-systems-programming-language",
       "label": "Rust Programming Language"
-    },
-    {
-      "slug": "rust-runtime",
-      "label": "Rust Runtime"
     },
     {
       "slug": "sora-network",

@@ -687,11 +687,11 @@
       "label": "Gradient Descent"
     },
     {
-      "slug": "stochastic-processes",
+      "slug": "stochastic-process",
       "label": "Stochastic Processes"
     },
     {
-      "slug": "machine-learning-discipline",
+      "slug": "machine-learning",
       "label": "Machine Learning Discipline"
     },
     {
@@ -807,7 +807,7 @@
       "label": "Scientific Computing"
     },
     {
-      "slug": "quantum-computation-paradigm",
+      "slug": "quantum-computing",
       "label": "Quantum Computation Paradigm"
     },
     {

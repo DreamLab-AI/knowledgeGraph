@@ -904,7 +904,7 @@
       "label": "Test Automation"
     },
     {
-      "slug": "autonomous-agents",
+      "slug": "autonomous-agent",
       "label": "Autonomous Agents"
     },
     {
@@ -1076,7 +1076,7 @@
       "label": "Chatbot"
     },
     {
-      "slug": "docker",
+      "slug": "docker-containerisation-platform",
       "label": "Docker"
     },
     {

@@ -1023,7 +1023,7 @@
       "label": "Affective Tone Module"
     },
     {
-      "slug": "age-gating",
+      "slug": "age-verification",
       "label": "Age Gating"
     },
     {
@@ -1327,7 +1327,7 @@
       "label": "Search-Augmented Chatbot"
     },
     {
-      "slug": "sentiment-tracking",
+      "slug": "sentiment-analysis",
       "label": "Sentiment Tracking"
     },
     {

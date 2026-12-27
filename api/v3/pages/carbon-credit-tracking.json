@@ -1035,7 +1035,7 @@
       "label": "ERC-20 Tokens"
     },
     {
-      "slug": "erc-721-nfts",
+      "slug": "erc-721",
       "label": "ERC-721 NFTs"
     },
     {
@@ -1167,7 +1167,7 @@
       "label": "Net Zero Targets"
     },
     {
-      "slug": "nfts",
+      "slug": "nft",
       "label": "NFTs"
     },
     {
@@ -1201,10 +1201,6 @@
     {
       "slug": "polygon",
       "label": "Polygon"
-    },
-    {
-      "slug": "polygon-network",
-      "label": "Polygon Network"
     },
     {
       "slug": "probst-2024-nature-climate-change-forest-carbon-over-crediting",
@@ -1299,7 +1295,7 @@
       "label": "Verified Carbon Standard"
     },
     {
-      "slug": "voluntary-carbon-markets",
+      "slug": "voluntary-carbon-market",
       "label": "Voluntary Carbon Markets"
     },
     {
@@ -1331,15 +1327,15 @@
       "label": "Ethereum"
     },
     {
-      "slug": "io-t-sensors",
+      "slug": "iot-sensor",
       "label": "IoT Sensors"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     },
     {
-      "slug": "tokenisation",
+      "slug": "tokenization",
       "label": "Tokenisation"
     }
   ],

@@ -796,7 +796,7 @@
       "label": "Answer Synthesiser"
     },
     {
-      "slug": "approximate-nearest-neighbour-search",
+      "slug": "nearest-neighbor-search",
       "label": "Approximate Nearest Neighbour Search"
     },
     {
@@ -864,7 +864,7 @@
       "label": "Dense Passage Retrieval"
     },
     {
-      "slug": "dense-retriever",
+      "slug": "dense-retrieval",
       "label": "Dense Retriever"
     },
     {
@@ -892,7 +892,7 @@
       "label": "HNSW Indexing"
     },
     {
-      "slug": "hybrid-retrieval",
+      "slug": "hybrid-search",
       "label": "Hybrid Retrieval"
     },
     {
@@ -992,7 +992,7 @@
       "label": "RetrievalLayer"
     },
     {
-      "slug": "sentence-embeddings",
+      "slug": "embedding",
       "label": "Sentence Embeddings"
     },
     {
@@ -1020,7 +1020,7 @@
       "label": "TREC RAG Track"
     },
     {
-      "slug": "uk-online-safety-act-2023",
+      "slug": "online-safety-act-2023",
       "label": "UK Online Safety Act 2023"
     },
     {

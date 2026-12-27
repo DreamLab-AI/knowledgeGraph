@@ -931,7 +931,7 @@
       "label": "Bohme Christin Edelman Moore 2015 Bitcoin Economics"
     },
     {
-      "slug": "borderless-payments",
+      "slug": "cross-border-payments",
       "label": "Borderless Payments"
     },
     {
@@ -1115,7 +1115,7 @@
       "label": "Layered Bitcoin Architecture"
     },
     {
-      "slug": "lightning-network-bolt-specifications",
+      "slug": "bolt-specifications",
       "label": "Lightning Network BOLT Specifications"
     },
     {
@@ -1183,11 +1183,7 @@
       "label": "Nakamoto 2008 Bitcoin Whitepaper"
     },
     {
-      "slug": "nakamoto-2008-whitepaper",
-      "label": "Nakamoto 2008 Whitepaper"
-    },
-    {
-      "slug": "network-effect",
+      "slug": "network-effects",
       "label": "Network Effect"
     },
     {
@@ -1211,7 +1207,7 @@
       "label": "Price Stability Analysis"
     },
     {
-      "slug": "programmable-money-paradigm",
+      "slug": "programmable-money",
       "label": "Programmable Money Paradigm"
     },
     {

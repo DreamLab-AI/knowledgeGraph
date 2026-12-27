@@ -601,7 +601,7 @@
       "label": "Gz Rendering"
     },
     {
-      "slug": "gz-sensors",
+      "slug": "sensor",
       "label": "Gz Sensors"
     },
     {
@@ -641,7 +641,7 @@
       "label": "Physics Simulator"
     },
     {
-      "slug": "reinforcement-learning-training",
+      "slug": "reinforcement-learning",
       "label": "Reinforcement Learning Training"
     },
     {
@@ -669,7 +669,7 @@
       "label": "Sensor Simulation"
     },
     {
-      "slug": "sim-to-real-transfer-workflow",
+      "slug": "sim-to-real-transfer",
       "label": "Sim-to-Real Transfer Workflow"
     },
     {

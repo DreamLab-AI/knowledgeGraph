@@ -582,7 +582,7 @@
   },
   "wikilinks": [
     {
-      "slug": "autonomous-vehicles",
+      "slug": "autonomous-vehicle",
       "label": "Autonomous Vehicles"
     },
     {
@@ -606,7 +606,7 @@
       "label": "Optimality"
     },
     {
-      "slug": "optimization",
+      "slug": "optimisation",
       "label": "Optimization"
     },
     {
@@ -614,11 +614,11 @@
       "label": "Optimization Theory"
     },
     {
-      "slug": "rb-1002-closed-loop-control",
+      "slug": "closed-loop-control",
       "label": "RB-1002-closed-loop-control"
     },
     {
-      "slug": "rb-1004-adaptive-control",
+      "slug": "adaptive-control",
       "label": "RB-1004-adaptive-control"
     },
     {
@@ -642,7 +642,7 @@
       "label": "Machine Learning"
     },
     {
-      "slug": "optimization-algorithm",
+      "slug": "optimisation-algorithm",
       "label": "Optimization Algorithm"
     },
     {

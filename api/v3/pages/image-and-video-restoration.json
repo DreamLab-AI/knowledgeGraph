@@ -772,7 +772,7 @@
       "label": "ComputerVisionDomain"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -820,7 +820,7 @@
       "label": "Face Restoration Module"
     },
     {
-      "slug": "film-and-television-production",
+      "slug": "film-production",
       "label": "Film and Television Production"
     },
     {
@@ -1016,7 +1016,7 @@
       "label": "Contrastive Learning"
     },
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {

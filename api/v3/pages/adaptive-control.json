@@ -581,7 +581,7 @@
       "label": "Adaptive Systems"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -597,15 +597,15 @@
       "label": "Parameter Estimation"
     },
     {
-      "slug": "rb-1002-closed-loop-control",
+      "slug": "closed-loop-control",
       "label": "RB-1002-closed-loop-control"
     },
     {
-      "slug": "rb-1003-optimal-control",
+      "slug": "optimal-control",
       "label": "RB-1003-optimal-control"
     },
     {
-      "slug": "rb-1011-cobot-safety-levels",
+      "slug": "cobot-safety-levels",
       "label": "RB-1011-cobot-safety-levels"
     },
     {

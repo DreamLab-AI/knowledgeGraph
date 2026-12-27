@@ -299,7 +299,7 @@
       "label": "Anonymity Protocols"
     },
     {
-      "slug": "anonymous-transactions",
+      "slug": "confidential-transactions",
       "label": "Anonymous Transactions"
     },
     {
@@ -307,7 +307,7 @@
       "label": "Ark Protocol"
     },
     {
-      "slug": "autonomous-systems",
+      "slug": "autonomous-system",
       "label": "Autonomous Systems"
     },
     {
@@ -335,15 +335,11 @@
       "label": "CoinJoin"
     },
     {
-      "slug": "confidential-transactions",
-      "label": "Confidential Transactions"
-    },
-    {
-      "slug": "consensus-mechanisms",
+      "slug": "consensus-mechanism",
       "label": "Consensus Mechanisms"
     },
     {
-      "slug": "cryptographic-protocols",
+      "slug": "cryptographic-protocol",
       "label": "Cryptographic Protocols"
     },
     {
@@ -371,7 +367,7 @@
       "label": "Financial Privacy"
     },
     {
-      "slug": "hash-functions",
+      "slug": "hash-function",
       "label": "Hash Functions"
     },
     {
@@ -379,7 +375,7 @@
       "label": "L402"
     },
     {
-      "slug": "layer2",
+      "slug": "layer-2",
       "label": "Layer 2"
     },
     {
@@ -395,7 +391,7 @@
       "label": "Monero"
     },
     {
-      "slug": "payment-channels",
+      "slug": "payment-channel",
       "label": "Payment Channels"
     },
     {
@@ -439,10 +435,6 @@
       "label": "Tor"
     },
     {
-      "slug": "tor-network",
-      "label": "Tor Network"
-    },
-    {
       "slug": "transaction-confidentiality",
       "label": "Transaction Confidentiality"
     },
@@ -459,7 +451,7 @@
       "label": "Zcash"
     },
     {
-      "slug": "zero-knowledge-proofs",
+      "slug": "zero-knowledge-proof",
       "label": "Zero-Knowledge Proofs"
     },
     {
@@ -491,7 +483,7 @@
       "label": "Lightning Network"
     },
     {
-      "slug": "smart-contracts",
+      "slug": "smart-contract",
       "label": "Smart Contracts"
     }
   ],

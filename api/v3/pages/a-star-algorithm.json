@@ -669,10 +669,6 @@
       "label": "Weighted Graph"
     },
     {
-      "slug": "shortest-path",
-      "label": "Shortest Path"
-    },
-    {
       "slug": "dynamic-programming",
       "label": "Dynamic Programming"
     },
@@ -713,7 +709,7 @@
       "label": "Logistics"
     },
     {
-      "slug": "network-routing",
+      "slug": "routing",
       "label": "Network Routing"
     },
     {

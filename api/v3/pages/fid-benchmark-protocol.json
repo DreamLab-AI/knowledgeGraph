@@ -838,7 +838,7 @@
   },
   "wikilinks": [
     {
-      "slug": "generative-adversarial-networks",
+      "slug": "generative-adversarial-network",
       "label": "Generative Adversarial Networks"
     },
     {
@@ -866,7 +866,7 @@
       "label": "Deep Learning"
     },
     {
-      "slug": "convolutional-neural-networks",
+      "slug": "convolutional-neural-network",
       "label": "Convolutional Neural Networks"
     },
     {
@@ -882,7 +882,7 @@
       "label": "Clean-FID"
     },
     {
-      "slug": "precision-recall",
+      "slug": "precision-recall-curve",
       "label": "Precision-Recall"
     },
     {
@@ -942,7 +942,7 @@
       "label": "Feature Extraction"
     },
     {
-      "slug": "benchmark",
+      "slug": "benchmarks",
       "label": "Benchmark"
     },
     {
