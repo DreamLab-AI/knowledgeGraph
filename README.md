@@ -1,10 +1,12 @@
 <div align="center">
 
-# Narrative Goldmine
+# Narrative Goldmine (`knowledgeGraph`)
 
 ### The public corpus distribution for the VisionFlow estate
 
-[Read the corpus](https://narrativegoldmine.com/) · [Explore](https://narrativegoldmine.com/graph/) · [Consume the data](#consume-the-public-data) · [Architecture](#how-publication-works) · [Status](#working-status) · [Licences](LICENSING.md)
+**ODbL-1.0 corpus** · **Compiled by [Ontomark](https://github.com/DreamLab-AI/ontomark) (`0.17.2`)** · **Explored with [vowl-wasm](https://github.com/DreamLab-AI/vowl-wasm) (`0.4.0`)**
+
+[Read the corpus](https://narrativegoldmine.com/) · [Explore graph](https://narrativegoldmine.com/graph/) · [Consume data](#consume-the-public-data) · [Publication pipeline](#how-publication-works) · [VisionFlow](#where-it-sits-in-visionflow) · [Status](#working-status) · [Licences](LICENSING.md)
 
 </div>
 
@@ -39,11 +41,14 @@ These values were fetched on **21 October 2026** from [the public statistics end
 
 The observed export describes a class-based ontology with no individuals. Runtime systems can populate their own graphs with instances and activity; those runtime datasets are separate from this public export.
 
-## Report a claim someone else can reproduce
+<details>
+<summary><strong>Explorer preview captures (September 2026 closeout)</strong></summary>
 
-Copy the public page URL, the label you searched for and the relationship you expected. Include the download time and the generation identifier when available. If two labels lead to one class, use its identifier to compare the results.
+| Graph explorer | Corpus home |
+|---|---|
+| ![Narrative Goldmine interactive graph explorer](docs/estate-closeout/2026-09-05/explorer-graph.png) | ![Narrative Goldmine home page](docs/estate-closeout/2026-09-05/explorer-home.png) |
 
-Check whether the disagreement is in the note, the exported graph or a downstream answer. Follow a parent link in the explorer, compare it with the downloaded data and repeat the lookup in [Loom](https://github.com/DreamLab-AI/loom) on the same generation. Send corrections to the authoring workflow. Editing the archived Python pipeline here leaves the published note unchanged.
+</details>
 
 ## How publication works
 
@@ -110,12 +115,12 @@ Historical worker-transport and performance findings are bounded by their source
 
 | Project | Relationship |
 |---|---|
-| [VisionFlow](https://github.com/DreamLab-AI/VisionFlow) | Ecosystem architecture, compatibility map and cross-repository diagrams |
-| [Ontomark](https://github.com/DreamLab-AI/ontomark) | Current shared compilation and reasoning toolchain |
-| [Ontomark for Obsidian](https://github.com/DreamLab-AI/ontomark-obsidian) | Local authoring and reviewed frontmatter edits; independently pinned engine |
-| [Loom](https://github.com/DreamLab-AI/loom) | Serves corpus-derived retrieval and model context; research results retain their evaluation scope |
-| [VisionClaw](https://github.com/DreamLab-AI/VisionClaw) | Knowledge graph and spatial application; independent runtime state and acceptance |
-| [Stratum](https://github.com/DreamLab-AI/stratum) | Can host a workspace with tools configured to read a published generation |
+| [VisionFlow](https://github.com/DreamLab-AI/VisionFlow) | Ecosystem canon, compatibility map and cross-repository diagrams |
+| [Ontomark](https://github.com/DreamLab-AI/ontomark) (`0.17.2`) & [ontomark-obsidian](https://github.com/DreamLab-AI/ontomark-obsidian) (`0.9.0`) | Shared compilation/reasoning toolchain and local Obsidian authoring plugin |
+| [vowl-wasm](https://github.com/DreamLab-AI/vowl-wasm) (`0.4.0`) | Rust/WASM force-layout engine behind the live graph explorer |
+| [Loom](https://github.com/DreamLab-AI/loom) | Serves generation-pinned retrieval, SPARQL and model context over published bundles |
+| [VisionClaw](https://github.com/DreamLab-AI/VisionClaw) | Spatial desktop/XR knowledge application and governed mutation CLI |
+| [Stratum](https://github.com/DreamLab-AI/stratum) (`0.1.0-alpha.31`) | Sovereign agent workspaces configured to query published generations |
 
 Sibling products own their runtime claims. This repository distributes data; it does not certify every model answer, governance decision or downstream deployment.
 
